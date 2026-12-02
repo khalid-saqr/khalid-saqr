@@ -4672,7 +4672,8 @@
       "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/mechanobiology/#concept",
       "name": "Mechanotransduction",
       "description": "From blood flow to gene regulation and bone remodelling: how mechanical forces become biological signals.",
-      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/mechanobiology/"
+      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/mechanobiology/",
+      "alternateName": "التحويل الميكانيكي للإشارات"
     },
     {
       "@type": "WebPage",
@@ -4707,7 +4708,8 @@
       "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/wind-energy-ai/#concept",
       "name": "Physics-based modelling with data-driven surrogates",
       "description": "How wind turbine simulations, blade element momentum theory and neural networks connect energy engineering with artificial intelligence.",
-      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/wind-energy-ai/"
+      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/wind-energy-ai/",
+      "alternateName": "النمذجة الفيزيائية والنماذج البديلة القائمة على البيانات"
     },
     {
       "@type": "WebPage",
@@ -4806,7 +4808,8 @@
       "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/#concept",
       "name": "Anomalies, evidence and conceptual change",
       "description": "Connect Thomas Kuhn's philosophy of science with a documented challenge to blood-flow models and contemporary research intelligence.",
-      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/"
+      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/",
+      "alternateName": "الاختلالات والأدلة والتغير المفاهيمي"
     },
     {
       "@type": "WebPage",

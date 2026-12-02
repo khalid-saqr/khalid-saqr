@@ -1,0 +1,572 @@
+{
+  "identity": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr",
+  "description": "Explicit links between research domains and the publications, data, books and institutional sources that connect them.",
+  "nodes": [
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-cardiovascular-physics",
+      "type": "Domain",
+      "name": "Cardiovascular physics"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-wave-energy",
+      "type": "Domain",
+      "name": "Wave energy"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-computational-fluid-dynamics",
+      "type": "Domain",
+      "name": "Computational fluid dynamics"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-ai-research-evaluation",
+      "type": "Domain",
+      "name": "AI research evaluation"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-fluid-dynamics",
+      "type": "Domain",
+      "name": "Fluid dynamics"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-financial-markets",
+      "type": "Domain",
+      "name": "Financial markets"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-fluid-mechanics",
+      "type": "Domain",
+      "name": "Fluid mechanics"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-cell-biology",
+      "type": "Domain",
+      "name": "Cell biology"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-renewable-energy",
+      "type": "Domain",
+      "name": "Renewable energy"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-machine-learning",
+      "type": "Domain",
+      "name": "Machine learning"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-thermodynamics",
+      "type": "Domain",
+      "name": "Thermodynamics"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-energy-systems",
+      "type": "Domain",
+      "name": "Energy systems"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-arterial-flow",
+      "type": "Domain",
+      "name": "Arterial flow"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-ocean-and-atmospheric-physics",
+      "type": "Domain",
+      "name": "Ocean and atmospheric physics"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-philosophy-of-science",
+      "type": "Domain",
+      "name": "Philosophy of science"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-research-intelligence",
+      "type": "Domain",
+      "name": "Research intelligence"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-research-and-innovation",
+      "type": "Domain",
+      "name": "Research and innovation"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-intellectual-property",
+      "type": "Domain",
+      "name": "Intellectual property"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-natural-language-processing",
+      "type": "Domain",
+      "name": "Natural language processing"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-law-and-research-assessment",
+      "type": "Domain",
+      "name": "Law and research assessment"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/connections/oscillatory-flow/#concept",
+      "type": "ResearchConnection",
+      "name": "What connects a heartbeat to ocean wave power?",
+      "page": "https://khalid-saqr.github.io/khalid-saqr/connections/oscillatory-flow/",
+      "relation": "Shared physical mechanism",
+      "limits": "A rotating airfoil and a deformable artery are distinct physical systems. Blade efficiency cannot be used to infer vascular health, and a Womersley calculation cannot replace turbine aerodynamics. The useful connection is the role of unsteady transport, not an equivalence of the systems."
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/#concept",
+      "type": "ResearchConnection",
+      "name": "Why can a sophisticated simulation or AI model still be wrong?",
+      "page": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/",
+      "relation": "Shared methodological problem",
+      "limits": "Ask what the model is intended to predict; identify assumptions and reference evidence; test the consequences of alternative assumptions; distinguish uncertainty in the input from uncertainty in the model; and document failures. These are editorial synthesis principles, not evidence that a CFD validation procedure is sufficient for evaluating AI."
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/connections/liquidity-and-fluid-flow/#concept",
+      "type": "ResearchConnection",
+      "name": "Why do financial markets use the language of fluid mechanics?",
+      "page": "https://khalid-saqr.github.io/khalid-saqr/connections/liquidity-and-fluid-flow/",
+      "relation": "Conceptual analogy, not physical equivalence",
+      "limits": "An order book is not a continuous physical medium, and financial participants adapt to incentives and expectations. Viscosity, pressure and cavitation are literal physical quantities in fluid mechanics; their financial counterparts require independent definitions and empirical validation. No trading or investment recommendation follows from this analogy."
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/connections/mechanobiology/#concept",
+      "type": "ResearchConnection",
+      "name": "How do mechanical forces change living cells?",
+      "page": "https://khalid-saqr.github.io/khalid-saqr/connections/mechanobiology/",
+      "relation": "Shared physical mechanism",
+      "limits": "The path from a computed force or a controlled cellular experiment to a clinical outcome is not automatic. The amplitude, timing, location and biological response must be measured under suitable conditions. The research is a foundation for testing those connections, not medical advice."
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/connections/wind-energy-ai/#concept",
+      "type": "ResearchConnection",
+      "name": "How can AI and fluid dynamics improve wind turbine performance?",
+      "page": "https://khalid-saqr.github.io/khalid-saqr/connections/wind-energy-ai/",
+      "relation": "Method applied across disciplines",
+      "limits": "The same question arises in biomedical simulation and research evaluation: an output is useful only within its tested scope. Computational efficiency should be considered alongside physical consistency, sensitivity and uncertainty."
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/connections/exergy-energy-efficiency/#concept",
+      "type": "ResearchConnection",
+      "name": "Why is energy efficiency not enough? Understanding exergy",
+      "page": "https://khalid-saqr.github.io/khalid-saqr/connections/exergy-energy-efficiency/",
+      "relation": "Shared mathematical framework",
+      "limits": "Exergy comparisons require consistent system boundaries, reference conditions and operating data. The figures from individual power plants are case-specific results, not universal efficiencies or guaranteed savings."
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/connections/turbulence-across-scales/#concept",
+      "type": "ResearchConnection",
+      "name": "Does turbulence behave the same way in blood, oceans and the atmosphere?",
+      "page": "https://khalid-saqr.github.io/khalid-saqr/connections/turbulence-across-scales/",
+      "relation": "Shared research question",
+      "limits": "Fourier analysis, scale-dependent statistics and comparisons with reference models can help in all three domains. Ocean and atmospheric flows introduce effects including stratification and rotation, while arterial flows involve pulsation, rheology and vessel geometry. Each model must be tested in its own setting."
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/#concept",
+      "type": "ResearchConnection",
+      "name": "How do scientists recognize a paradigm shift?",
+      "page": "https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/",
+      "relation": "Methodological connection",
+      "limits": "Citation counts can show attention, but not whether a result is correct, accepted or transformative. Evaluation requires the original claim, its evidence, independent attempts at replication or extension, and alternatives."
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/connections/knowledge-capital-ip/#concept",
+      "type": "ResearchConnection",
+      "name": "How does scientific knowledge become economic value?",
+      "page": "https://khalid-saqr.github.io/khalid-saqr/connections/knowledge-capital-ip/",
+      "relation": "Institutional and conceptual connection",
+      "limits": "Rights to use intellectual property, the value of a commercial asset, and the scientific reliability of a result must be distinguished. Open research and licensed technologies may have different distribution models, and publication does not itself establish legal ownership."
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/connections/computational-language-evidence/#concept",
+      "type": "ResearchConnection",
+      "name": "How can computational analysis reveal patterns in legal and scientific texts?",
+      "page": "https://khalid-saqr.github.io/khalid-saqr/connections/computational-language-evidence/",
+      "relation": "Methodological connection",
+      "limits": "Use the original corpus and its selection criteria, inspect examples of classified documents, test alternative definitions and distinguish textual observations from interpretive conclusions. These are methodological connections, not claims that the same model is validated for both domains."
+    }
+  ],
+  "edges": [
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/oscillatory-flow/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-cardiovascular-physics",
+      "relation": "connectsDomain"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/oscillatory-flow/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-wave-energy",
+      "relation": "connectsDomain"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/oscillatory-flow/#concept",
+      "target": "https://doi.org/10.1002/er.3583",
+      "relation": "hasSource",
+      "sourceType": "Journal research"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/oscillatory-flow/#concept",
+      "target": "https://doi.org/10.1016/j.renene.2015.09.045",
+      "relation": "hasSource",
+      "sourceType": "Journal research"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/oscillatory-flow/#concept",
+      "target": "https://doi.org/10.1063/5.0319995",
+      "relation": "hasSource",
+      "sourceType": "Journal research"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/connections/oscillatory-flow/#concept",
+      "relation": "researchAssociatedWith"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-computational-fluid-dynamics",
+      "relation": "connectsDomain"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-ai-research-evaluation",
+      "relation": "connectsDomain"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/#concept",
+      "target": "https://doi.org/10.1177/0271678x19854640",
+      "relation": "hasSource",
+      "sourceType": "Journal research"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/#concept",
+      "target": "https://doi.org/10.5281/zenodo.21478076",
+      "relation": "hasSource",
+      "sourceType": "Research archive"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/#concept",
+      "target": "https://www.amazon.com/dp/B0H3DWP3SP",
+      "relation": "hasSource",
+      "sourceType": "Book"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/#concept",
+      "target": "https://scholarlykitchen.sspnet.org/2025/12/03/guest-post-building-an-intelligence-infrastructure-for-science/",
+      "relation": "hasSource",
+      "sourceType": "The Scholarly Kitchen commentary"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/#concept",
+      "relation": "researchAssociatedWith"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/liquidity-and-fluid-flow/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-fluid-dynamics",
+      "relation": "connectsDomain"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/liquidity-and-fluid-flow/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-financial-markets",
+      "relation": "connectsDomain"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/liquidity-and-fluid-flow/#concept",
+      "target": "https://www.amazon.com/dp/B0GCVNS4QR",
+      "relation": "hasSource",
+      "sourceType": "Book"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/liquidity-and-fluid-flow/#concept",
+      "target": "https://www.linkedin.com/posts/khalidsaqr_marketstructure-liquidity-quantitativefinance-activity-7424313775488507904-CgoC",
+      "relation": "hasSource",
+      "sourceType": "LinkedIn commentary"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/liquidity-and-fluid-flow/#concept",
+      "target": "https://doi.org/10.5281/zenodo.19697765",
+      "relation": "hasSource",
+      "sourceType": "Research archive"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/liquidity-and-fluid-flow/#concept",
+      "target": "https://doi.org/10.1038/s41598-020-72309-8",
+      "relation": "hasSource",
+      "sourceType": "Journal research"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/connections/liquidity-and-fluid-flow/#concept",
+      "relation": "researchAssociatedWith"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/mechanobiology/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-fluid-mechanics",
+      "relation": "connectsDomain"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/mechanobiology/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-cell-biology",
+      "relation": "connectsDomain"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/mechanobiology/#concept",
+      "target": "https://doi.org/10.1002/jcp.29436",
+      "relation": "hasSource",
+      "sourceType": "Journal research"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/mechanobiology/#concept",
+      "target": "https://doi.org/10.1038/s41598-022-16079-5",
+      "relation": "hasSource",
+      "sourceType": "Journal research"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/mechanobiology/#concept",
+      "target": "https://doi.org/10.1038/s41598-026-47474-x",
+      "relation": "hasSource",
+      "sourceType": "Journal research"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/mechanobiology/#concept",
+      "target": "https://doi.org/10.1177/14644207221080115",
+      "relation": "hasSource",
+      "sourceType": "Journal research"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/connections/mechanobiology/#concept",
+      "relation": "researchAssociatedWith"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/wind-energy-ai/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-renewable-energy",
+      "relation": "connectsDomain"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/wind-energy-ai/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-machine-learning",
+      "relation": "connectsDomain"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/wind-energy-ai/#concept",
+      "target": "https://doi.org/10.1063/5.0012272",
+      "relation": "hasSource",
+      "sourceType": "Journal research"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/wind-energy-ai/#concept",
+      "target": "https://doi.org/10.11113/jt.v79.11877",
+      "relation": "hasSource",
+      "sourceType": "Journal research"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/wind-energy-ai/#concept",
+      "target": "https://doi.org/10.1002/er.3580",
+      "relation": "hasSource",
+      "sourceType": "Journal research"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/connections/wind-energy-ai/#concept",
+      "relation": "researchAssociatedWith"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/exergy-energy-efficiency/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-thermodynamics",
+      "relation": "connectsDomain"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/exergy-energy-efficiency/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-energy-systems",
+      "relation": "connectsDomain"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/exergy-energy-efficiency/#concept",
+      "target": "https://doi.org/10.1016/j.rser.2017.05.077",
+      "relation": "hasSource",
+      "sourceType": "Journal research"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/exergy-energy-efficiency/#concept",
+      "target": "https://doi.org/10.1002/ep.13362",
+      "relation": "hasSource",
+      "sourceType": "Journal research"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/exergy-energy-efficiency/#concept",
+      "target": "https://doi.org/10.1016/j.renene.2015.09.045",
+      "relation": "hasSource",
+      "sourceType": "Journal research"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/connections/exergy-energy-efficiency/#concept",
+      "relation": "researchAssociatedWith"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/turbulence-across-scales/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-arterial-flow",
+      "relation": "connectsDomain"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/turbulence-across-scales/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-ocean-and-atmospheric-physics",
+      "relation": "connectsDomain"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/turbulence-across-scales/#concept",
+      "target": "https://doi.org/10.1038/s41598-020-72309-8",
+      "relation": "hasSource",
+      "sourceType": "Journal research"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/turbulence-across-scales/#concept",
+      "target": "https://doi.org/10.1371/journal.pone.0245775",
+      "relation": "hasSource",
+      "sourceType": "Journal research"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/turbulence-across-scales/#concept",
+      "target": "https://doi.org/10.7910/dvn/bvfr7d",
+      "relation": "hasSource",
+      "sourceType": "Research data"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/turbulence-across-scales/#concept",
+      "target": "https://doi.org/10.5281/zenodo.23460633",
+      "relation": "hasSource",
+      "sourceType": "Research data"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/connections/turbulence-across-scales/#concept",
+      "relation": "researchAssociatedWith"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-philosophy-of-science",
+      "relation": "connectsDomain"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-research-intelligence",
+      "relation": "connectsDomain"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/#concept",
+      "target": "https://doi.org/10.1177/0271678x19854640",
+      "relation": "hasSource",
+      "sourceType": "Journal research"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/#concept",
+      "target": "https://doi.org/10.1038/s41598-020-72309-8",
+      "relation": "hasSource",
+      "sourceType": "Journal research"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/#concept",
+      "target": "https://thomaskuhnfoundation.org/",
+      "relation": "hasSource",
+      "sourceType": "Institution"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/#concept",
+      "target": "https://thomaskuhnfoundation.org/reference/k-ontology",
+      "relation": "hasSource",
+      "sourceType": "Research programme"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/#concept",
+      "target": "https://thomaskuhnfoundation.org/reference/kuhn-and-ai",
+      "relation": "hasSource",
+      "sourceType": "Research programme"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/#concept",
+      "relation": "researchAssociatedWith"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/knowledge-capital-ip/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-research-and-innovation",
+      "relation": "connectsDomain"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/knowledge-capital-ip/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-intellectual-property",
+      "relation": "connectsDomain"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/knowledge-capital-ip/#concept",
+      "target": "https://www.amazon.com/dp/B0CMK5QNW5",
+      "relation": "hasSource",
+      "sourceType": "Book"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/knowledge-capital-ip/#concept",
+      "target": "https://books.google.com/books/about/Knowledge_Sentinels.html?id=y8LhEAAAQBAJ",
+      "relation": "hasSource",
+      "sourceType": "Book description"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/knowledge-capital-ip/#concept",
+      "target": "https://www.amazon.com/dp/B0FPD6YWYZ",
+      "relation": "hasSource",
+      "sourceType": "Book"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/knowledge-capital-ip/#concept",
+      "target": "https://knowdyn.com/",
+      "relation": "hasSource",
+      "sourceType": "Institution"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/knowledge-capital-ip/#concept",
+      "target": "https://xpeerd.com/",
+      "relation": "hasSource",
+      "sourceType": "Project"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/connections/knowledge-capital-ip/#concept",
+      "relation": "researchAssociatedWith"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/computational-language-evidence/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-natural-language-processing",
+      "relation": "connectsDomain"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/computational-language-evidence/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-law-and-research-assessment",
+      "relation": "connectsDomain"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/computational-language-evidence/#concept",
+      "target": "https://doi.org/10.1007/s11196-025-10300-0",
+      "relation": "hasSource",
+      "sourceType": "Journal research"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/computational-language-evidence/#concept",
+      "target": "https://thomaskuhnfoundation.org/reference/k-ontology",
+      "relation": "hasSource",
+      "sourceType": "Research programme"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/computational-language-evidence/#concept",
+      "target": "https://xpeerd.com/",
+      "relation": "hasSource",
+      "sourceType": "Project"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/computational-language-evidence/#concept",
+      "target": "https://doi.org/10.5281/zenodo.21478076",
+      "relation": "hasSource",
+      "sourceType": "Research data"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/connections/computational-language-evidence/#concept",
+      "relation": "researchAssociatedWith"
+    }
+  ]
+}
