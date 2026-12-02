@@ -9695,6 +9695,391 @@
       "kind": "asin",
       "origin": "book record",
       "volume": null
+    },
+    {
+      "query": "Reynolds number calculator",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/reynolds/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "Reynolds number",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/reynolds/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "Reynolds number formula",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/reynolds/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "calculate reynolds number",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/reynolds/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "Womersley number calculator",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/womersley/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "Womersley number",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/womersley/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "Womersley number formula",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/womersley/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "calculate womersley number",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/womersley/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "Wall shear stress calculator",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/wall-shear/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "Wall shear stress formula",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/wall-shear/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "calculate wall shear stress",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/wall-shear/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "Kolmogorov microscales calculator",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/kolmogorov/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "Kolmogorov microscales",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/kolmogorov/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "Kolmogorov microscales formula",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/kolmogorov/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "calculate kolmogorov microscales",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/kolmogorov/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "Sampling and aliasing calculator",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/sampling/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "Sampling and aliasing",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/sampling/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "Sampling and aliasing formula",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/sampling/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "calculate sampling and aliasing",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/sampling/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "Damped oscillator calculator",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/oscillator/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "Damped oscillator",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/oscillator/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "Damped oscillator formula",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/oscillator/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "calculate damped oscillator",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/oscillator/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "Richardson extrapolation calculator",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/grid-convergence/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "Richardson extrapolation",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/grid-convergence/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "Richardson extrapolation formula",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/grid-convergence/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "calculate richardson extrapolation",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/grid-convergence/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "Parallel computing speedup calculator",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/speedup/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "Parallel computing speedup",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/speedup/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "Parallel computing speedup formula",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/speedup/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "calculate parallel computing speedup",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/speedup/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "Classification predictive value calculator",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/classification/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "Classification predictive value",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/classification/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "Classification predictive value formula",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/classification/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "calculate classification predictive value",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/classification/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "Market depth and execution price calculator",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/market-depth/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "Market depth and execution price",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/market-depth/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "Market depth and execution price formula",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/market-depth/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "calculate market depth and execution price",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/market-depth/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "Bibliographic coupling calculator",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/citation-overlap/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "Bibliographic coupling",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/citation-overlap/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "Bibliographic coupling formula",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/citation-overlap/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "calculate bibliographic coupling",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/citation-overlap/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "Heat exergy calculator",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/exergy/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "Heat exergy",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/exergy/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "Heat exergy formula",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/exergy/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "calculate heat exergy",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/exergy/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "Wind power calculator",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/wind-power/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "Wind power",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/wind-power/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "Wind power formula",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/wind-power/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "calculate wind power",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/wind-power/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "Sensible and latent heat storage calculator",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/thermal-storage/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "Sensible and latent heat storage",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/thermal-storage/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "Sensible and latent heat storage formula",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/thermal-storage/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
+    },
+    {
+      "query": "calculate sensible and latent heat storage",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/tools/calculators/thermal-storage/",
+      "kind": "calculator",
+      "origin": "interactive tool",
+      "volume": null
     }
   ]
 }

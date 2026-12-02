@@ -34,5 +34,8 @@ def main():
     for pid,section in sections.items():
         page=(ROOT/"research"/"papers"/pid/"index.html").read_text(encoding="utf-8")
         assert section in page, "Missing or stale citation section "+pid
+    demand=load("data/search-demand.json")["queries"]
+    assert len({q["query"].casefold() for q in demand})==len(demand)
+    assert all(q["destination"] in pages for q in demand)
     print(f"Discovery verified: {len(pages)} HTML pages; {len(resources)} research resources; complete guide links.")
 if __name__=="__main__":main()

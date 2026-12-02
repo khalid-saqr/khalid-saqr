@@ -1,0 +1,20 @@
+(()=>{"use strict";
+const finite=n=>Number.isFinite(n),fmt=n=>finite(n)?Number(n.toPrecision(7)).toLocaleString("en-US",{maximumSignificantDigits:7}):"undefined",pair=(label,value,unit="")=>[label,fmt(value)+(unit?" "+unit:"")];
+const calculate=(kind,v)=>{switch(kind){
+case "reynolds":return [pair("Reynolds number",v.density*v.velocity*v.diameter/v.viscosity)];
+case "womersley":return [pair("Womersley number",v.radius*Math.sqrt(2*Math.PI*v.frequency*v.density/v.viscosity))];
+case "wall-shear":return [pair("Signed wall shear stress",v.viscosity*v.gradient,"Pa")];
+case "kolmogorov":return [pair("Length scale",(v.nu**3/v.epsilon)**.25,"m"),pair("Time scale",Math.sqrt(v.nu/v.epsilon),"s"),pair("Velocity scale",(v.nu*v.epsilon)**.25,"m/s")];
+case "sampling":return [pair("Nyquist frequency",v.sampling/2,"Hz"),pair("Aliased frequency",Math.abs(v.frequency-Math.round(v.frequency/v.sampling)*v.sampling),"Hz")];
+case "oscillator":{const w=Math.sqrt(v.stiffness/v.mass),z=v.damping/(2*Math.sqrt(v.stiffness*v.mass));return [pair("Natural angular frequency",w,"rad/s"),pair("Natural frequency",w/(2*Math.PI),"Hz"),pair("Damping ratio",z),["Regime",Math.abs(z-1)<1e-8?"Critically damped":z<1?"Underdamped":"Overdamped"]];}
+case "grid-convergence":return [pair("Extrapolated result",v.fine+(v.fine-v.coarse)/(v.ratio**v.order-1)),pair("Estimated fine-grid correction",(v.fine-v.coarse)/(v.ratio**v.order-1))];
+case "speedup":{const s=1/(1-v.parallel+v.parallel/v.processors);return [pair("Ideal speedup",s,"×"),pair("Parallel efficiency",100*s/v.processors,"%")];}
+case "classification":{const s=v.sensitivity/100,t=v.specificity/100,p=v.prevalence/100,a=s*p,b=(1-t)*(1-p),c=t*(1-p),d=(1-s)*p;return [["Positive predictive value",a+b===0?"Undefined (no predicted positives)":fmt(100*a/(a+b))+"%"],["Negative predictive value",c+d===0?"Undefined (no predicted negatives)":fmt(100*c/(c+d))+"%"],pair("Expected false positives per 1,000",1000*b)];}
+case "market-depth":{let remain=v.quantity,cost=0,filled=0;for(let i=0;i<3;i++){const n=Math.min(remain,v.depth);cost+=n*(v.price+i*v.tick);remain-=n;filled+=n;}return [pair("Filled quantity",filled),pair("Unfilled quantity",remain),["VWAP",filled?fmt(cost/filled):"Undefined (no fills)"]];}
+case "citation-overlap":{if(v.shared>Math.min(v.a,v.b))throw Error("Shared references cannot exceed either reference set.");const u=v.a+v.b-v.shared;return [pair("Shared references",v.shared),["Jaccard similarity",u?fmt(v.shared/u):"Undefined (empty union)"]];}
+case "exergy":if(v.temperature<v.ambient)throw Error("Use a source temperature at or above the environment temperature.");return [pair("Heat exergy",v.heat*(1-v.ambient/v.temperature),"kJ"),pair("Reversible fraction",100*(1-v.ambient/v.temperature),"%")];
+case "wind-power":{const p=.5*v.density*Math.PI*v.radius**2*v.speed**3;return [pair("Available wind power",p/1000,"kW"),pair("Idealized rotor power",p*v.cp/1000,"kW")];}
+case "thermal-storage":return [pair("Sensible heat",v.mass*v.cp*v.delta,"kJ"),pair("Latent heat",v.mass*v.latent*v.fraction,"kJ"),pair("Total storage",v.mass*(v.cp*v.delta+v.latent*v.fraction),"kJ")];
+default:throw Error("Unknown calculation");}};
+for(const form of document.querySelectorAll("form[data-calculator]")){const result=form.querySelector(".calc-result");function run(){if(!form.checkValidity())return;try{const v=Object.fromEntries([...new FormData(form)].map(([k,n])=>[k,Number(n)]));if(Object.values(v).some(n=>!finite(n)))throw Error("Enter finite numbers.");const rows=calculate(form.dataset.calculator,v);result.replaceChildren(...rows.map(([label,value])=>{const line=document.createElement("div"),a=document.createElement("span"),b=document.createElement("strong");a.textContent=label;b.textContent=value;line.append(a,b);return line;}));}catch(e){result.textContent=e.message;}}form.addEventListener("submit",e=>{e.preventDefault();run()});run();}
+})();

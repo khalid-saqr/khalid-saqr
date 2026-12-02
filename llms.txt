@@ -190,3 +190,20 @@ Updated 2 December 2026.
 - [Adjoint Thinking: How to Think with Machines Without Losing Your Mind](https://khalid-saqr.github.io/khalid-saqr/works/adjoint-thinking/): A book whose published subtitle explicitly addresses thinking with machines without losing one's mind.
 - [Discovery graph](https://khalid-saqr.github.io/khalid-saqr/graph/discovery.json)
 - [Search-intent candidate mapping](https://khalid-saqr.github.io/khalid-saqr/data/search-demand.json)
+
+## Interactive educational tools
+- [Reynolds number calculator](https://khalid-saqr.github.io/khalid-saqr/tools/calculators/reynolds/): Compare inertial and viscous scales for flow through a characteristic length.
+- [Womersley number calculator](https://khalid-saqr.github.io/khalid-saqr/tools/calculators/womersley/): Evaluate the ratio of oscillatory inertia to viscous effects for a characteristic tube radius.
+- [Wall shear stress calculator](https://khalid-saqr.github.io/khalid-saqr/tools/calculators/wall-shear/): Calculate Newtonian shear traction from a specified near-wall velocity gradient.
+- [Kolmogorov microscales calculator](https://khalid-saqr.github.io/khalid-saqr/tools/calculators/kolmogorov/): Estimate the classical length, time and velocity scales associated with dissipation.
+- [Sampling and aliasing calculator](https://khalid-saqr.github.io/khalid-saqr/tools/calculators/sampling/): Find the apparent frequency of a sinusoid sampled at a fixed rate.
+- [Damped oscillator calculator](https://khalid-saqr.github.io/khalid-saqr/tools/calculators/oscillator/): Examine the natural frequency and damping regime of a linear mass–spring–damper.
+- [Richardson extrapolation calculator](https://khalid-saqr.github.io/khalid-saqr/tools/calculators/grid-convergence/): Estimate a continuum-limit quantity from two grids when an assumed convergence order is justified.
+- [Parallel computing speedup calculator](https://khalid-saqr.github.io/khalid-saqr/tools/calculators/speedup/): Compute idealized parallel speedup under Amdahl's law.
+- [Classification predictive value calculator](https://khalid-saqr.github.io/khalid-saqr/tools/calculators/classification/): Explore how sensitivity, specificity and prevalence affect positive predictive value.
+- [Market depth and execution price calculator](https://khalid-saqr.github.io/khalid-saqr/tools/calculators/market-depth/): Illustrate an idealized three-level sell order book consumed by a buy order.
+- [Bibliographic coupling calculator](https://khalid-saqr.github.io/khalid-saqr/tools/calculators/citation-overlap/): Compare two reference sets using shared count and Jaccard similarity.
+- [Heat exergy calculator](https://khalid-saqr.github.io/khalid-saqr/tools/calculators/exergy/): Calculate the maximum reversible work associated with heat at a constant source temperature.
+- [Wind power calculator](https://khalid-saqr.github.io/khalid-saqr/tools/calculators/wind-power/): Estimate power available in a wind stream and idealized rotor power for a specified coefficient.
+- [Sensible and latent heat storage calculator](https://khalid-saqr.github.io/khalid-saqr/tools/calculators/thermal-storage/): Estimate a simple single-transition thermal-storage capacity.
+- [Scientific and intellectual calculators](https://khalid-saqr.github.io/khalid-saqr/tools/calculators/): Interactive educational tools for fluid mechanics, energy, computation, research networks and financial mechanics.
