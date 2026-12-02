@@ -1,5 +1,6 @@
 """Static release checks for search discovery and visitor-facing copy."""
 import re
+from build_atlas_view import build, load
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -22,5 +23,7 @@ def main():
         s=(ROOT/p).read_text(encoding="utf-8")
         assert "Pause rotation" not in s and "Resume rotation" not in s,p
     assert "delay=5000" in (ROOT/"assets/js/atlas.js").read_text()
+    atlas=load("data/atlas-view.json")
+    assert build(atlas)==atlas,"Atlas projection must be regenerated from the canonical graph"
     print(f"Discovery verified: {len(pages)} HTML pages; {len(resources)} research resources; complete guide links.")
 if __name__=="__main__":main()
