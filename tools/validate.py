@@ -43,7 +43,7 @@ def local_path(url):
         path = path[len(PREFIX):]
     elif path.startswith("/"):
         return None
-    return path or "index.html"
+    return (path + "index.html") if path.endswith("/") else (path or "index.html")
 
 def local_exists(url, source):
     path = local_path(url)

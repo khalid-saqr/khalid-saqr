@@ -1,0 +1,4937 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr",
+      "name": "Khalid Saqr",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/",
+      "sameAs": [
+        "https://orcid.org/0000-0002-3058-2705",
+        "https://ksaqr.medium.com/",
+        "https://www.linkedin.com/in/khalidsaqr"
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/blood-flow-turbulence/#concept",
+      "name": "Is blood flow laminar or turbulent?",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/blood-flow-turbulence/",
+      "description": "The physics of physiological blood flow, evidence for non-Kolmogorov turbulence, and the research of Khalid Saqr and collaborators.",
+      "alternateName": "هل تدفق الدم صفحي أم مضطرب؟"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/womersley-flow/#concept",
+      "name": "What is Womersley flow?",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/womersley-flow/",
+      "description": "Pulsatile flow physics, the Womersley number and Khalid Saqr’s research on anisotropy and arterial spectral redistribution.",
+      "alternateName": "ما هو تدفق وومرسلي؟"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1038/s41598-020-72309-8",
+      "name": "Physiologic blood flow is turbulent",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57205018639"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57202963977"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7403996842"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23009137100"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7201672189"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7402945266"
+        }
+      ],
+      "about": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/blood-flow-turbulence/#concept"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/intracranial-aneurysm-cfd/#concept"
+        }
+      ],
+      "datePublished": "2020",
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Scientific Reports"
+      },
+      "url": "https://doi.org/10.1038/s41598-020-72309-8"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1038/s41598-022-16079-5",
+      "name": "On non-Kolmogorov turbulence in blood flow and its possible role in mechanobiological stimulation",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56337938000"
+        }
+      ],
+      "about": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/blood-flow-turbulence/#concept"
+        }
+      ],
+      "datePublished": "2022",
+      "url": "https://doi.org/10.1038/s41598-022-16079-5",
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Scientific Reports"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1038/s41598-026-47474-x",
+      "name": "A transverse picoNewton force revealed in anisotropic Womersley flow",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "about": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/womersley-flow/#concept"
+        }
+      ],
+      "datePublished": "2026",
+      "url": "https://doi.org/10.1038/s41598-026-47474-x",
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Scientific Reports"
+      },
+      "keywords": [
+        "Blood anisotropy",
+        "Endothelial cells",
+        "PicoNewton forces",
+        "Womersley flow"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1063/5.0319995",
+      "name": "Resonant spectral cascade in Womersley flow triggered by arterial geometry",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "about": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/womersley-flow/#concept"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/nonlinear-pulsatile-flow/#concept"
+        }
+      ],
+      "datePublished": "2026",
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Physics of Fluids"
+      },
+      "url": "https://doi.org/10.1063/5.0319995"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.amazon.com/dp/B0CMK5QNW5",
+      "name": "Innovation Fast Forward: Mining Human Ingenuity for Knowledge Capital",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+      },
+      "datePublished": "2023",
+      "url": "https://www.amazon.com/dp/B0CMK5QNW5",
+      "isbn": "9798853630239",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ASIN",
+        "value": "B0CMK5QNW5"
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/works/#knowledge-sentinels-intellectual-property-guide-for-academics",
+      "name": "Knowledge Sentinels: Intellectual Property Guide for Academics",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+      },
+      "datePublished": "2023"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/works/#turbulent-vortex-flames-aerodynamics-and-thermochemistry-of-turbulent-confined-vortex-flames",
+      "name": "Turbulent Vortex Flames: Aerodynamics and Thermochemistry of Turbulent Confined Vortex Flames",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+      },
+      "datePublished": "2011"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.amazon.com/dp/B0F8NH9ZSS",
+      "name": "Self-debug Your Mind: It Takes Courage and AI",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+      },
+      "datePublished": "2025",
+      "url": "https://www.amazon.com/dp/B0F8NH9ZSS",
+      "isbn": "9798283802404",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ASIN",
+        "value": "B0F8NH9ZSS"
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.amazon.com/dp/B0FPD6YWYZ",
+      "name": "AllMind Society",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+      },
+      "datePublished": "2025",
+      "url": "https://www.amazon.com/dp/B0FPD6YWYZ",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ASIN",
+        "value": "B0FPD6YWYZ"
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.amazon.com/dp/B0GCVNS4QR",
+      "name": "Kinetic Markets: Financial Mechanics of Liquidity, Volatility, and Risk",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+      },
+      "datePublished": "2025",
+      "url": "https://www.amazon.com/dp/B0GCVNS4QR",
+      "isbn": "9798241480088",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ASIN",
+        "value": "B0GCVNS4QR"
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.amazon.com/dp/B0H3DWP3SP",
+      "name": "Adjoint Thinking: How to Think with Machines Without Losing Your Mind",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+      },
+      "datePublished": "2026",
+      "url": "https://www.amazon.com/dp/B0H3DWP3SP",
+      "isbn": "9798199140843",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ASIN",
+        "value": "B0H3DWP3SP"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://ksaqr.medium.com/why-ai-is-making-us-worse-at-thinking-and-how-to-fix-it-2952d4ee6348",
+      "name": "Why AI is Making Us Worse at Thinking (and How to Fix It)",
+      "url": "https://ksaqr.medium.com/why-ai-is-making-us-worse-at-thinking-and-how-to-fix-it-2952d4ee6348",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Medium"
+      },
+      "about": "AI-assisted reasoning"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://ksaqr.medium.com/ai-will-never-save-science-from-fraud-75daee5115a7",
+      "name": "AI Will Never Save Science From Fraud",
+      "url": "https://ksaqr.medium.com/ai-will-never-save-science-from-fraud-75daee5115a7",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Medium"
+      },
+      "about": "Research integrity"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://ksaqr.medium.com/responsible-ai-can-egypt-walk-the-talk-0a728bc55ae7",
+      "name": "Responsible AI — Can Egypt Walk the Talk?",
+      "url": "https://ksaqr.medium.com/responsible-ai-can-egypt-walk-the-talk-0a728bc55ae7",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Medium"
+      },
+      "about": "Responsible AI"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://ksaqr.medium.com/trl-5-and-other-dangerous-places-157a7e588b2e",
+      "name": "TRL-5 and Other Dangerous Places",
+      "url": "https://ksaqr.medium.com/trl-5-and-other-dangerous-places-157a7e588b2e",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Medium"
+      },
+      "about": "Technology readiness"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://scholarlykitchen.sspnet.org/2025/12/03/guest-post-building-an-intelligence-infrastructure-for-science/",
+      "name": "Building an Intelligence Infrastructure for Science",
+      "url": "https://scholarlykitchen.sspnet.org/2025/12/03/guest-post-building-an-intelligence-infrastructure-for-science/",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Gareth Dyke"
+        }
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Scholarly Kitchen"
+      },
+      "about": "Scientific intelligence; with Gareth Dyke"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://www.linkedin.com/posts/khalidsaqr_marketstructure-liquidity-quantitativefinance-activity-7424313775488507904-CgoC",
+      "name": "Cavitation in Markets: When Liquidity Evaporates",
+      "url": "https://www.linkedin.com/posts/khalidsaqr_marketstructure-liquidity-quantitativefinance-activity-7424313775488507904-CgoC",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "LinkedIn"
+      },
+      "about": "Market liquidity"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://www.linkedin.com/posts/khalidsaqr_quantitativefinance-marketmicrostructure-activity-7438809721899253760-Sv_y",
+      "name": "Kinetic Markets: Measuring Market Viscosity and Endogenous Feedback",
+      "url": "https://www.linkedin.com/posts/khalidsaqr_quantitativefinance-marketmicrostructure-activity-7438809721899253760-Sv_y",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "LinkedIn"
+      },
+      "about": "Market microstructure"
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.23486783",
+      "name": "Reproducibility dataset for \"Lamb-Vector Similarity and Endothelial-Scale Forcing in Pulsatile Arterial Flow\"",
+      "url": "https://doi.org/10.5281/zenodo.23486783",
+      "creator": [
+        {
+          "@type": "Person",
+          "name": "Hamouda, Mohamed"
+        },
+        {
+          "@type": "Person",
+          "name": "Seitz, Hermann"
+        },
+        {
+          "@type": "Person",
+          "name": "Yamin, Muhammad Asad"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.23811636",
+      "name": "Cardioacoustic mechanical input to the arterial endothelium: a VascuQuest virtual-population dataset",
+      "url": "https://doi.org/10.5281/zenodo.23811636",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.23604523",
+      "name": "Reproducibility dataset for: Experimental validation of spectral redistribution signatures in intracranial aneurysm and aortic valve flow",
+      "url": "https://doi.org/10.5281/zenodo.23604523",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.7910/dvn/bvfr7d",
+      "name": "Dataset and code for \"Scale-Aware Stochastic Closure of Ocean Relative Dispersion\"",
+      "url": "https://doi.org/10.7910/dvn/bvfr7d",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://doi.org/10.5281/zenodo.23484907",
+      "name": "OFVD: Objective finite-volume deformation analysis and tomographic-PIV reproducibility package",
+      "url": "https://doi.org/10.5281/zenodo.23484907",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.23460633",
+      "name": "Supporting data and computational notebooks for \"Atmospheric turbulence intermittency exceeds predictions from local Gaussian state mixtures\"",
+      "url": "https://doi.org/10.5281/zenodo.23460633",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.23125159",
+      "name": "Supporting Data and Analysis for \"Fundamental-mode closure reveals distinct nonlinear transport states downstream of aortic valves\"",
+      "url": "https://doi.org/10.5281/zenodo.23125159",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.23112597",
+      "name": "Reproducibility package for bidirectional interscale energy transfer in intracranial blood flow",
+      "url": "https://doi.org/10.5281/zenodo.23112597",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://doi.org/10.5281/zenodo.22933783",
+      "name": "Reproducibility package for \"When is a temporal harmonic experimentally observable in repeated-cycle PIV?\"",
+      "url": "https://doi.org/10.5281/zenodo.22933783",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.22182330",
+      "name": "Harmonic information required to preserve cyclic arterial pressure–deformation work in a virtual population: dataset and reproducibility archive",
+      "url": "https://doi.org/10.5281/zenodo.22182330",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.22166094",
+      "name": "VascularAge: Executed Evidence From the In-Silico Trial of Cross-Age Pulse Aliasing and Measurement Rescue",
+      "url": "https://doi.org/10.5281/zenodo.22166094",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.22145009",
+      "name": "Solution dataset for \"Spectral signatures of incipient stenotic and fusiform geometry changes in pulsatile arterial flow\"",
+      "url": "https://doi.org/10.5281/zenodo.22145009",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.21851953",
+      "name": "Reproducibility code and dataset for \"Symmetry breaking in pulsatile flow through compliant tubes\"",
+      "url": "https://doi.org/10.5281/zenodo.21851953",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.21736085",
+      "name": "Code and derived data for \"Pressure-Hessian Organisation and Temporal Precedence in Turbulent Vortex-Stretching Dynamics\"",
+      "url": "https://doi.org/10.5281/zenodo.21736085",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.21478076",
+      "name": "xPeerd Epistemic Benchmark: Re3-Sci2 (v4 parallel results)",
+      "url": "https://doi.org/10.5281/zenodo.21478076",
+      "creator": [
+        {
+          "@type": "Organization",
+          "name": "KNOWDYN"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.20087998",
+      "name": "The organizing principle for nonlinear pulsatile flow",
+      "url": "https://doi.org/10.5281/zenodo.20087998",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.19697765",
+      "name": "Structural Consensus Analysis of EGX30 and EGX100 EWI: Research Data and Reproduction Package (2022–2026)",
+      "url": "https://doi.org/10.5281/zenodo.19697765",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.19143555",
+      "name": "Code and data for \"Pressure-driven geometric precedence in turbulent topological transitions\"",
+      "url": "https://doi.org/10.5281/zenodo.19143555",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.7910/dvn/ko0ibu",
+      "name": "Simulation of Non-Ordinary Consciousness",
+      "url": "https://doi.org/10.7910/dvn/ko0ibu",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.7910/dvn/jpyakg",
+      "name": "Narratives of Divide",
+      "url": "https://doi.org/10.7910/dvn/jpyakg",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.7910/dvn/krdy8x",
+      "name": "Ownwerx: A Cryptocurrency Backed by Science",
+      "url": "https://doi.org/10.7910/dvn/krdy8x",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.6084/m9.figshare.21801199",
+      "name": "Large eddy simulation of blood flow in a realistic model of the Circle of Willis",
+      "url": "https://doi.org/10.6084/m9.figshare.21801199",
+      "creator": [
+        {
+          "@type": "Person",
+          "name": "Zidane, Iham"
+        },
+        {
+          "@type": "Person",
+          "name": "AlDajani, Sharif"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.7910/dvn/om1t42",
+      "name": "Replication Data for: Physiologic blood flow is turbulent",
+      "url": "https://doi.org/10.7910/dvn/om1t42",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Tupin, Simon"
+        },
+        {
+          "@type": "Person",
+          "name": "Ohta, Makoto"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.7910/dvn/d84izm",
+      "name": "Practical Introduction to Computational Fluid Dynamics",
+      "url": "https://doi.org/10.7910/dvn/d84izm",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/intracranial-aneurysm-cfd/#concept",
+      "name": "Intracranial aneurysm computational fluid dynamics",
+      "description": "A research-based explanation of cerebral aneurysm haemodynamics, wall shear stress and blood rheology, including a critical review by Khalid Saqr and colleagues.",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/intracranial-aneurysm-cfd/"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1177/0271678x19854640",
+      "name": "What does computational fluid dynamics tell us about intracranial aneurysms? A meta-analysis and critical review",
+      "datePublished": "2020",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57202963977"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57205018639"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23009137100"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7101624644"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7201672189"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7402945266"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Journal of Cerebral Blood Flow and Metabolism"
+      },
+      "about": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/intracranial-aneurysm-cfd/#concept"
+        }
+      ],
+      "url": "https://doi.org/10.1177/0271678x19854640",
+      "keywords": [
+        "Cerebral aneurysm",
+        "cerebrovascular blood flow",
+        "CFD",
+        "fluid dynamics",
+        "non-Newtonian fluids"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1007/s00348-020-02998-4",
+      "name": "Effects of wall compliance on multiharmonic pulsatile flow in idealized cerebral aneurysm models: comparative PIV experiments",
+      "datePublished": "2020",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57205018639"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7402945266"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Experiments in Fluids"
+      },
+      "about": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/intracranial-aneurysm-cfd/#concept"
+        }
+      ],
+      "url": "https://doi.org/10.1007/s00348-020-02998-4"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/wells-turbine-wave-energy/#concept",
+      "name": "Wells turbine and oscillating water column",
+      "description": "Wave-energy conversion, Wells turbine aerodynamics and research by Khalid Saqr and collaborators on efficiency and computational modelling.",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/wells-turbine-wave-energy/"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1002/er.3583",
+      "name": "Wells turbine for wave energy conversion: a review",
+      "datePublished": "2017",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56315620500"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7102049849"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57190274917"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Journal of Energy Research"
+      },
+      "about": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/wells-turbine-wave-energy/#concept"
+        }
+      ],
+      "url": "https://doi.org/10.1002/er.3583",
+      "keywords": [
+        "CFD",
+        "oscillating water column",
+        "wave energy",
+        "Wells turbine"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.renene.2015.09.045",
+      "name": "Performance analysis of wells turbine blades using the entropy generation minimization method",
+      "datePublished": "2016",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56315620500"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7102049849"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-14040997700"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7203004266"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Renewable Energy"
+      },
+      "about": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/wells-turbine-wave-energy/#concept"
+        }
+      ],
+      "url": "https://doi.org/10.1016/j.renene.2015.09.045",
+      "keywords": [
+        "CFD",
+        "Entropy generation",
+        "NACA airfoils",
+        "Sinusoidal wave",
+        "Wells turbine"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.oceaneng.2017.03.010",
+      "name": "Passive flow control for aerodynamic performance enhancement of airfoil with its application in Wells turbine – Under oscillating flow condition",
+      "datePublished": "2017",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56315620500"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7102049849"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-16203427200"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57190274917"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Ocean Engineering"
+      },
+      "about": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/wells-turbine-wave-energy/#concept"
+        }
+      ],
+      "url": "https://doi.org/10.1016/j.oceaneng.2017.03.010",
+      "keywords": [
+        "Entropy generation",
+        "Large Eddy simulation",
+        "Passive flow control method",
+        "Sinusoidal flow",
+        "Stall regime",
+        "Wells turbine"
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/phase-change-materials-buildings/#concept",
+      "name": "Phase change materials for building thermal energy storage",
+      "description": "Latent heat storage, thermal comfort and building energy research by Khalid Saqr and collaborators.",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/phase-change-materials-buildings/"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1002/er.4000",
+      "name": "Improving indoor thermal comfort by using phase change materials: A review",
+      "datePublished": "2018",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55431247500"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57193787624"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57200387797"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Journal of Energy Research"
+      },
+      "about": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/phase-change-materials-buildings/#concept"
+        }
+      ],
+      "url": "https://doi.org/10.1002/er.4000",
+      "keywords": [
+        "indoor temperature",
+        "indoor thermal comfort",
+        "PCM",
+        "thermal energy storage"
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/thermoelectric-waste-heat-recovery/#concept",
+      "name": "Automotive exhaust thermoelectric waste heat recovery",
+      "description": "The Seebeck effect, exhaust heat recovery and thermal design challenges studied by Khalid Saqr and colleagues.",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/thermoelectric-waste-heat-recovery/"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1007/s12239-008-0020-y",
+      "name": "Thermal design of automobile exhaust based thermoelectric generators: Objectives and challenges",
+      "datePublished": "2008",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23566346000"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23051899700"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Journal of Automotive Technology"
+      },
+      "about": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/thermoelectric-waste-heat-recovery/#concept"
+        }
+      ],
+      "url": "https://doi.org/10.1007/s12239-008-0020-y",
+      "keywords": [
+        "Automotive waste heat recovery",
+        "Energy management",
+        "Thermoelectric power generation"
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/nonlinear-pulsatile-flow/#concept",
+      "name": "Weakly nonlinear pulsatile flow in compliant tubes",
+      "description": "Khalid Saqr's 2026 research on amplitude equations, arterial streaming and weakly nonlinear fluid–structure interaction.",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/nonlinear-pulsatile-flow/"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1088/1873-7005/ae7abc",
+      "name": "The organizing principle for nonlinear pulsatile flow: Ginzburg–Landau universality and the structure of steady streaming in compliant tubes",
+      "datePublished": "2026",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Fluid Dynamics Research"
+      },
+      "about": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/nonlinear-pulsatile-flow/#concept"
+        }
+      ],
+      "url": "https://doi.org/10.1088/1873-7005/ae7abc",
+      "keywords": [
+        "bifurcation theory",
+        "complex Ginzburg–Landau equation",
+        "fluid-structure interaction",
+        "pattern formation",
+        "steady streaming",
+        "Womersley flow"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.medengphy.2025.104381",
+      "name": "Effects of wall compliance on pulsatile flow in a full-scale, patient-specific cerebral aneurysm model: Particle image velocimetry experiments",
+      "datePublished": "2025",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7202776318"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57222074366"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56431100600"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55373086800"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-37009357700"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-54386487700"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7402945266"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Medical Engineering and Physics"
+      },
+      "url": "https://doi.org/10.1016/j.medengphy.2025.104381",
+      "keywords": [
+        "Elastic phantom",
+        "PIV",
+        "Turbulent kinetic energy",
+        "Wall compliance",
+        "Wall shear stress",
+        "Wall shear stress gradient"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1007/s11196-025-10300-0",
+      "name": "Judicial Authority and Rhetorical Strategies in Egyptian Abortion Rulings: A Computational Forensic Analysis",
+      "datePublished": "2025",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57194688719"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57198787319"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Journal for the Semiotics of Law"
+      },
+      "url": "https://doi.org/10.1007/s11196-025-10300-0",
+      "keywords": [
+        "Abortion rulings",
+        "Appraisal Theory",
+        "Egyptian Court of Cassation",
+        "Frame semantics",
+        "Judicial authority",
+        "Natural Language Processing"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1063/5.0085417",
+      "name": "Characteristic effect of wall elasticity on flow instability and wall shear stress of a full-scale, patient-specific aneurysm model in the middle cerebral artery: An experimental approach",
+      "datePublished": "2022",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7202776318"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7102704479"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56431100600"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-24399279200"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-59856688800"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7402945266"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Journal of Applied Physics"
+      },
+      "url": "https://doi.org/10.1063/5.0085417"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1177/14644207221080115",
+      "name": "Influence of bone marrow characteristic and trabecular bone morphology on bone remodelling process with FSI approach",
+      "datePublished": "2022",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55982313800"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57194101434"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55898723100"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56056464600"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57221939590"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-43462222100"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55536552800"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23481432500"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57226458458"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-24172753400"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36454234600"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Proceedings of the Institution of Mechanical Engineers, Part L: Journal of Materials: Design and Applications"
+      },
+      "url": "https://doi.org/10.1177/14644207221080115",
+      "keywords": [
+        "Bone Marrow",
+        "Bone Remodelling",
+        "Fluid Structure Interaction",
+        "Shear Stress",
+        "Stiffness",
+        "Trabecular Bone"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1063/5.0076271",
+      "name": "Non-Kolmogorov turbulence in carotid artery stenosis and the impact of carotid stenting on near-wall turbulence",
+      "datePublished": "2022",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57219539495"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57202963977"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23009137100"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-58787931800"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55699971900"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7201672189"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "AIP Advances"
+      },
+      "url": "https://doi.org/10.1063/5.0076271"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1371/journal.pone.0245775",
+      "name": "Numerical study on the energy cascade of pulsatile Newtonian and power-law flow models in an ICA bifurcation",
+      "datePublished": "2021",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56690022600"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57204852231"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "PLoS ONE"
+      },
+      "url": "https://doi.org/10.1371/journal.pone.0245775"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1038/s41598-020-62862-7",
+      "name": "Author Correction: The hemodynamic complexities underlying transient ischemic attacks in early-stage Moyamoya disease: an exploratory CFD study (Scientific Reports, (2020), 10, 1, (3700), 10.1038/s41598-020-60683-2)",
+      "datePublished": "2020",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57202963977"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7201574848"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23009137100"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7201672189"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Scientific Reports"
+      },
+      "url": "https://doi.org/10.1038/s41598-020-62862-7"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1177/0954411920917531",
+      "name": "Computational fluid dynamics simulations of cerebral aneurysm using Newtonian, power-law and quasi-mechanistic blood viscosity models",
+      "datePublished": "2020",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Proceedings of the Institution of Mechanical Engineers, Part H: Journal of Engineering in Medicine"
+      },
+      "url": "https://doi.org/10.1177/0954411920917531",
+      "keywords": [
+        "Cerebral aneurysm",
+        "computational fluid dynamics",
+        "haemodynamics",
+        "Krieger model",
+        "quasi-mechanistic model"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1002/jcp.29436",
+      "name": "Epigenetic response of endothelial cells to different wall shear stress magnitudes: A report of new mechano-miRNAs",
+      "datePublished": "2020",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57202963977"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57202499974"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57205018639"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7402945266"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23009137100"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7201672189"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Journal of Cellular Physiology"
+      },
+      "url": "https://doi.org/10.1002/jcp.29436",
+      "keywords": [
+        "aneurysm rupture",
+        "cerebral aneurysm",
+        "endothelial cells",
+        "mechano-miRNAs",
+        "microRNA",
+        "wall shear stress"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1002/ep.13362",
+      "name": "Exergy analysis of large and impounded hydropower plants: Case study El Roseires Dam (280 MW)",
+      "datePublished": "2020",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55431247500"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57217512466"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57189094847"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57211664890"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Environmental Progress and Sustainable Energy"
+      },
+      "url": "https://doi.org/10.1002/ep.13362",
+      "keywords": [
+        "electricity",
+        "exergy",
+        "hydropower plant",
+        "renewable energy"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37934/arfmts.69.1.148162",
+      "name": "Investigation of newtonian and power-law blood flow models in a 180° curved pipe at low to medium shear rate",
+      "datePublished": "2020",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56690022600"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57204852231"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Journal of Advanced Research in Fluid Mechanics and Thermal Sciences"
+      },
+      "url": "https://doi.org/10.37934/arfmts.69.1.148162",
+      "keywords": [
+        "Average wall shear stress",
+        "CFD",
+        "Non-Newtonian fluid",
+        "Pressure drop",
+        "Shear rate"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1063/5.0012272",
+      "name": "Performance of a wind turbine blade in sandstorms using a CFD-BEM based neural network",
+      "datePublished": "2020",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56337938000"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57219708524"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7404549838"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-14040997700"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55486842600"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Journal of Renewable and Sustainable Energy"
+      },
+      "url": "https://doi.org/10.1063/5.0012272"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1038/s41598-020-60683-2",
+      "name": "The hemodynamic complexities underlying transient ischemic attacks in early-stage Moyamoya disease: an exploratory CFD study",
+      "datePublished": "2020",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57202963977"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7201574848"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23009137100"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7201672189"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Scientific Reports"
+      },
+      "url": "https://doi.org/10.1038/s41598-020-60683-2"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1007/s11517-018-1926-9",
+      "name": "Evidence for non-Newtonian behavior of intracranial blood flow from Doppler ultrasonography measurements",
+      "datePublished": "2019",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57220957071"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57205018639"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7101624644"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7402945266"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Medical and Biological Engineering and Computing"
+      },
+      "url": "https://doi.org/10.1007/s11517-018-1926-9",
+      "keywords": [
+        "Blood rheology",
+        "Blood viscosity",
+        "Doppler ultrasound",
+        "Intracranial hemodynamics",
+        "Non-Newtonian flow"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.compbiomed.2019.01.012",
+      "name": "Wall shear stress in the Navier-Stokes equation: A commentary",
+      "datePublished": "2019",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Computers in Biology and Medicine"
+      },
+      "url": "https://doi.org/10.1016/j.compbiomed.2019.01.012"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.actaastro.2018.07.054",
+      "name": "Evaluation criteria for a flameless combustor based on recirculation and mixing - A CFD approach",
+      "datePublished": "2018",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57201086832"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-33167548800"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-6507564711"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Acta Astronautica"
+      },
+      "url": "https://doi.org/10.1016/j.actaastro.2018.07.054",
+      "keywords": [
+        "Combustor design",
+        "Flameless combustors",
+        "Gas turbine combustors",
+        "Recirculation and mixing"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.11113/jt.v79.11877",
+      "name": "Computational fluid dynamics study of dusty air flow over NACA 63415 airfoil for wind turbine applications",
+      "datePublished": "2017",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56337938000"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57219708524"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7404549838"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-14040997700"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Jurnal Teknologi"
+      },
+      "url": "https://doi.org/10.11113/jt.v79.11877",
+      "keywords": [
+        "Blade aerodynamics",
+        "Multiphase flow",
+        "Sandy environment",
+        "Wind energy",
+        "Wind turbine"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.rser.2017.05.077",
+      "name": "Exergy analysis of Garri “2” 180 MW combined cycle power plant",
+      "datePublished": "2017",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55431247500"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57194275934"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57194287740"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57194268194"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57189094847"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Renewable and Sustainable Energy Reviews"
+      },
+      "url": "https://doi.org/10.1016/j.rser.2017.05.077",
+      "keywords": [
+        "Combined-cycle power plant",
+        "Efficiency",
+        "Energy",
+        "Energy analysis",
+        "Fuel"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.2298/tsci150309126a",
+      "name": "Numerical investigation of turbulent flow and heat transfer over partially open cavities effect of opening ratio",
+      "datePublished": "2017",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-60935768000"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56592154500"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Thermal Science"
+      },
+      "url": "https://doi.org/10.2298/tsci150309126a",
+      "keywords": [
+        "Heat transfer",
+        "Opening ratio",
+        "Partially open cavity",
+        "RANS",
+        "Turbulent flow"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1177/1475090216632017",
+      "name": "Numerical simulation of the flow around a subsea pipeline with different protection methods",
+      "datePublished": "2017",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-58256700800"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36518786700"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7102861680"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Proceedings of the Institution of Mechanical Engineers Part M: Journal of Engineering for the Maritime Environment"
+      },
+      "url": "https://doi.org/10.1177/1475090216632017",
+      "keywords": [
+        "Computational fluid dynamics",
+        "Numerical simulation",
+        "Subsea pipeline",
+        "Turbulence models"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.egypro.2017.07.143",
+      "name": "Numerical Study for a Marine Current Turbine Blade Performance under Varying Angle of Attack",
+      "datePublished": "2017",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57195682889"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-14040997700"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56287194000"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57195676446"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55840466300"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57212745094"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Energy Procedia"
+      },
+      "url": "https://doi.org/10.1016/j.egypro.2017.07.143",
+      "keywords": [
+        "Angel of Attack",
+        "Blade performance",
+        "CFD",
+        "marine current turbines",
+        "NACA foil"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.aej.2016.09.013",
+      "name": "Revisiting the lid-driven cavity flow problem: Review and new steady state benchmarking results using GPU accelerated code",
+      "datePublished": "2017",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57191521259"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7102861680"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55647527200"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Alexandria Engineering Journal"
+      },
+      "url": "https://doi.org/10.1016/j.aej.2016.09.013",
+      "keywords": [
+        "CFD",
+        "Finite volume method",
+        "GPU accelerated",
+        "Lid-driven cavity flow",
+        "Numerical method"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1109/iccta40200.2016.9512940",
+      "name": "Acceleration of Computational Fluid Dynamics Simulations by Parallelization of the Linear Equation Solver Using Wavefront Technique",
+      "datePublished": "2016",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57191521259"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-60627050600"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7102861680"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "26th International Conference on Computer Theory and Applications, ICCTA 2016 - Proceedings"
+      },
+      "url": "https://doi.org/10.1109/iccta40200.2016.9512940",
+      "keywords": [
+        "Acceleration",
+        "CFD",
+        "Finite Volume",
+        "Lid-Driven Cavity flow",
+        "Linear equation solver",
+        "OpenMP",
+        "parallelization"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.applthermaleng.2016.02.014",
+      "name": "CFD modelling of entropy generation in turbulent pipe flow: Effects of temperature difference and swirl intensity",
+      "datePublished": "2016",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56592154500"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57169801400"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-60935768000"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Applied Thermal Engineering"
+      },
+      "url": "https://doi.org/10.1016/j.applthermaleng.2016.02.014",
+      "keywords": [
+        "Entropy generation",
+        "Heat exchangers",
+        "Matlab",
+        "Nonlinear regression",
+        "Swirl flow"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1002/er.3580",
+      "name": "On the role of surface roughness in the aerodynamic performance and energy conversion of horizontal wind turbine blades: a review",
+      "datePublished": "2016",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56337938000"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57219708524"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7404549838"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-14040997700"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Journal of Energy Research"
+      },
+      "url": "https://doi.org/10.1002/er.3580",
+      "keywords": [
+        "blade aerodynamics",
+        "blade erosion",
+        "surface roughness",
+        "wind turbine"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.solener.2016.07.017",
+      "name": "Optimum operational performance of a new stand-alone agricultural greenhouse with integrated-TPV solar panels",
+      "datePublished": "2016",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-34871963900"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57190192996"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7004187101"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56938537400"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36239764200"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Solar Energy"
+      },
+      "url": "https://doi.org/10.1016/j.solener.2016.07.017",
+      "keywords": [
+        "Greenhouse",
+        "Humidification-dehumidification",
+        "TPV"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1177/0037549714528046",
+      "name": "A review on the flow structure and pollutant dispersion in urban street canyons for urban planning strategies",
+      "datePublished": "2014",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56755896900"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57204852231"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57081892600"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "SIMULATION"
+      },
+      "url": "https://doi.org/10.1177/0037549714528046",
+      "keywords": [
+        "air quality",
+        "flow structure",
+        "pollutant dispersion",
+        "Urban street canyon"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.rser.2014.01.079",
+      "name": "Characteristics of biomass in flameless combustion: A review",
+      "datePublished": "2014",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55431247500"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55326215600"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36894968400"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-24554608200"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-54994140700"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Renewable and Sustainable Energy Reviews"
+      },
+      "url": "https://doi.org/10.1016/j.rser.2014.01.079",
+      "keywords": [
+        "Biomass",
+        "Flameless combustion",
+        "Ignition time",
+        "Mass loss"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.applthermaleng.2014.05.059",
+      "name": "Effects of swirl intensity on heat transfer and entropy generation in turbulent decaying swirl flow",
+      "datePublished": "2014",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Applied Thermal Engineering"
+      },
+      "url": "https://doi.org/10.1016/j.applthermaleng.2014.05.059",
+      "keywords": [
+        "CFD",
+        "Entropy generation",
+        "Swirl intensity",
+        "Turbulence modeling"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.egypro.2014.06.099",
+      "name": "Entropy generation due to viscous dissipation around a wells turbine blade: A preliminary numerical study",
+      "datePublished": "2014",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56315620500"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-14040997700"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7102049849"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7203004266"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Energy Procedia"
+      },
+      "url": "https://doi.org/10.1016/j.egypro.2014.06.099",
+      "keywords": [
+        "CFD",
+        "Entropy generation",
+        "NACA airfoils",
+        "Wells turbine"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1186/s40712-014-0022-7",
+      "name": "Experimental investigation of erosion-corrosion phenomena in a steel fitting due to plain and slurry seawater flow",
+      "datePublished": "2014",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-14040997700"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36695988700"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-58581659200"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Journal of Mechanical and Materials Engineering"
+      },
+      "url": "https://doi.org/10.1186/s40712-014-0022-7",
+      "keywords": [
+        "Erosion-corrosion",
+        "Laminar flow",
+        "Slurry seawater",
+        "Turbulent flow"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.enconman.2014.05.093",
+      "name": "Numerical simulations of the effect of an isotropic heat field on the entropy generation due to natural convection in a square cavity",
+      "datePublished": "2014",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35242558700"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-6505937039"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Energy Conversion and Management"
+      },
+      "url": "https://doi.org/10.1016/j.enconman.2014.05.093",
+      "keywords": [
+        "Entropy",
+        "Nuclear reactor",
+        "Rayleigh number",
+        "Second law analysis"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.4028/www.scientific.net/amm.388.280",
+      "name": "Entropy generation in turbulent swirl-stabilized flame: Effect of hydrogen enrichment",
+      "datePublished": "2013",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Applied Mechanics and Materials"
+      },
+      "url": "https://doi.org/10.4028/www.scientific.net/amm.388.280",
+      "keywords": [
+        "Combustion model",
+        "Entropy",
+        "Laminar flamelet model",
+        "Numerical analysis",
+        "PDF",
+        "Turbulence"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1063/1.4704240",
+      "name": "Comparison of eddy dissipation model and presumed probability density function model for temperature prediction in a non-premixed turbulent methane flame",
+      "datePublished": "2012",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57193117384"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36149613900"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "AIP Conference Proceedings"
+      },
+      "url": "https://doi.org/10.1063/1.4704240",
+      "keywords": [
+        "Eddy Dissipation Model",
+        "Non-premixed",
+        "Presumed Probability Density Function (PDF) Model",
+        "Turbulent combustion simulation"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.apm.2011.11.082",
+      "name": "Computational study of decaying annular vortex flow using the R ε/k-ε turbulence model",
+      "datePublished": "2012",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36468402300"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35070986600"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Applied Mathematical Modelling"
+      },
+      "url": "https://doi.org/10.1016/j.apm.2011.11.082",
+      "keywords": [
+        "CFD",
+        "Decaying vortex",
+        "OpenFOAM ®",
+        "Turbulence modeling",
+        "Vortex flow"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1063/1.4704344",
+      "name": "Direct thrust force measurement of pulse detonation engine",
+      "datePublished": "2012",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57213688390"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "AIP Conference Proceedings"
+      },
+      "url": "https://doi.org/10.1063/1.4704344",
+      "keywords": [
+        "deflagration to detonation transition",
+        "Pulse detonation engine",
+        "Shchelkin spiral",
+        "thrust force"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.020",
+      "name": "Effects of hydrogen addition on the structure and pollutant emissions of a turbulent unconfined swirling flame",
+      "datePublished": "2012",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57193117384"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Communications in Heat and Mass Transfer"
+      },
+      "url": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.020",
+      "keywords": [
+        "Hydrogen enriched combustion",
+        "Laminar flamelet model",
+        "Numerical simulation",
+        "Swirling flame"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1063/1.4704242",
+      "name": "Highly-resolved large eddy simulation of the nonreacting flow in an asymmetric vortex combustor",
+      "datePublished": "2012",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36149613900"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "AIP Conference Proceedings"
+      },
+      "url": "https://doi.org/10.1063/1.4704242",
+      "keywords": [
+        "combustion",
+        "flame aerodynamics",
+        "Large eddy simulation",
+        "vortex"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.009",
+      "name": "Integrating a simplified P-N radiation model with EdmFoam1.5: Model assessment and validation",
+      "datePublished": "2012",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36468402300"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36149613900"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Communications in Heat and Mass Transfer"
+      },
+      "url": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.009",
+      "keywords": [
+        "CFD",
+        "Eddy dissipation model",
+        "OpenFOAM",
+        "Radiation heat transfer",
+        "Turbulent combustion"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.enpol.2011.03.034",
+      "name": "A perspective of the Malaysian highway energy consumption and future power supply",
+      "datePublished": "2011",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23051899700"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Energy Policy"
+      },
+      "url": "https://doi.org/10.1016/j.enpol.2011.03.034",
+      "keywords": [
+        "Energy management",
+        "Malaysian road transport",
+        "Wind energy"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.ijhydene.2010.11.001",
+      "name": "Comments on: \"cFD analysis on the influence of helical carving in a vortex flow solar reactor\" by N. Ozalp and D. JayaKrishna (Int. J. Hydrogen Energy 2010: 35, 6248-6260)",
+      "datePublished": "2011",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Journal of Hydrogen Energy"
+      },
+      "url": "https://doi.org/10.1016/j.ijhydene.2010.11.001"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1007/s00701-010-0886-0",
+      "name": "Comments on: \"Influence of parent vessel dominancy on fluid dynamics of anterior communicating artery aneurysms\" by T. Hassan, A.A. Hassan, and Y.M. Ahmed (2010) Acta Neurochirurgica, doi: 10.1007/s00701-010-0824-1",
+      "datePublished": "2011",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Acta Neurochirurgica"
+      },
+      "url": "https://doi.org/10.1007/s00701-010-0886-0"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001",
+      "name": "Computational and experimental investigations of turbulent asymmetric vortex flames",
+      "datePublished": "2011",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35070986600"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36149613900"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Communications in Heat and Mass Transfer"
+      },
+      "url": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001",
+      "keywords": [
+        "Asymmetric combustor",
+        "CFD",
+        "Flame dynamics",
+        "Stability",
+        "Turbulent combustion",
+        "Vortex flame"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.012",
+      "name": "Implementation of the eddy dissipation model of turbulent non-premixed combustion in OpenFOAM",
+      "datePublished": "2011",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36468402300"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35070986600"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36149613900"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Communications in Heat and Mass Transfer"
+      },
+      "url": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.012",
+      "keywords": [
+        "Combustion",
+        "EBU",
+        "EDM",
+        "Fluent",
+        "Jet flame",
+        "OpenFOAM",
+        "Turbulent"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.icheatmasstransfer.2011.05.017",
+      "name": "Large eddy simulation and preliminary modeling of the flow downstream a variable geometry swirler for gas turbine combustors",
+      "datePublished": "2011",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-33167548800"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35070986600"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35174602400"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56500762400"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Communications in Heat and Mass Transfer"
+      },
+      "url": "https://doi.org/10.1016/j.icheatmasstransfer.2011.05.017",
+      "keywords": [
+        "Combustors",
+        "LES",
+        "RANS",
+        "Recirculation zone",
+        "Swirler",
+        "Turbulence",
+        "Vortex"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.003",
+      "name": "A mathematical model for predicting spray atomization characteristics in an Eulerian-Eulerian framework",
+      "datePublished": "2010",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35070986600"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-33167548800"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35174602400"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56500762400"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Communications in Heat and Mass Transfer"
+      },
+      "url": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.003",
+      "keywords": [
+        "Atomization",
+        "CFD",
+        "Droplet break-up",
+        "Population balance",
+        "Turbulence"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1063/1.3464941",
+      "name": "Analyzing the effect of free stream turbulence on gaseous non-premixed flames",
+      "datePublished": "2010",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36149613900"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "AIP Conference Proceedings"
+      },
+      "url": "https://doi.org/10.1063/1.3464941",
+      "keywords": [
+        "CFD",
+        "Combustion",
+        "Eddy dissipation model",
+        "Non-premixed flames",
+        "Turbulence modeling"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1115/1.859544.paper78",
+      "name": "Augmentation of turbulence and mixing in gas turbine combustors by introducing unsteady effects",
+      "datePublished": "2010",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-33167548800"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35070986600"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56500762400"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Proceedings of the 2010 International Conference on Mechanical, Industrial, and Manufacturing Technologies, MIMT 2010"
+      },
+      "url": "https://doi.org/10.1115/1.859544.paper78",
+      "keywords": [
+        "CFD",
+        "Combustors",
+        "Swirling flow",
+        "Turbulence",
+        "Unsteady effects"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.icheatmasstransfer.2010.06.021",
+      "name": "Computations of shear driven vortex flow in a cylindrical cavity using a modified k-έ turbulence model",
+      "datePublished": "2010",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35070986600"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36468402300"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36149613900"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Communications in Heat and Mass Transfer"
+      },
+      "url": "https://doi.org/10.1016/j.icheatmasstransfer.2010.06.021",
+      "keywords": [
+        "Flow in open cylindrical cavities",
+        "Lid-driven cavity",
+        "Shear driven cavity flow",
+        "Turbulence modeling",
+        "Vortex flow"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.008",
+      "name": "Effect of free stream turbulence on NOx and soot formation in turbulent diffusion CH4-air flames",
+      "datePublished": "2010",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35070986600"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36149613900"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Communications in Heat and Mass Transfer"
+      },
+      "url": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.008",
+      "keywords": [
+        "Co-flowing methane flame",
+        "Eddy dissipation model",
+        "Mixing controlled reactions",
+        "Pollutant formation",
+        "Turbulence",
+        "Turbulent diffusion flames"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1063/1.3464861",
+      "name": "Experiments on combustion kernel growth in gaseous explosions",
+      "datePublished": "2010",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36633228000"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36149613900"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "AIP Conference Proceedings"
+      },
+      "url": "https://doi.org/10.1063/1.3464861",
+      "keywords": [
+        "Combustion",
+        "Kernel Growth"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1115/1.859544.paper79",
+      "name": "Numerical simulation of turbulent dispersion and atomization within sprays",
+      "datePublished": "2010",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35070986600"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-33167548800"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56500762400"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Proceedings of the 2010 International Conference on Mechanical, Industrial, and Manufacturing Technologies, MIMT 2010"
+      },
+      "url": "https://doi.org/10.1115/1.859544.paper79",
+      "keywords": [
+        "Atomization",
+        "CFD",
+        "Droplet break up",
+        "Population balance",
+        "Turbulence"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.3923/jas.2010.1476.1480",
+      "name": "Theoretical notes on the mathematical modelling of gaseous detonations using boltzmann equation",
+      "datePublished": "2010",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57204852231"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Journal of Applied Sciences"
+      },
+      "url": "https://doi.org/10.3923/jas.2010.1476.1480",
+      "keywords": [
+        "Boltmann equation",
+        "CFD",
+        "Computational methods",
+        "DSMC",
+        "Gaseous detonation",
+        "Knudsen number",
+        "Molecular physics",
+        "Physical chemistry"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1063/1.3464845",
+      "name": "Whirling flames for fuel economy and low NOx combustion",
+      "datePublished": "2010",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36149613900"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36633228000"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "AIP Conference Proceedings"
+      },
+      "url": "https://doi.org/10.1063/1.3464845",
+      "keywords": [
+        "flame dynamics",
+        "swirling combustion",
+        "turbulence combustion interaction",
+        "Vortex flames",
+        "whirling flames"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1080/19942060.2009.11015291",
+      "name": "CFD analysis of incompressible turbulent swirling flow through Zanker plate",
+      "datePublished": "2009",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-33167548800"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35070986600"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56500762400"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Engineering Applications of Computational Fluid Mechanics"
+      },
+      "url": "https://doi.org/10.1080/19942060.2009.11015291",
+      "keywords": [
+        "CFD",
+        "Flow conditioning",
+        "Flow straightener",
+        "Turbulence modeling",
+        "Turbulent flow",
+        "Zanker plate"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.icheatmasstransfer.2009.06.013",
+      "name": "CFD insight of the flow dynamics in a novel swirler for gas turbine combustors",
+      "datePublished": "2009",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-33167548800"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35070986600"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56500762400"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Communications in Heat and Mass Transfer"
+      },
+      "url": "https://doi.org/10.1016/j.icheatmasstransfer.2009.06.013",
+      "keywords": [
+        "CFD",
+        "Gas turbine",
+        "Recirculation zone",
+        "Swirl number",
+        "Swirling flow",
+        "Vane swirler"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.2298/tsci0903165s",
+      "name": "Critical review of thermoelectrics in modern power generation applications",
+      "datePublished": "2009",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23051899700"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Thermal Science"
+      },
+      "url": "https://doi.org/10.2298/tsci0903165s",
+      "keywords": [
+        "Thermoelectric generator",
+        "Thermoelectrics",
+        "Waste heat recovery"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1109/icsps.2009.191",
+      "name": "Uncharacteristic phenomenon in the nonisothermal taylor-couette flow",
+      "datePublished": "2009",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57204852231"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35070986600"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-33167548800"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "2009 International Conference on Signal Processing Systems, ICSPS 2009"
+      },
+      "url": "https://doi.org/10.1109/icsps.2009.191",
+      "keywords": [
+        "CFD",
+        "Computer experiments",
+        "Discontinuity",
+        "Simulation",
+        "Taylor-Couette flow"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.enconman.2007.12.032",
+      "name": "Development of novel control strategy for multiple circuit, roof top bus air conditioning system in hot humid countries",
+      "datePublished": "2008",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23566346000"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23051899700"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-6506423627"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Energy Conversion and Management"
+      },
+      "url": "https://doi.org/10.1016/j.enconman.2007.12.032",
+      "keywords": [
+        "Costing",
+        "Energy saving",
+        "Multiple circuit system",
+        "Roof top bus air conditioning",
+        "Steady state",
+        "Thermal comfort"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/research/#p-79958737074",
+      "name": "Large Eddy Simulation of shear-driven vortex flow in a cylindrical cavity",
+      "datePublished": "2010",
+      "url": "https://www.scopus.com/pages/publications/79958737074?origin=resultslist",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35070986600"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36468402300"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36149613900"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Conference on Theoretical and Applied Mechanics, International Conference on Fluid Mechanics and Heat and Mass Transfer - Proceedings"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/research/#p-70349876403",
+      "name": "Numerical study of the heat transfer augmentation in pipes with internal discontinous longetudinal fins",
+      "datePublished": "2009",
+      "url": "https://www.scopus.com/pages/publications/70349876403?origin=resultslist",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23051899700"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Journal of Mechanical and Materials Engineering"
+      },
+      "keywords": [
+        "CFD",
+        "Enhanced heat transfer",
+        "Internal longitudinal fins",
+        "Turbulent flow"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/research/#p-39549096471",
+      "name": "Development of a novel control strategy for a multiple-circuit roof-top bus air-conditioning system in hot humid countries",
+      "datePublished": "2007",
+      "url": "https://www.scopus.com/pages/publications/39549096471?origin=resultslist",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23566346000"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23051899700"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23466693300"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55608181200"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Journal of Mechanical and Materials Engineering"
+      },
+      "keywords": [
+        "Costing",
+        "Eneryg saving",
+        "Multiple-cicuit system",
+        "Roof-top bus air-conditioning",
+        "Steady-state",
+        "Thermal comfort"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/research/#p-84879295444",
+      "name": "Numerical simulation of entropy generation in hydrogen enriched swirl stabilized combustion",
+      "datePublished": "2013",
+      "url": "https://www.scopus.com/pages/publications/84879295444?origin=resultslist",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "CFD Letters"
+      },
+      "keywords": [
+        "Combustion model",
+        "Entropy",
+        "Laminar flamelet model",
+        "Numerical analysis",
+        "PDF",
+        "Turbulence"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/research/#p-79958710577",
+      "name": "Single pulse detonation study of natural gas",
+      "datePublished": "2010",
+      "url": "https://www.scopus.com/pages/publications/79958710577?origin=resultslist",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57213688390"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36633228000"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Conference on Theoretical and Applied Mechanics, International Conference on Fluid Mechanics and Heat and Mass Transfer - Proceedings"
+      },
+      "keywords": [
+        "Detonation",
+        "Diluents gas",
+        "Natural gas",
+        "Single pulse combustion"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/research/#p-79952602810",
+      "name": "Transient characteristics of C3H8/O2 turbulent mixing in a hypersonic pulse detonation engine",
+      "datePublished": "2010",
+      "url": "https://www.scopus.com/pages/publications/79952602810?origin=resultslist",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57213688390"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36468402300"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36149613900"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Proceedings of the 9th WSEAS International Conference on Applications of Computer Engineering, ACE '10"
+      },
+      "keywords": [
+        "High altitude aircrafts",
+        "Hypersonic propulsion",
+        "Ionospheric flight",
+        "Pulse detonation engine",
+        "Supersonic jet",
+        "Turbulent mixing"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/research/#p-85084170689",
+      "name": "Newtonian and non-newtonian CFD models of intracranial aneurysm: A review",
+      "datePublished": "2020",
+      "url": "https://www.scopus.com/pages/publications/85084170689?origin=resultslist",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56690022600"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57204852231"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "CFD Letters"
+      },
+      "keywords": [
+        "Blood rheology models",
+        "Computational fluid dynamics (CFD)",
+        "Hemodynamics",
+        "Intracranial aneurysms",
+        "Patient-specific models"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/research/#p-84866646545",
+      "name": "Effects of buildings aspect ratio, wind speed and wind direction on flow structure and pollutant dispersion in symmetric street canyons: A review",
+      "datePublished": "2012",
+      "url": "https://www.scopus.com/pages/publications/84866646545?origin=resultslist",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56755896900"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57204852231"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Journal of Mechanical and Materials Engineering"
+      },
+      "keywords": [
+        "Pollutant dispersions",
+        "Symmetric",
+        "Urban street canyon",
+        "Wind flow fields"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/research/#p-77956062230",
+      "name": "Numerical simulation of confined vortex flow using a modified k-ε turbulence model",
+      "datePublished": "2009",
+      "url": "https://www.scopus.com/pages/publications/77956062230?origin=resultslist",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35070986600"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36149613900"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "CFD Letters"
+      },
+      "keywords": [
+        "Dissipation rate equation",
+        "Eddy viscosity models",
+        "RNG k-epsilon",
+        "Turbulence modelling",
+        "Vortex flow"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/research/#p-70349868321",
+      "name": "Can large eddy simulation (LES) predict laminar to turbulent flow transition?",
+      "datePublished": "2009",
+      "url": "https://www.scopus.com/pages/publications/70349868321?origin=resultslist",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35070986600"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-33167548800"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56500762400"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Journal of Mechanical and Materials Engineering"
+      },
+      "keywords": [
+        "CFD",
+        "Laminar to turbulent transition",
+        "LES",
+        "Transitional flow",
+        "Turbulence model"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/research/#p-85043375294",
+      "name": "Aerodynamics of a trapped vortex combustor: A comparative assessment of RANS based CFD models",
+      "datePublished": "2018",
+      "url": "https://www.scopus.com/pages/publications/85043375294?origin=resultslist",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57201086832"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-33167548800"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-6507564711"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Journal of Advanced Research in Fluid Mechanics and Thermal Sciences"
+      },
+      "keywords": [
+        "Cavity flows",
+        "Cfd",
+        "Drag reduction",
+        "Trapped vortex combustors",
+        "Turbulent modelling"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/research/#p-84930750675",
+      "name": "On rans modeling of unconfined swirl flow",
+      "datePublished": "2014",
+      "url": "https://www.scopus.com/pages/publications/84930750675?origin=resultslist",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56549604700"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7102225687"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36158071700"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "CFD Letters"
+      },
+      "keywords": [
+        "CFD",
+        "RANS",
+        "Swirl flow",
+        "Sydney swirl burner",
+        "Turbulence models"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/research/#p-79958750544",
+      "name": "Ideal detonation characteristics of biogashydrogen and -hydrogen peroxide mixtures",
+      "datePublished": "2010",
+      "url": "https://www.scopus.com/pages/publications/79958750544?origin=resultslist",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36468402300"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36149613900"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Conference on Theoretical and Applied Mechanics, International Conference on Fluid Mechanics and Heat and Mass Transfer - Proceedings"
+      },
+      "keywords": [
+        "Bio-energy",
+        "Biogas detonation",
+        "Biogas utilization",
+        "Equilibrium thermochemistry",
+        "Hydrogen",
+        "Hydrogen peroxide"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/research/#p-78651456577",
+      "name": "High-speed schlieren photography of confined gaseous explosions",
+      "datePublished": "2010",
+      "url": "https://www.scopus.com/pages/publications/78651456577?origin=resultslist",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36149613900"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36633279200"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Journal of Mechanical and Materials Engineering"
+      },
+      "keywords": [
+        "Combustion",
+        "Explosion",
+        "Gas"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/research/#p-80052182008",
+      "name": "Large Eddy Simulation: The demand for a universal measure of resolution",
+      "datePublished": "2010",
+      "url": "https://www.scopus.com/pages/publications/80052182008?origin=resultslist",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "CFD Letters"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/research/#p-79958759506",
+      "name": "Performance of RANS turbulence models in predicting strained flows in a curved duct",
+      "datePublished": "2010",
+      "url": "https://www.scopus.com/pages/publications/79958759506?origin=resultslist",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36468402300"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35070986600"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36149613900"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Conference on Theoretical and Applied Mechanics, International Conference on Fluid Mechanics and Heat and Mass Transfer - Proceedings"
+      },
+      "keywords": [
+        "CFD",
+        "Curved duct",
+        "RANS",
+        "Secondary flow",
+        "Turbulence modeling",
+        "V² f model"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100",
+      "name": "Wahid, Mazlan A.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=36119480100",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "36119480100"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35070986600",
+      "name": "Aly, Hossam S.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=35070986600",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "35070986600"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36149613900",
+      "name": "Sies, Mohsin M.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=36149613900",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "36149613900"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-33167548800",
+      "name": "Eldrainy, Yehia A.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=33167548800",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "33167548800"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36468402300",
+      "name": "Kassem, Hassan I.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=36468402300",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "36468402300"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56500762400",
+      "name": "Jaafar, Mohammad Nazri Mohd",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=56500762400",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "56500762400"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7402945266",
+      "name": "Ohta, Makoto",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=7402945266",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "7402945266"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-14040997700",
+      "name": "Shehadeh, Mohamed F.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=14040997700",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "14040997700"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57204852231",
+      "name": "Sidik, Nor Azwadi Che",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57204852231",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57204852231"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23051899700",
+      "name": "Musa, Md. Nor",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=23051899700",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "23051899700"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23009137100",
+      "name": "Niizuma, Kuniyasu",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=23009137100",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "23009137100"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57202963977",
+      "name": "Rashad, Sherif",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57202963977",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57202963977"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7201672189",
+      "name": "Tominaga, Teiji",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=7201672189",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "7201672189"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57205018639",
+      "name": "Tupin, Simon",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57205018639",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57205018639"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55431247500",
+      "name": "Abuelnuor, A.A.A.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=55431247500",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "55431247500"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56315620500",
+      "name": "Shehata, Ahmed S.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=56315620500",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "56315620500"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7102049849",
+      "name": "Xiao, Qing",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=7102049849",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "7102049849"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56337938000",
+      "name": "Zidane, Iham F.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=56337938000",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "56337938000"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23566346000",
+      "name": "Khamis Mansour, M.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=23566346000",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "23566346000"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7102861680",
+      "name": "Kotb, Mohamed A.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=7102861680",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "7102861680"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7404549838",
+      "name": "Ma, Xianghong",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=7404549838",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "7404549838"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56690022600",
+      "name": "Mahrous, Samar A.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=56690022600",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "56690022600"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57213688390",
+      "name": "Mat Zin, Ahmad Faiz",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57213688390",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57213688390"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57219708524",
+      "name": "Swadener, Greg",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57219708524",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57219708524"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36633228000",
+      "name": "Ujir, Haffis",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=36633228000",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "36633228000"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-6507564711",
+      "name": "Abdelghaffar, Walid",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=6507564711",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "6507564711"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57191521259",
+      "name": "Abdelmigid, Tamer A.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57191521259",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57191521259"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-60935768000",
+      "name": "Abo Elazm, Mohamed M.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=60935768000",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "60935768000"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57190274917",
+      "name": "Alexander, Day",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57190274917",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57190274917"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7203004266",
+      "name": "Day, Alexander",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=7203004266",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "7203004266"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7201574848",
+      "name": "Fujimura, Miki",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=7201574848",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "7201574848"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7101624644",
+      "name": "Hassan, Tamer",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=7101624644",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "7101624644"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57201086832",
+      "name": "Khalil, Hesham",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57201086832",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57201086832"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35174602400",
+      "name": "Lazim, Tholudin M.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=35174602400",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "35174602400"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57189094847",
+      "name": "Nogoud, Yasser A. M.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57189094847",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57189094847"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57193117384",
+      "name": "Rohani, Behzad",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57193117384",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57193117384"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56431100600",
+      "name": "Shafii, Nadia Shaira",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=56431100600",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "56431100600"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56592154500",
+      "name": "Shehata, Ali I.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=56592154500",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "56592154500"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7202776318",
+      "name": "Yamaguchi, Ryuhei",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=7202776318",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "7202776318"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56755896900",
+      "name": "Yazid, Afiq Witri Muhammad",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=56755896900",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "56755896900"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57198787319",
+      "name": "Abbas, Noorhan",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57198787319",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57198787319"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55608181200",
+      "name": "Abdullah, Hayati",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=55608181200",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "55608181200"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57194268194",
+      "name": "Abdullah, Mohammednour M.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57194268194",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57194268194"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55647527200",
+      "name": "Aboelfarag, Ahmed A.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=55647527200",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "55647527200"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-60627050600",
+      "name": "Abouelfarag, Ahmed A.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=60627050600",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "60627050600"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57217512466",
+      "name": "Ahmed, Khadir",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57217512466",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57217512466"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57222074366",
+      "name": "Albadawi, Muhamed",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57222074366",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57222074366"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36695988700",
+      "name": "Anany, Mohammed",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=36695988700",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "36695988700"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-54386487700",
+      "name": "Anzai, Hitomi",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=54386487700",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "54386487700"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57211664890",
+      "name": "Babiker, Mohammed E. A. M.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57211664890",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57211664890"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57212745094",
+      "name": "Cheshire, D.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57212745094",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57212745094"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57194287740",
+      "name": "Dafallah, Khalid Ahmed",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57194287740",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57194287740"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57195682889",
+      "name": "Dajani, S.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57195682889",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57195682889"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35242558700",
+      "name": "El-Maghlany, Wael M.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=35242558700",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "35242558700"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56287194000",
+      "name": "Elbatran, A.H.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=56287194000",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "56287194000"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57200387797",
+      "name": "Elhag, Ibrahim H. I.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57200387797",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57200387797"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56938537400",
+      "name": "Elhelw, Mohamed",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=56938537400",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "56938537400"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57194688719",
+      "name": "Elyamany, Nashwa",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57194688719",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57194688719"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7403996842",
+      "name": "Endo, Toshiki",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=7403996842",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "7403996842"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7004187101",
+      "name": "Fath, Hassan",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=7004187101",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "7004187101"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55898723100",
+      "name": "Fatihhi, S.J.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=55898723100",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "55898723100"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57202499974",
+      "name": "Han, Xiaobo",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57202499974",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57202499974"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36158071700",
+      "name": "Hanafy, Ahmed",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=36158071700",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "36158071700"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57195676446",
+      "name": "Hart, N.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57195676446",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57195676446"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55536552800",
+      "name": "Harun, M.N.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=55536552800",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "55536552800"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36239764200",
+      "name": "Hassan, Amany",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=36239764200",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "36239764200"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36518786700",
+      "name": "Hassan, Amr A.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=36518786700",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "36518786700"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-34871963900",
+      "name": "Hassan, Gasser E.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=34871963900",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "34871963900"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-58581659200",
+      "name": "Hassan, Ibrahim",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=58581659200",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "58581659200"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23466693300",
+      "name": "Hassan, Mat Nawi Wan",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=23466693300",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "23466693300"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55326215600",
+      "name": "Hosseini, Seyed Ehsan",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=55326215600",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "55326215600"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7102225687",
+      "name": "Ibrahim, Kamal A.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=7102225687",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "7102225687"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55699971900",
+      "name": "Iwama, Toru",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=55699971900",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "55699971900"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23481432500",
+      "name": "Kadir, M.R.A.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=23481432500",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "23481432500"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-58787931800",
+      "name": "Kaku, Yasuhiko",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=58787931800",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "58787931800"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-24172753400",
+      "name": "Kamarul, Tunku",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=24172753400",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "24172753400"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57219539495",
+      "name": "Kano, Kiyomitsu",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57219539495",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57219539495"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57220957071",
+      "name": "Mansour, Ossama",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57220957071",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57220957071"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56056464600",
+      "name": "Md Saad, Amir Putra",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=56056464600",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "56056464600"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57194275934",
+      "name": "Mohieldein, Siddig Abuelgasim Abbas",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57194275934",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57194275934"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-16203427200",
+      "name": "Naguib, Ahmed",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=16203427200",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "16203427200"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-37009357700",
+      "name": "Nakata, Toshiyuki",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=37009357700",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "37009357700"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57226458458",
+      "name": "Öchsner, Andreas",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57226458458",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57226458458"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57193787624",
+      "name": "Omara, Adil A. M.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57193787624",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57193787624"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-24399279200",
+      "name": "Osman, Kahar",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=24399279200",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "24399279200"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-54994140700",
+      "name": "Osman, M.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=54994140700",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "54994140700"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55982313800",
+      "name": "Rabiatul, A.A.R.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=55982313800",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "55982313800"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56549604700",
+      "name": "Radwan, Arabi",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=56549604700",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "56549604700"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57194101434",
+      "name": "Rianti, Devi",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57194101434",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57194101434"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36894968400",
+      "name": "Saat, A.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=36894968400",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "36894968400"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-58256700800",
+      "name": "Saber, Mohamed",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=58256700800",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "58256700800"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-24554608200",
+      "name": "Sait, Hani H.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=24554608200",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "24554608200"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55373086800",
+      "name": "Saito, Atsushi",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=55373086800",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "55373086800"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57190192996",
+      "name": "Salah, Alaa H.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57190192996",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57190192996"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55486842600",
+      "name": "Salem, Mahmoud H.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=55486842600",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "55486842600"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57081892600",
+      "name": "Salim, Salim Mohamed",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57081892600",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57081892600"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-59856688800",
+      "name": "Shimizu, Yasutomo",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=59856688800",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "59856688800"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55840466300",
+      "name": "Soliman, A.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=55840466300",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "55840466300"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36454234600",
+      "name": "Syahrom, Ardiyansyah",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=36454234600",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "36454234600"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57169801400",
+      "name": "Taha, Ahmed A.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57169801400",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57169801400"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7102704479",
+      "name": "Tanaka, Gaku",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=7102704479",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "7102704479"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-6505937039",
+      "name": "Teamah, Mohamed A.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=6505937039",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "6505937039"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36633279200",
+      "name": "Ujir, M.H.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=36633279200",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "36633279200"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-6506423627",
+      "name": "Wan Hassan, Mat Nawi",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=6506423627",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "6506423627"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-43462222100",
+      "name": "Yuliati, Anita",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=43462222100",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "43462222100"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57221939590",
+      "name": "Zakaria, Zulfadzli",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57221939590",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57221939590"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#institution-universiti-teknologi-malaysia",
+      "name": "Universiti Teknologi Malaysia"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#institution-arab-academy-for-science-technology-and-maritime-transport",
+      "name": "Arab Academy for Science, Technology and Maritime Transport"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#institution-tohoku-university",
+      "name": "Tohoku University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#institution-university-of-strathclyde",
+      "name": "University of Strathclyde"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#institution-alexandria-university",
+      "name": "Alexandria University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#institution-sudan-university-of-science-and-technology",
+      "name": "Sudan University of Science and Technology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#institution-aston-university",
+      "name": "Aston University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#institution-king-abdulaziz-university",
+      "name": "King Abdulaziz University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#institution-gifu-university",
+      "name": "Gifu University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#institution-universitas-airlangga",
+      "name": "Universitas Airlangga"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/oscillatory-flow/#concept",
+      "name": "Oscillatory flow across cardiovascular and wave-energy systems",
+      "description": "Explore the common physics of oscillatory fluid motion in arteries and Wells turbines through research by Khalid Saqr and collaborators.",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/oscillatory-flow/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/oscillatory-flow/#page",
+      "name": "What connects a heartbeat to ocean wave power?",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/oscillatory-flow/",
+      "description": "Explore the common physics of oscillatory fluid motion in arteries and Wells turbines through research by Khalid Saqr and collaborators.",
+      "inLanguage": "en",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/oscillatory-flow/#concept"
+      },
+      "mentions": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://doi.org/10.1002/er.3583"
+        },
+        {
+          "@id": "https://doi.org/10.1016/j.renene.2015.09.045"
+        },
+        {
+          "@id": "https://doi.org/10.1063/5.0319995"
+        }
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/#concept",
+      "name": "Model adequacy and evidentiary reliability across CFD and AI",
+      "description": "Connect model assumptions in aneurysm CFD with AI-assisted research evaluation, peer-review benchmarks and critical thinking.",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/#page",
+      "name": "Why can a sophisticated simulation or AI model still be wrong?",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/",
+      "description": "Connect model assumptions in aneurysm CFD with AI-assisted research evaluation, peer-review benchmarks and critical thinking.",
+      "inLanguage": "en",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/#concept"
+      },
+      "mentions": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://doi.org/10.1177/0271678x19854640"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.21478076"
+        },
+        {
+          "@id": "https://www.amazon.com/dp/B0H3DWP3SP"
+        },
+        {
+          "@id": "https://scholarlykitchen.sspnet.org/2025/12/03/guest-post-building-an-intelligence-infrastructure-for-science/"
+        }
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/liquidity-and-fluid-flow/#concept",
+      "name": "Fluid-mechanical analogies in financial market liquidity",
+      "description": "Explore the distinction between physical fluid transport and financial liquidity through Kinetic Markets, public commentary and an Egyptian Exchange research dataset.",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/liquidity-and-fluid-flow/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/liquidity-and-fluid-flow/#page",
+      "name": "Why do financial markets use the language of fluid mechanics?",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/liquidity-and-fluid-flow/",
+      "description": "Explore the distinction between physical fluid transport and financial liquidity through Kinetic Markets, public commentary and an Egyptian Exchange research dataset.",
+      "inLanguage": "en",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/liquidity-and-fluid-flow/#concept"
+      },
+      "mentions": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://www.amazon.com/dp/B0GCVNS4QR"
+        },
+        {
+          "@id": "https://www.linkedin.com/posts/khalidsaqr_marketstructure-liquidity-quantitativefinance-activity-7424313775488507904-CgoC"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.19697765"
+        },
+        {
+          "@id": "https://doi.org/10.1038/s41598-020-72309-8"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://thomaskuhnfoundation.org/",
+      "url": "https://thomaskuhnfoundation.org/",
+      "name": "Thomas Kuhn Foundation"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://knowdyn.com/",
+      "url": "https://knowdyn.com/",
+      "name": "KNOWDYN"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://xpeerd.com/",
+      "url": "https://xpeerd.com/",
+      "name": "xPeerd: peer review simulation"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://thomaskuhnfoundation.org/reference/k-ontology",
+      "url": "https://thomaskuhnfoundation.org/reference/k-ontology",
+      "name": "K-Ontology and epistemic classification"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://thomaskuhnfoundation.org/reference/kuhn-and-ai",
+      "url": "https://thomaskuhnfoundation.org/reference/kuhn-and-ai",
+      "name": "Thomas Kuhn and AI: K-Ontology, KGX3 and Science Intelligence"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://books.google.com/books/about/Knowledge_Sentinels.html?id=y8LhEAAAQBAJ",
+      "url": "https://books.google.com/books/about/Knowledge_Sentinels.html?id=y8LhEAAAQBAJ",
+      "name": "Knowledge Sentinels: Intellectual Property Guide for Academics"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://blogs.mtu.edu/computing/2022/10/18/khalid-saqr-to-present-icc-distinguished-lecture-on-november-18/",
+      "url": "https://blogs.mtu.edu/computing/2022/10/18/khalid-saqr-to-present-icc-distinguished-lecture-on-november-18/",
+      "name": "Michigan Tech: Khalid Saqr to present ICC distinguished lecture"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/mechanobiology/#concept",
+      "name": "Mechanotransduction",
+      "description": "From blood flow to gene regulation and bone remodelling: how mechanical forces become biological signals.",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/mechanobiology/",
+      "alternateName": "التحويل الميكانيكي للإشارات"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/mechanobiology/#page",
+      "name": "How do mechanical forces change living cells?",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/mechanobiology/",
+      "description": "From blood flow to gene regulation and bone remodelling: how mechanical forces become biological signals.",
+      "inLanguage": "en",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/mechanobiology/#concept"
+      },
+      "mentions": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://doi.org/10.1002/jcp.29436"
+        },
+        {
+          "@id": "https://doi.org/10.1038/s41598-022-16079-5"
+        },
+        {
+          "@id": "https://doi.org/10.1038/s41598-026-47474-x"
+        },
+        {
+          "@id": "https://doi.org/10.1177/14644207221080115"
+        }
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/wind-energy-ai/#concept",
+      "name": "Physics-based modelling with data-driven surrogates",
+      "description": "How wind turbine simulations, blade element momentum theory and neural networks connect energy engineering with artificial intelligence.",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/wind-energy-ai/",
+      "alternateName": "النمذجة الفيزيائية والنماذج البديلة القائمة على البيانات"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/wind-energy-ai/#page",
+      "name": "How can AI and fluid dynamics improve wind turbine performance?",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/wind-energy-ai/",
+      "description": "How wind turbine simulations, blade element momentum theory and neural networks connect energy engineering with artificial intelligence.",
+      "inLanguage": "en",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/wind-energy-ai/#concept"
+      },
+      "mentions": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://doi.org/10.1063/5.0012272"
+        },
+        {
+          "@id": "https://doi.org/10.11113/jt.v79.11877"
+        },
+        {
+          "@id": "https://doi.org/10.1002/er.3580"
+        }
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/exergy-energy-efficiency/#concept",
+      "name": "Irreversibility and useful work",
+      "description": "Exergy and entropy generation explain where useful energy is lost in power plants, hydropower and wave-energy turbines.",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/exergy-energy-efficiency/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/exergy-energy-efficiency/#page",
+      "name": "Why is energy efficiency not enough? Understanding exergy",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/exergy-energy-efficiency/",
+      "description": "Exergy and entropy generation explain where useful energy is lost in power plants, hydropower and wave-energy turbines.",
+      "inLanguage": "en",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/exergy-energy-efficiency/#concept"
+      },
+      "mentions": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://doi.org/10.1016/j.rser.2017.05.077"
+        },
+        {
+          "@id": "https://doi.org/10.1002/ep.13362"
+        },
+        {
+          "@id": "https://doi.org/10.1016/j.renene.2015.09.045"
+        }
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/turbulence-across-scales/#concept",
+      "name": "Transport and energy transfer across scales",
+      "description": "Explore how multiscale turbulence links arterial flows, atmospheric intermittency and ocean dispersion, while retaining the differences between systems.",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/turbulence-across-scales/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/turbulence-across-scales/#page",
+      "name": "Does turbulence behave the same way in blood, oceans and the atmosphere?",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/turbulence-across-scales/",
+      "description": "Explore how multiscale turbulence links arterial flows, atmospheric intermittency and ocean dispersion, while retaining the differences between systems.",
+      "inLanguage": "en",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/turbulence-across-scales/#concept"
+      },
+      "mentions": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://doi.org/10.1038/s41598-020-72309-8"
+        },
+        {
+          "@id": "https://doi.org/10.1371/journal.pone.0245775"
+        },
+        {
+          "@id": "https://doi.org/10.7910/dvn/bvfr7d"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23460633"
+        }
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/#concept",
+      "name": "Anomalies, evidence and conceptual change",
+      "description": "Connect Thomas Kuhn's philosophy of science with a documented challenge to blood-flow models and contemporary research intelligence.",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/",
+      "alternateName": "الاختلالات والأدلة والتغير المفاهيمي"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/#page",
+      "name": "How do scientists recognize a paradigm shift?",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/",
+      "description": "Connect Thomas Kuhn's philosophy of science with a documented challenge to blood-flow models and contemporary research intelligence.",
+      "inLanguage": "en",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/#concept"
+      },
+      "mentions": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://doi.org/10.1177/0271678x19854640"
+        },
+        {
+          "@id": "https://doi.org/10.1038/s41598-020-72309-8"
+        },
+        {
+          "@id": "https://thomaskuhnfoundation.org/"
+        },
+        {
+          "@id": "https://thomaskuhnfoundation.org/reference/k-ontology"
+        },
+        {
+          "@id": "https://thomaskuhnfoundation.org/reference/kuhn-and-ai"
+        }
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/knowledge-capital-ip/#concept",
+      "name": "Knowledge capital and intellectual property",
+      "description": "From academic research and collaborative invention to intellectual property, licensing and knowledge capital.",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/knowledge-capital-ip/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/knowledge-capital-ip/#page",
+      "name": "How does scientific knowledge become economic value?",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/knowledge-capital-ip/",
+      "description": "From academic research and collaborative invention to intellectual property, licensing and knowledge capital.",
+      "inLanguage": "en",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/knowledge-capital-ip/#concept"
+      },
+      "mentions": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://www.amazon.com/dp/B0CMK5QNW5"
+        },
+        {
+          "@id": "https://books.google.com/books/about/Knowledge_Sentinels.html?id=y8LhEAAAQBAJ"
+        },
+        {
+          "@id": "https://www.amazon.com/dp/B0FPD6YWYZ"
+        },
+        {
+          "@id": "https://knowdyn.com/"
+        },
+        {
+          "@id": "https://xpeerd.com/"
+        }
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/computational-language-evidence/#concept",
+      "name": "Classification, interpretation and evidence",
+      "description": "How computational forensic linguistics and research intelligence use structured representations of text, without replacing expert judgement.",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/computational-language-evidence/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/computational-language-evidence/#page",
+      "name": "How can computational analysis reveal patterns in legal and scientific texts?",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/computational-language-evidence/",
+      "description": "How computational forensic linguistics and research intelligence use structured representations of text, without replacing expert judgement.",
+      "inLanguage": "en",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/computational-language-evidence/#concept"
+      },
+      "mentions": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://doi.org/10.1007/s11196-025-10300-0"
+        },
+        {
+          "@id": "https://thomaskuhnfoundation.org/reference/k-ontology"
+        },
+        {
+          "@id": "https://xpeerd.com/"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.21478076"
+        }
+      ]
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.amazon.com/gp/product/B0HKGJBHQ7",
+      "url": "https://www.amazon.com/gp/product/B0HKGJBHQ7",
+      "name": "Kinetic Markets: Why Prices Move, Liquidity Vanishes, and Crashes Spread",
+      "bookEdition": "Second edition",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+      },
+      "exampleOfWork": {
+        "@id": "https://www.amazon.com/dp/B0GCVNS4QR"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ASIN",
+        "value": "B0HKGJBHQ7"
+      }
+    }
+  ]
+}

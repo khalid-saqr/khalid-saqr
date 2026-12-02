@@ -1,0 +1,70 @@
+{
+  "coverage": "Selected publicly indexed articles; not a complete profile export",
+  "asOf": "2026-12-02",
+  "records": [
+    {
+      "title": "Why AI is Making Us Worse at Thinking (and How to Fix It)",
+      "url": "https://ksaqr.medium.com/why-ai-is-making-us-worse-at-thinking-and-how-to-fix-it-2952d4ee6348",
+      "platform": "Medium",
+      "topic": "AI-assisted reasoning",
+      "authors": [
+        "Khalid Saqr"
+      ]
+    },
+    {
+      "title": "AI Will Never Save Science From Fraud",
+      "url": "https://ksaqr.medium.com/ai-will-never-save-science-from-fraud-75daee5115a7",
+      "platform": "Medium",
+      "topic": "Research integrity",
+      "authors": [
+        "Khalid Saqr"
+      ]
+    },
+    {
+      "title": "Responsible AI — Can Egypt Walk the Talk?",
+      "url": "https://ksaqr.medium.com/responsible-ai-can-egypt-walk-the-talk-0a728bc55ae7",
+      "platform": "Medium",
+      "topic": "Responsible AI",
+      "authors": [
+        "Khalid Saqr"
+      ]
+    },
+    {
+      "title": "TRL-5 and Other Dangerous Places",
+      "url": "https://ksaqr.medium.com/trl-5-and-other-dangerous-places-157a7e588b2e",
+      "platform": "Medium",
+      "topic": "Technology readiness",
+      "authors": [
+        "Khalid Saqr"
+      ]
+    },
+    {
+      "title": "Building an Intelligence Infrastructure for Science",
+      "url": "https://scholarlykitchen.sspnet.org/2025/12/03/guest-post-building-an-intelligence-infrastructure-for-science/",
+      "platform": "The Scholarly Kitchen",
+      "topic": "Scientific intelligence; with Gareth Dyke",
+      "authors": [
+        "Khalid Saqr",
+        "Gareth Dyke"
+      ]
+    },
+    {
+      "title": "Cavitation in Markets: When Liquidity Evaporates",
+      "url": "https://www.linkedin.com/posts/khalidsaqr_marketstructure-liquidity-quantitativefinance-activity-7424313775488507904-CgoC",
+      "platform": "LinkedIn",
+      "topic": "Market liquidity",
+      "authors": [
+        "Khalid Saqr"
+      ]
+    },
+    {
+      "title": "Kinetic Markets: Measuring Market Viscosity and Endogenous Feedback",
+      "url": "https://www.linkedin.com/posts/khalidsaqr_quantitativefinance-marketmicrostructure-activity-7438809721899253760-Sv_y",
+      "platform": "LinkedIn",
+      "topic": "Market microstructure",
+      "authors": [
+        "Khalid Saqr"
+      ]
+    }
+  ]
+}

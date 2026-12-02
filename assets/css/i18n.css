@@ -1,0 +1,13 @@
+/* Scoped language adaptations; original English styles remain untouched. */
+html[lang="ar"] { --sans: "Noto Sans Arabic", Tahoma, Arial, system-ui, sans-serif; --mono: var(--sans); }
+html[lang="ar"] body { line-height: 1.8; }
+html[lang="ar"] .hero h1, html[lang="ar"] .content-panel h2, html[lang="ar"] aside h2, html[lang="ar"] .kicker { letter-spacing: normal; line-height: 1.4; }
+html[lang="ar"] .content-panel p, html[lang="ar"] .content-panel p.lead { line-height: 1.85; }
+html[dir="rtl"] .content-panel p.lead { border-left-width: 2px; border-inline-start-width: 6px; }
+html[dir="rtl"] .skip { left: auto; inset-inline-start: 16px; }
+html[dir="rtl"] .identity-links a::after { margin-left: 0; margin-inline-start: 10px; }
+html[dir="rtl"] .content-panel h2::after { display: none; }
+html[dir="rtl"] [dir="ltr"] { text-align: left; unicode-bidi: isolate; }
+
+html[dir="rtl"] .connections .connection-profile{border-left-width:1px;border-inline-start:5px solid var(--blue)}
+html[lang="ar"] .connections .connection-card h3,html[lang="ar"] .connections .connection-kind{letter-spacing:normal;line-height:1.6}

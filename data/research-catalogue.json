@@ -1,0 +1,3319 @@
+{
+  "source": "Owner-supplied Scopus publication CSV, 2026-12-02; matched to existing bibliography by Scopus publication ID",
+  "coverage": "87 records; author identities retain Scopus IDs without assuming distinct biological persons. Countries and selected normalized institution names represent affiliations listed on papers, not current employment. Funding is publication-level metadata, not individual grant ownership; normalized for readability, including ambiguous source entries. Topics are rule-based classifications of titles and available abstracts, not official Scopus classifications. Full abstracts, raw addresses, funding statements and reference strings are retained privately. Author keywords are taken from the supplied CSV (HTML formatting normalized); spelling retained as supplied.",
+  "authors": [
+    {
+      "id": "55431247500",
+      "name": "Abuelnuor, A.A.A."
+    },
+    {
+      "id": "36119480100",
+      "name": "Wahid, Mazlan A."
+    },
+    {
+      "id": "55326215600",
+      "name": "Hosseini, Seyed Ehsan"
+    },
+    {
+      "id": "36894968400",
+      "name": "Saat, A."
+    },
+    {
+      "id": "23567148300",
+      "name": "Saqr, Khalid M."
+    },
+    {
+      "id": "24554608200",
+      "name": "Sait, Hani H."
+    },
+    {
+      "id": "54994140700",
+      "name": "Osman, M."
+    },
+    {
+      "id": "35070986600",
+      "name": "Aly, Hossam S."
+    },
+    {
+      "id": "36468402300",
+      "name": "Kassem, Hassan I."
+    },
+    {
+      "id": "36149613900",
+      "name": "Sies, Mohsin M."
+    },
+    {
+      "id": "33167548800",
+      "name": "Eldrainy, Yehia A."
+    },
+    {
+      "id": "56500762400",
+      "name": "Jaafar, Mohammad Nazri Mohd"
+    },
+    {
+      "id": "57205018639",
+      "name": "Tupin, Simon"
+    },
+    {
+      "id": "7402945266",
+      "name": "Ohta, Makoto"
+    },
+    {
+      "id": "57191521259",
+      "name": "Abdelmigid, Tamer A."
+    },
+    {
+      "id": "60627050600",
+      "name": "Abouelfarag, Ahmed A."
+    },
+    {
+      "id": "7102861680",
+      "name": "Kotb, Mohamed A."
+    },
+    {
+      "id": "57193117384",
+      "name": "Rohani, Behzad"
+    },
+    {
+      "id": "23051899700",
+      "name": "Musa, Md. Nor"
+    },
+    {
+      "id": "57202963977",
+      "name": "Rashad, Sherif"
+    },
+    {
+      "id": "23009137100",
+      "name": "Niizuma, Kuniyasu"
+    },
+    {
+      "id": "7101624644",
+      "name": "Hassan, Tamer"
+    },
+    {
+      "id": "7201672189",
+      "name": "Tominaga, Teiji"
+    },
+    {
+      "id": "56337938000",
+      "name": "Zidane, Iham F."
+    },
+    {
+      "id": "57219708524",
+      "name": "Swadener, Greg"
+    },
+    {
+      "id": "7404549838",
+      "name": "Ma, Xianghong"
+    },
+    {
+      "id": "14040997700",
+      "name": "Shehadeh, Mohamed F."
+    },
+    {
+      "id": "55486842600",
+      "name": "Salem, Mahmoud H."
+    },
+    {
+      "id": "35174602400",
+      "name": "Lazim, Tholudin M."
+    },
+    {
+      "id": "55647527200",
+      "name": "Aboelfarag, Ahmed A."
+    },
+    {
+      "id": "7403996842",
+      "name": "Endo, Toshiki"
+    },
+    {
+      "id": "56755896900",
+      "name": "Yazid, Afiq Witri Muhammad"
+    },
+    {
+      "id": "57204852231",
+      "name": "Sidik, Nor Azwadi Che"
+    },
+    {
+      "id": "57081892600",
+      "name": "Salim, Salim Mohamed"
+    },
+    {
+      "id": "23566346000",
+      "name": "Khamis Mansour, M."
+    },
+    {
+      "id": "23466693300",
+      "name": "Hassan, Mat Nawi Wan"
+    },
+    {
+      "id": "55608181200",
+      "name": "Abdullah, Hayati"
+    },
+    {
+      "id": "57219539495",
+      "name": "Kano, Kiyomitsu"
+    },
+    {
+      "id": "58787931800",
+      "name": "Kaku, Yasuhiko"
+    },
+    {
+      "id": "55699971900",
+      "name": "Iwama, Toru"
+    },
+    {
+      "id": "56315620500",
+      "name": "Shehata, Ahmed S."
+    },
+    {
+      "id": "7102049849",
+      "name": "Xiao, Qing"
+    },
+    {
+      "id": "57190274917",
+      "name": "Alexander, Day"
+    },
+    {
+      "id": "57194688719",
+      "name": "Elyamany, Nashwa"
+    },
+    {
+      "id": "57198787319",
+      "name": "Abbas, Noorhan"
+    },
+    {
+      "id": "57217512466",
+      "name": "Ahmed, Khadir"
+    },
+    {
+      "id": "57189094847",
+      "name": "Nogoud, Yasser A. M."
+    },
+    {
+      "id": "57211664890",
+      "name": "Babiker, Mohammed E. A. M."
+    },
+    {
+      "id": "7202776318",
+      "name": "Yamaguchi, Ryuhei"
+    },
+    {
+      "id": "57222074366",
+      "name": "Albadawi, Muhamed"
+    },
+    {
+      "id": "56431100600",
+      "name": "Shafii, Nadia Shaira"
+    },
+    {
+      "id": "55373086800",
+      "name": "Saito, Atsushi"
+    },
+    {
+      "id": "37009357700",
+      "name": "Nakata, Toshiyuki"
+    },
+    {
+      "id": "54386487700",
+      "name": "Anzai, Hitomi"
+    },
+    {
+      "id": "16203427200",
+      "name": "Naguib, Ahmed"
+    },
+    {
+      "id": "6506423627",
+      "name": "Wan Hassan, Mat Nawi"
+    },
+    {
+      "id": "57213688390",
+      "name": "Mat Zin, Ahmad Faiz"
+    },
+    {
+      "id": "36633228000",
+      "name": "Ujir, Haffis"
+    },
+    {
+      "id": "57194275934",
+      "name": "Mohieldein, Siddig Abuelgasim Abbas"
+    },
+    {
+      "id": "57194287740",
+      "name": "Dafallah, Khalid Ahmed"
+    },
+    {
+      "id": "57194268194",
+      "name": "Abdullah, Mohammednour M."
+    },
+    {
+      "id": "56592154500",
+      "name": "Shehata, Ali I."
+    },
+    {
+      "id": "57169801400",
+      "name": "Taha, Ahmed A."
+    },
+    {
+      "id": "60935768000",
+      "name": "Abo Elazm, Mohamed M."
+    },
+    {
+      "id": "7102704479",
+      "name": "Tanaka, Gaku"
+    },
+    {
+      "id": "24399279200",
+      "name": "Osman, Kahar"
+    },
+    {
+      "id": "59856688800",
+      "name": "Shimizu, Yasutomo"
+    },
+    {
+      "id": "56690022600",
+      "name": "Mahrous, Samar A."
+    },
+    {
+      "id": "58256700800",
+      "name": "Saber, Mohamed"
+    },
+    {
+      "id": "36518786700",
+      "name": "Hassan, Amr A."
+    },
+    {
+      "id": "34871963900",
+      "name": "Hassan, Gasser E."
+    },
+    {
+      "id": "57190192996",
+      "name": "Salah, Alaa H."
+    },
+    {
+      "id": "7004187101",
+      "name": "Fath, Hassan"
+    },
+    {
+      "id": "56938537400",
+      "name": "Elhelw, Mohamed"
+    },
+    {
+      "id": "36239764200",
+      "name": "Hassan, Amany"
+    },
+    {
+      "id": "57195682889",
+      "name": "Dajani, S."
+    },
+    {
+      "id": "56287194000",
+      "name": "Elbatran, A.H."
+    },
+    {
+      "id": "57195676446",
+      "name": "Hart, N."
+    },
+    {
+      "id": "55840466300",
+      "name": "Soliman, A."
+    },
+    {
+      "id": "57212745094",
+      "name": "Cheshire, D."
+    },
+    {
+      "id": "35242558700",
+      "name": "El-Maghlany, Wael M."
+    },
+    {
+      "id": "6505937039",
+      "name": "Teamah, Mohamed A."
+    },
+    {
+      "id": "57201086832",
+      "name": "Khalil, Hesham"
+    },
+    {
+      "id": "6507564711",
+      "name": "Abdelghaffar, Walid"
+    },
+    {
+      "id": "7203004266",
+      "name": "Day, Alexander"
+    },
+    {
+      "id": "55982313800",
+      "name": "Rabiatul, A.A.R."
+    },
+    {
+      "id": "57194101434",
+      "name": "Rianti, Devi"
+    },
+    {
+      "id": "55898723100",
+      "name": "Fatihhi, S.J."
+    },
+    {
+      "id": "56056464600",
+      "name": "Md Saad, Amir Putra"
+    },
+    {
+      "id": "57221939590",
+      "name": "Zakaria, Zulfadzli"
+    },
+    {
+      "id": "43462222100",
+      "name": "Yuliati, Anita"
+    },
+    {
+      "id": "55536552800",
+      "name": "Harun, M.N."
+    },
+    {
+      "id": "23481432500",
+      "name": "Kadir, M.R.A."
+    },
+    {
+      "id": "57226458458",
+      "name": "Öchsner, Andreas"
+    },
+    {
+      "id": "24172753400",
+      "name": "Kamarul, Tunku"
+    },
+    {
+      "id": "36454234600",
+      "name": "Syahrom, Ardiyansyah"
+    },
+    {
+      "id": "57220957071",
+      "name": "Mansour, Ossama"
+    },
+    {
+      "id": "7201574848",
+      "name": "Fujimura, Miki"
+    },
+    {
+      "id": "56549604700",
+      "name": "Radwan, Arabi"
+    },
+    {
+      "id": "7102225687",
+      "name": "Ibrahim, Kamal A."
+    },
+    {
+      "id": "36158071700",
+      "name": "Hanafy, Ahmed"
+    },
+    {
+      "id": "36695988700",
+      "name": "Anany, Mohammed"
+    },
+    {
+      "id": "58581659200",
+      "name": "Hassan, Ibrahim"
+    },
+    {
+      "id": "57193787624",
+      "name": "Omara, Adil A. M."
+    },
+    {
+      "id": "57200387797",
+      "name": "Elhag, Ibrahim H. I."
+    },
+    {
+      "id": "57202499974",
+      "name": "Han, Xiaobo"
+    },
+    {
+      "id": "36633279200",
+      "name": "Ujir, M.H."
+    }
+  ],
+  "records": [
+    {
+      "id": "84897727140",
+      "title": "Characteristics of biomass in flameless combustion: A review",
+      "year": 2014,
+      "venue": "Renewable and Sustainable Energy Reviews",
+      "doi": "10.1016/j.rser.2014.01.079",
+      "scopusUrl": "https://www.scopus.com/pages/publications/84897727140?origin=resultslist",
+      "citations": 107,
+      "authorIds": [
+        "55431247500",
+        "36119480100",
+        "55326215600",
+        "36894968400",
+        "23567148300",
+        "24554608200",
+        "54994140700"
+      ],
+      "countries": [
+        "Malaysia",
+        "Egypt",
+        "Sudan",
+        "Saudi Arabia"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia",
+        "Arab Academy for Science, Technology and Maritime Transport",
+        "Sudan University of Science and Technology",
+        "King Abdulaziz University"
+      ],
+      "funding": null,
+      "topics": [
+        "Energy and thermal engineering"
+      ],
+      "authorKeywords": [
+        "Biomass",
+        "Flameless combustion",
+        "Ignition time",
+        "Mass loss"
+      ]
+    },
+    {
+      "id": "84902357362",
+      "title": "Effects of swirl intensity on heat transfer and entropy generation in turbulent decaying swirl flow",
+      "year": 2014,
+      "venue": "Applied Thermal Engineering",
+      "doi": "10.1016/j.applthermaleng.2014.05.059",
+      "scopusUrl": "https://www.scopus.com/pages/publications/84902357362?origin=resultslist",
+      "citations": 25,
+      "authorIds": [
+        "23567148300",
+        "36119480100"
+      ],
+      "countries": [
+        "Malaysia",
+        "Egypt"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia",
+        "Arab Academy for Science, Technology and Maritime Transport"
+      ],
+      "funding": "Universiti Teknologi Malaysia",
+      "topics": [
+        "Turbulence and CFD",
+        "Energy and thermal engineering",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "CFD",
+        "Entropy generation",
+        "Swirl intensity",
+        "Turbulence modeling"
+      ]
+    },
+    {
+      "id": "79958737074",
+      "title": "Large Eddy Simulation of shear-driven vortex flow in a cylindrical cavity",
+      "year": 2010,
+      "venue": "International Conference on Theoretical and Applied Mechanics, International Conference on Fluid Mechanics and Heat and Mass Transfer - Proceedings",
+      "doi": null,
+      "scopusUrl": "https://www.scopus.com/pages/publications/79958737074?origin=resultslist",
+      "citations": 1,
+      "authorIds": [
+        "23567148300",
+        "35070986600",
+        "36468402300",
+        "36149613900",
+        "36119480100"
+      ],
+      "countries": [
+        "Malaysia"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia"
+      ],
+      "funding": null,
+      "topics": [
+        "Turbulence and CFD",
+        "Computational methods"
+      ],
+      "authorKeywords": []
+    },
+    {
+      "id": "85059959692",
+      "title": "CFD analysis of incompressible turbulent swirling flow through Zanker plate",
+      "year": 2009,
+      "venue": "Engineering Applications of Computational Fluid Mechanics",
+      "doi": "10.1080/19942060.2009.11015291",
+      "scopusUrl": "https://www.scopus.com/pages/publications/85059959692?origin=resultslist",
+      "citations": 40,
+      "authorIds": [
+        "33167548800",
+        "23567148300",
+        "35070986600",
+        "56500762400"
+      ],
+      "countries": [
+        "Malaysia"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia"
+      ],
+      "funding": "Malaysia Ministry of Science, Technology and Innovation (79253); Ministério da Ciência, Tecnologia e Inovação (as indexed)",
+      "topics": [
+        "Turbulence and CFD",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "CFD",
+        "Flow conditioning",
+        "Flow straightener",
+        "Turbulence modeling",
+        "Turbulent flow",
+        "Zanker plate"
+      ]
+    },
+    {
+      "id": "85087103579",
+      "title": "Effects of wall compliance on multiharmonic pulsatile flow in idealized cerebral aneurysm models: comparative PIV experiments",
+      "year": 2020,
+      "venue": "Experiments in Fluids",
+      "doi": "10.1007/s00348-020-02998-4",
+      "scopusUrl": "https://www.scopus.com/pages/publications/85087103579?origin=resultslist",
+      "citations": 33,
+      "authorIds": [
+        "57205018639",
+        "23567148300",
+        "7402945266"
+      ],
+      "countries": [
+        "Egypt",
+        "Japan"
+      ],
+      "institutions": [
+        "Arab Academy for Science, Technology and Maritime Transport",
+        "Tohoku University"
+      ],
+      "funding": "Cabinet Office, Government of Japan; Council for Science, Technology and Innovation; JSPS (18K18356, JP20H04557); Institute of Fluid Science, Tohoku University (J20I044, J19I001)",
+      "topics": [
+        "Cardiovascular fluid dynamics",
+        "Turbulence and CFD",
+        "Energy and thermal engineering",
+        "Computational methods"
+      ],
+      "authorKeywords": []
+    },
+    {
+      "id": "85114035623",
+      "title": "Acceleration of Computational Fluid Dynamics Simulations by Parallelization of the Linear Equation Solver Using Wavefront Technique",
+      "year": 2016,
+      "venue": "26th International Conference on Computer Theory and Applications, ICCTA 2016 - Proceedings",
+      "doi": "10.1109/iccta40200.2016.9512940",
+      "scopusUrl": "https://www.scopus.com/pages/publications/85114035623?origin=resultslist",
+      "citations": 0,
+      "authorIds": [
+        "57191521259",
+        "60627050600",
+        "23567148300",
+        "7102861680"
+      ],
+      "countries": [
+        "Egypt"
+      ],
+      "institutions": [
+        "Arab Academy for Science, Technology and Maritime Transport"
+      ],
+      "funding": null,
+      "topics": [
+        "Turbulence and CFD",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "Acceleration",
+        "CFD",
+        "Finite Volume",
+        "Lid-Driven Cavity flow",
+        "Linear equation solver",
+        "OpenMP",
+        "parallelization"
+      ]
+    },
+    {
+      "id": "84861578642",
+      "title": "Effects of hydrogen addition on the structure and pollutant emissions of a turbulent unconfined swirling flame",
+      "year": 2012,
+      "venue": "International Communications in Heat and Mass Transfer",
+      "doi": "10.1016/j.icheatmasstransfer.2012.03.020",
+      "scopusUrl": "https://www.scopus.com/pages/publications/84861578642?origin=resultslist",
+      "citations": 44,
+      "authorIds": [
+        "57193117384",
+        "23567148300"
+      ],
+      "countries": [
+        "Malaysia"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia"
+      ],
+      "funding": null,
+      "topics": [
+        "Turbulence and CFD",
+        "Energy and thermal engineering",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "Hydrogen enriched combustion",
+        "Laminar flamelet model",
+        "Numerical simulation",
+        "Swirling flame"
+      ]
+    },
+    {
+      "id": "77649285874",
+      "title": "Critical review of thermoelectrics in modern power generation applications",
+      "year": 2009,
+      "venue": "Thermal Science",
+      "doi": "10.2298/tsci0903165s",
+      "scopusUrl": "https://www.scopus.com/pages/publications/77649285874?origin=resultslist",
+      "citations": 34,
+      "authorIds": [
+        "23567148300",
+        "23051899700"
+      ],
+      "countries": [
+        "Malaysia"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia"
+      ],
+      "funding": null,
+      "topics": [
+        "Energy and thermal engineering"
+      ],
+      "authorKeywords": [
+        "Thermoelectric generator",
+        "Thermoelectrics",
+        "Waste heat recovery"
+      ]
+    },
+    {
+      "id": "85068191487",
+      "title": "What does computational fluid dynamics tell us about intracranial aneurysms? A meta-analysis and critical review",
+      "year": 2020,
+      "venue": "Journal of Cerebral Blood Flow and Metabolism",
+      "doi": "10.1177/0271678x19854640",
+      "scopusUrl": "https://www.scopus.com/pages/publications/85068191487?origin=resultslist",
+      "citations": 115,
+      "authorIds": [
+        "23567148300",
+        "57202963977",
+        "57205018639",
+        "23009137100",
+        "7101624644",
+        "7201672189",
+        "7402945266"
+      ],
+      "countries": [
+        "Egypt",
+        "Japan"
+      ],
+      "institutions": [
+        "Arab Academy for Science, Technology and Maritime Transport",
+        "Tohoku University",
+        "Alexandria University"
+      ],
+      "funding": "Institute of Fluid Science, Tohoku University",
+      "topics": [
+        "Cardiovascular fluid dynamics",
+        "Turbulence and CFD",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "Cerebral aneurysm",
+        "cerebrovascular blood flow",
+        "CFD",
+        "fluid dynamics",
+        "non-Newtonian fluids"
+      ]
+    },
+    {
+      "id": "85094903598",
+      "title": "Performance of a wind turbine blade in sandstorms using a CFD-BEM based neural network",
+      "year": 2020,
+      "venue": "Journal of Renewable and Sustainable Energy",
+      "doi": "10.1063/5.0012272",
+      "scopusUrl": "https://www.scopus.com/pages/publications/85094903598?origin=resultslist",
+      "citations": 23,
+      "authorIds": [
+        "56337938000",
+        "57219708524",
+        "7404549838",
+        "14040997700",
+        "55486842600",
+        "23567148300"
+      ],
+      "countries": [
+        "Egypt",
+        "United Kingdom"
+      ],
+      "institutions": [
+        "Arab Academy for Science, Technology and Maritime Transport",
+        "Aston University"
+      ],
+      "funding": "Arab Academy for Science, Technology and Maritime Transport",
+      "topics": [
+        "Turbulence and CFD",
+        "Energy and thermal engineering",
+        "Ocean and renewable energy",
+        "Computational methods"
+      ],
+      "authorKeywords": []
+    },
+    {
+      "id": "77953542089",
+      "title": "A mathematical model for predicting spray atomization characteristics in an Eulerian-Eulerian framework",
+      "year": 2010,
+      "venue": "International Communications in Heat and Mass Transfer",
+      "doi": "10.1016/j.icheatmasstransfer.2010.02.003",
+      "scopusUrl": "https://www.scopus.com/pages/publications/77953542089?origin=resultslist",
+      "citations": 36,
+      "authorIds": [
+        "35070986600",
+        "33167548800",
+        "23567148300",
+        "35174602400",
+        "56500762400"
+      ],
+      "countries": [
+        "Malaysia"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia"
+      ],
+      "funding": "Malaysia Ministry of Science, Technology and Innovation (79253)",
+      "topics": [
+        "Turbulence and CFD",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "Atomization",
+        "CFD",
+        "Droplet break-up",
+        "Population balance",
+        "Turbulence"
+      ]
+    },
+    {
+      "id": "84991204781",
+      "title": "Revisiting the lid-driven cavity flow problem: Review and new steady state benchmarking results using GPU accelerated code",
+      "year": 2017,
+      "venue": "Alexandria Engineering Journal",
+      "doi": "10.1016/j.aej.2016.09.013",
+      "scopusUrl": "https://www.scopus.com/pages/publications/84991204781?origin=resultslist",
+      "citations": 59,
+      "authorIds": [
+        "57191521259",
+        "23567148300",
+        "7102861680",
+        "55647527200"
+      ],
+      "countries": [
+        "Egypt"
+      ],
+      "institutions": [
+        "Arab Academy for Science, Technology and Maritime Transport"
+      ],
+      "funding": null,
+      "topics": [
+        "Turbulence and CFD",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "CFD",
+        "Finite volume method",
+        "GPU accelerated",
+        "Lid-driven cavity flow",
+        "Numerical method"
+      ]
+    },
+    {
+      "id": "84861571295",
+      "title": "Integrating a simplified P-N radiation model with EdmFoam1.5: Model assessment and validation",
+      "year": 2012,
+      "venue": "International Communications in Heat and Mass Transfer",
+      "doi": "10.1016/j.icheatmasstransfer.2012.03.009",
+      "scopusUrl": "https://www.scopus.com/pages/publications/84861571295?origin=resultslist",
+      "citations": 7,
+      "authorIds": [
+        "36468402300",
+        "23567148300",
+        "36149613900",
+        "36119480100"
+      ],
+      "countries": [
+        "Malaysia"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia"
+      ],
+      "funding": "Malaysia Ministry of Higher Education (FRGS-VOT 78587)",
+      "topics": [
+        "Turbulence and CFD",
+        "Energy and thermal engineering",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "CFD",
+        "Eddy dissipation model",
+        "OpenFOAM",
+        "Radiation heat transfer",
+        "Turbulent combustion"
+      ]
+    },
+    {
+      "id": "84874423888",
+      "title": "Highly-resolved large eddy simulation of the nonreacting flow in an asymmetric vortex combustor",
+      "year": 2012,
+      "venue": "AIP Conference Proceedings",
+      "doi": "10.1063/1.4704242",
+      "scopusUrl": "https://www.scopus.com/pages/publications/84874423888?origin=resultslist",
+      "citations": 2,
+      "authorIds": [
+        "23567148300",
+        "36119480100",
+        "36149613900"
+      ],
+      "countries": [
+        "Malaysia"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia"
+      ],
+      "funding": null,
+      "topics": [
+        "Turbulence and CFD",
+        "Energy and thermal engineering",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "combustion",
+        "flame aerodynamics",
+        "Large eddy simulation",
+        "vortex"
+      ]
+    },
+    {
+      "id": "84874399244",
+      "title": "Comparison of eddy dissipation model and presumed probability density function model for temperature prediction in a non-premixed turbulent methane flame",
+      "year": 2012,
+      "venue": "AIP Conference Proceedings",
+      "doi": "10.1063/1.4704240",
+      "scopusUrl": "https://www.scopus.com/pages/publications/84874399244?origin=resultslist",
+      "citations": 14,
+      "authorIds": [
+        "57193117384",
+        "36119480100",
+        "36149613900",
+        "23567148300"
+      ],
+      "countries": [
+        "Malaysia"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia"
+      ],
+      "funding": null,
+      "topics": [
+        "Turbulence and CFD",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "Eddy Dissipation Model",
+        "Non-premixed",
+        "Presumed Probability Density Function (PDF) Model",
+        "Turbulent combustion simulation"
+      ]
+    },
+    {
+      "id": "70349876403",
+      "title": "Numerical study of the heat transfer augmentation in pipes with internal discontinous longetudinal fins",
+      "year": 2009,
+      "venue": "International Journal of Mechanical and Materials Engineering",
+      "doi": null,
+      "scopusUrl": "https://www.scopus.com/pages/publications/70349876403?origin=resultslist",
+      "citations": 3,
+      "authorIds": [
+        "23567148300",
+        "23051899700"
+      ],
+      "countries": [
+        "Malaysia"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia"
+      ],
+      "funding": null,
+      "topics": [
+        "Turbulence and CFD",
+        "Energy and thermal engineering",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "CFD",
+        "Enhanced heat transfer",
+        "Internal longitudinal fins",
+        "Turbulent flow"
+      ]
+    },
+    {
+      "id": "85091426040",
+      "title": "Physiologic blood flow is turbulent",
+      "year": 2020,
+      "venue": "Scientific Reports",
+      "doi": "10.1038/s41598-020-72309-8",
+      "scopusUrl": "https://www.scopus.com/pages/publications/85091426040?origin=resultslist",
+      "citations": 101,
+      "authorIds": [
+        "23567148300",
+        "57205018639",
+        "57202963977",
+        "7403996842",
+        "23009137100",
+        "7201672189",
+        "7402945266"
+      ],
+      "countries": [
+        "Japan"
+      ],
+      "institutions": [
+        "Tohoku University"
+      ],
+      "funding": "Japan Society for the Promotion of Science (18K18356); Institute of Fluid Science, Tohoku University (J19I001)",
+      "topics": [
+        "Cardiovascular fluid dynamics",
+        "Turbulence and CFD",
+        "Energy and thermal engineering"
+      ],
+      "authorKeywords": []
+    },
+    {
+      "id": "84905975862",
+      "title": "A review on the flow structure and pollutant dispersion in urban street canyons for urban planning strategies",
+      "year": 2014,
+      "venue": "SIMULATION",
+      "doi": "10.1177/0037549714528046",
+      "scopusUrl": "https://www.scopus.com/pages/publications/84905975862?origin=resultslist",
+      "citations": 80,
+      "authorIds": [
+        "56755896900",
+        "57204852231",
+        "57081892600",
+        "23567148300"
+      ],
+      "countries": [
+        "Malaysia",
+        "Egypt"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia",
+        "Arab Academy for Science, Technology and Maritime Transport"
+      ],
+      "funding": "Malaysia Ministry of Higher Education",
+      "topics": [
+        "Turbulence and CFD",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "air quality",
+        "flow structure",
+        "pollutant dispersion",
+        "Urban street canyon"
+      ]
+    },
+    {
+      "id": "70249131753",
+      "title": "CFD insight of the flow dynamics in a novel swirler for gas turbine combustors",
+      "year": 2009,
+      "venue": "International Communications in Heat and Mass Transfer",
+      "doi": "10.1016/j.icheatmasstransfer.2009.06.013",
+      "scopusUrl": "https://www.scopus.com/pages/publications/70249131753?origin=resultslist",
+      "citations": 51,
+      "authorIds": [
+        "33167548800",
+        "23567148300",
+        "35070986600",
+        "56500762400"
+      ],
+      "countries": [
+        "Malaysia"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia"
+      ],
+      "funding": null,
+      "topics": [
+        "Turbulence and CFD",
+        "Energy and thermal engineering",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "CFD",
+        "Gas turbine",
+        "Recirculation zone",
+        "Swirl number",
+        "Swirling flow",
+        "Vane swirler"
+      ]
+    },
+    {
+      "id": "79955793055",
+      "title": "Comments on: \"Influence of parent vessel dominancy on fluid dynamics of anterior communicating artery aneurysms\" by T. Hassan, A.A. Hassan, and Y.M. Ahmed (2010) Acta Neurochirurgica, doi: 10.1007/s00701-010-0824-1",
+      "year": 2011,
+      "venue": "Acta Neurochirurgica",
+      "doi": "10.1007/s00701-010-0886-0",
+      "scopusUrl": "https://www.scopus.com/pages/publications/79955793055?origin=resultslist",
+      "citations": 0,
+      "authorIds": [
+        "23567148300"
+      ],
+      "countries": [
+        "Malaysia"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia"
+      ],
+      "funding": null,
+      "topics": [
+        "Cardiovascular fluid dynamics"
+      ],
+      "authorKeywords": []
+    },
+    {
+      "id": "39549096471",
+      "title": "Development of a novel control strategy for a multiple-circuit roof-top bus air-conditioning system in hot humid countries",
+      "year": 2007,
+      "venue": "International Journal of Mechanical and Materials Engineering",
+      "doi": null,
+      "scopusUrl": "https://www.scopus.com/pages/publications/39549096471?origin=resultslist",
+      "citations": 3,
+      "authorIds": [
+        "23566346000",
+        "23051899700",
+        "23466693300",
+        "55608181200",
+        "23567148300"
+      ],
+      "countries": [
+        "Malaysia"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia"
+      ],
+      "funding": null,
+      "topics": [
+        "Energy and thermal engineering"
+      ],
+      "authorKeywords": [
+        "Costing",
+        "Eneryg saving",
+        "Multiple-cicuit system",
+        "Roof-top bus air-conditioning",
+        "Steady-state",
+        "Thermal comfort"
+      ]
+    },
+    {
+      "id": "85123776815",
+      "title": "Non-Kolmogorov turbulence in carotid artery stenosis and the impact of carotid stenting on near-wall turbulence",
+      "year": 2022,
+      "venue": "AIP Advances",
+      "doi": "10.1063/5.0076271",
+      "scopusUrl": "https://www.scopus.com/pages/publications/85123776815?origin=resultslist",
+      "citations": 10,
+      "authorIds": [
+        "23567148300",
+        "57219539495",
+        "57202963977",
+        "23009137100",
+        "58787931800",
+        "55699971900",
+        "7201672189"
+      ],
+      "countries": [
+        "Japan"
+      ],
+      "institutions": [
+        "Tohoku University",
+        "Gifu University"
+      ],
+      "funding": null,
+      "topics": [
+        "Cardiovascular fluid dynamics",
+        "Turbulence and CFD",
+        "Energy and thermal engineering",
+        "Computational methods"
+      ],
+      "authorKeywords": []
+    },
+    {
+      "id": "77953782048",
+      "title": "Theoretical notes on the mathematical modelling of gaseous detonations using boltzmann equation",
+      "year": 2010,
+      "venue": "Journal of Applied Sciences",
+      "doi": "10.3923/jas.2010.1476.1480",
+      "scopusUrl": "https://www.scopus.com/pages/publications/77953782048?origin=resultslist",
+      "citations": 1,
+      "authorIds": [
+        "23567148300",
+        "57204852231",
+        "36119480100"
+      ],
+      "countries": [
+        "Malaysia"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia"
+      ],
+      "funding": null,
+      "topics": [
+        "Energy and thermal engineering",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "Boltmann equation",
+        "CFD",
+        "Computational methods",
+        "DSMC",
+        "Gaseous detonation",
+        "Knudsen number",
+        "Molecular physics",
+        "Physical chemistry"
+      ]
+    },
+    {
+      "id": "84861882061",
+      "title": "Computational study of decaying annular vortex flow using the R ε/k-ε turbulence model",
+      "year": 2012,
+      "venue": "Applied Mathematical Modelling",
+      "doi": "10.1016/j.apm.2011.11.082",
+      "scopusUrl": "https://www.scopus.com/pages/publications/84861882061?origin=resultslist",
+      "citations": 24,
+      "authorIds": [
+        "23567148300",
+        "36468402300",
+        "35070986600",
+        "36119480100"
+      ],
+      "countries": [
+        "Malaysia",
+        "United Kingdom",
+        "Saudi Arabia"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia",
+        "King Abdulaziz University"
+      ],
+      "funding": null,
+      "topics": [
+        "Turbulence and CFD",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "CFD",
+        "Decaying vortex",
+        "OpenFOAM ®",
+        "Turbulence modeling",
+        "Vortex flow"
+      ]
+    },
+    {
+      "id": "84978901288",
+      "title": "Wells turbine for wave energy conversion: a review",
+      "year": 2017,
+      "venue": "International Journal of Energy Research",
+      "doi": "10.1002/er.3583",
+      "scopusUrl": "https://www.scopus.com/pages/publications/84978901288?origin=resultslist",
+      "citations": 117,
+      "authorIds": [
+        "56315620500",
+        "7102049849",
+        "23567148300",
+        "57190274917"
+      ],
+      "countries": [
+        "Egypt",
+        "United Kingdom"
+      ],
+      "institutions": [
+        "Arab Academy for Science, Technology and Maritime Transport",
+        "University of Strathclyde"
+      ],
+      "funding": null,
+      "topics": [
+        "Turbulence and CFD",
+        "Energy and thermal engineering",
+        "Ocean and renewable energy",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "CFD",
+        "oscillating water column",
+        "wave energy",
+        "Wells turbine"
+      ]
+    },
+    {
+      "id": "78549241268",
+      "title": "Analyzing the effect of free stream turbulence on gaseous non-premixed flames",
+      "year": 2010,
+      "venue": "AIP Conference Proceedings",
+      "doi": "10.1063/1.3464941",
+      "scopusUrl": "https://www.scopus.com/pages/publications/78549241268?origin=resultslist",
+      "citations": 1,
+      "authorIds": [
+        "23567148300",
+        "36149613900",
+        "36119480100"
+      ],
+      "countries": [
+        "Malaysia"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia"
+      ],
+      "funding": null,
+      "topics": [
+        "Turbulence and CFD",
+        "Energy and thermal engineering",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "CFD",
+        "Combustion",
+        "Eddy dissipation model",
+        "Non-premixed flames",
+        "Turbulence modeling"
+      ]
+    },
+    {
+      "id": "84977139296",
+      "title": "On the role of surface roughness in the aerodynamic performance and energy conversion of horizontal wind turbine blades: a review",
+      "year": 2016,
+      "venue": "International Journal of Energy Research",
+      "doi": "10.1002/er.3580",
+      "scopusUrl": "https://www.scopus.com/pages/publications/84977139296?origin=resultslist",
+      "citations": 66,
+      "authorIds": [
+        "56337938000",
+        "23567148300",
+        "57219708524",
+        "7404549838",
+        "14040997700"
+      ],
+      "countries": [
+        "Egypt",
+        "United Kingdom"
+      ],
+      "institutions": [
+        "Arab Academy for Science, Technology and Maritime Transport",
+        "Aston University"
+      ],
+      "funding": null,
+      "topics": [
+        "Energy and thermal engineering",
+        "Ocean and renewable energy",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "blade aerodynamics",
+        "blade erosion",
+        "surface roughness",
+        "wind turbine"
+      ]
+    },
+    {
+      "id": "105007886037",
+      "title": "Judicial Authority and Rhetorical Strategies in Egyptian Abortion Rulings: A Computational Forensic Analysis",
+      "year": 2025,
+      "venue": "International Journal for the Semiotics of Law",
+      "doi": "10.1007/s11196-025-10300-0",
+      "scopusUrl": "https://www.scopus.com/pages/publications/105007886037?origin=resultslist",
+      "citations": 3,
+      "authorIds": [
+        "57194688719",
+        "57198787319",
+        "23567148300"
+      ],
+      "countries": [
+        "Egypt",
+        "United Kingdom"
+      ],
+      "institutions": [
+        "Arab Academy for Science, Technology and Maritime Transport"
+      ],
+      "funding": "Science and Technology Development Fund; Egyptian Knowledge Bank",
+      "topics": [
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "Abortion rulings",
+        "Appraisal Theory",
+        "Egyptian Court of Cassation",
+        "Frame semantics",
+        "Judicial authority",
+        "Natural Language Processing"
+      ]
+    },
+    {
+      "id": "85074774552",
+      "title": "Exergy analysis of large and impounded hydropower plants: Case study El Roseires Dam (280 MW)",
+      "year": 2020,
+      "venue": "Environmental Progress and Sustainable Energy",
+      "doi": "10.1002/ep.13362",
+      "scopusUrl": "https://www.scopus.com/pages/publications/85074774552?origin=resultslist",
+      "citations": 10,
+      "authorIds": [
+        "55431247500",
+        "57217512466",
+        "23567148300",
+        "57189094847",
+        "57211664890"
+      ],
+      "countries": [
+        "Egypt",
+        "Sudan",
+        "Saudi Arabia"
+      ],
+      "institutions": [
+        "Arab Academy for Science, Technology and Maritime Transport",
+        "Sudan University of Science and Technology"
+      ],
+      "funding": "Sudan University of Science and Technology",
+      "topics": [
+        "Turbulence and CFD",
+        "Energy and thermal engineering",
+        "Ocean and renewable energy"
+      ],
+      "authorKeywords": [
+        "electricity",
+        "exergy",
+        "hydropower plant",
+        "renewable energy"
+      ]
+    },
+    {
+      "id": "77956055710",
+      "title": "Computations of shear driven vortex flow in a cylindrical cavity using a modified k-έ turbulence model",
+      "year": 2010,
+      "venue": "International Communications in Heat and Mass Transfer",
+      "doi": "10.1016/j.icheatmasstransfer.2010.06.021",
+      "scopusUrl": "https://www.scopus.com/pages/publications/77956055710?origin=resultslist",
+      "citations": 36,
+      "authorIds": [
+        "23567148300",
+        "35070986600",
+        "36468402300",
+        "36149613900",
+        "36119480100"
+      ],
+      "countries": [
+        "Malaysia"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia"
+      ],
+      "funding": null,
+      "topics": [
+        "Turbulence and CFD",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "Flow in open cylindrical cavities",
+        "Lid-driven cavity",
+        "Shear driven cavity flow",
+        "Turbulence modeling",
+        "Vortex flow"
+      ]
+    },
+    {
+      "id": "105035817120",
+      "title": "A transverse picoNewton force revealed in anisotropic Womersley flow",
+      "year": 2026,
+      "venue": "Scientific Reports",
+      "doi": "10.1038/s41598-026-47474-x",
+      "scopusUrl": "https://www.scopus.com/pages/publications/105035817120?origin=resultslist",
+      "citations": 0,
+      "authorIds": [
+        "23567148300"
+      ],
+      "countries": [
+        "Egypt"
+      ],
+      "institutions": [
+        "Arab Academy for Science, Technology and Maritime Transport"
+      ],
+      "funding": "Science and Technology Development Fund; Egyptian Knowledge Bank",
+      "topics": [
+        "Cardiovascular fluid dynamics",
+        "Turbulence and CFD"
+      ],
+      "authorKeywords": [
+        "Blood anisotropy",
+        "Endothelial cells",
+        "PicoNewton forces",
+        "Womersley flow"
+      ]
+    },
+    {
+      "id": "84879295444",
+      "title": "Numerical simulation of entropy generation in hydrogen enriched swirl stabilized combustion",
+      "year": 2013,
+      "venue": "CFD Letters",
+      "doi": null,
+      "scopusUrl": "https://www.scopus.com/pages/publications/84879295444?origin=resultslist",
+      "citations": 1,
+      "authorIds": [
+        "23567148300",
+        "36119480100"
+      ],
+      "countries": [
+        "Malaysia",
+        "Egypt"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia",
+        "Arab Academy for Science, Technology and Maritime Transport"
+      ],
+      "funding": null,
+      "topics": [
+        "Turbulence and CFD",
+        "Energy and thermal engineering",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "Combustion model",
+        "Entropy",
+        "Laminar flamelet model",
+        "Numerical analysis",
+        "PDF",
+        "Turbulence"
+      ]
+    },
+    {
+      "id": "105008214100",
+      "title": "Effects of wall compliance on pulsatile flow in a full-scale, patient-specific cerebral aneurysm model: Particle image velocimetry experiments",
+      "year": 2025,
+      "venue": "Medical Engineering and Physics",
+      "doi": "10.1016/j.medengphy.2025.104381",
+      "scopusUrl": "https://www.scopus.com/pages/publications/105008214100?origin=resultslist",
+      "citations": 2,
+      "authorIds": [
+        "7202776318",
+        "57222074366",
+        "56431100600",
+        "55373086800",
+        "37009357700",
+        "23567148300",
+        "54386487700",
+        "7402945266"
+      ],
+      "countries": [
+        "Malaysia",
+        "Egypt",
+        "Japan"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia",
+        "Arab Academy for Science, Technology and Maritime Transport",
+        "Tohoku University",
+        "Alexandria University"
+      ],
+      "funding": "Institute of Fluid Science, Tohoku University (J25I089, J25I017); Japan Society for the Promotion of Science (120199910, 19K04163, 22K03919)",
+      "topics": [
+        "Cardiovascular fluid dynamics",
+        "Turbulence and CFD",
+        "Energy and thermal engineering",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "Elastic phantom",
+        "PIV",
+        "Turbulent kinetic energy",
+        "Wall compliance",
+        "Wall shear stress",
+        "Wall shear stress gradient"
+      ]
+    },
+    {
+      "id": "85015370407",
+      "title": "Passive flow control for aerodynamic performance enhancement of airfoil with its application in Wells turbine – Under oscillating flow condition",
+      "year": 2017,
+      "venue": "Ocean Engineering",
+      "doi": "10.1016/j.oceaneng.2017.03.010",
+      "scopusUrl": "https://www.scopus.com/pages/publications/85015370407?origin=resultslist",
+      "citations": 57,
+      "authorIds": [
+        "56315620500",
+        "7102049849",
+        "23567148300",
+        "16203427200",
+        "57190274917"
+      ],
+      "countries": [
+        "Egypt",
+        "United Kingdom"
+      ],
+      "institutions": [
+        "Arab Academy for Science, Technology and Maritime Transport",
+        "University of Strathclyde"
+      ],
+      "funding": null,
+      "topics": [
+        "Turbulence and CFD",
+        "Energy and thermal engineering",
+        "Ocean and renewable energy",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "Entropy generation",
+        "Large Eddy simulation",
+        "Passive flow control method",
+        "Sinusoidal flow",
+        "Stall regime",
+        "Wells turbine"
+      ]
+    },
+    {
+      "id": "42749083798",
+      "title": "Development of novel control strategy for multiple circuit, roof top bus air conditioning system in hot humid countries",
+      "year": 2008,
+      "venue": "Energy Conversion and Management",
+      "doi": "10.1016/j.enconman.2007.12.032",
+      "scopusUrl": "https://www.scopus.com/pages/publications/42749083798?origin=resultslist",
+      "citations": 18,
+      "authorIds": [
+        "23566346000",
+        "23051899700",
+        "6506423627",
+        "23567148300"
+      ],
+      "countries": [
+        "Malaysia"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia"
+      ],
+      "funding": "Universiti Teknologi Malaysia (34755)",
+      "topics": [
+        "Energy and thermal engineering"
+      ],
+      "authorKeywords": [
+        "Costing",
+        "Energy saving",
+        "Multiple circuit system",
+        "Roof top bus air conditioning",
+        "Steady state",
+        "Thermal comfort"
+      ]
+    },
+    {
+      "id": "79958710577",
+      "title": "Single pulse detonation study of natural gas",
+      "year": 2010,
+      "venue": "International Conference on Theoretical and Applied Mechanics, International Conference on Fluid Mechanics and Heat and Mass Transfer - Proceedings",
+      "doi": null,
+      "scopusUrl": "https://www.scopus.com/pages/publications/79958710577?origin=resultslist",
+      "citations": 3,
+      "authorIds": [
+        "57213688390",
+        "36119480100",
+        "23567148300",
+        "36633228000"
+      ],
+      "countries": [
+        "Malaysia"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia"
+      ],
+      "funding": null,
+      "topics": [
+        "Turbulence and CFD",
+        "Energy and thermal engineering"
+      ],
+      "authorKeywords": [
+        "Detonation",
+        "Diluents gas",
+        "Natural gas",
+        "Single pulse combustion"
+      ]
+    },
+    {
+      "id": "85019608741",
+      "title": "Exergy analysis of Garri “2” 180 MW combined cycle power plant",
+      "year": 2017,
+      "venue": "Renewable and Sustainable Energy Reviews",
+      "doi": "10.1016/j.rser.2017.05.077",
+      "scopusUrl": "https://www.scopus.com/pages/publications/85019608741?origin=resultslist",
+      "citations": 72,
+      "authorIds": [
+        "55431247500",
+        "23567148300",
+        "57194275934",
+        "57194287740",
+        "57194268194",
+        "57189094847"
+      ],
+      "countries": [
+        "Egypt",
+        "Sudan"
+      ],
+      "institutions": [
+        "Arab Academy for Science, Technology and Maritime Transport"
+      ],
+      "funding": null,
+      "topics": [
+        "Energy and thermal engineering"
+      ],
+      "authorKeywords": [
+        "Combined-cycle power plant",
+        "Efficiency",
+        "Energy",
+        "Energy analysis",
+        "Fuel"
+      ]
+    },
+    {
+      "id": "84960921677",
+      "title": "CFD modelling of entropy generation in turbulent pipe flow: Effects of temperature difference and swirl intensity",
+      "year": 2016,
+      "venue": "Applied Thermal Engineering",
+      "doi": "10.1016/j.applthermaleng.2016.02.014",
+      "scopusUrl": "https://www.scopus.com/pages/publications/84960921677?origin=resultslist",
+      "citations": 22,
+      "authorIds": [
+        "23567148300",
+        "56592154500",
+        "57169801400",
+        "60935768000"
+      ],
+      "countries": [
+        "Egypt"
+      ],
+      "institutions": [
+        "Arab Academy for Science, Technology and Maritime Transport"
+      ],
+      "funding": null,
+      "topics": [
+        "Turbulence and CFD",
+        "Energy and thermal engineering",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "Entropy generation",
+        "Heat exchangers",
+        "Matlab",
+        "Nonlinear regression",
+        "Swirl flow"
+      ]
+    },
+    {
+      "id": "79952602810",
+      "title": "Transient characteristics of C3H8/O2 turbulent mixing in a hypersonic pulse detonation engine",
+      "year": 2010,
+      "venue": "Proceedings of the 9th WSEAS International Conference on Applications of Computer Engineering, ACE '10",
+      "doi": null,
+      "scopusUrl": "https://www.scopus.com/pages/publications/79952602810?origin=resultslist",
+      "citations": 4,
+      "authorIds": [
+        "23567148300",
+        "57213688390",
+        "36468402300",
+        "36149613900",
+        "36119480100"
+      ],
+      "countries": [
+        "Malaysia"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia"
+      ],
+      "funding": null,
+      "topics": [
+        "Turbulence and CFD",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "High altitude aircrafts",
+        "Hypersonic propulsion",
+        "Ionospheric flight",
+        "Pulse detonation engine",
+        "Supersonic jet",
+        "Turbulent mixing"
+      ]
+    },
+    {
+      "id": "78549258493",
+      "title": "Whirling flames for fuel economy and low NOx combustion",
+      "year": 2010,
+      "venue": "AIP Conference Proceedings",
+      "doi": "10.1063/1.3464845",
+      "scopusUrl": "https://www.scopus.com/pages/publications/78549258493?origin=resultslist",
+      "citations": 0,
+      "authorIds": [
+        "23567148300",
+        "36149613900",
+        "36633228000",
+        "36119480100"
+      ],
+      "countries": [
+        "Malaysia"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia"
+      ],
+      "funding": null,
+      "topics": [
+        "Turbulence and CFD",
+        "Energy and thermal engineering",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "flame dynamics",
+        "swirling combustion",
+        "turbulence combustion interaction",
+        "Vortex flames",
+        "whirling flames"
+      ]
+    },
+    {
+      "id": "85130286764",
+      "title": "Characteristic effect of wall elasticity on flow instability and wall shear stress of a full-scale, patient-specific aneurysm model in the middle cerebral artery: An experimental approach",
+      "year": 2022,
+      "venue": "Journal of Applied Physics",
+      "doi": "10.1063/5.0085417",
+      "scopusUrl": "https://www.scopus.com/pages/publications/85130286764?origin=resultslist",
+      "citations": 4,
+      "authorIds": [
+        "7202776318",
+        "7102704479",
+        "56431100600",
+        "24399279200",
+        "59856688800",
+        "23567148300",
+        "7402945266"
+      ],
+      "countries": [
+        "Malaysia",
+        "Japan"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia",
+        "Tohoku University"
+      ],
+      "funding": "Research Management Centre, Universiti Teknologi Malaysia; Malaysia Ministry of Higher Education; Japan Society for the Promotion of Science (22K03919, 19K04163, 120199910)",
+      "topics": [
+        "Cardiovascular fluid dynamics",
+        "Turbulence and CFD",
+        "Energy and thermal engineering",
+        "Computational methods"
+      ],
+      "authorKeywords": []
+    },
+    {
+      "id": "85084170689",
+      "title": "Newtonian and non-newtonian CFD models of intracranial aneurysm: A review",
+      "year": 2020,
+      "venue": "CFD Letters",
+      "doi": null,
+      "scopusUrl": "https://www.scopus.com/pages/publications/85084170689?origin=resultslist",
+      "citations": 24,
+      "authorIds": [
+        "56690022600",
+        "57204852231",
+        "23567148300"
+      ],
+      "countries": [
+        "Malaysia",
+        "Egypt"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia",
+        "Arab Academy for Science, Technology and Maritime Transport",
+        "Alexandria University"
+      ],
+      "funding": null,
+      "topics": [
+        "Cardiovascular fluid dynamics",
+        "Turbulence and CFD",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "Blood rheology models",
+        "Computational fluid dynamics (CFD)",
+        "Hemodynamics",
+        "Intracranial aneurysms",
+        "Patient-specific models"
+      ]
+    },
+    {
+      "id": "78549254896",
+      "title": "Experiments on combustion kernel growth in gaseous explosions",
+      "year": 2010,
+      "venue": "AIP Conference Proceedings",
+      "doi": "10.1063/1.3464861",
+      "scopusUrl": "https://www.scopus.com/pages/publications/78549254896?origin=resultslist",
+      "citations": 0,
+      "authorIds": [
+        "23567148300",
+        "36119480100",
+        "36633228000",
+        "36149613900"
+      ],
+      "countries": [
+        "Malaysia"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia"
+      ],
+      "funding": null,
+      "topics": [
+        "Energy and thermal engineering"
+      ],
+      "authorKeywords": [
+        "Combustion",
+        "Kernel Growth"
+      ]
+    },
+    {
+      "id": "41749105498",
+      "title": "Thermal design of automobile exhaust based thermoelectric generators: Objectives and challenges",
+      "year": 2008,
+      "venue": "International Journal of Automotive Technology",
+      "doi": "10.1007/s12239-008-0020-y",
+      "scopusUrl": "https://www.scopus.com/pages/publications/41749105498?origin=resultslist",
+      "citations": 137,
+      "authorIds": [
+        "23567148300",
+        "23566346000",
+        "23051899700"
+      ],
+      "countries": [
+        "Malaysia"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia"
+      ],
+      "funding": "Malaysia Ministry of Science, Technology and Innovation (VOT 79060)",
+      "topics": [
+        "Energy and thermal engineering"
+      ],
+      "authorKeywords": [
+        "Automotive waste heat recovery",
+        "Energy management",
+        "Thermoelectric power generation"
+      ]
+    },
+    {
+      "id": "84866646545",
+      "title": "Effects of buildings aspect ratio, wind speed and wind direction on flow structure and pollutant dispersion in symmetric street canyons: A review",
+      "year": 2012,
+      "venue": "International Journal of Mechanical and Materials Engineering",
+      "doi": null,
+      "scopusUrl": "https://www.scopus.com/pages/publications/84866646545?origin=resultslist",
+      "citations": 51,
+      "authorIds": [
+        "56755896900",
+        "57204852231",
+        "23567148300"
+      ],
+      "countries": [
+        "Malaysia"
+      ],
+      "institutions": [],
+      "funding": null,
+      "topics": [],
+      "authorKeywords": [
+        "Pollutant dispersions",
+        "Symmetric",
+        "Urban street canyon",
+        "Wind flow fields"
+      ]
+    },
+    {
+      "id": "85017518630",
+      "title": "Numerical simulation of the flow around a subsea pipeline with different protection methods",
+      "year": 2017,
+      "venue": "Proceedings of the Institution of Mechanical Engineers Part M: Journal of Engineering for the Maritime Environment",
+      "doi": "10.1177/1475090216632017",
+      "scopusUrl": "https://www.scopus.com/pages/publications/85017518630?origin=resultslist",
+      "citations": 1,
+      "authorIds": [
+        "58256700800",
+        "23567148300",
+        "36518786700",
+        "7102861680"
+      ],
+      "countries": [
+        "Egypt"
+      ],
+      "institutions": [
+        "Arab Academy for Science, Technology and Maritime Transport"
+      ],
+      "funding": null,
+      "topics": [
+        "Turbulence and CFD",
+        "Ocean and renewable energy",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "Computational fluid dynamics",
+        "Numerical simulation",
+        "Subsea pipeline",
+        "Turbulence models"
+      ]
+    },
+    {
+      "id": "79551650496",
+      "title": "Comments on: \"cFD analysis on the influence of helical carving in a vortex flow solar reactor\" by N. Ozalp and D. JayaKrishna (Int. J. Hydrogen Energy 2010: 35, 6248-6260)",
+      "year": 2011,
+      "venue": "International Journal of Hydrogen Energy",
+      "doi": "10.1016/j.ijhydene.2010.11.001",
+      "scopusUrl": "https://www.scopus.com/pages/publications/79551650496?origin=resultslist",
+      "citations": 1,
+      "authorIds": [
+        "23567148300"
+      ],
+      "countries": [
+        "Malaysia"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia"
+      ],
+      "funding": null,
+      "topics": [
+        "Turbulence and CFD",
+        "Energy and thermal engineering"
+      ],
+      "authorKeywords": []
+    },
+    {
+      "id": "84978264424",
+      "title": "Optimum operational performance of a new stand-alone agricultural greenhouse with integrated-TPV solar panels",
+      "year": 2016,
+      "venue": "Solar Energy",
+      "doi": "10.1016/j.solener.2016.07.017",
+      "scopusUrl": "https://www.scopus.com/pages/publications/84978264424?origin=resultslist",
+      "citations": 30,
+      "authorIds": [
+        "34871963900",
+        "57190192996",
+        "7004187101",
+        "56938537400",
+        "36239764200",
+        "23567148300"
+      ],
+      "countries": [
+        "Egypt"
+      ],
+      "institutions": [
+        "Arab Academy for Science, Technology and Maritime Transport",
+        "Alexandria University"
+      ],
+      "funding": "Science and Technology Development Fund (10495)",
+      "topics": [
+        "Energy and thermal engineering"
+      ],
+      "authorKeywords": [
+        "Greenhouse",
+        "Humidification-dehumidification",
+        "TPV"
+      ]
+    },
+    {
+      "id": "77956062230",
+      "title": "Numerical simulation of confined vortex flow using a modified k-ε turbulence model",
+      "year": 2009,
+      "venue": "CFD Letters",
+      "doi": null,
+      "scopusUrl": "https://www.scopus.com/pages/publications/77956062230?origin=resultslist",
+      "citations": 39,
+      "authorIds": [
+        "23567148300",
+        "35070986600",
+        "36119480100",
+        "36149613900"
+      ],
+      "countries": [
+        "Malaysia"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia"
+      ],
+      "funding": null,
+      "topics": [
+        "Turbulence and CFD",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "Dissipation rate equation",
+        "Eddy viscosity models",
+        "RNG k-epsilon",
+        "Turbulence modelling",
+        "Vortex flow"
+      ]
+    },
+    {
+      "id": "70449641178",
+      "title": "Uncharacteristic phenomenon in the nonisothermal taylor-couette flow",
+      "year": 2009,
+      "venue": "2009 International Conference on Signal Processing Systems, ICSPS 2009",
+      "doi": "10.1109/icsps.2009.191",
+      "scopusUrl": "https://www.scopus.com/pages/publications/70449641178?origin=resultslist",
+      "citations": 1,
+      "authorIds": [
+        "23567148300",
+        "57204852231",
+        "35070986600",
+        "33167548800"
+      ],
+      "countries": [
+        "Malaysia"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia"
+      ],
+      "funding": null,
+      "topics": [
+        "Turbulence and CFD",
+        "Energy and thermal engineering",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "CFD",
+        "Computer experiments",
+        "Discontinuity",
+        "Simulation",
+        "Taylor-Couette flow"
+      ]
+    },
+    {
+      "id": "85029513880",
+      "title": "Numerical Study for a Marine Current Turbine Blade Performance under Varying Angle of Attack",
+      "year": 2017,
+      "venue": "Energy Procedia",
+      "doi": "10.1016/j.egypro.2017.07.143",
+      "scopusUrl": "https://www.scopus.com/pages/publications/85029513880?origin=resultslist",
+      "citations": 8,
+      "authorIds": [
+        "57195682889",
+        "14040997700",
+        "23567148300",
+        "56287194000",
+        "57195676446",
+        "55840466300",
+        "57212745094"
+      ],
+      "countries": [
+        "Egypt",
+        "United Kingdom"
+      ],
+      "institutions": [
+        "Arab Academy for Science, Technology and Maritime Transport"
+      ],
+      "funding": null,
+      "topics": [
+        "Turbulence and CFD",
+        "Energy and thermal engineering",
+        "Ocean and renewable energy",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "Angel of Attack",
+        "Blade performance",
+        "CFD",
+        "marine current turbines",
+        "NACA foil"
+      ]
+    },
+    {
+      "id": "84903123887",
+      "title": "Numerical simulations of the effect of an isotropic heat field on the entropy generation due to natural convection in a square cavity",
+      "year": 2014,
+      "venue": "Energy Conversion and Management",
+      "doi": "10.1016/j.enconman.2014.05.093",
+      "scopusUrl": "https://www.scopus.com/pages/publications/84903123887?origin=resultslist",
+      "citations": 43,
+      "authorIds": [
+        "35242558700",
+        "23567148300",
+        "6505937039"
+      ],
+      "countries": [
+        "Egypt"
+      ],
+      "institutions": [
+        "Arab Academy for Science, Technology and Maritime Transport",
+        "Alexandria University"
+      ],
+      "funding": null,
+      "topics": [
+        "Turbulence and CFD",
+        "Energy and thermal engineering",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "Entropy",
+        "Nuclear reactor",
+        "Rayleigh number",
+        "Second law analysis"
+      ]
+    },
+    {
+      "id": "85087088876",
+      "title": "Investigation of newtonian and power-law blood flow models in a 180° curved pipe at low to medium shear rate",
+      "year": 2020,
+      "venue": "Journal of Advanced Research in Fluid Mechanics and Thermal Sciences",
+      "doi": "10.37934/arfmts.69.1.148162",
+      "scopusUrl": "https://www.scopus.com/pages/publications/85087088876?origin=resultslist",
+      "citations": 5,
+      "authorIds": [
+        "56690022600",
+        "57204852231",
+        "23567148300"
+      ],
+      "countries": [
+        "Malaysia",
+        "Egypt"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia",
+        "Arab Academy for Science, Technology and Maritime Transport",
+        "Alexandria University"
+      ],
+      "funding": "Center for Information and Communication Technology; Universiti Teknologi Malaysia; Centro de Instrumentación Científico-Técnica, Universidad de Jaén (as indexed)",
+      "topics": [
+        "Cardiovascular fluid dynamics",
+        "Turbulence and CFD",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "Average wall shear stress",
+        "CFD",
+        "Non-Newtonian fluid",
+        "Pressure drop",
+        "Shear rate"
+      ]
+    },
+    {
+      "id": "70349868321",
+      "title": "Can large eddy simulation (LES) predict laminar to turbulent flow transition?",
+      "year": 2009,
+      "venue": "International Journal of Mechanical and Materials Engineering",
+      "doi": null,
+      "scopusUrl": "https://www.scopus.com/pages/publications/70349868321?origin=resultslist",
+      "citations": 6,
+      "authorIds": [
+        "35070986600",
+        "23567148300",
+        "33167548800",
+        "56500762400"
+      ],
+      "countries": [
+        "Malaysia"
+      ],
+      "institutions": [],
+      "funding": null,
+      "topics": [
+        "Turbulence and CFD",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "CFD",
+        "Laminar to turbulent transition",
+        "LES",
+        "Transitional flow",
+        "Turbulence model"
+      ]
+    },
+    {
+      "id": "79955897168",
+      "title": "A perspective of the Malaysian highway energy consumption and future power supply",
+      "year": 2011,
+      "venue": "Energy Policy",
+      "doi": "10.1016/j.enpol.2011.03.034",
+      "scopusUrl": "https://www.scopus.com/pages/publications/79955897168?origin=resultslist",
+      "citations": 25,
+      "authorIds": [
+        "23567148300",
+        "23051899700"
+      ],
+      "countries": [
+        "Malaysia"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia"
+      ],
+      "funding": "Malaysia Ministry of Higher Education (78562); Malaysia Ministry of Science, Technology and Innovation (79060)",
+      "topics": [
+        "Energy and thermal engineering",
+        "Ocean and renewable energy"
+      ],
+      "authorKeywords": [
+        "Energy management",
+        "Malaysian road transport",
+        "Wind energy"
+      ]
+    },
+    {
+      "id": "85043375294",
+      "title": "Aerodynamics of a trapped vortex combustor: A comparative assessment of RANS based CFD models",
+      "year": 2018,
+      "venue": "Journal of Advanced Research in Fluid Mechanics and Thermal Sciences",
+      "doi": null,
+      "scopusUrl": "https://www.scopus.com/pages/publications/85043375294?origin=resultslist",
+      "citations": 10,
+      "authorIds": [
+        "57201086832",
+        "23567148300",
+        "33167548800",
+        "6507564711"
+      ],
+      "countries": [
+        "Egypt"
+      ],
+      "institutions": [
+        "Arab Academy for Science, Technology and Maritime Transport",
+        "Alexandria University"
+      ],
+      "funding": null,
+      "topics": [
+        "Turbulence and CFD",
+        "Energy and thermal engineering",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "Cavity flows",
+        "Cfd",
+        "Drag reduction",
+        "Trapped vortex combustors",
+        "Turbulent modelling"
+      ]
+    },
+    {
+      "id": "84942756725",
+      "title": "Performance analysis of wells turbine blades using the entropy generation minimization method",
+      "year": 2016,
+      "venue": "Renewable Energy",
+      "doi": "10.1016/j.renene.2015.09.045",
+      "scopusUrl": "https://www.scopus.com/pages/publications/84942756725?origin=resultslist",
+      "citations": 70,
+      "authorIds": [
+        "56315620500",
+        "23567148300",
+        "7102049849",
+        "14040997700",
+        "7203004266"
+      ],
+      "countries": [
+        "Egypt",
+        "United Kingdom"
+      ],
+      "institutions": [
+        "Arab Academy for Science, Technology and Maritime Transport",
+        "University of Strathclyde"
+      ],
+      "funding": "Department of Naval Architecture, Ocean and Marine Engineering at Strathclyde University",
+      "topics": [
+        "Turbulence and CFD",
+        "Energy and thermal engineering",
+        "Ocean and renewable energy",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "CFD",
+        "Entropy generation",
+        "NACA airfoils",
+        "Sinusoidal wave",
+        "Wells turbine"
+      ]
+    },
+    {
+      "id": "84884799215",
+      "title": "Entropy generation in turbulent swirl-stabilized flame: Effect of hydrogen enrichment",
+      "year": 2013,
+      "venue": "Applied Mechanics and Materials",
+      "doi": "10.4028/www.scientific.net/amm.388.280",
+      "scopusUrl": "https://www.scopus.com/pages/publications/84884799215?origin=resultslist",
+      "citations": 2,
+      "authorIds": [
+        "23567148300",
+        "36119480100"
+      ],
+      "countries": [
+        "Malaysia",
+        "Egypt"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia",
+        "Arab Academy for Science, Technology and Maritime Transport"
+      ],
+      "funding": null,
+      "topics": [
+        "Turbulence and CFD",
+        "Energy and thermal engineering",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "Combustion model",
+        "Entropy",
+        "Laminar flamelet model",
+        "Numerical analysis",
+        "PDF",
+        "Turbulence"
+      ]
+    },
+    {
+      "id": "85100390540",
+      "title": "Numerical study on the energy cascade of pulsatile Newtonian and power-law flow models in an ICA bifurcation",
+      "year": 2021,
+      "venue": "PLoS ONE",
+      "doi": "10.1371/journal.pone.0245775",
+      "scopusUrl": "https://www.scopus.com/pages/publications/85100390540?origin=resultslist",
+      "citations": 6,
+      "authorIds": [
+        "56690022600",
+        "57204852231",
+        "23567148300"
+      ],
+      "countries": [
+        "Malaysia",
+        "Egypt"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia",
+        "Arab Academy for Science, Technology and Maritime Transport"
+      ],
+      "funding": null,
+      "topics": [
+        "Cardiovascular fluid dynamics",
+        "Turbulence and CFD",
+        "Energy and thermal engineering",
+        "Computational methods"
+      ],
+      "authorKeywords": []
+    },
+    {
+      "id": "80052161958",
+      "title": "Large eddy simulation and preliminary modeling of the flow downstream a variable geometry swirler for gas turbine combustors",
+      "year": 2011,
+      "venue": "International Communications in Heat and Mass Transfer",
+      "doi": "10.1016/j.icheatmasstransfer.2011.05.017",
+      "scopusUrl": "https://www.scopus.com/pages/publications/80052161958?origin=resultslist",
+      "citations": 32,
+      "authorIds": [
+        "33167548800",
+        "23567148300",
+        "35070986600",
+        "35174602400",
+        "56500762400"
+      ],
+      "countries": [
+        "Malaysia"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia"
+      ],
+      "funding": null,
+      "topics": [
+        "Turbulence and CFD",
+        "Energy and thermal engineering",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "Combustors",
+        "LES",
+        "RANS",
+        "Recirculation zone",
+        "Swirler",
+        "Turbulence",
+        "Vortex"
+      ]
+    },
+    {
+      "id": "85125525290",
+      "title": "Influence of bone marrow characteristic and trabecular bone morphology on bone remodelling process with FSI approach",
+      "year": 2022,
+      "venue": "Proceedings of the Institution of Mechanical Engineers, Part L: Journal of Materials: Design and Applications",
+      "doi": "10.1177/14644207221080115",
+      "scopusUrl": "https://www.scopus.com/pages/publications/85125525290?origin=resultslist",
+      "citations": 2,
+      "authorIds": [
+        "55982313800",
+        "57194101434",
+        "55898723100",
+        "56056464600",
+        "57221939590",
+        "43462222100",
+        "55536552800",
+        "23481432500",
+        "57226458458",
+        "24172753400",
+        "23567148300",
+        "36454234600"
+      ],
+      "countries": [
+        "Malaysia",
+        "Egypt",
+        "Indonesia",
+        "Germany"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia",
+        "Arab Academy for Science, Technology and Maritime Transport",
+        "Universitas Airlangga"
+      ],
+      "funding": "Universiti Teknologi Malaysia (R.J130000.7309.4B535); Universitas Airlangga; Research Management Centre, Universiti Teknologi Malaysia",
+      "topics": [
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "Bone Marrow",
+        "Bone Remodelling",
+        "Fluid Structure Interaction",
+        "Shear Stress",
+        "Stiffness",
+        "Trabecular Bone"
+      ]
+    },
+    {
+      "id": "85058119744",
+      "title": "Evidence for non-Newtonian behavior of intracranial blood flow from Doppler ultrasonography measurements",
+      "year": 2019,
+      "venue": "Medical and Biological Engineering and Computing",
+      "doi": "10.1007/s11517-018-1926-9",
+      "scopusUrl": "https://www.scopus.com/pages/publications/85058119744?origin=resultslist",
+      "citations": 29,
+      "authorIds": [
+        "23567148300",
+        "57220957071",
+        "57205018639",
+        "7101624644",
+        "7402945266"
+      ],
+      "countries": [
+        "Egypt",
+        "Japan"
+      ],
+      "institutions": [
+        "Arab Academy for Science, Technology and Maritime Transport",
+        "Tohoku University",
+        "Alexandria University"
+      ],
+      "funding": "International Foundation for Science; Science and Technology Development Fund (5219); Tohoku University; Alexandria University",
+      "topics": [
+        "Cardiovascular fluid dynamics",
+        "Turbulence and CFD",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "Blood rheology",
+        "Blood viscosity",
+        "Doppler ultrasound",
+        "Intracranial hemodynamics",
+        "Non-Newtonian flow"
+      ]
+    },
+    {
+      "id": "85080839553",
+      "title": "The hemodynamic complexities underlying transient ischemic attacks in early-stage Moyamoya disease: an exploratory CFD study",
+      "year": 2020,
+      "venue": "Scientific Reports",
+      "doi": "10.1038/s41598-020-60683-2",
+      "scopusUrl": "https://www.scopus.com/pages/publications/85080839553?origin=resultslist",
+      "citations": 23,
+      "authorIds": [
+        "57202963977",
+        "23567148300",
+        "7201574848",
+        "23009137100",
+        "7201672189"
+      ],
+      "countries": [
+        "Egypt",
+        "Japan"
+      ],
+      "institutions": [
+        "Arab Academy for Science, Technology and Maritime Transport",
+        "Tohoku University"
+      ],
+      "funding": "Japan Society for the Promotion of Science (17H04745, 17K10815); Japan Agency for Medical Research and Development (J170001344)",
+      "topics": [
+        "Cardiovascular fluid dynamics",
+        "Turbulence and CFD",
+        "Computational methods"
+      ],
+      "authorKeywords": []
+    },
+    {
+      "id": "84930750675",
+      "title": "On rans modeling of unconfined swirl flow",
+      "year": 2014,
+      "venue": "CFD Letters",
+      "doi": null,
+      "scopusUrl": "https://www.scopus.com/pages/publications/84930750675?origin=resultslist",
+      "citations": 9,
+      "authorIds": [
+        "56549604700",
+        "7102225687",
+        "36158071700",
+        "23567148300"
+      ],
+      "countries": [
+        "Egypt"
+      ],
+      "institutions": [
+        "Arab Academy for Science, Technology and Maritime Transport"
+      ],
+      "funding": null,
+      "topics": [
+        "Turbulence and CFD",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "CFD",
+        "RANS",
+        "Swirl flow",
+        "Sydney swirl burner",
+        "Turbulence models"
+      ]
+    },
+    {
+      "id": "79958750544",
+      "title": "Ideal detonation characteristics of biogashydrogen and -hydrogen peroxide mixtures",
+      "year": 2010,
+      "venue": "International Conference on Theoretical and Applied Mechanics, International Conference on Fluid Mechanics and Heat and Mass Transfer - Proceedings",
+      "doi": null,
+      "scopusUrl": "https://www.scopus.com/pages/publications/79958750544?origin=resultslist",
+      "citations": 7,
+      "authorIds": [
+        "23567148300",
+        "36468402300",
+        "36149613900",
+        "36119480100"
+      ],
+      "countries": [
+        "Malaysia"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia"
+      ],
+      "funding": null,
+      "topics": [],
+      "authorKeywords": [
+        "Bio-energy",
+        "Biogas detonation",
+        "Biogas utilization",
+        "Equilibrium thermochemistry",
+        "Hydrogen",
+        "Hydrogen peroxide"
+      ]
+    },
+    {
+      "id": "84921469929",
+      "title": "Experimental investigation of erosion-corrosion phenomena in a steel fitting due to plain and slurry seawater flow",
+      "year": 2014,
+      "venue": "International Journal of Mechanical and Materials Engineering",
+      "doi": "10.1186/s40712-014-0022-7",
+      "scopusUrl": "https://www.scopus.com/pages/publications/84921469929?origin=resultslist",
+      "citations": 22,
+      "authorIds": [
+        "14040997700",
+        "36695988700",
+        "23567148300",
+        "58581659200"
+      ],
+      "countries": [
+        "Egypt"
+      ],
+      "institutions": [
+        "Arab Academy for Science, Technology and Maritime Transport"
+      ],
+      "funding": null,
+      "topics": [
+        "Turbulence and CFD"
+      ],
+      "authorKeywords": [
+        "Erosion-corrosion",
+        "Laminar flow",
+        "Slurry seawater",
+        "Turbulent flow"
+      ]
+    },
+    {
+      "id": "85135267892",
+      "title": "On non-Kolmogorov turbulence in blood flow and its possible role in mechanobiological stimulation",
+      "year": 2022,
+      "venue": "Scientific Reports",
+      "doi": "10.1038/s41598-022-16079-5",
+      "scopusUrl": "https://www.scopus.com/pages/publications/85135267892?origin=resultslist",
+      "citations": 10,
+      "authorIds": [
+        "23567148300",
+        "56337938000"
+      ],
+      "countries": [
+        "Egypt"
+      ],
+      "institutions": [
+        "Arab Academy for Science, Technology and Maritime Transport"
+      ],
+      "funding": null,
+      "topics": [
+        "Cardiovascular fluid dynamics",
+        "Turbulence and CFD",
+        "Computational methods"
+      ],
+      "authorKeywords": []
+    },
+    {
+      "id": "85038637481",
+      "title": "Numerical investigation of turbulent flow and heat transfer over partially open cavities effect of opening ratio",
+      "year": 2017,
+      "venue": "Thermal Science",
+      "doi": "10.2298/tsci150309126a",
+      "scopusUrl": "https://www.scopus.com/pages/publications/85038637481?origin=resultslist",
+      "citations": 1,
+      "authorIds": [
+        "60935768000",
+        "56592154500",
+        "23567148300"
+      ],
+      "countries": [
+        "Egypt"
+      ],
+      "institutions": [
+        "Arab Academy for Science, Technology and Maritime Transport"
+      ],
+      "funding": null,
+      "topics": [
+        "Turbulence and CFD",
+        "Energy and thermal engineering",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "Heat transfer",
+        "Opening ratio",
+        "Partially open cavity",
+        "RANS",
+        "Turbulent flow"
+      ]
+    },
+    {
+      "id": "85084996952",
+      "title": "Computational fluid dynamics simulations of cerebral aneurysm using Newtonian, power-law and quasi-mechanistic blood viscosity models",
+      "year": 2020,
+      "venue": "Proceedings of the Institution of Mechanical Engineers, Part H: Journal of Engineering in Medicine",
+      "doi": "10.1177/0954411920917531",
+      "scopusUrl": "https://www.scopus.com/pages/publications/85084996952?origin=resultslist",
+      "citations": 13,
+      "authorIds": [
+        "23567148300"
+      ],
+      "countries": [
+        "Egypt"
+      ],
+      "institutions": [
+        "Arab Academy for Science, Technology and Maritime Transport"
+      ],
+      "funding": null,
+      "topics": [
+        "Cardiovascular fluid dynamics",
+        "Turbulence and CFD",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "Cerebral aneurysm",
+        "computational fluid dynamics",
+        "haemodynamics",
+        "Krieger model",
+        "quasi-mechanistic model"
+      ]
+    },
+    {
+      "id": "85050944141",
+      "title": "Evaluation criteria for a flameless combustor based on recirculation and mixing - A CFD approach",
+      "year": 2018,
+      "venue": "Acta Astronautica",
+      "doi": "10.1016/j.actaastro.2018.07.054",
+      "scopusUrl": "https://www.scopus.com/pages/publications/85050944141?origin=resultslist",
+      "citations": 7,
+      "authorIds": [
+        "57201086832",
+        "33167548800",
+        "23567148300",
+        "6507564711"
+      ],
+      "countries": [
+        "Egypt"
+      ],
+      "institutions": [
+        "Arab Academy for Science, Technology and Maritime Transport",
+        "Alexandria University"
+      ],
+      "funding": null,
+      "topics": [
+        "Turbulence and CFD",
+        "Energy and thermal engineering"
+      ],
+      "authorKeywords": [
+        "Combustor design",
+        "Flameless combustors",
+        "Gas turbine combustors",
+        "Recirculation and mixing"
+      ]
+    },
+    {
+      "id": "77953456318",
+      "title": "Numerical simulation of turbulent dispersion and atomization within sprays",
+      "year": 2010,
+      "venue": "Proceedings of the 2010 International Conference on Mechanical, Industrial, and Manufacturing Technologies, MIMT 2010",
+      "doi": "10.1115/1.859544.paper79",
+      "scopusUrl": "https://www.scopus.com/pages/publications/77953456318?origin=resultslist",
+      "citations": 0,
+      "authorIds": [
+        "35070986600",
+        "33167548800",
+        "23567148300",
+        "56500762400"
+      ],
+      "countries": [
+        "Malaysia"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia"
+      ],
+      "funding": null,
+      "topics": [
+        "Turbulence and CFD",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "Atomization",
+        "CFD",
+        "Droplet break up",
+        "Population balance",
+        "Turbulence"
+      ]
+    },
+    {
+      "id": "85041135728",
+      "title": "Improving indoor thermal comfort by using phase change materials: A review",
+      "year": 2018,
+      "venue": "International Journal of Energy Research",
+      "doi": "10.1002/er.4000",
+      "scopusUrl": "https://www.scopus.com/pages/publications/85041135728?origin=resultslist",
+      "citations": 116,
+      "authorIds": [
+        "55431247500",
+        "57193787624",
+        "23567148300",
+        "57200387797"
+      ],
+      "countries": [
+        "Egypt",
+        "Sudan"
+      ],
+      "institutions": [
+        "Arab Academy for Science, Technology and Maritime Transport",
+        "Sudan University of Science and Technology"
+      ],
+      "funding": null,
+      "topics": [
+        "Energy and thermal engineering",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "indoor temperature",
+        "indoor thermal comfort",
+        "PCM",
+        "thermal energy storage"
+      ]
+    },
+    {
+      "id": "85077840479",
+      "title": "Epigenetic response of endothelial cells to different wall shear stress magnitudes: A report of new mechano-miRNAs",
+      "year": 2020,
+      "venue": "Journal of Cellular Physiology",
+      "doi": "10.1002/jcp.29436",
+      "scopusUrl": "https://www.scopus.com/pages/publications/85077840479?origin=resultslist",
+      "citations": 23,
+      "authorIds": [
+        "57202963977",
+        "57202499974",
+        "23567148300",
+        "57205018639",
+        "7402945266",
+        "23009137100",
+        "7201672189"
+      ],
+      "countries": [
+        "Japan"
+      ],
+      "institutions": [
+        "Tohoku University"
+      ],
+      "funding": "Japan Society for the Promotion of Science (17H01583)",
+      "topics": [
+        "Cardiovascular fluid dynamics"
+      ],
+      "authorKeywords": [
+        "aneurysm rupture",
+        "cerebral aneurysm",
+        "endothelial cells",
+        "mechano-miRNAs",
+        "microRNA",
+        "wall shear stress"
+      ]
+    },
+    {
+      "id": "79551687597",
+      "title": "Computational and experimental investigations of turbulent asymmetric vortex flames",
+      "year": 2011,
+      "venue": "International Communications in Heat and Mass Transfer",
+      "doi": "10.1016/j.icheatmasstransfer.2010.12.001",
+      "scopusUrl": "https://www.scopus.com/pages/publications/79551687597?origin=resultslist",
+      "citations": 38,
+      "authorIds": [
+        "23567148300",
+        "35070986600",
+        "36149613900",
+        "36119480100"
+      ],
+      "countries": [
+        "Malaysia"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia"
+      ],
+      "funding": null,
+      "topics": [
+        "Turbulence and CFD",
+        "Energy and thermal engineering",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "Asymmetric combustor",
+        "CFD",
+        "Flame dynamics",
+        "Stability",
+        "Turbulent combustion",
+        "Vortex flame"
+      ]
+    },
+    {
+      "id": "85083051249",
+      "title": "Author Correction: The hemodynamic complexities underlying transient ischemic attacks in early-stage Moyamoya disease: an exploratory CFD study (Scientific Reports, (2020), 10, 1, (3700), 10.1038/s41598-020-60683-2)",
+      "year": 2020,
+      "venue": "Scientific Reports",
+      "doi": "10.1038/s41598-020-62862-7",
+      "scopusUrl": "https://www.scopus.com/pages/publications/85083051249?origin=resultslist",
+      "citations": 1,
+      "authorIds": [
+        "57202963977",
+        "23567148300",
+        "7201574848",
+        "23009137100",
+        "7201672189"
+      ],
+      "countries": [
+        "Egypt",
+        "Japan"
+      ],
+      "institutions": [
+        "Arab Academy for Science, Technology and Maritime Transport",
+        "Tohoku University"
+      ],
+      "funding": null,
+      "topics": [
+        "Cardiovascular fluid dynamics",
+        "Turbulence and CFD"
+      ],
+      "authorKeywords": []
+    },
+    {
+      "id": "78651456577",
+      "title": "High-speed schlieren photography of confined gaseous explosions",
+      "year": 2010,
+      "venue": "International Journal of Mechanical and Materials Engineering",
+      "doi": null,
+      "scopusUrl": "https://www.scopus.com/pages/publications/78651456577?origin=resultslist",
+      "citations": 1,
+      "authorIds": [
+        "23567148300",
+        "36119480100",
+        "36149613900",
+        "36633279200"
+      ],
+      "countries": [
+        "Malaysia"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia"
+      ],
+      "funding": null,
+      "topics": [
+        "Energy and thermal engineering"
+      ],
+      "authorKeywords": [
+        "Combustion",
+        "Explosion",
+        "Gas"
+      ]
+    },
+    {
+      "id": "80052182008",
+      "title": "Large Eddy Simulation: The demand for a universal measure of resolution",
+      "year": 2010,
+      "venue": "CFD Letters",
+      "doi": null,
+      "scopusUrl": "https://www.scopus.com/pages/publications/80052182008?origin=resultslist",
+      "citations": 5,
+      "authorIds": [
+        "23567148300"
+      ],
+      "countries": [],
+      "institutions": [],
+      "funding": null,
+      "topics": [
+        "Turbulence and CFD",
+        "Computational methods"
+      ],
+      "authorKeywords": []
+    },
+    {
+      "id": "105045948722",
+      "title": "The organizing principle for nonlinear pulsatile flow: Ginzburg–Landau universality and the structure of steady streaming in compliant tubes",
+      "year": 2026,
+      "venue": "Fluid Dynamics Research",
+      "doi": "10.1088/1873-7005/ae7abc",
+      "scopusUrl": "https://www.scopus.com/pages/publications/105045948722?origin=resultslist",
+      "citations": 0,
+      "authorIds": [
+        "23567148300"
+      ],
+      "countries": [
+        "Egypt"
+      ],
+      "institutions": [
+        "Arab Academy for Science, Technology and Maritime Transport"
+      ],
+      "funding": null,
+      "topics": [
+        "Cardiovascular fluid dynamics",
+        "Turbulence and CFD"
+      ],
+      "authorKeywords": [
+        "bifurcation theory",
+        "complex Ginzburg–Landau equation",
+        "fluid-structure interaction",
+        "pattern formation",
+        "steady streaming",
+        "Womersley flow"
+      ]
+    },
+    {
+      "id": "85060343666",
+      "title": "Wall shear stress in the Navier-Stokes equation: A commentary",
+      "year": 2019,
+      "venue": "Computers in Biology and Medicine",
+      "doi": "10.1016/j.compbiomed.2019.01.012",
+      "scopusUrl": "https://www.scopus.com/pages/publications/85060343666?origin=resultslist",
+      "citations": 9,
+      "authorIds": [
+        "23567148300"
+      ],
+      "countries": [
+        "Egypt",
+        "Japan"
+      ],
+      "institutions": [
+        "Arab Academy for Science, Technology and Maritime Transport",
+        "Tohoku University"
+      ],
+      "funding": null,
+      "topics": [
+        "Turbulence and CFD"
+      ],
+      "authorKeywords": []
+    },
+    {
+      "id": "85035111796",
+      "title": "Computational fluid dynamics study of dusty air flow over NACA 63415 airfoil for wind turbine applications",
+      "year": 2017,
+      "venue": "Jurnal Teknologi",
+      "doi": "10.11113/jt.v79.11877",
+      "scopusUrl": "https://www.scopus.com/pages/publications/85035111796?origin=resultslist",
+      "citations": 15,
+      "authorIds": [
+        "56337938000",
+        "23567148300",
+        "57219708524",
+        "7404549838",
+        "14040997700"
+      ],
+      "countries": [
+        "Egypt",
+        "United Kingdom"
+      ],
+      "institutions": [
+        "Arab Academy for Science, Technology and Maritime Transport",
+        "Aston University"
+      ],
+      "funding": "Arab Academy for Science, Technology and Maritime Transport",
+      "topics": [
+        "Turbulence and CFD",
+        "Energy and thermal engineering",
+        "Ocean and renewable energy",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "Blade aerodynamics",
+        "Multiphase flow",
+        "Sandy environment",
+        "Wind energy",
+        "Wind turbine"
+      ]
+    },
+    {
+      "id": "84905693180",
+      "title": "Entropy generation due to viscous dissipation around a wells turbine blade: A preliminary numerical study",
+      "year": 2014,
+      "venue": "Energy Procedia",
+      "doi": "10.1016/j.egypro.2014.06.099",
+      "scopusUrl": "https://www.scopus.com/pages/publications/84905693180?origin=resultslist",
+      "citations": 31,
+      "authorIds": [
+        "56315620500",
+        "23567148300",
+        "14040997700",
+        "7102049849",
+        "7203004266"
+      ],
+      "countries": [
+        "Egypt",
+        "United Kingdom"
+      ],
+      "institutions": [
+        "Arab Academy for Science, Technology and Maritime Transport",
+        "University of Strathclyde"
+      ],
+      "funding": null,
+      "topics": [
+        "Energy and thermal engineering",
+        "Ocean and renewable energy",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "CFD",
+        "Entropy generation",
+        "NACA airfoils",
+        "Wells turbine"
+      ]
+    },
+    {
+      "id": "77953543707",
+      "title": "Effect of free stream turbulence on NOx and soot formation in turbulent diffusion CH4-air flames",
+      "year": 2010,
+      "venue": "International Communications in Heat and Mass Transfer",
+      "doi": "10.1016/j.icheatmasstransfer.2010.02.008",
+      "scopusUrl": "https://www.scopus.com/pages/publications/77953543707?origin=resultslist",
+      "citations": 55,
+      "authorIds": [
+        "23567148300",
+        "35070986600",
+        "36149613900",
+        "36119480100"
+      ],
+      "countries": [
+        "Malaysia"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia"
+      ],
+      "funding": "Malaysia Ministry of Higher Education (78358)",
+      "topics": [
+        "Turbulence and CFD",
+        "Energy and thermal engineering",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "Co-flowing methane flame",
+        "Eddy dissipation model",
+        "Mixing controlled reactions",
+        "Pollutant formation",
+        "Turbulence",
+        "Turbulent diffusion flames"
+      ]
+    },
+    {
+      "id": "105035588677",
+      "title": "Resonant spectral cascade in Womersley flow triggered by arterial geometry",
+      "year": 2026,
+      "venue": "Physics of Fluids",
+      "doi": "10.1063/5.0319995",
+      "scopusUrl": "https://www.scopus.com/pages/publications/105035588677?origin=resultslist",
+      "citations": 1,
+      "authorIds": [
+        "23567148300"
+      ],
+      "countries": [
+        "Egypt"
+      ],
+      "institutions": [
+        "Arab Academy for Science, Technology and Maritime Transport"
+      ],
+      "funding": null,
+      "topics": [
+        "Cardiovascular fluid dynamics",
+        "Turbulence and CFD",
+        "Energy and thermal engineering",
+        "Ocean and renewable energy",
+        "Computational methods"
+      ],
+      "authorKeywords": []
+    },
+    {
+      "id": "79551687152",
+      "title": "Implementation of the eddy dissipation model of turbulent non-premixed combustion in OpenFOAM",
+      "year": 2011,
+      "venue": "International Communications in Heat and Mass Transfer",
+      "doi": "10.1016/j.icheatmasstransfer.2010.12.012",
+      "scopusUrl": "https://www.scopus.com/pages/publications/79551687152?origin=resultslist",
+      "citations": 80,
+      "authorIds": [
+        "36468402300",
+        "23567148300",
+        "35070986600",
+        "36149613900",
+        "36119480100"
+      ],
+      "countries": [
+        "Malaysia"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia"
+      ],
+      "funding": "Malaysia Ministry of Higher Education (FRGS-VOT 78587)",
+      "topics": [
+        "Turbulence and CFD",
+        "Energy and thermal engineering",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "Combustion",
+        "EBU",
+        "EDM",
+        "Fluent",
+        "Jet flame",
+        "OpenFOAM",
+        "Turbulent"
+      ]
+    },
+    {
+      "id": "77953442048",
+      "title": "Augmentation of turbulence and mixing in gas turbine combustors by introducing unsteady effects",
+      "year": 2010,
+      "venue": "Proceedings of the 2010 International Conference on Mechanical, Industrial, and Manufacturing Technologies, MIMT 2010",
+      "doi": "10.1115/1.859544.paper78",
+      "scopusUrl": "https://www.scopus.com/pages/publications/77953442048?origin=resultslist",
+      "citations": 2,
+      "authorIds": [
+        "33167548800",
+        "35070986600",
+        "23567148300",
+        "56500762400"
+      ],
+      "countries": [
+        "Malaysia"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia"
+      ],
+      "funding": null,
+      "topics": [
+        "Turbulence and CFD",
+        "Energy and thermal engineering",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "CFD",
+        "Combustors",
+        "Swirling flow",
+        "Turbulence",
+        "Unsteady effects"
+      ]
+    },
+    {
+      "id": "84874417842",
+      "title": "Direct thrust force measurement of pulse detonation engine",
+      "year": 2012,
+      "venue": "AIP Conference Proceedings",
+      "doi": "10.1063/1.4704344",
+      "scopusUrl": "https://www.scopus.com/pages/publications/84874417842?origin=resultslist",
+      "citations": 1,
+      "authorIds": [
+        "36119480100",
+        "57213688390",
+        "23567148300"
+      ],
+      "countries": [
+        "Malaysia"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia"
+      ],
+      "funding": null,
+      "topics": [
+        "Energy and thermal engineering"
+      ],
+      "authorKeywords": [
+        "deflagration to detonation transition",
+        "Pulse detonation engine",
+        "Shchelkin spiral",
+        "thrust force"
+      ]
+    },
+    {
+      "id": "79958759506",
+      "title": "Performance of RANS turbulence models in predicting strained flows in a curved duct",
+      "year": 2010,
+      "venue": "International Conference on Theoretical and Applied Mechanics, International Conference on Fluid Mechanics and Heat and Mass Transfer - Proceedings",
+      "doi": null,
+      "scopusUrl": "https://www.scopus.com/pages/publications/79958759506?origin=resultslist",
+      "citations": 1,
+      "authorIds": [
+        "36468402300",
+        "35070986600",
+        "23567148300",
+        "36149613900",
+        "36119480100"
+      ],
+      "countries": [
+        "Malaysia"
+      ],
+      "institutions": [
+        "Universiti Teknologi Malaysia"
+      ],
+      "funding": null,
+      "topics": [
+        "Turbulence and CFD",
+        "Energy and thermal engineering",
+        "Computational methods"
+      ],
+      "authorKeywords": [
+        "CFD",
+        "Curved duct",
+        "RANS",
+        "Secondary flow",
+        "Turbulence modeling",
+        "V² f model"
+      ]
+    }
+  ]
+}

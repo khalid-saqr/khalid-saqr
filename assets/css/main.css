@@ -510,7 +510,7 @@ aside h2 {
 }
 
 .machine-block::before {
-  content: "Machine-readable files";
+  content: "Research records";
   grid-column: 1 / -1;
   color: var(--ink);
   font-size: 12px;
