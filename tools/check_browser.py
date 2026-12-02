@@ -29,25 +29,15 @@ def main():
                         assert size["w"]<=size["client"]+2,(path,width,size)
                         results.append({"page":path,"width":width,"overflow":False})
                     page.goto(base)
-                    page.locator("#inquiry-actions").wait_for(state="visible")
+                    page.locator("#inquiry-rotation").wait_for(state="visible")
                     assert page.locator("#inquiry-choices a").count()==20
                     assert page.locator("#inquiry-title").inner_text()=="Is blood flow laminar or turbulent?"
-                    assert page.locator("#field-threads .field-thread").count()==3
-                    assert page.locator("#inquiry-field path").count()>3
-                    page.locator("#field-threads .thread-compare").first.click()
-                    assert page.locator("#comparison-heading").is_visible()
-                    page.locator('[data-mode="decompose"]').click()
-                    assert page.locator("#inquiry-output ol li").count()==3
-                    page.locator('[data-mode="connect"]').click()
-                    page.locator("#inquiry-output .compare-action").first.click()
-                    assert page.locator("#comparison-heading").is_visible()
+                    assert page.locator("#inquiry-field ellipse").count()==36
+                    assert page.locator("#inquiry-rotation button").count()==2
                     page.locator("#question-index summary").click()
                     page.locator('[data-inquiry="market"]').click()
-                    page.locator('[data-mode="challenge"]').click()
-                    assert "No physical equivalence" in page.locator("#inquiry-output").inner_text()
-                    assert page.locator("#inquiry-output li a").count()>0
-                    page.locator('[data-mode="reconstruct"]').click()
-                    assert page.locator("#inquiry-output ol li").count()==2
+                    assert page.locator("#inquiry-title").inner_text()=="Why does market liquidity disappear?"
+                    assert page.locator("#inquiry-guide").get_attribute("href").endswith("liquidity-and-fluid-flow/")
                     assert page.locator(".impact-source").first.inner_text().startswith("Google Scholar")
                     page.locator("#home-search").fill("why do stock markets crash")
                     page.locator(".search-entry button").click()
@@ -77,7 +67,7 @@ def main():
                     assert page.locator("#paper-country").input_value()=="Japan"
                     page.goto(base+"ar/")
                     assert page.locator("html").get_attribute("dir")=="rtl"
-                    page.locator("#inquiry-actions").wait_for(state="visible")
+                    page.locator("#inquiry-rotation").wait_for(state="visible")
                     assert page.locator("#inquiry-choices a").count()==8
                     assert page.locator(".impact-source").first.inner_text().startswith("Google Scholar")
                     page.close()
@@ -94,7 +84,6 @@ def main():
                 rotation_page.clock.fast_forward(3001)
                 second=rotation_page.locator("#inquiry-title").inner_text()
                 assert second!=initial,"autonomous question did not change"
-                assert rotation_page.locator("#field-trail button").count()==1,"automatic rotation polluted inquiry history"
                 rotation_page.locator("#inquiry-title").hover()
                 rotation_page.clock.fast_forward(6000)
                 assert rotation_page.locator("#inquiry-title").inner_text()==second,"rotation while hovering"
@@ -111,7 +100,7 @@ def main():
                 rotation_page.clock.fast_forward(3001)
                 fourth=rotation_page.locator("#inquiry-title").inner_text()
                 assert fourth not in (initial,second,third),"resume failed"
-                rotation_page.locator('[data-mode="challenge"]').click()
+                rotation_page.locator("#question-index summary").click()
                 rotation_page.mouse.move(0,0)
                 rotation_page.clock.fast_forward(6000)
                 assert rotation_page.locator("#inquiry-title").inner_text()==fourth,"active inquiry was interrupted"
