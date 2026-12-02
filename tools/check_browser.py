@@ -19,6 +19,7 @@ def main():
                 browser=p.chromium.launch()
                 for width,height in [(1440,900),(390,844)]:
                     page=browser.new_page(viewport={"width":width,"height":height})
+                    page.add_init_script("Math.random=()=>0.16")
                     page.on("pageerror",lambda error:errors.append(str(error)))
                     page.route("**/*",lambda route:route.continue_() if route.request.url.startswith(base) else route.abort())
                     for path in ["","connections/","explore/","research/","biography/","works/","ar/","ar/connections/","knowledge/ai-and-critical-thinking/","knowledge/blood-flow-turbulence/","connections/liquidity-and-fluid-flow/","knowledge/citation-networks/"]:
@@ -80,6 +81,56 @@ def main():
                     assert page.locator("#inquiry-choices a").count()==8
                     assert page.locator(".impact-source").first.inner_text().startswith("Google Scholar")
                     page.close()
+                # Deterministic clock tests for autonomous rotation, independent of real time.
+                rotation_page=browser.new_page(viewport={"width":1440,"height":900})
+                rotation_page.on("pageerror",lambda error:errors.append(str(error)))
+                rotation_page.add_init_script("Math.random=()=>0.16")
+                rotation_page.clock.install()
+                rotation_page.mouse.move(0,0)
+                rotation_page.goto(base)
+                rotation_page.locator("#inquiry-rotation").wait_for(state="visible")
+                initial=rotation_page.locator("#inquiry-title").inner_text()
+                rotation_page.wait_for_function("document.querySelector('#inquiry-rotation').dataset.state==='running'")
+                rotation_page.clock.fast_forward(18001)
+                second=rotation_page.locator("#inquiry-title").inner_text()
+                assert second!=initial,"autonomous question did not change"
+                assert rotation_page.locator("#field-trail button").count()==1,"automatic rotation polluted inquiry history"
+                rotation_page.locator("#inquiry-title").hover()
+                rotation_page.clock.fast_forward(36000)
+                assert rotation_page.locator("#inquiry-title").inner_text()==second,"rotation while hovering"
+                rotation_page.mouse.move(0,0)
+                rotation_page.clock.fast_forward(18001)
+                third=rotation_page.locator("#inquiry-title").inner_text()
+                assert third not in (initial,second),"question repeated before full cycle"
+                rotation_page.locator("#rotation-toggle").click()
+                rotation_page.mouse.move(0,0)
+                rotation_page.clock.fast_forward(36000)
+                assert rotation_page.locator("#inquiry-title").inner_text()==third,"pause failed"
+                rotation_page.locator("#rotation-toggle").click()
+                rotation_page.mouse.move(0,0)
+                rotation_page.clock.fast_forward(18001)
+                fourth=rotation_page.locator("#inquiry-title").inner_text()
+                assert fourth not in (initial,second,third),"resume failed"
+                rotation_page.locator('[data-mode="challenge"]').click()
+                rotation_page.mouse.move(0,0)
+                rotation_page.clock.fast_forward(36000)
+                assert rotation_page.locator("#inquiry-title").inner_text()==fourth,"active inquiry was interrupted"
+                assert rotation_page.locator("#inquiry-rotation").get_attribute("data-state")=="paused"
+                rotation_page.locator("#rotation-next").click()
+                assert rotation_page.locator("#inquiry-title").inner_text()!=fourth,"manual next failed"
+                rotation_page.close()
+                reduced_page=browser.new_page(reduced_motion="reduce")
+                reduced_page.add_init_script("Math.random=()=>0")
+                reduced_page.clock.install()
+                reduced_page.goto(base+"ar/")
+                reduced_page.locator("#inquiry-rotation").wait_for(state="visible")
+                assert reduced_page.locator("#inquiry-rotation").get_attribute("data-state")=="paused"
+                first_ar=reduced_page.locator("#inquiry-title").inner_text()
+                reduced_page.clock.fast_forward(36000)
+                assert reduced_page.locator("#inquiry-title").inner_text()==first_ar
+                reduced_page.locator("#rotation-next").click()
+                assert reduced_page.locator("#inquiry-title").inner_text()!=first_ar
+                reduced_page.close()
                 browser.close()
             assert not errors,errors
             print(json.dumps({"responsive_checks":results,"functional_checks":"passed","javascript_errors":errors},ensure_ascii=False,indent=2))
