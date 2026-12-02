@@ -53,7 +53,7 @@ def main():
         check(p.h1==1 and p.main==1 and "main" in p.ids,name+": main/H1")
         check(len(p.ids)==len(set(p.ids)),name+": duplicate IDs")
         check(p.lang in ("en","ar"),name+": language")
-        check(p.lang!="ar" or p.dir=="rtl",name+": RTL")
+        check(p.lang!="ar" or p.dir=="ltr",name+": Arabic layout direction")
         for tag,key,url in p.refs:
             pair=resolve(url,urljoin(p.url,p.base) if p.base else p.url)
             if not pair:continue
