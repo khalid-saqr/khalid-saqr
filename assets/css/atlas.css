@@ -82,7 +82,7 @@ body.atlas-home{--paper:#101c2b;--ink:#f7f5ed;--muted:#b4c0d1;--teal:#c6e6db;--l
 .atlas-library .reading-title{display:flex;justify-content:space-between;align-items:baseline;gap:20px}
 .atlas-library .reading-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:25px}
 .atlas-library .reading-list article{border-top:1px solid #aebdb3;padding:20px 0}
-.atlas-library .reading-number{color:#687f70;font-size:.78rem}
+.atlas-library .reading-number{color:#4d615a;font-size:.78rem}
 .atlas-library .reading-list article p{font-size:.78rem;font-weight:600;margin:10px 0}
 .atlas-library .reading-list h3{font:400 clamp(1.3rem,2.4vw,2.2rem)/1.15 var(--serif)}
 .atlas-library .reading-list h3 a{color:#253439;text-decoration:none}
@@ -92,6 +92,7 @@ body.atlas-home{--paper:#101c2b;--ink:#f7f5ed;--muted:#b4c0d1;--teal:#c6e6db;--l
 .atlas-library .human-identity{font-size:.78rem;color:#486b56}
 .atlas-library .human-book a:not(.human-book-cover){display:inline-block;margin-top:12px}
 .atlas-library .old-links{padding:22px 0 0}
+.atlas-library .old-links summary{color:#4d615a}
 .atlas-library .legacy-links{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:.85rem;padding:12px 0}
 .atlas-home .site-footer{background:#101c2b;color:#cbd5df}
 .atlas-home .site-footer a,.atlas-home .site-footer p,.atlas-home .site-footer .footer-name{color:#cbd5df}
