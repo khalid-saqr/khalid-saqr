@@ -30,3 +30,10 @@ jobs:
       - run: pip install playwright==1.51.0
       - run: python -m playwright install --with-deps chromium
       - run: python tools/check_browser.py
+      - run: npm install --no-save --package-lock=false axe-core@4.10.3
+      - run: python tools/check_release.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: release-previews
+          path: release-previews/

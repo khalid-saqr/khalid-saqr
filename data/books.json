@@ -3,30 +3,37 @@
     "title": "Innovation Fast Forward: Mining Human Ingenuity for Knowledge Capital",
     "author": "K. M. Saqr",
     "year": 2023,
-    "publisher": "KNOWDYN Laboratory",
+    "publisher": null,
     "evidence": [
       "profile-amazon_author_store",
       "profile-amazon_author_us_legacy",
       "profile-amazon_author_japan",
       "book-reference-83"
     ],
-    "publisher_note": "Existing book record and HTML bibliography disagree; publisher requires verification.",
+    "publisher_note": "Publisher is unresolved: one record lists KNOWDYN Laboratory and another lists Independently published.",
     "publisher_as_listed_in_biography": "Independently published",
     "bibliography_reference": 83,
     "url": "https://www.amazon.com/dp/B0CMK5QNW5",
     "asin": "B0CMK5QNW5",
-    "isbn13": "9798853630239"
+    "isbn13": "9798853630239",
+    "publisher_variants": [
+      "KNOWDYN Laboratory",
+      "Independently published"
+    ]
   },
   {
     "title": "Knowledge Sentinels: Intellectual Property Guide for Academics",
     "author": "K. M. Saqr",
     "year": 2023,
-    "publisher": "KNOWDYN",
+    "publisher": "KNOWDYN Laboratory",
     "evidence": [
       "profile-amazon_author_store",
       "profile-amazon_author_us_legacy",
-      "profile-amazon_author_japan"
-    ]
+      "profile-amazon_author_japan",
+      "book-knowledge-sentinels-listing"
+    ],
+    "isbn13": "9798854297295",
+    "url": "https://books.google.com/books/about/Knowledge_Sentinels.html?id=y8LhEAAAQBAJ"
   },
   {
     "title": "Turbulent Vortex Flames: Aerodynamics and Thermochemistry of Turbulent Confined Vortex Flames",
