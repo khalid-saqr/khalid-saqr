@@ -1,6 +1,6 @@
 {
   "source": "Owner-supplied Scopus publication CSV, 2026-12-02; matched to existing bibliography by Scopus publication ID",
-  "coverage": "87 records; author identities retain Scopus IDs without assuming distinct biological persons. Countries and selected normalized institution names represent affiliations listed on papers, not current employment. Funding is publication-level metadata, not individual grant ownership; normalized for readability, including ambiguous source entries. Topics are rule-based classifications of titles and available abstracts, not official Scopus classifications. Full abstracts, raw addresses, funding statements and reference strings are retained privately.",
+  "coverage": "87 records; author identities retain Scopus IDs without assuming distinct biological persons. Countries and selected normalized institution names represent affiliations listed on papers, not current employment. Funding is publication-level metadata, not individual grant ownership; normalized for readability, including ambiguous source entries. Topics are rule-based classifications of titles and available abstracts, not official Scopus classifications. Full abstracts, raw addresses, funding statements and reference strings are retained privately. Author keywords are taken from the supplied CSV (HTML formatting normalized); spelling retained as supplied.",
   "authors": [
     {
       "id": "55431247500",
@@ -464,6 +464,12 @@
       "funding": null,
       "topics": [
         "Energy and thermal engineering"
+      ],
+      "authorKeywords": [
+        "Biomass",
+        "Flameless combustion",
+        "Ignition time",
+        "Mass loss"
       ]
     },
     {
@@ -491,6 +497,12 @@
         "Turbulence and CFD",
         "Energy and thermal engineering",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "CFD",
+        "Entropy generation",
+        "Swirl intensity",
+        "Turbulence modeling"
       ]
     },
     {
@@ -518,7 +530,8 @@
       "topics": [
         "Turbulence and CFD",
         "Computational methods"
-      ]
+      ],
+      "authorKeywords": []
     },
     {
       "id": "85059959692",
@@ -544,6 +557,14 @@
       "topics": [
         "Turbulence and CFD",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "CFD",
+        "Flow conditioning",
+        "Flow straightener",
+        "Turbulence modeling",
+        "Turbulent flow",
+        "Zanker plate"
       ]
     },
     {
@@ -573,7 +594,8 @@
         "Turbulence and CFD",
         "Energy and thermal engineering",
         "Computational methods"
-      ]
+      ],
+      "authorKeywords": []
     },
     {
       "id": "85114035623",
@@ -599,6 +621,15 @@
       "topics": [
         "Turbulence and CFD",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "Acceleration",
+        "CFD",
+        "Finite Volume",
+        "Lid-Driven Cavity flow",
+        "Linear equation solver",
+        "OpenMP",
+        "parallelization"
       ]
     },
     {
@@ -624,6 +655,12 @@
         "Turbulence and CFD",
         "Energy and thermal engineering",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "Hydrogen enriched combustion",
+        "Laminar flamelet model",
+        "Numerical simulation",
+        "Swirling flame"
       ]
     },
     {
@@ -647,6 +684,11 @@
       "funding": null,
       "topics": [
         "Energy and thermal engineering"
+      ],
+      "authorKeywords": [
+        "Thermoelectric generator",
+        "Thermoelectrics",
+        "Waste heat recovery"
       ]
     },
     {
@@ -680,6 +722,13 @@
         "Cardiovascular fluid dynamics",
         "Turbulence and CFD",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "Cerebral aneurysm",
+        "cerebrovascular blood flow",
+        "CFD",
+        "fluid dynamics",
+        "non-Newtonian fluids"
       ]
     },
     {
@@ -712,7 +761,8 @@
         "Energy and thermal engineering",
         "Ocean and renewable energy",
         "Computational methods"
-      ]
+      ],
+      "authorKeywords": []
     },
     {
       "id": "77953542089",
@@ -739,6 +789,13 @@
       "topics": [
         "Turbulence and CFD",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "Atomization",
+        "CFD",
+        "Droplet break-up",
+        "Population balance",
+        "Turbulence"
       ]
     },
     {
@@ -765,6 +822,13 @@
       "topics": [
         "Turbulence and CFD",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "CFD",
+        "Finite volume method",
+        "GPU accelerated",
+        "Lid-driven cavity flow",
+        "Numerical method"
       ]
     },
     {
@@ -792,6 +856,13 @@
         "Turbulence and CFD",
         "Energy and thermal engineering",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "CFD",
+        "Eddy dissipation model",
+        "OpenFOAM",
+        "Radiation heat transfer",
+        "Turbulent combustion"
       ]
     },
     {
@@ -818,6 +889,12 @@
         "Turbulence and CFD",
         "Energy and thermal engineering",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "combustion",
+        "flame aerodynamics",
+        "Large eddy simulation",
+        "vortex"
       ]
     },
     {
@@ -844,6 +921,12 @@
       "topics": [
         "Turbulence and CFD",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "Eddy Dissipation Model",
+        "Non-premixed",
+        "Presumed Probability Density Function (PDF) Model",
+        "Turbulent combustion simulation"
       ]
     },
     {
@@ -869,6 +952,12 @@
         "Turbulence and CFD",
         "Energy and thermal engineering",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "CFD",
+        "Enhanced heat transfer",
+        "Internal longitudinal fins",
+        "Turbulent flow"
       ]
     },
     {
@@ -899,7 +988,8 @@
         "Cardiovascular fluid dynamics",
         "Turbulence and CFD",
         "Energy and thermal engineering"
-      ]
+      ],
+      "authorKeywords": []
     },
     {
       "id": "84905975862",
@@ -927,6 +1017,12 @@
       "topics": [
         "Turbulence and CFD",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "air quality",
+        "flow structure",
+        "pollutant dispersion",
+        "Urban street canyon"
       ]
     },
     {
@@ -954,6 +1050,14 @@
         "Turbulence and CFD",
         "Energy and thermal engineering",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "CFD",
+        "Gas turbine",
+        "Recirculation zone",
+        "Swirl number",
+        "Swirling flow",
+        "Vane swirler"
       ]
     },
     {
@@ -976,7 +1080,8 @@
       "funding": null,
       "topics": [
         "Cardiovascular fluid dynamics"
-      ]
+      ],
+      "authorKeywords": []
     },
     {
       "id": "39549096471",
@@ -1002,6 +1107,14 @@
       "funding": null,
       "topics": [
         "Energy and thermal engineering"
+      ],
+      "authorKeywords": [
+        "Costing",
+        "Eneryg saving",
+        "Multiple-cicuit system",
+        "Roof-top bus air-conditioning",
+        "Steady-state",
+        "Thermal comfort"
       ]
     },
     {
@@ -1034,7 +1147,8 @@
         "Turbulence and CFD",
         "Energy and thermal engineering",
         "Computational methods"
-      ]
+      ],
+      "authorKeywords": []
     },
     {
       "id": "77953782048",
@@ -1059,6 +1173,16 @@
       "topics": [
         "Energy and thermal engineering",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "Boltmann equation",
+        "CFD",
+        "Computational methods",
+        "DSMC",
+        "Gaseous detonation",
+        "Knudsen number",
+        "Molecular physics",
+        "Physical chemistry"
       ]
     },
     {
@@ -1088,6 +1212,13 @@
       "topics": [
         "Turbulence and CFD",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "CFD",
+        "Decaying vortex",
+        "OpenFOAM ®",
+        "Turbulence modeling",
+        "Vortex flow"
       ]
     },
     {
@@ -1118,6 +1249,12 @@
         "Energy and thermal engineering",
         "Ocean and renewable energy",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "CFD",
+        "oscillating water column",
+        "wave energy",
+        "Wells turbine"
       ]
     },
     {
@@ -1144,6 +1281,13 @@
         "Turbulence and CFD",
         "Energy and thermal engineering",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "CFD",
+        "Combustion",
+        "Eddy dissipation model",
+        "Non-premixed flames",
+        "Turbulence modeling"
       ]
     },
     {
@@ -1174,6 +1318,12 @@
         "Energy and thermal engineering",
         "Ocean and renewable energy",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "blade aerodynamics",
+        "blade erosion",
+        "surface roughness",
+        "wind turbine"
       ]
     },
     {
@@ -1199,6 +1349,14 @@
       "funding": "Science and Technology Development Fund; Egyptian Knowledge Bank",
       "topics": [
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "Abortion rulings",
+        "Appraisal Theory",
+        "Egyptian Court of Cassation",
+        "Frame semantics",
+        "Judicial authority",
+        "Natural Language Processing"
       ]
     },
     {
@@ -1230,6 +1388,12 @@
         "Turbulence and CFD",
         "Energy and thermal engineering",
         "Ocean and renewable energy"
+      ],
+      "authorKeywords": [
+        "electricity",
+        "exergy",
+        "hydropower plant",
+        "renewable energy"
       ]
     },
     {
@@ -1257,6 +1421,13 @@
       "topics": [
         "Turbulence and CFD",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "Flow in open cylindrical cavities",
+        "Lid-driven cavity",
+        "Shear driven cavity flow",
+        "Turbulence modeling",
+        "Vortex flow"
       ]
     },
     {
@@ -1280,6 +1451,12 @@
       "topics": [
         "Cardiovascular fluid dynamics",
         "Turbulence and CFD"
+      ],
+      "authorKeywords": [
+        "Blood anisotropy",
+        "Endothelial cells",
+        "PicoNewton forces",
+        "Womersley flow"
       ]
     },
     {
@@ -1307,6 +1484,14 @@
         "Turbulence and CFD",
         "Energy and thermal engineering",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "Combustion model",
+        "Entropy",
+        "Laminar flamelet model",
+        "Numerical analysis",
+        "PDF",
+        "Turbulence"
       ]
     },
     {
@@ -1344,6 +1529,14 @@
         "Turbulence and CFD",
         "Energy and thermal engineering",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "Elastic phantom",
+        "PIV",
+        "Turbulent kinetic energy",
+        "Wall compliance",
+        "Wall shear stress",
+        "Wall shear stress gradient"
       ]
     },
     {
@@ -1375,6 +1568,14 @@
         "Energy and thermal engineering",
         "Ocean and renewable energy",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "Entropy generation",
+        "Large Eddy simulation",
+        "Passive flow control method",
+        "Sinusoidal flow",
+        "Stall regime",
+        "Wells turbine"
       ]
     },
     {
@@ -1400,6 +1601,14 @@
       "funding": "Universiti Teknologi Malaysia (34755)",
       "topics": [
         "Energy and thermal engineering"
+      ],
+      "authorKeywords": [
+        "Costing",
+        "Energy saving",
+        "Multiple circuit system",
+        "Roof top bus air conditioning",
+        "Steady state",
+        "Thermal comfort"
       ]
     },
     {
@@ -1426,6 +1635,12 @@
       "topics": [
         "Turbulence and CFD",
         "Energy and thermal engineering"
+      ],
+      "authorKeywords": [
+        "Detonation",
+        "Diluents gas",
+        "Natural gas",
+        "Single pulse combustion"
       ]
     },
     {
@@ -1454,6 +1669,13 @@
       "funding": null,
       "topics": [
         "Energy and thermal engineering"
+      ],
+      "authorKeywords": [
+        "Combined-cycle power plant",
+        "Efficiency",
+        "Energy",
+        "Energy analysis",
+        "Fuel"
       ]
     },
     {
@@ -1481,6 +1703,13 @@
         "Turbulence and CFD",
         "Energy and thermal engineering",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "Entropy generation",
+        "Heat exchangers",
+        "Matlab",
+        "Nonlinear regression",
+        "Swirl flow"
       ]
     },
     {
@@ -1508,6 +1737,14 @@
       "topics": [
         "Turbulence and CFD",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "High altitude aircrafts",
+        "Hypersonic propulsion",
+        "Ionospheric flight",
+        "Pulse detonation engine",
+        "Supersonic jet",
+        "Turbulent mixing"
       ]
     },
     {
@@ -1535,6 +1772,13 @@
         "Turbulence and CFD",
         "Energy and thermal engineering",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "flame dynamics",
+        "swirling combustion",
+        "turbulence combustion interaction",
+        "Vortex flames",
+        "whirling flames"
       ]
     },
     {
@@ -1568,7 +1812,8 @@
         "Turbulence and CFD",
         "Energy and thermal engineering",
         "Computational methods"
-      ]
+      ],
+      "authorKeywords": []
     },
     {
       "id": "85084170689",
@@ -1597,6 +1842,13 @@
         "Cardiovascular fluid dynamics",
         "Turbulence and CFD",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "Blood rheology models",
+        "Computational fluid dynamics (CFD)",
+        "Hemodynamics",
+        "Intracranial aneurysms",
+        "Patient-specific models"
       ]
     },
     {
@@ -1622,6 +1874,10 @@
       "funding": null,
       "topics": [
         "Energy and thermal engineering"
+      ],
+      "authorKeywords": [
+        "Combustion",
+        "Kernel Growth"
       ]
     },
     {
@@ -1646,6 +1902,11 @@
       "funding": "Malaysia Ministry of Science, Technology and Innovation (VOT 79060)",
       "topics": [
         "Energy and thermal engineering"
+      ],
+      "authorKeywords": [
+        "Automotive waste heat recovery",
+        "Energy management",
+        "Thermoelectric power generation"
       ]
     },
     {
@@ -1664,11 +1925,15 @@
       "countries": [
         "Malaysia"
       ],
-      "institutions": [
-        "Universiti Teknologi Malaysia"
-      ],
+      "institutions": [],
       "funding": null,
-      "topics": []
+      "topics": [],
+      "authorKeywords": [
+        "Pollutant dispersions",
+        "Symmetric",
+        "Urban street canyon",
+        "Wind flow fields"
+      ]
     },
     {
       "id": "85017518630",
@@ -1695,6 +1960,12 @@
         "Turbulence and CFD",
         "Ocean and renewable energy",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "Computational fluid dynamics",
+        "Numerical simulation",
+        "Subsea pipeline",
+        "Turbulence models"
       ]
     },
     {
@@ -1718,7 +1989,8 @@
       "topics": [
         "Turbulence and CFD",
         "Energy and thermal engineering"
-      ]
+      ],
+      "authorKeywords": []
     },
     {
       "id": "84978264424",
@@ -1746,6 +2018,11 @@
       "funding": "Science and Technology Development Fund (10495)",
       "topics": [
         "Energy and thermal engineering"
+      ],
+      "authorKeywords": [
+        "Greenhouse",
+        "Humidification-dehumidification",
+        "TPV"
       ]
     },
     {
@@ -1772,6 +2049,13 @@
       "topics": [
         "Turbulence and CFD",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "Dissipation rate equation",
+        "Eddy viscosity models",
+        "RNG k-epsilon",
+        "Turbulence modelling",
+        "Vortex flow"
       ]
     },
     {
@@ -1799,6 +2083,13 @@
         "Turbulence and CFD",
         "Energy and thermal engineering",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "CFD",
+        "Computer experiments",
+        "Discontinuity",
+        "Simulation",
+        "Taylor-Couette flow"
       ]
     },
     {
@@ -1831,6 +2122,13 @@
         "Energy and thermal engineering",
         "Ocean and renewable energy",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "Angel of Attack",
+        "Blade performance",
+        "CFD",
+        "marine current turbines",
+        "NACA foil"
       ]
     },
     {
@@ -1858,6 +2156,12 @@
         "Turbulence and CFD",
         "Energy and thermal engineering",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "Entropy",
+        "Nuclear reactor",
+        "Rayleigh number",
+        "Second law analysis"
       ]
     },
     {
@@ -1887,6 +2191,13 @@
         "Cardiovascular fluid dynamics",
         "Turbulence and CFD",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "Average wall shear stress",
+        "CFD",
+        "Non-Newtonian fluid",
+        "Pressure drop",
+        "Shear rate"
       ]
     },
     {
@@ -1911,6 +2222,13 @@
       "topics": [
         "Turbulence and CFD",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "CFD",
+        "Laminar to turbulent transition",
+        "LES",
+        "Transitional flow",
+        "Turbulence model"
       ]
     },
     {
@@ -1935,6 +2253,11 @@
       "topics": [
         "Energy and thermal engineering",
         "Ocean and renewable energy"
+      ],
+      "authorKeywords": [
+        "Energy management",
+        "Malaysian road transport",
+        "Wind energy"
       ]
     },
     {
@@ -1963,6 +2286,13 @@
         "Turbulence and CFD",
         "Energy and thermal engineering",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "Cavity flows",
+        "Cfd",
+        "Drag reduction",
+        "Trapped vortex combustors",
+        "Turbulent modelling"
       ]
     },
     {
@@ -1994,6 +2324,13 @@
         "Energy and thermal engineering",
         "Ocean and renewable energy",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "CFD",
+        "Entropy generation",
+        "NACA airfoils",
+        "Sinusoidal wave",
+        "Wells turbine"
       ]
     },
     {
@@ -2021,6 +2358,14 @@
         "Turbulence and CFD",
         "Energy and thermal engineering",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "Combustion model",
+        "Entropy",
+        "Laminar flamelet model",
+        "Numerical analysis",
+        "PDF",
+        "Turbulence"
       ]
     },
     {
@@ -2050,7 +2395,8 @@
         "Turbulence and CFD",
         "Energy and thermal engineering",
         "Computational methods"
-      ]
+      ],
+      "authorKeywords": []
     },
     {
       "id": "80052161958",
@@ -2078,6 +2424,15 @@
         "Turbulence and CFD",
         "Energy and thermal engineering",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "Combustors",
+        "LES",
+        "RANS",
+        "Recirculation zone",
+        "Swirler",
+        "Turbulence",
+        "Vortex"
       ]
     },
     {
@@ -2116,6 +2471,14 @@
       "funding": "Universiti Teknologi Malaysia (R.J130000.7309.4B535); Universitas Airlangga; Research Management Centre, Universiti Teknologi Malaysia",
       "topics": [
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "Bone Marrow",
+        "Bone Remodelling",
+        "Fluid Structure Interaction",
+        "Shear Stress",
+        "Stiffness",
+        "Trabecular Bone"
       ]
     },
     {
@@ -2147,6 +2510,13 @@
         "Cardiovascular fluid dynamics",
         "Turbulence and CFD",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "Blood rheology",
+        "Blood viscosity",
+        "Doppler ultrasound",
+        "Intracranial hemodynamics",
+        "Non-Newtonian flow"
       ]
     },
     {
@@ -2177,7 +2547,8 @@
         "Cardiovascular fluid dynamics",
         "Turbulence and CFD",
         "Computational methods"
-      ]
+      ],
+      "authorKeywords": []
     },
     {
       "id": "84930750675",
@@ -2203,6 +2574,13 @@
       "topics": [
         "Turbulence and CFD",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "CFD",
+        "RANS",
+        "Swirl flow",
+        "Sydney swirl burner",
+        "Turbulence models"
       ]
     },
     {
@@ -2226,7 +2604,15 @@
         "Universiti Teknologi Malaysia"
       ],
       "funding": null,
-      "topics": []
+      "topics": [],
+      "authorKeywords": [
+        "Bio-energy",
+        "Biogas detonation",
+        "Biogas utilization",
+        "Equilibrium thermochemistry",
+        "Hydrogen",
+        "Hydrogen peroxide"
+      ]
     },
     {
       "id": "84921469929",
@@ -2251,6 +2637,12 @@
       "funding": null,
       "topics": [
         "Turbulence and CFD"
+      ],
+      "authorKeywords": [
+        "Erosion-corrosion",
+        "Laminar flow",
+        "Slurry seawater",
+        "Turbulent flow"
       ]
     },
     {
@@ -2276,7 +2668,8 @@
         "Cardiovascular fluid dynamics",
         "Turbulence and CFD",
         "Computational methods"
-      ]
+      ],
+      "authorKeywords": []
     },
     {
       "id": "85038637481",
@@ -2302,6 +2695,13 @@
         "Turbulence and CFD",
         "Energy and thermal engineering",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "Heat transfer",
+        "Opening ratio",
+        "Partially open cavity",
+        "RANS",
+        "Turbulent flow"
       ]
     },
     {
@@ -2326,6 +2726,13 @@
         "Cardiovascular fluid dynamics",
         "Turbulence and CFD",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "Cerebral aneurysm",
+        "computational fluid dynamics",
+        "haemodynamics",
+        "Krieger model",
+        "quasi-mechanistic model"
       ]
     },
     {
@@ -2353,6 +2760,12 @@
       "topics": [
         "Turbulence and CFD",
         "Energy and thermal engineering"
+      ],
+      "authorKeywords": [
+        "Combustor design",
+        "Flameless combustors",
+        "Gas turbine combustors",
+        "Recirculation and mixing"
       ]
     },
     {
@@ -2379,6 +2792,13 @@
       "topics": [
         "Turbulence and CFD",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "Atomization",
+        "CFD",
+        "Droplet break up",
+        "Population balance",
+        "Turbulence"
       ]
     },
     {
@@ -2407,6 +2827,12 @@
       "topics": [
         "Energy and thermal engineering",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "indoor temperature",
+        "indoor thermal comfort",
+        "PCM",
+        "thermal energy storage"
       ]
     },
     {
@@ -2435,6 +2861,14 @@
       "funding": "Japan Society for the Promotion of Science (17H01583)",
       "topics": [
         "Cardiovascular fluid dynamics"
+      ],
+      "authorKeywords": [
+        "aneurysm rupture",
+        "cerebral aneurysm",
+        "endothelial cells",
+        "mechano-miRNAs",
+        "microRNA",
+        "wall shear stress"
       ]
     },
     {
@@ -2462,6 +2896,14 @@
         "Turbulence and CFD",
         "Energy and thermal engineering",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "Asymmetric combustor",
+        "CFD",
+        "Flame dynamics",
+        "Stability",
+        "Turbulent combustion",
+        "Vortex flame"
       ]
     },
     {
@@ -2491,7 +2933,8 @@
       "topics": [
         "Cardiovascular fluid dynamics",
         "Turbulence and CFD"
-      ]
+      ],
+      "authorKeywords": []
     },
     {
       "id": "78651456577",
@@ -2516,6 +2959,11 @@
       "funding": null,
       "topics": [
         "Energy and thermal engineering"
+      ],
+      "authorKeywords": [
+        "Combustion",
+        "Explosion",
+        "Gas"
       ]
     },
     {
@@ -2535,7 +2983,8 @@
       "topics": [
         "Turbulence and CFD",
         "Computational methods"
-      ]
+      ],
+      "authorKeywords": []
     },
     {
       "id": "105045948722",
@@ -2558,6 +3007,14 @@
       "topics": [
         "Cardiovascular fluid dynamics",
         "Turbulence and CFD"
+      ],
+      "authorKeywords": [
+        "bifurcation theory",
+        "complex Ginzburg–Landau equation",
+        "fluid-structure interaction",
+        "pattern formation",
+        "steady streaming",
+        "Womersley flow"
       ]
     },
     {
@@ -2582,7 +3039,8 @@
       "funding": null,
       "topics": [
         "Turbulence and CFD"
-      ]
+      ],
+      "authorKeywords": []
     },
     {
       "id": "85035111796",
@@ -2613,6 +3071,13 @@
         "Energy and thermal engineering",
         "Ocean and renewable energy",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "Blade aerodynamics",
+        "Multiphase flow",
+        "Sandy environment",
+        "Wind energy",
+        "Wind turbine"
       ]
     },
     {
@@ -2643,6 +3108,12 @@
         "Energy and thermal engineering",
         "Ocean and renewable energy",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "CFD",
+        "Entropy generation",
+        "NACA airfoils",
+        "Wells turbine"
       ]
     },
     {
@@ -2670,6 +3141,14 @@
         "Turbulence and CFD",
         "Energy and thermal engineering",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "Co-flowing methane flame",
+        "Eddy dissipation model",
+        "Mixing controlled reactions",
+        "Pollutant formation",
+        "Turbulence",
+        "Turbulent diffusion flames"
       ]
     },
     {
@@ -2696,7 +3175,8 @@
         "Energy and thermal engineering",
         "Ocean and renewable energy",
         "Computational methods"
-      ]
+      ],
+      "authorKeywords": []
     },
     {
       "id": "79551687152",
@@ -2724,6 +3204,15 @@
         "Turbulence and CFD",
         "Energy and thermal engineering",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "Combustion",
+        "EBU",
+        "EDM",
+        "Fluent",
+        "Jet flame",
+        "OpenFOAM",
+        "Turbulent"
       ]
     },
     {
@@ -2751,6 +3240,13 @@
         "Turbulence and CFD",
         "Energy and thermal engineering",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "CFD",
+        "Combustors",
+        "Swirling flow",
+        "Turbulence",
+        "Unsteady effects"
       ]
     },
     {
@@ -2775,6 +3271,12 @@
       "funding": null,
       "topics": [
         "Energy and thermal engineering"
+      ],
+      "authorKeywords": [
+        "deflagration to detonation transition",
+        "Pulse detonation engine",
+        "Shchelkin spiral",
+        "thrust force"
       ]
     },
     {
@@ -2803,6 +3305,14 @@
         "Turbulence and CFD",
         "Energy and thermal engineering",
         "Computational methods"
+      ],
+      "authorKeywords": [
+        "CFD",
+        "Curved duct",
+        "RANS",
+        "Secondary flow",
+        "Turbulence modeling",
+        "V² f model"
       ]
     }
   ]

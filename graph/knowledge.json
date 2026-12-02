@@ -113,7 +113,13 @@
       "isPartOf": {
         "@type": "Periodical",
         "name": "Scientific Reports"
-      }
+      },
+      "keywords": [
+        "Blood anisotropy",
+        "Endothelial cells",
+        "PicoNewton forces",
+        "Womersley flow"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -680,7 +686,14 @@
           "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/intracranial-aneurysm-cfd/#concept"
         }
       ],
-      "url": "https://doi.org/10.1177/0271678x19854640"
+      "url": "https://doi.org/10.1177/0271678x19854640",
+      "keywords": [
+        "Cerebral aneurysm",
+        "cerebrovascular blood flow",
+        "CFD",
+        "fluid dynamics",
+        "non-Newtonian fluids"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -744,7 +757,13 @@
           "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/wells-turbine-wave-energy/#concept"
         }
       ],
-      "url": "https://doi.org/10.1002/er.3583"
+      "url": "https://doi.org/10.1002/er.3583",
+      "keywords": [
+        "CFD",
+        "oscillating water column",
+        "wave energy",
+        "Wells turbine"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -777,7 +796,14 @@
           "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/wells-turbine-wave-energy/#concept"
         }
       ],
-      "url": "https://doi.org/10.1016/j.renene.2015.09.045"
+      "url": "https://doi.org/10.1016/j.renene.2015.09.045",
+      "keywords": [
+        "CFD",
+        "Entropy generation",
+        "NACA airfoils",
+        "Sinusoidal wave",
+        "Wells turbine"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -810,7 +836,15 @@
           "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/wells-turbine-wave-energy/#concept"
         }
       ],
-      "url": "https://doi.org/10.1016/j.oceaneng.2017.03.010"
+      "url": "https://doi.org/10.1016/j.oceaneng.2017.03.010",
+      "keywords": [
+        "Entropy generation",
+        "Large Eddy simulation",
+        "Passive flow control method",
+        "Sinusoidal flow",
+        "Stall regime",
+        "Wells turbine"
+      ]
     },
     {
       "@type": "DefinedTerm",
@@ -847,7 +881,13 @@
           "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/phase-change-materials-buildings/#concept"
         }
       ],
-      "url": "https://doi.org/10.1002/er.4000"
+      "url": "https://doi.org/10.1002/er.4000",
+      "keywords": [
+        "indoor temperature",
+        "indoor thermal comfort",
+        "PCM",
+        "thermal energy storage"
+      ]
     },
     {
       "@type": "DefinedTerm",
@@ -881,7 +921,12 @@
           "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/thermoelectric-waste-heat-recovery/#concept"
         }
       ],
-      "url": "https://doi.org/10.1007/s12239-008-0020-y"
+      "url": "https://doi.org/10.1007/s12239-008-0020-y",
+      "keywords": [
+        "Automotive waste heat recovery",
+        "Energy management",
+        "Thermoelectric power generation"
+      ]
     },
     {
       "@type": "DefinedTerm",
@@ -909,7 +954,15 @@
           "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/nonlinear-pulsatile-flow/#concept"
         }
       ],
-      "url": "https://doi.org/10.1088/1873-7005/ae7abc"
+      "url": "https://doi.org/10.1088/1873-7005/ae7abc",
+      "keywords": [
+        "bifurcation theory",
+        "complex Ginzburg–Landau equation",
+        "fluid-structure interaction",
+        "pattern formation",
+        "steady streaming",
+        "Womersley flow"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -946,7 +999,15 @@
         "@type": "Periodical",
         "name": "Medical Engineering and Physics"
       },
-      "url": "https://doi.org/10.1016/j.medengphy.2025.104381"
+      "url": "https://doi.org/10.1016/j.medengphy.2025.104381",
+      "keywords": [
+        "Elastic phantom",
+        "PIV",
+        "Turbulent kinetic energy",
+        "Wall compliance",
+        "Wall shear stress",
+        "Wall shear stress gradient"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -968,7 +1029,15 @@
         "@type": "Periodical",
         "name": "International Journal for the Semiotics of Law"
       },
-      "url": "https://doi.org/10.1007/s11196-025-10300-0"
+      "url": "https://doi.org/10.1007/s11196-025-10300-0",
+      "keywords": [
+        "Abortion rulings",
+        "Appraisal Theory",
+        "Egyptian Court of Cassation",
+        "Frame semantics",
+        "Judicial authority",
+        "Natural Language Processing"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -1051,7 +1120,15 @@
         "@type": "Periodical",
         "name": "Proceedings of the Institution of Mechanical Engineers, Part L: Journal of Materials: Design and Applications"
       },
-      "url": "https://doi.org/10.1177/14644207221080115"
+      "url": "https://doi.org/10.1177/14644207221080115",
+      "keywords": [
+        "Bone Marrow",
+        "Bone Remodelling",
+        "Fluid Structure Interaction",
+        "Shear Stress",
+        "Stiffness",
+        "Trabecular Bone"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -1151,7 +1228,14 @@
         "@type": "Periodical",
         "name": "Proceedings of the Institution of Mechanical Engineers, Part H: Journal of Engineering in Medicine"
       },
-      "url": "https://doi.org/10.1177/0954411920917531"
+      "url": "https://doi.org/10.1177/0954411920917531",
+      "keywords": [
+        "Cerebral aneurysm",
+        "computational fluid dynamics",
+        "haemodynamics",
+        "Krieger model",
+        "quasi-mechanistic model"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -1185,7 +1269,15 @@
         "@type": "Periodical",
         "name": "Journal of Cellular Physiology"
       },
-      "url": "https://doi.org/10.1002/jcp.29436"
+      "url": "https://doi.org/10.1002/jcp.29436",
+      "keywords": [
+        "aneurysm rupture",
+        "cerebral aneurysm",
+        "endothelial cells",
+        "mechano-miRNAs",
+        "microRNA",
+        "wall shear stress"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -1213,7 +1305,13 @@
         "@type": "Periodical",
         "name": "Environmental Progress and Sustainable Energy"
       },
-      "url": "https://doi.org/10.1002/ep.13362"
+      "url": "https://doi.org/10.1002/ep.13362",
+      "keywords": [
+        "electricity",
+        "exergy",
+        "hydropower plant",
+        "renewable energy"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -1235,7 +1333,14 @@
         "@type": "Periodical",
         "name": "Journal of Advanced Research in Fluid Mechanics and Thermal Sciences"
       },
-      "url": "https://doi.org/10.37934/arfmts.69.1.148162"
+      "url": "https://doi.org/10.37934/arfmts.69.1.148162",
+      "keywords": [
+        "Average wall shear stress",
+        "CFD",
+        "Non-Newtonian fluid",
+        "Pressure drop",
+        "Shear rate"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -1322,7 +1427,14 @@
         "@type": "Periodical",
         "name": "Medical and Biological Engineering and Computing"
       },
-      "url": "https://doi.org/10.1007/s11517-018-1926-9"
+      "url": "https://doi.org/10.1007/s11517-018-1926-9",
+      "keywords": [
+        "Blood rheology",
+        "Blood viscosity",
+        "Doppler ultrasound",
+        "Intracranial hemodynamics",
+        "Non-Newtonian flow"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -1363,7 +1475,13 @@
         "@type": "Periodical",
         "name": "Acta Astronautica"
       },
-      "url": "https://doi.org/10.1016/j.actaastro.2018.07.054"
+      "url": "https://doi.org/10.1016/j.actaastro.2018.07.054",
+      "keywords": [
+        "Combustor design",
+        "Flameless combustors",
+        "Gas turbine combustors",
+        "Recirculation and mixing"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -1391,7 +1509,14 @@
         "@type": "Periodical",
         "name": "Jurnal Teknologi"
       },
-      "url": "https://doi.org/10.11113/jt.v79.11877"
+      "url": "https://doi.org/10.11113/jt.v79.11877",
+      "keywords": [
+        "Blade aerodynamics",
+        "Multiphase flow",
+        "Sandy environment",
+        "Wind energy",
+        "Wind turbine"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -1422,7 +1547,14 @@
         "@type": "Periodical",
         "name": "Renewable and Sustainable Energy Reviews"
       },
-      "url": "https://doi.org/10.1016/j.rser.2017.05.077"
+      "url": "https://doi.org/10.1016/j.rser.2017.05.077",
+      "keywords": [
+        "Combined-cycle power plant",
+        "Efficiency",
+        "Energy",
+        "Energy analysis",
+        "Fuel"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -1444,7 +1576,14 @@
         "@type": "Periodical",
         "name": "Thermal Science"
       },
-      "url": "https://doi.org/10.2298/tsci150309126a"
+      "url": "https://doi.org/10.2298/tsci150309126a",
+      "keywords": [
+        "Heat transfer",
+        "Opening ratio",
+        "Partially open cavity",
+        "RANS",
+        "Turbulent flow"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -1469,7 +1608,13 @@
         "@type": "Periodical",
         "name": "Proceedings of the Institution of Mechanical Engineers Part M: Journal of Engineering for the Maritime Environment"
       },
-      "url": "https://doi.org/10.1177/1475090216632017"
+      "url": "https://doi.org/10.1177/1475090216632017",
+      "keywords": [
+        "Computational fluid dynamics",
+        "Numerical simulation",
+        "Subsea pipeline",
+        "Turbulence models"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -1503,7 +1648,14 @@
         "@type": "Periodical",
         "name": "Energy Procedia"
       },
-      "url": "https://doi.org/10.1016/j.egypro.2017.07.143"
+      "url": "https://doi.org/10.1016/j.egypro.2017.07.143",
+      "keywords": [
+        "Angel of Attack",
+        "Blade performance",
+        "CFD",
+        "marine current turbines",
+        "NACA foil"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -1528,7 +1680,14 @@
         "@type": "Periodical",
         "name": "Alexandria Engineering Journal"
       },
-      "url": "https://doi.org/10.1016/j.aej.2016.09.013"
+      "url": "https://doi.org/10.1016/j.aej.2016.09.013",
+      "keywords": [
+        "CFD",
+        "Finite volume method",
+        "GPU accelerated",
+        "Lid-driven cavity flow",
+        "Numerical method"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -1553,7 +1712,16 @@
         "@type": "Periodical",
         "name": "26th International Conference on Computer Theory and Applications, ICCTA 2016 - Proceedings"
       },
-      "url": "https://doi.org/10.1109/iccta40200.2016.9512940"
+      "url": "https://doi.org/10.1109/iccta40200.2016.9512940",
+      "keywords": [
+        "Acceleration",
+        "CFD",
+        "Finite Volume",
+        "Lid-Driven Cavity flow",
+        "Linear equation solver",
+        "OpenMP",
+        "parallelization"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -1578,7 +1746,14 @@
         "@type": "Periodical",
         "name": "Applied Thermal Engineering"
       },
-      "url": "https://doi.org/10.1016/j.applthermaleng.2016.02.014"
+      "url": "https://doi.org/10.1016/j.applthermaleng.2016.02.014",
+      "keywords": [
+        "Entropy generation",
+        "Heat exchangers",
+        "Matlab",
+        "Nonlinear regression",
+        "Swirl flow"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -1606,7 +1781,13 @@
         "@type": "Periodical",
         "name": "International Journal of Energy Research"
       },
-      "url": "https://doi.org/10.1002/er.3580"
+      "url": "https://doi.org/10.1002/er.3580",
+      "keywords": [
+        "blade aerodynamics",
+        "blade erosion",
+        "surface roughness",
+        "wind turbine"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -1637,7 +1818,12 @@
         "@type": "Periodical",
         "name": "Solar Energy"
       },
-      "url": "https://doi.org/10.1016/j.solener.2016.07.017"
+      "url": "https://doi.org/10.1016/j.solener.2016.07.017",
+      "keywords": [
+        "Greenhouse",
+        "Humidification-dehumidification",
+        "TPV"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -1662,7 +1848,13 @@
         "@type": "Periodical",
         "name": "SIMULATION"
       },
-      "url": "https://doi.org/10.1177/0037549714528046"
+      "url": "https://doi.org/10.1177/0037549714528046",
+      "keywords": [
+        "air quality",
+        "flow structure",
+        "pollutant dispersion",
+        "Urban street canyon"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -1696,7 +1888,13 @@
         "@type": "Periodical",
         "name": "Renewable and Sustainable Energy Reviews"
       },
-      "url": "https://doi.org/10.1016/j.rser.2014.01.079"
+      "url": "https://doi.org/10.1016/j.rser.2014.01.079",
+      "keywords": [
+        "Biomass",
+        "Flameless combustion",
+        "Ignition time",
+        "Mass loss"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -1715,7 +1913,13 @@
         "@type": "Periodical",
         "name": "Applied Thermal Engineering"
       },
-      "url": "https://doi.org/10.1016/j.applthermaleng.2014.05.059"
+      "url": "https://doi.org/10.1016/j.applthermaleng.2014.05.059",
+      "keywords": [
+        "CFD",
+        "Entropy generation",
+        "Swirl intensity",
+        "Turbulence modeling"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -1743,7 +1947,13 @@
         "@type": "Periodical",
         "name": "Energy Procedia"
       },
-      "url": "https://doi.org/10.1016/j.egypro.2014.06.099"
+      "url": "https://doi.org/10.1016/j.egypro.2014.06.099",
+      "keywords": [
+        "CFD",
+        "Entropy generation",
+        "NACA airfoils",
+        "Wells turbine"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -1768,7 +1978,13 @@
         "@type": "Periodical",
         "name": "International Journal of Mechanical and Materials Engineering"
       },
-      "url": "https://doi.org/10.1186/s40712-014-0022-7"
+      "url": "https://doi.org/10.1186/s40712-014-0022-7",
+      "keywords": [
+        "Erosion-corrosion",
+        "Laminar flow",
+        "Slurry seawater",
+        "Turbulent flow"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -1790,7 +2006,13 @@
         "@type": "Periodical",
         "name": "Energy Conversion and Management"
       },
-      "url": "https://doi.org/10.1016/j.enconman.2014.05.093"
+      "url": "https://doi.org/10.1016/j.enconman.2014.05.093",
+      "keywords": [
+        "Entropy",
+        "Nuclear reactor",
+        "Rayleigh number",
+        "Second law analysis"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -1809,7 +2031,15 @@
         "@type": "Periodical",
         "name": "Applied Mechanics and Materials"
       },
-      "url": "https://doi.org/10.4028/www.scientific.net/amm.388.280"
+      "url": "https://doi.org/10.4028/www.scientific.net/amm.388.280",
+      "keywords": [
+        "Combustion model",
+        "Entropy",
+        "Laminar flamelet model",
+        "Numerical analysis",
+        "PDF",
+        "Turbulence"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -1834,7 +2064,13 @@
         "@type": "Periodical",
         "name": "AIP Conference Proceedings"
       },
-      "url": "https://doi.org/10.1063/1.4704240"
+      "url": "https://doi.org/10.1063/1.4704240",
+      "keywords": [
+        "Eddy Dissipation Model",
+        "Non-premixed",
+        "Presumed Probability Density Function (PDF) Model",
+        "Turbulent combustion simulation"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -1859,7 +2095,14 @@
         "@type": "Periodical",
         "name": "Applied Mathematical Modelling"
       },
-      "url": "https://doi.org/10.1016/j.apm.2011.11.082"
+      "url": "https://doi.org/10.1016/j.apm.2011.11.082",
+      "keywords": [
+        "CFD",
+        "Decaying vortex",
+        "OpenFOAM ®",
+        "Turbulence modeling",
+        "Vortex flow"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -1881,7 +2124,13 @@
         "@type": "Periodical",
         "name": "AIP Conference Proceedings"
       },
-      "url": "https://doi.org/10.1063/1.4704344"
+      "url": "https://doi.org/10.1063/1.4704344",
+      "keywords": [
+        "deflagration to detonation transition",
+        "Pulse detonation engine",
+        "Shchelkin spiral",
+        "thrust force"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -1900,7 +2149,13 @@
         "@type": "Periodical",
         "name": "International Communications in Heat and Mass Transfer"
       },
-      "url": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.020"
+      "url": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.020",
+      "keywords": [
+        "Hydrogen enriched combustion",
+        "Laminar flamelet model",
+        "Numerical simulation",
+        "Swirling flame"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -1922,7 +2177,13 @@
         "@type": "Periodical",
         "name": "AIP Conference Proceedings"
       },
-      "url": "https://doi.org/10.1063/1.4704242"
+      "url": "https://doi.org/10.1063/1.4704242",
+      "keywords": [
+        "combustion",
+        "flame aerodynamics",
+        "Large eddy simulation",
+        "vortex"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -1947,7 +2208,14 @@
         "@type": "Periodical",
         "name": "International Communications in Heat and Mass Transfer"
       },
-      "url": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.009"
+      "url": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.009",
+      "keywords": [
+        "CFD",
+        "Eddy dissipation model",
+        "OpenFOAM",
+        "Radiation heat transfer",
+        "Turbulent combustion"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -1966,7 +2234,12 @@
         "@type": "Periodical",
         "name": "Energy Policy"
       },
-      "url": "https://doi.org/10.1016/j.enpol.2011.03.034"
+      "url": "https://doi.org/10.1016/j.enpol.2011.03.034",
+      "keywords": [
+        "Energy management",
+        "Malaysian road transport",
+        "Wind energy"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -2023,7 +2296,15 @@
         "@type": "Periodical",
         "name": "International Communications in Heat and Mass Transfer"
       },
-      "url": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001"
+      "url": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001",
+      "keywords": [
+        "Asymmetric combustor",
+        "CFD",
+        "Flame dynamics",
+        "Stability",
+        "Turbulent combustion",
+        "Vortex flame"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -2051,7 +2332,16 @@
         "@type": "Periodical",
         "name": "International Communications in Heat and Mass Transfer"
       },
-      "url": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.012"
+      "url": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.012",
+      "keywords": [
+        "Combustion",
+        "EBU",
+        "EDM",
+        "Fluent",
+        "Jet flame",
+        "OpenFOAM",
+        "Turbulent"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -2079,7 +2369,16 @@
         "@type": "Periodical",
         "name": "International Communications in Heat and Mass Transfer"
       },
-      "url": "https://doi.org/10.1016/j.icheatmasstransfer.2011.05.017"
+      "url": "https://doi.org/10.1016/j.icheatmasstransfer.2011.05.017",
+      "keywords": [
+        "Combustors",
+        "LES",
+        "RANS",
+        "Recirculation zone",
+        "Swirler",
+        "Turbulence",
+        "Vortex"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -2107,7 +2406,14 @@
         "@type": "Periodical",
         "name": "International Communications in Heat and Mass Transfer"
       },
-      "url": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.003"
+      "url": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.003",
+      "keywords": [
+        "Atomization",
+        "CFD",
+        "Droplet break-up",
+        "Population balance",
+        "Turbulence"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -2129,7 +2435,14 @@
         "@type": "Periodical",
         "name": "AIP Conference Proceedings"
       },
-      "url": "https://doi.org/10.1063/1.3464941"
+      "url": "https://doi.org/10.1063/1.3464941",
+      "keywords": [
+        "CFD",
+        "Combustion",
+        "Eddy dissipation model",
+        "Non-premixed flames",
+        "Turbulence modeling"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -2154,7 +2467,14 @@
         "@type": "Periodical",
         "name": "Proceedings of the 2010 International Conference on Mechanical, Industrial, and Manufacturing Technologies, MIMT 2010"
       },
-      "url": "https://doi.org/10.1115/1.859544.paper78"
+      "url": "https://doi.org/10.1115/1.859544.paper78",
+      "keywords": [
+        "CFD",
+        "Combustors",
+        "Swirling flow",
+        "Turbulence",
+        "Unsteady effects"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -2182,7 +2502,14 @@
         "@type": "Periodical",
         "name": "International Communications in Heat and Mass Transfer"
       },
-      "url": "https://doi.org/10.1016/j.icheatmasstransfer.2010.06.021"
+      "url": "https://doi.org/10.1016/j.icheatmasstransfer.2010.06.021",
+      "keywords": [
+        "Flow in open cylindrical cavities",
+        "Lid-driven cavity",
+        "Shear driven cavity flow",
+        "Turbulence modeling",
+        "Vortex flow"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -2207,7 +2534,15 @@
         "@type": "Periodical",
         "name": "International Communications in Heat and Mass Transfer"
       },
-      "url": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.008"
+      "url": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.008",
+      "keywords": [
+        "Co-flowing methane flame",
+        "Eddy dissipation model",
+        "Mixing controlled reactions",
+        "Pollutant formation",
+        "Turbulence",
+        "Turbulent diffusion flames"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -2232,7 +2567,11 @@
         "@type": "Periodical",
         "name": "AIP Conference Proceedings"
       },
-      "url": "https://doi.org/10.1063/1.3464861"
+      "url": "https://doi.org/10.1063/1.3464861",
+      "keywords": [
+        "Combustion",
+        "Kernel Growth"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -2257,7 +2596,14 @@
         "@type": "Periodical",
         "name": "Proceedings of the 2010 International Conference on Mechanical, Industrial, and Manufacturing Technologies, MIMT 2010"
       },
-      "url": "https://doi.org/10.1115/1.859544.paper79"
+      "url": "https://doi.org/10.1115/1.859544.paper79",
+      "keywords": [
+        "Atomization",
+        "CFD",
+        "Droplet break up",
+        "Population balance",
+        "Turbulence"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -2279,7 +2625,17 @@
         "@type": "Periodical",
         "name": "Journal of Applied Sciences"
       },
-      "url": "https://doi.org/10.3923/jas.2010.1476.1480"
+      "url": "https://doi.org/10.3923/jas.2010.1476.1480",
+      "keywords": [
+        "Boltmann equation",
+        "CFD",
+        "Computational methods",
+        "DSMC",
+        "Gaseous detonation",
+        "Knudsen number",
+        "Molecular physics",
+        "Physical chemistry"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -2304,7 +2660,14 @@
         "@type": "Periodical",
         "name": "AIP Conference Proceedings"
       },
-      "url": "https://doi.org/10.1063/1.3464845"
+      "url": "https://doi.org/10.1063/1.3464845",
+      "keywords": [
+        "flame dynamics",
+        "swirling combustion",
+        "turbulence combustion interaction",
+        "Vortex flames",
+        "whirling flames"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -2329,7 +2692,15 @@
         "@type": "Periodical",
         "name": "Engineering Applications of Computational Fluid Mechanics"
       },
-      "url": "https://doi.org/10.1080/19942060.2009.11015291"
+      "url": "https://doi.org/10.1080/19942060.2009.11015291",
+      "keywords": [
+        "CFD",
+        "Flow conditioning",
+        "Flow straightener",
+        "Turbulence modeling",
+        "Turbulent flow",
+        "Zanker plate"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -2354,7 +2725,15 @@
         "@type": "Periodical",
         "name": "International Communications in Heat and Mass Transfer"
       },
-      "url": "https://doi.org/10.1016/j.icheatmasstransfer.2009.06.013"
+      "url": "https://doi.org/10.1016/j.icheatmasstransfer.2009.06.013",
+      "keywords": [
+        "CFD",
+        "Gas turbine",
+        "Recirculation zone",
+        "Swirl number",
+        "Swirling flow",
+        "Vane swirler"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -2373,7 +2752,12 @@
         "@type": "Periodical",
         "name": "Thermal Science"
       },
-      "url": "https://doi.org/10.2298/tsci0903165s"
+      "url": "https://doi.org/10.2298/tsci0903165s",
+      "keywords": [
+        "Thermoelectric generator",
+        "Thermoelectrics",
+        "Waste heat recovery"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -2398,7 +2782,14 @@
         "@type": "Periodical",
         "name": "2009 International Conference on Signal Processing Systems, ICSPS 2009"
       },
-      "url": "https://doi.org/10.1109/icsps.2009.191"
+      "url": "https://doi.org/10.1109/icsps.2009.191",
+      "keywords": [
+        "CFD",
+        "Computer experiments",
+        "Discontinuity",
+        "Simulation",
+        "Taylor-Couette flow"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -2423,7 +2814,15 @@
         "@type": "Periodical",
         "name": "Energy Conversion and Management"
       },
-      "url": "https://doi.org/10.1016/j.enconman.2007.12.032"
+      "url": "https://doi.org/10.1016/j.enconman.2007.12.032",
+      "keywords": [
+        "Costing",
+        "Energy saving",
+        "Multiple circuit system",
+        "Roof top bus air conditioning",
+        "Steady state",
+        "Thermal comfort"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -2470,7 +2869,13 @@
       "isPartOf": {
         "@type": "Periodical",
         "name": "International Journal of Mechanical and Materials Engineering"
-      }
+      },
+      "keywords": [
+        "CFD",
+        "Enhanced heat transfer",
+        "Internal longitudinal fins",
+        "Turbulent flow"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -2498,7 +2903,15 @@
       "isPartOf": {
         "@type": "Periodical",
         "name": "International Journal of Mechanical and Materials Engineering"
-      }
+      },
+      "keywords": [
+        "Costing",
+        "Eneryg saving",
+        "Multiple-cicuit system",
+        "Roof-top bus air-conditioning",
+        "Steady-state",
+        "Thermal comfort"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -2517,7 +2930,15 @@
       "isPartOf": {
         "@type": "Periodical",
         "name": "CFD Letters"
-      }
+      },
+      "keywords": [
+        "Combustion model",
+        "Entropy",
+        "Laminar flamelet model",
+        "Numerical analysis",
+        "PDF",
+        "Turbulence"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -2542,7 +2963,13 @@
       "isPartOf": {
         "@type": "Periodical",
         "name": "International Conference on Theoretical and Applied Mechanics, International Conference on Fluid Mechanics and Heat and Mass Transfer - Proceedings"
-      }
+      },
+      "keywords": [
+        "Detonation",
+        "Diluents gas",
+        "Natural gas",
+        "Single pulse combustion"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -2570,7 +2997,15 @@
       "isPartOf": {
         "@type": "Periodical",
         "name": "Proceedings of the 9th WSEAS International Conference on Applications of Computer Engineering, ACE '10"
-      }
+      },
+      "keywords": [
+        "High altitude aircrafts",
+        "Hypersonic propulsion",
+        "Ionospheric flight",
+        "Pulse detonation engine",
+        "Supersonic jet",
+        "Turbulent mixing"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -2592,7 +3027,14 @@
       "isPartOf": {
         "@type": "Periodical",
         "name": "CFD Letters"
-      }
+      },
+      "keywords": [
+        "Blood rheology models",
+        "Computational fluid dynamics (CFD)",
+        "Hemodynamics",
+        "Intracranial aneurysms",
+        "Patient-specific models"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -2614,7 +3056,13 @@
       "isPartOf": {
         "@type": "Periodical",
         "name": "International Journal of Mechanical and Materials Engineering"
-      }
+      },
+      "keywords": [
+        "Pollutant dispersions",
+        "Symmetric",
+        "Urban street canyon",
+        "Wind flow fields"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -2639,7 +3087,14 @@
       "isPartOf": {
         "@type": "Periodical",
         "name": "CFD Letters"
-      }
+      },
+      "keywords": [
+        "Dissipation rate equation",
+        "Eddy viscosity models",
+        "RNG k-epsilon",
+        "Turbulence modelling",
+        "Vortex flow"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -2664,7 +3119,14 @@
       "isPartOf": {
         "@type": "Periodical",
         "name": "International Journal of Mechanical and Materials Engineering"
-      }
+      },
+      "keywords": [
+        "CFD",
+        "Laminar to turbulent transition",
+        "LES",
+        "Transitional flow",
+        "Turbulence model"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -2689,7 +3151,14 @@
       "isPartOf": {
         "@type": "Periodical",
         "name": "Journal of Advanced Research in Fluid Mechanics and Thermal Sciences"
-      }
+      },
+      "keywords": [
+        "Cavity flows",
+        "Cfd",
+        "Drag reduction",
+        "Trapped vortex combustors",
+        "Turbulent modelling"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -2714,7 +3183,14 @@
       "isPartOf": {
         "@type": "Periodical",
         "name": "CFD Letters"
-      }
+      },
+      "keywords": [
+        "CFD",
+        "RANS",
+        "Swirl flow",
+        "Sydney swirl burner",
+        "Turbulence models"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -2739,7 +3215,15 @@
       "isPartOf": {
         "@type": "Periodical",
         "name": "International Conference on Theoretical and Applied Mechanics, International Conference on Fluid Mechanics and Heat and Mass Transfer - Proceedings"
-      }
+      },
+      "keywords": [
+        "Bio-energy",
+        "Biogas detonation",
+        "Biogas utilization",
+        "Equilibrium thermochemistry",
+        "Hydrogen",
+        "Hydrogen peroxide"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -2764,7 +3248,12 @@
       "isPartOf": {
         "@type": "Periodical",
         "name": "International Journal of Mechanical and Materials Engineering"
-      }
+      },
+      "keywords": [
+        "Combustion",
+        "Explosion",
+        "Gas"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -2808,7 +3297,15 @@
       "isPartOf": {
         "@type": "Periodical",
         "name": "International Conference on Theoretical and Applied Mechanics, International Conference on Fluid Mechanics and Heat and Mass Transfer - Proceedings"
-      }
+      },
+      "keywords": [
+        "CFD",
+        "Curved duct",
+        "RANS",
+        "Secondary flow",
+        "Turbulence modeling",
+        "V² f model"
+      ]
     },
     {
       "@type": "Person",

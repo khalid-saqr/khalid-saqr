@@ -4,3 +4,6 @@ The canonical biography is unchanged in structure and retains its person identif
 
 ## Scopus update (2026-12-02)
 The 87-document CSV snapshot is separate from the original 86-record bibliography. Raw licensed exports remain private. The newest DOI is recorded in a supplement and included by the harvester. The aggregate impact page discloses the one-citation discrepancy and distinguishes the future-year bucket from measured annual counts. Five original research guides target documented high-impact subjects; search volumes are unmeasured. Do not claim incoming citation identities from outbound reference strings.
+
+## Publication discovery and collaboration update
+All 87 publication IDs matched the supplied CSV. The catalogue exposes bibliographic records, 106 co-author IDs, historical affiliation countries, selected institutions, 27 funding metadata records and supplied author keywords. Google Scholar's live profile was inaccessible on 2026-12-02; the dated owner-reported 3,807 citations and h-index 37 are shown separately. Full source abstracts, outgoing references and author-affiliation strings remain in the private workspace; do not confuse outgoing references with incoming citations. No search rankings are claimed.
