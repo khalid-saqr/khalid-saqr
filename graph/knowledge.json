@@ -17,14 +17,16 @@
       "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/blood-flow-turbulence/#concept",
       "name": "Is blood flow laminar or turbulent?",
       "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/blood-flow-turbulence/",
-      "description": "The physics of physiological blood flow, evidence for non-Kolmogorov turbulence, and the research of Khalid Saqr and collaborators."
+      "description": "The physics of physiological blood flow, evidence for non-Kolmogorov turbulence, and the research of Khalid Saqr and collaborators.",
+      "alternateName": "هل تدفق الدم صفحي أم مضطرب؟"
     },
     {
       "@type": "DefinedTerm",
       "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/womersley-flow/#concept",
       "name": "What is Womersley flow?",
       "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/womersley-flow/",
-      "description": "Pulsatile flow physics, the Womersley number and Khalid Saqr’s research on anisotropy and arterial spectral redistribution."
+      "description": "Pulsatile flow physics, the Womersley number and Khalid Saqr’s research on anisotropy and arterial spectral redistribution.",
+      "alternateName": "ما هو تدفق وومرسلي؟"
     },
     {
       "@type": "ScholarlyArticle",
@@ -111,6 +113,503 @@
       "about": [
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/womersley-flow/#concept"
+        }
+      ]
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.amazon.com/dp/B0CMK5QNW5",
+      "name": "Innovation Fast Forward: Mining Human Ingenuity for Knowledge Capital",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+      },
+      "datePublished": "2023",
+      "url": "https://www.amazon.com/dp/B0CMK5QNW5",
+      "isbn": "9798853630239",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ASIN",
+        "value": "B0CMK5QNW5"
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/works/#knowledge-sentinels-intellectual-property-guide-for-academics",
+      "name": "Knowledge Sentinels: Intellectual Property Guide for Academics",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+      },
+      "datePublished": "2023"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/works/#turbulent-vortex-flames-aerodynamics-and-thermochemistry-of-turbulent-confined-vortex-flames",
+      "name": "Turbulent Vortex Flames: Aerodynamics and Thermochemistry of Turbulent Confined Vortex Flames",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+      },
+      "datePublished": "2011"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.amazon.com/dp/B0F8NH9ZSS",
+      "name": "Self-debug Your Mind: It Takes Courage and AI",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+      },
+      "datePublished": "2025",
+      "url": "https://www.amazon.com/dp/B0F8NH9ZSS",
+      "isbn": "9798283802404",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ASIN",
+        "value": "B0F8NH9ZSS"
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.amazon.com/dp/B0FPD6YWYZ",
+      "name": "AllMind Society",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+      },
+      "datePublished": "2025",
+      "url": "https://www.amazon.com/dp/B0FPD6YWYZ",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ASIN",
+        "value": "B0FPD6YWYZ"
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.amazon.com/dp/B0GCVNS4QR",
+      "name": "Kinetic Markets: Financial Mechanics of Liquidity, Volatility, and Risk",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+      },
+      "datePublished": "2025",
+      "url": "https://www.amazon.com/dp/B0GCVNS4QR",
+      "isbn": "9798241480088",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ASIN",
+        "value": "B0GCVNS4QR"
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.amazon.com/dp/B0H3DWP3SP",
+      "name": "Adjoint Thinking: How to Think with Machines Without Losing Your Mind",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+      },
+      "datePublished": "2026",
+      "url": "https://www.amazon.com/dp/B0H3DWP3SP",
+      "isbn": "9798199140843",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ASIN",
+        "value": "B0H3DWP3SP"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://ksaqr.medium.com/why-ai-is-making-us-worse-at-thinking-and-how-to-fix-it-2952d4ee6348",
+      "name": "Why AI is Making Us Worse at Thinking (and How to Fix It)",
+      "url": "https://ksaqr.medium.com/why-ai-is-making-us-worse-at-thinking-and-how-to-fix-it-2952d4ee6348",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Medium"
+      },
+      "about": "AI-assisted reasoning"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://ksaqr.medium.com/ai-will-never-save-science-from-fraud-75daee5115a7",
+      "name": "AI Will Never Save Science From Fraud",
+      "url": "https://ksaqr.medium.com/ai-will-never-save-science-from-fraud-75daee5115a7",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Medium"
+      },
+      "about": "Research integrity"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://ksaqr.medium.com/responsible-ai-can-egypt-walk-the-talk-0a728bc55ae7",
+      "name": "Responsible AI — Can Egypt Walk the Talk?",
+      "url": "https://ksaqr.medium.com/responsible-ai-can-egypt-walk-the-talk-0a728bc55ae7",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Medium"
+      },
+      "about": "Responsible AI"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://ksaqr.medium.com/trl-5-and-other-dangerous-places-157a7e588b2e",
+      "name": "TRL-5 and Other Dangerous Places",
+      "url": "https://ksaqr.medium.com/trl-5-and-other-dangerous-places-157a7e588b2e",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Medium"
+      },
+      "about": "Technology readiness"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://scholarlykitchen.sspnet.org/2025/12/03/guest-post-building-an-intelligence-infrastructure-for-science/",
+      "name": "Building an Intelligence Infrastructure for Science",
+      "url": "https://scholarlykitchen.sspnet.org/2025/12/03/guest-post-building-an-intelligence-infrastructure-for-science/",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Gareth Dyke"
+        }
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Scholarly Kitchen"
+      },
+      "about": "Scientific intelligence; with Gareth Dyke"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://www.linkedin.com/posts/khalidsaqr_marketstructure-liquidity-quantitativefinance-activity-7424313775488507904-CgoC",
+      "name": "Cavitation in Markets: When Liquidity Evaporates",
+      "url": "https://www.linkedin.com/posts/khalidsaqr_marketstructure-liquidity-quantitativefinance-activity-7424313775488507904-CgoC",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "LinkedIn"
+      },
+      "about": "Market liquidity"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://www.linkedin.com/posts/khalidsaqr_quantitativefinance-marketmicrostructure-activity-7438809721899253760-Sv_y",
+      "name": "Kinetic Markets: Measuring Market Viscosity and Endogenous Feedback",
+      "url": "https://www.linkedin.com/posts/khalidsaqr_quantitativefinance-marketmicrostructure-activity-7438809721899253760-Sv_y",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "LinkedIn"
+      },
+      "about": "Market microstructure"
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.23486783",
+      "name": "Reproducibility dataset for \"Lamb-Vector Similarity and Endothelial-Scale Forcing in Pulsatile Arterial Flow\"",
+      "url": "https://doi.org/10.5281/zenodo.23486783",
+      "creator": [
+        {
+          "@type": "Person",
+          "name": "Hamouda, Mohamed"
+        },
+        {
+          "@type": "Person",
+          "name": "Seitz, Hermann"
+        },
+        {
+          "@type": "Person",
+          "name": "Yamin, Muhammad Asad"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.23811636",
+      "name": "Cardioacoustic mechanical input to the arterial endothelium: a VascuQuest virtual-population dataset",
+      "url": "https://doi.org/10.5281/zenodo.23811636",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.23604523",
+      "name": "Reproducibility dataset for: Experimental validation of spectral redistribution signatures in intracranial aneurysm and aortic valve flow",
+      "url": "https://doi.org/10.5281/zenodo.23604523",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.7910/dvn/bvfr7d",
+      "name": "Dataset and code for \"Scale-Aware Stochastic Closure of Ocean Relative Dispersion\"",
+      "url": "https://doi.org/10.7910/dvn/bvfr7d",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://doi.org/10.5281/zenodo.23484907",
+      "name": "OFVD: Objective finite-volume deformation analysis and tomographic-PIV reproducibility package",
+      "url": "https://doi.org/10.5281/zenodo.23484907",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.23460633",
+      "name": "Supporting data and computational notebooks for \"Atmospheric turbulence intermittency exceeds predictions from local Gaussian state mixtures\"",
+      "url": "https://doi.org/10.5281/zenodo.23460633",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.23125159",
+      "name": "Supporting Data and Analysis for \"Fundamental-mode closure reveals distinct nonlinear transport states downstream of aortic valves\"",
+      "url": "https://doi.org/10.5281/zenodo.23125159",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.23112597",
+      "name": "Reproducibility package for bidirectional interscale energy transfer in intracranial blood flow",
+      "url": "https://doi.org/10.5281/zenodo.23112597",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://doi.org/10.5281/zenodo.22933783",
+      "name": "Reproducibility package for \"When is a temporal harmonic experimentally observable in repeated-cycle PIV?\"",
+      "url": "https://doi.org/10.5281/zenodo.22933783",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.22182330",
+      "name": "Harmonic information required to preserve cyclic arterial pressure–deformation work in a virtual population: dataset and reproducibility archive",
+      "url": "https://doi.org/10.5281/zenodo.22182330",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.22166094",
+      "name": "VascularAge: Executed Evidence From the In-Silico Trial of Cross-Age Pulse Aliasing and Measurement Rescue",
+      "url": "https://doi.org/10.5281/zenodo.22166094",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.22145009",
+      "name": "Solution dataset for \"Spectral signatures of incipient stenotic and fusiform geometry changes in pulsatile arterial flow\"",
+      "url": "https://doi.org/10.5281/zenodo.22145009",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.21851953",
+      "name": "Reproducibility code and dataset for \"Symmetry breaking in pulsatile flow through compliant tubes\"",
+      "url": "https://doi.org/10.5281/zenodo.21851953",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.21736085",
+      "name": "Code and derived data for \"Pressure-Hessian Organisation and Temporal Precedence in Turbulent Vortex-Stretching Dynamics\"",
+      "url": "https://doi.org/10.5281/zenodo.21736085",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.21478076",
+      "name": "xPeerd Epistemic Benchmark: Re3-Sci2 (v4 parallel results)",
+      "url": "https://doi.org/10.5281/zenodo.21478076",
+      "creator": [
+        {
+          "@type": "Organization",
+          "name": "KNOWDYN"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.20087998",
+      "name": "The organizing principle for nonlinear pulsatile flow",
+      "url": "https://doi.org/10.5281/zenodo.20087998",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.19697765",
+      "name": "Structural Consensus Analysis of EGX30 and EGX100 EWI: Research Data and Reproduction Package (2022–2026)",
+      "url": "https://doi.org/10.5281/zenodo.19697765",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.19143555",
+      "name": "Code and data for \"Pressure-driven geometric precedence in turbulent topological transitions\"",
+      "url": "https://doi.org/10.5281/zenodo.19143555",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.7910/dvn/ko0ibu",
+      "name": "Simulation of Non-Ordinary Consciousness",
+      "url": "https://doi.org/10.7910/dvn/ko0ibu",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.7910/dvn/jpyakg",
+      "name": "Narratives of Divide",
+      "url": "https://doi.org/10.7910/dvn/jpyakg",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.7910/dvn/krdy8x",
+      "name": "Ownwerx: A Cryptocurrency Backed by Science",
+      "url": "https://doi.org/10.7910/dvn/krdy8x",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.6084/m9.figshare.21801199",
+      "name": "Large eddy simulation of blood flow in a realistic model of the Circle of Willis",
+      "url": "https://doi.org/10.6084/m9.figshare.21801199",
+      "creator": [
+        {
+          "@type": "Person",
+          "name": "Zidane, Iham"
+        },
+        {
+          "@type": "Person",
+          "name": "AlDajani, Sharif"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.7910/dvn/om1t42",
+      "name": "Replication Data for: Physiologic blood flow is turbulent",
+      "url": "https://doi.org/10.7910/dvn/om1t42",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Tupin, Simon"
+        },
+        {
+          "@type": "Person",
+          "name": "Ohta, Makoto"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.7910/dvn/d84izm",
+      "name": "Practical Introduction to Computational Fluid Dynamics",
+      "url": "https://doi.org/10.7910/dvn/d84izm",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         }
       ]
     }
