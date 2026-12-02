@@ -37,5 +37,9 @@ def main():
     demand=load("data/search-demand.json")["queries"]
     assert len({q["query"].casefold() for q in demand})==len(demand)
     assert all(q["destination"] in pages for q in demand)
+    doi=load("graph/doi-references.json")
+    assert len(doi["records"])==len({r["doi"].lower() for r in doi["records"]})==sum(bool(p["doi"]) for p in atlas["papers"])
+    assert len({(e["source"],e["target"]) for e in doi["edges"]})==len(doi["edges"])
+    assert all(e["sourcePublicationId"] in ids for e in doi["edges"])
     print(f"Discovery verified: {len(pages)} HTML pages; {len(resources)} research resources; complete guide links.")
 if __name__=="__main__":main()
