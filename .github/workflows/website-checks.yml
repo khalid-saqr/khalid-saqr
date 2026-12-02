@@ -1,0 +1,32 @@
+name: Website checks
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python tools/validate.py
+      - run: python tools/check_site.py
+      - run: python tools/test_search_metrics.py
+      - run: |
+          node --check assets/js/editorial.js
+          node --check assets/js/explorer.js
+          node --check assets/js/research-catalogue.js
+  browser:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright==1.51.0
+      - run: python -m playwright install --with-deps chromium
+      - run: python tools/check_browser.py
