@@ -1,0 +1,212 @@
+{
+  "description": "Focused companion explanations and worked examples; illustrative examples are not empirical findings.",
+  "centers": {
+    "blood-flow": [
+      {
+        "u": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/peak-reynolds-number/",
+        "title": "Peak versus mean Reynolds number in pulsatile flow",
+        "desc": "A time-dependent velocity waveform can have a peak Reynolds number quite different from its cycle average. The distinction matters when comparing pulsatile experiments."
+      },
+      {
+        "u": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/non-newtonian-viscosity/",
+        "title": "Newtonian versus shear-thinning blood models",
+        "desc": "A constant viscosity approximation can hide how local shear rate changes resistance and stress. Compare constitutive laws before interpreting a velocity field."
+      },
+      {
+        "u": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/wall-shear-oscillation/",
+        "title": "Time-averaged wall shear stress versus oscillatory shear index",
+        "desc": "A wall may experience a substantial shear magnitude even when shear reversals make the net directional exposure small."
+      },
+      {
+        "u": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/aneurysm-compliance/",
+        "title": "Why wall compliance matters in aneurysm flow models",
+        "desc": "Deformation can change velocity, pressure and near-wall stress; a rigid-wall calculation and a compliant experiment address different physical systems."
+      }
+    ],
+    "turbulence": [
+      {
+        "u": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/spectral-resolution/",
+        "title": "How measurement bandwidth changes a turbulence spectrum",
+        "desc": "An observed spectral slope depends on the range of frequencies or wavenumbers actually resolved, not only on the underlying dynamics."
+      },
+      {
+        "u": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/les-filter-width/",
+        "title": "Large-eddy simulation: filter width and grid resolution",
+        "desc": "LES separates resolved motion from modelled subfilter motion. Mesh size alone does not fully describe how much physics is resolved."
+      },
+      {
+        "u": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/swirl-number/",
+        "title": "Swirl number and vortex-flow interpretation",
+        "desc": "Swirl strength describes angular momentum relative to axial transport; it is not simply the maximum tangential velocity."
+      }
+    ],
+    "mathematical-modelling": [
+      {
+        "u": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/dimensionless-similarity/",
+        "title": "Dynamic similarity: when dimensionless numbers are insufficient",
+        "desc": "Matching one nondimensional parameter does not make two physical systems dynamically equivalent."
+      },
+      {
+        "u": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/phase-lag-pulsatile-flow/",
+        "title": "Phase lag in oscillatory flow: amplitude and timing",
+        "desc": "An oscillatory response can lag its forcing even without an instability or turbulence."
+      },
+      {
+        "u": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/linear-instability-amplitude/",
+        "title": "From linear growth rates to finite-amplitude behaviour",
+        "desc": "A growing perturbation in a linear model identifies an instability but does not predict its eventual amplitude."
+      }
+    ],
+    "computational-science": [
+      {
+        "u": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/grid-convergence-error/",
+        "title": "How to distinguish grid error from model error in CFD",
+        "desc": "Grid refinement examines numerical error for a chosen mathematical problem; agreement with an experiment tests something different."
+      },
+      {
+        "u": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/cfl-time-step/",
+        "title": "Courant number, time step and temporal resolution",
+        "desc": "The Courant number relates advection across a mesh to the numerical time step. Stability and temporal accuracy impose separate restrictions."
+      },
+      {
+        "u": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/gpu-precision-benchmark/",
+        "title": "Comparing CPU and GPU simulation speed at equivalent accuracy",
+        "desc": "A reported acceleration is meaningful only when the workloads, numerical results and timing conventions are comparable."
+      }
+    ],
+    "mechanobiology": [
+      {
+        "u": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/shear-stress-exposure/",
+        "title": "Why the duration of mechanical stimulation matters",
+        "desc": "The same peak force can produce different exposure histories. Peak stress is therefore not a complete description of a mechanobiological experiment."
+      },
+      {
+        "u": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/fluid-structure-coupling/",
+        "title": "One-way versus two-way fluid–structure interaction",
+        "desc": "Choosing a coupling strategy depends on whether deformation changes the fluid loading enough to matter."
+      },
+      {
+        "u": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/piv-near-wall/",
+        "title": "Measuring near-wall velocity gradients with PIV",
+        "desc": "Particle image velocimetry measures velocity over finite interrogation regions. Wall shear derived from those velocities is sensitive to spatial resolution."
+      }
+    ],
+    "artificial-intelligence": [
+      {
+        "u": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/ai-source-verification/",
+        "title": "A practical method for checking AI-generated research citations",
+        "desc": "A fluent citation is not proof that a reference exists or supports the claim. Verify identity and meaning separately."
+      },
+      {
+        "u": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/ai-base-rate/",
+        "title": "Why high classifier accuracy can mislead on rare events",
+        "desc": "Sensitivity and specificity do not directly determine the fraction of positive predictions that are correct; prevalence also matters."
+      },
+      {
+        "u": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/ai-delegation-checklist/",
+        "title": "Separating AI-assisted work from delegated judgement",
+        "desc": "A workflow can preserve human reasoning by assigning different roles to generation, checking and decisions."
+      }
+    ],
+    "financial-mechanics": [
+      {
+        "u": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/order-book-resilience/",
+        "title": "Order-book depth versus liquidity resilience",
+        "desc": "Displayed depth describes the current book. Resilience describes the recovery of liquidity after it is disturbed."
+      },
+      {
+        "u": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/vwap-slippage/",
+        "title": "VWAP and execution slippage: a worked order-book example",
+        "desc": "The volume-weighted average execution price of an order may differ from the best available quote before execution."
+      },
+      {
+        "u": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/feedback-market-instability/",
+        "title": "Feedback and amplification in a simplified market model",
+        "desc": "A change in price can affect subsequent orders. A simple recurrence clarifies the distinction between a one-off shock and feedback."
+      }
+    ],
+    "philosophy-of-science": [
+      {
+        "u": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/anomaly-versus-error/",
+        "title": "Scientific anomaly versus measurement error",
+        "desc": "A disagreement with a prediction becomes scientifically informative only after alternative explanations have been examined."
+      },
+      {
+        "u": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/model-selection-evidence/",
+        "title": "What makes one scientific model better than another?",
+        "desc": "A lower fitting error is useful evidence only when model flexibility, scope and independent predictions are considered."
+      },
+      {
+        "u": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/paradigm-operational-tests/",
+        "title": "Turning a proposed paradigm change into testable predictions",
+        "desc": "A broad conceptual proposal gains scientific content when it changes expectations for specified observations."
+      }
+    ],
+    "research-intelligence": [
+      {
+        "u": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/citation-direction/",
+        "title": "Incoming versus outgoing citations in a scholarly graph",
+        "desc": "Citation direction determines which question a graph can answer. A bibliography is not a list of later works citing the paper."
+      },
+      {
+        "u": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/citation-coupling-cocitation/",
+        "title": "Bibliographic coupling versus co-citation",
+        "desc": "Two papers may be related through the references they share or through later papers that cite them together. These are different graph operations."
+      },
+      {
+        "u": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/citation-identity-resolution/",
+        "title": "Why citation identity resolution needs more than title similarity",
+        "desc": "A reference string can be abbreviated, misspelled or incomplete. A persistent identifier is useful only when it identifies the intended work."
+      }
+    ],
+    "knowledge-economics": [
+      {
+        "u": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/research-readiness/",
+        "title": "Research discovery versus technology readiness",
+        "desc": "A publication can demonstrate a principle without establishing whether an application is ready for deployment."
+      },
+      {
+        "u": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/research-ip-ownership/",
+        "title": "Authorship, inventorship and ownership are different questions",
+        "desc": "Research collaboration can produce scholarly papers, software, data and inventions with different attribution and legal implications."
+      },
+      {
+        "u": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/knowledge-capital-evidence/",
+        "title": "Evaluating knowledge capital without confusing it with financial value",
+        "desc": "A reusable body of knowledge may create options for future work, but evidence of capability is different from a valuation."
+      }
+    ],
+    "energy-engineering": [
+      {
+        "u": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/exergy-destruction/",
+        "title": "Entropy generation and exergy destruction",
+        "desc": "Energy is conserved in an isolated accounting balance; useful-work potential decreases through irreversibility."
+      },
+      {
+        "u": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/wind-speed-power/",
+        "title": "Why average wind speed is not enough to estimate energy yield",
+        "desc": "Wind-stream power depends on the cube of speed, so the power at mean speed is not generally mean power."
+      },
+      {
+        "u": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/wave-turbine-reversal/",
+        "title": "How an oscillating-water-column turbine handles reversing airflow",
+        "desc": "An oscillating water column converts wave motion into alternating airflow. A self-rectifying turbine is designed to produce torque in a preferred rotational direction."
+      },
+      {
+        "u": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/pcm-storage-capacity/",
+        "title": "Phase-change material capacity versus charging rate",
+        "desc": "Latent heat can increase storage capacity, but thermal resistance determines how quickly that capacity can be used."
+      },
+      {
+        "u": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/thermoelectric-heat-recovery/",
+        "title": "Thermoelectric waste-heat recovery: temperature difference and losses",
+        "desc": "A temperature difference can drive electrical generation, but heat availability does not determine electrical output by itself."
+      },
+      {
+        "u": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/erosion-particle-transport/",
+        "title": "Particle transport and erosion: why concentration is not sufficient",
+        "desc": "Surface damage in a particle-laden flow depends on the motion and material interaction of particles, not merely on their concentration."
+      }
+    ]
+  }
+}
