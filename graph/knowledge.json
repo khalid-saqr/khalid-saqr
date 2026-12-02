@@ -4522,6 +4522,108 @@
       "@type": "Organization",
       "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#institution-universitas-airlangga",
       "name": "Universitas Airlangga"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/oscillatory-flow/#concept",
+      "name": "Oscillatory flow across cardiovascular and wave-energy systems",
+      "description": "Explore the common physics of oscillatory fluid motion in arteries and Wells turbines through research by Khalid Saqr and collaborators.",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/oscillatory-flow/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/oscillatory-flow/#page",
+      "name": "What connects a heartbeat to ocean wave power?",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/oscillatory-flow/",
+      "description": "Explore the common physics of oscillatory fluid motion in arteries and Wells turbines through research by Khalid Saqr and collaborators.",
+      "inLanguage": "en",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/oscillatory-flow/#concept"
+      },
+      "mentions": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://doi.org/10.1002/er.3583"
+        },
+        {
+          "@id": "https://doi.org/10.1016/j.renene.2015.09.045"
+        },
+        {
+          "@id": "https://doi.org/10.1063/5.0319995"
+        }
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/#concept",
+      "name": "Model adequacy and evidentiary reliability across CFD and AI",
+      "description": "Connect model assumptions in aneurysm CFD with AI-assisted research evaluation, peer-review benchmarks and critical thinking.",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/#page",
+      "name": "Why can a sophisticated simulation or AI model still be wrong?",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/",
+      "description": "Connect model assumptions in aneurysm CFD with AI-assisted research evaluation, peer-review benchmarks and critical thinking.",
+      "inLanguage": "en",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/#concept"
+      },
+      "mentions": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://doi.org/10.1177/0271678x19854640"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.21478076"
+        },
+        {
+          "@id": "https://www.amazon.com/dp/B0H3DWP3SP"
+        },
+        {
+          "@id": "https://scholarlykitchen.sspnet.org/2025/12/03/guest-post-building-an-intelligence-infrastructure-for-science/"
+        }
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/liquidity-and-fluid-flow/#concept",
+      "name": "Fluid-mechanical analogies in financial market liquidity",
+      "description": "Explore the distinction between physical fluid transport and financial liquidity through Kinetic Markets, public commentary and an Egyptian Exchange research dataset.",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/liquidity-and-fluid-flow/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/liquidity-and-fluid-flow/#page",
+      "name": "Why do financial markets use the language of fluid mechanics?",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/liquidity-and-fluid-flow/",
+      "description": "Explore the distinction between physical fluid transport and financial liquidity through Kinetic Markets, public commentary and an Egyptian Exchange research dataset.",
+      "inLanguage": "en",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/liquidity-and-fluid-flow/#concept"
+      },
+      "mentions": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://www.amazon.com/dp/B0GCVNS4QR"
+        },
+        {
+          "@id": "https://www.linkedin.com/posts/khalidsaqr_marketstructure-liquidity-quantitativefinance-activity-7424313775488507904-CgoC"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.19697765"
+        },
+        {
+          "@id": "https://doi.org/10.1038/s41598-020-72309-8"
+        }
+      ]
     }
   ]
 }

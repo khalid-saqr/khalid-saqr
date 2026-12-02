@@ -1,0 +1,98 @@
+{
+  "identity": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr",
+  "editorialStatus": "Draft for review; source-grounded interpretations, not scientific novelty claims",
+  "bridges": [
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/connections/oscillatory-flow/#concept",
+      "page": "https://khalid-saqr.github.io/khalid-saqr/connections/oscillatory-flow/",
+      "domains": [
+        "Cardiovascular physics",
+        "Wave energy"
+      ],
+      "relationship": "Shared physical mechanism",
+      "question": "How does oscillation change the way a fluid transports energy?",
+      "evidence": [
+        {
+          "id": "https://doi.org/10.1002/er.3583",
+          "type": "Journal research"
+        },
+        {
+          "id": "https://doi.org/10.1016/j.renene.2015.09.045",
+          "type": "Journal research"
+        },
+        {
+          "id": "https://doi.org/10.1063/5.0319995",
+          "type": "Journal research"
+        }
+      ],
+      "limitations": "A rotating airfoil and a deformable artery are distinct physical systems. Blade efficiency cannot be used to infer vascular health, and a Womersley calculation cannot replace turbine aerodynamics. The useful connection is the role of unsteady transport, not an equivalence of the systems.",
+      "candidateSearchIntent": "What connects a heartbeat to ocean wave power?",
+      "searchDemand": null,
+      "rankingEvidence": null
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/#concept",
+      "page": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/",
+      "domains": [
+        "Computational fluid dynamics",
+        "AI research evaluation"
+      ],
+      "relationship": "Shared methodological problem",
+      "question": "When is a model output reliable enough to count as evidence?",
+      "evidence": [
+        {
+          "id": "https://doi.org/10.1177/0271678x19854640",
+          "type": "Journal research"
+        },
+        {
+          "id": "https://doi.org/10.5281/zenodo.21478076",
+          "type": "Research archive"
+        },
+        {
+          "id": "https://www.amazon.com/dp/B0H3DWP3SP",
+          "type": "Book"
+        },
+        {
+          "id": "https://scholarlykitchen.sspnet.org/2025/12/03/guest-post-building-an-intelligence-infrastructure-for-science/",
+          "type": "The Scholarly Kitchen commentary"
+        }
+      ],
+      "limitations": "Ask what the model is intended to predict; identify assumptions and reference evidence; test the consequences of alternative assumptions; distinguish uncertainty in the input from uncertainty in the model; and document failures. These are editorial synthesis principles, not evidence that a CFD validation procedure is sufficient for evaluating AI.",
+      "candidateSearchIntent": "Why can a sophisticated simulation or AI model still be wrong?",
+      "searchDemand": null,
+      "rankingEvidence": null
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/connections/liquidity-and-fluid-flow/#concept",
+      "page": "https://khalid-saqr.github.io/khalid-saqr/connections/liquidity-and-fluid-flow/",
+      "domains": [
+        "Fluid dynamics",
+        "Financial markets"
+      ],
+      "relationship": "Conceptual analogy, not physical equivalence",
+      "question": "What can the language of flow and instability clarify about liquidity?",
+      "evidence": [
+        {
+          "id": "https://www.amazon.com/dp/B0GCVNS4QR",
+          "type": "Book"
+        },
+        {
+          "id": "https://www.linkedin.com/posts/khalidsaqr_marketstructure-liquidity-quantitativefinance-activity-7424313775488507904-CgoC",
+          "type": "LinkedIn commentary"
+        },
+        {
+          "id": "https://doi.org/10.5281/zenodo.19697765",
+          "type": "Research archive"
+        },
+        {
+          "id": "https://doi.org/10.1038/s41598-020-72309-8",
+          "type": "Journal research"
+        }
+      ],
+      "limitations": "An order book is not a continuous physical medium, and financial participants adapt to incentives and expectations. Viscosity, pressure and cavitation are literal physical quantities in fluid mechanics; their financial counterparts require independent definitions and empirical validation. No trading or investment recommendation follows from this analogy.",
+      "candidateSearchIntent": "Why do financial markets use the language of fluid mechanics?",
+      "searchDemand": null,
+      "rankingEvidence": null
+    }
+  ]
+}
