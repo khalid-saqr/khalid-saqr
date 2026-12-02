@@ -143,20 +143,28 @@ def main():
             check(eid in eids, f"Missing book evidence: {b['title']} -> {eid}")
         if b.get("publisher_note"):
             warnings.append(b["title"] + ": " + b["publisher_note"])
-    studies = [r for r in page.refs if r["type"] != "book"]
-    book_refs = [r for r in page.refs if r["type"] == "book"]
+    biography = Page()
+    biography.feed(read("biography/index.html"))
+    unique(biography.ids, "biography HTML ids")
+    for link in biography.links:
+        if link.startswith("#"):
+            check(link[1:] in biography.ids, f"Missing biography anchor {link}")
+        else:
+            local_exists(link, "biography/index.html")
+    studies = [r for r in biography.refs if r["type"] != "book"]
+    book_refs = [r for r in biography.refs if r["type"] == "book"]
     pub_titles = {norm(p["title"]) for p in publications}
     book_titles = {norm(b["title"]) for b in books}
     for r in studies:
         check(norm(r["title"]) in pub_titles, f"Biography study missing from export: {r['id']}")
     for r in book_refs:
         check(norm(r["title"]) in book_titles, f"Biography book missing from index: {r['id']}")
-    citations = [l for l in page.links if re.fullmatch(r"#ref-\d+", l)]
+    citations = [l for l in biography.links if re.fullmatch(r"#ref-\d+", l)]
     facts = load("data/facts.json")
     corpus = facts["publicationRecord"]
     check((len(publications), len(doi_pubs), len(publications)-len(doi_pubs)) == (corpus["records"], corpus["doi_linked_records"], corpus["records_without_doi"]), "Publication totals disagree with facts")
     scope = facts["biographyBibliography"]
-    measured = dict(studies=len(studies), doiLinkedStudies=sum(bool(r["doi"]) for r in studies), books=len(book_refs), entries=len(page.refs), inlineCitationLinks=len(citations), distinctInlineCitedEntries=len(set(citations)))
+    measured = dict(studies=len(studies), doiLinkedStudies=sum(bool(r["doi"]) for r in studies), books=len(book_refs), entries=len(biography.refs), inlineCitationLinks=len(citations), distinctInlineCitedEntries=len(set(citations)))
     for key, value in measured.items():
         check(value == scope[key], f"Bibliography count mismatch: {key}: {value} != {scope[key]}")
     check(len(books) == facts["bookRecord"]["knownTitlesAcrossPublicRecords"], "Book index count differs from facts")
@@ -172,7 +180,7 @@ def main():
     for loc in sitemap.findall(".//{*}loc"):
         local_exists(loc.text, "sitemap")
     check(read("llms.txt") == read("content/llms.md"), "LLM guide mirror differs")
-    print(f"Checked {len(publications)} publications, {len(doi_index)} DOI records, {len(page.refs)} bibliography entries, {len(books)} books, {len(claims)} claims, {len(evidence)} evidence records.")
+    print(f"Checked {len(publications)} publications, {len(doi_index)} DOI records, {len(biography.refs)} bibliography entries, {len(books)} books, {len(claims)} claims, {len(evidence)} evidence records.")
     for w in warnings:
         print("WARNING:", w)
     for e in errors:

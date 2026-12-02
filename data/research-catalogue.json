@@ -470,6 +470,9 @@
         "Flameless combustion",
         "Ignition time",
         "Mass loss"
+      ],
+      "researchTopics": [
+        "combustion-and-emissions"
       ]
     },
     {
@@ -503,6 +506,15 @@
         "Entropy generation",
         "Swirl intensity",
         "Turbulence modeling"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "entropy-and-exergy",
+        "heat-transfer-and-storage",
+        "experimental-observation"
       ]
     },
     {
@@ -531,7 +543,14 @@
         "Turbulence and CFD",
         "Computational methods"
       ],
-      "authorKeywords": []
+      "authorKeywords": [],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "vorticity-and-turbulence",
+        "heat-transfer-and-storage",
+        "experimental-observation"
+      ]
     },
     {
       "id": "85059959692",
@@ -565,6 +584,13 @@
         "Turbulence modeling",
         "Turbulent flow",
         "Zanker plate"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "experimental-observation"
       ]
     },
     {
@@ -595,7 +621,18 @@
         "Energy and thermal engineering",
         "Computational methods"
       ],
-      "authorKeywords": []
+      "authorKeywords": [],
+      "researchTopics": [
+        "model-assumptions-and-closure",
+        "oscillatory-and-pulsatile-transport",
+        "geometry-and-boundary-effects",
+        "fluid-structure-interaction",
+        "vascular-haemodynamics",
+        "mechanobiology",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence",
+        "experimental-observation"
+      ]
     },
     {
       "id": "85114035623",
@@ -630,6 +667,11 @@
         "Linear equation solver",
         "OpenMP",
         "parallelization"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "high-performance-computing"
       ]
     },
     {
@@ -661,6 +703,12 @@
         "Laminar flamelet model",
         "Numerical simulation",
         "Swirling flame"
+      ],
+      "researchTopics": [
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "combustion-and-emissions"
       ]
     },
     {
@@ -689,6 +737,10 @@
         "Thermoelectric generator",
         "Thermoelectrics",
         "Waste heat recovery"
+      ],
+      "researchTopics": [
+        "energy-conversion",
+        "heat-transfer-and-storage"
       ]
     },
     {
@@ -729,6 +781,16 @@
         "CFD",
         "fluid dynamics",
         "non-Newtonian fluids"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vascular-haemodynamics",
+        "mechanobiology",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence",
+        "scientific-change"
       ]
     },
     {
@@ -762,7 +824,17 @@
         "Ocean and renewable energy",
         "Computational methods"
       ],
-      "authorKeywords": []
+      "authorKeywords": [],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "energy-conversion",
+        "environmental-dispersion",
+        "wind-and-wave-engineering",
+        "particle-transport-and-erosion",
+        "machine-learning-and-language-models"
+      ]
     },
     {
       "id": "77953542089",
@@ -796,6 +868,14 @@
         "Droplet break-up",
         "Population balance",
         "Turbulence"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "oscillatory-and-pulsatile-transport",
+        "vorticity-and-turbulence",
+        "particle-transport-and-erosion",
+        "experimental-observation"
       ]
     },
     {
@@ -829,6 +909,12 @@
         "GPU accelerated",
         "Lid-driven cavity flow",
         "Numerical method"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "high-performance-computing"
       ]
     },
     {
@@ -863,6 +949,16 @@
         "OpenFOAM",
         "Radiation heat transfer",
         "Turbulent combustion"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "heat-transfer-and-storage",
+        "combustion-and-emissions",
+        "experimental-observation"
       ]
     },
     {
@@ -895,6 +991,12 @@
         "flame aerodynamics",
         "Large eddy simulation",
         "vortex"
+      ],
+      "researchTopics": [
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "combustion-and-emissions"
       ]
     },
     {
@@ -927,6 +1029,13 @@
         "Non-premixed",
         "Presumed Probability Density Function (PDF) Model",
         "Turbulent combustion simulation"
+      ],
+      "researchTopics": [
+        "computational-modelling",
+        "verification-and-validation",
+        "vorticity-and-turbulence",
+        "combustion-and-emissions",
+        "experimental-observation"
       ]
     },
     {
@@ -958,6 +1067,14 @@
         "Enhanced heat transfer",
         "Internal longitudinal fins",
         "Turbulent flow"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "geometry-and-boundary-effects",
+        "vorticity-and-turbulence",
+        "heat-transfer-and-storage"
       ]
     },
     {
@@ -989,7 +1106,18 @@
         "Turbulence and CFD",
         "Energy and thermal engineering"
       ],
-      "authorKeywords": []
+      "authorKeywords": [],
+      "researchTopics": [
+        "fluid-mechanics",
+        "model-assumptions-and-closure",
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "spectral-and-multiscale-transfer",
+        "vascular-haemodynamics",
+        "vorticity-and-turbulence",
+        "experimental-observation",
+        "scientific-change"
+      ]
     },
     {
       "id": "84905975862",
@@ -1023,6 +1151,13 @@
         "flow structure",
         "pollutant dispersion",
         "Urban street canyon"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "geometry-and-boundary-effects",
+        "environmental-dispersion",
+        "experimental-observation"
       ]
     },
     {
@@ -1058,6 +1193,16 @@
         "Swirl number",
         "Swirling flow",
         "Vane swirler"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "geometry-and-boundary-effects",
+        "vorticity-and-turbulence",
+        "energy-conversion",
+        "combustion-and-emissions",
+        "experimental-observation"
       ]
     },
     {
@@ -1081,7 +1226,13 @@
       "topics": [
         "Cardiovascular fluid dynamics"
       ],
-      "authorKeywords": []
+      "authorKeywords": [],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "vascular-haemodynamics",
+        "vorticity-and-turbulence"
+      ]
     },
     {
       "id": "39549096471",
@@ -1115,6 +1266,11 @@
         "Roof-top bus air-conditioning",
         "Steady-state",
         "Thermal comfort"
+      ],
+      "researchTopics": [
+        "energy-conversion",
+        "heat-transfer-and-storage",
+        "experimental-observation"
       ]
     },
     {
@@ -1148,7 +1304,18 @@
         "Energy and thermal engineering",
         "Computational methods"
       ],
-      "authorKeywords": []
+      "authorKeywords": [],
+      "researchTopics": [
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "spectral-and-multiscale-transfer",
+        "geometry-and-boundary-effects",
+        "vascular-haemodynamics",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence"
+      ]
     },
     {
       "id": "77953782048",
@@ -1183,6 +1350,11 @@
         "Knudsen number",
         "Molecular physics",
         "Physical chemistry"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "combustion-and-emissions"
       ]
     },
     {
@@ -1219,6 +1391,12 @@
         "OpenFOAM ®",
         "Turbulence modeling",
         "Vortex flow"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence"
       ]
     },
     {
@@ -1255,6 +1433,14 @@
         "oscillating water column",
         "wave energy",
         "Wells turbine"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "oscillatory-and-pulsatile-transport",
+        "energy-conversion",
+        "wind-and-wave-engineering",
+        "experimental-observation"
       ]
     },
     {
@@ -1288,6 +1474,13 @@
         "Eddy dissipation model",
         "Non-premixed flames",
         "Turbulence modeling"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "combustion-and-emissions"
       ]
     },
     {
@@ -1324,6 +1517,15 @@
         "blade erosion",
         "surface roughness",
         "wind turbine"
+      ],
+      "researchTopics": [
+        "computational-modelling",
+        "geometry-and-boundary-effects",
+        "energy-conversion",
+        "combustion-and-emissions",
+        "wind-and-wave-engineering",
+        "particle-transport-and-erosion",
+        "experimental-observation"
       ]
     },
     {
@@ -1357,6 +1559,11 @@
         "Frame semantics",
         "Judicial authority",
         "Natural Language Processing"
+      ],
+      "researchTopics": [
+        "computational-modelling",
+        "machine-learning-and-language-models",
+        "legal-discourse"
       ]
     },
     {
@@ -1394,6 +1601,12 @@
         "exergy",
         "hydropower plant",
         "renewable energy"
+      ],
+      "researchTopics": [
+        "vorticity-and-turbulence",
+        "energy-conversion",
+        "entropy-and-exergy",
+        "combustion-and-emissions"
       ]
     },
     {
@@ -1428,6 +1641,13 @@
         "Shear driven cavity flow",
         "Turbulence modeling",
         "Vortex flow"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "experimental-observation"
       ]
     },
     {
@@ -1457,6 +1677,18 @@
         "Endothelial cells",
         "PicoNewton forces",
         "Womersley flow"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "model-assumptions-and-closure",
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "spectral-and-multiscale-transfer",
+        "geometry-and-boundary-effects",
+        "vascular-haemodynamics",
+        "mechanobiology",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence"
       ]
     },
     {
@@ -1492,6 +1724,17 @@
         "Numerical analysis",
         "PDF",
         "Turbulence"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "entropy-and-exergy",
+        "heat-transfer-and-storage",
+        "combustion-and-emissions",
+        "experimental-observation"
       ]
     },
     {
@@ -1537,6 +1780,17 @@
         "Wall compliance",
         "Wall shear stress",
         "Wall shear stress gradient"
+      ],
+      "researchTopics": [
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "geometry-and-boundary-effects",
+        "fluid-structure-interaction",
+        "vascular-haemodynamics",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence",
+        "particle-transport-and-erosion",
+        "experimental-observation"
       ]
     },
     {
@@ -1576,6 +1830,16 @@
         "Sinusoidal flow",
         "Stall regime",
         "Wells turbine"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "oscillatory-and-pulsatile-transport",
+        "geometry-and-boundary-effects",
+        "vorticity-and-turbulence",
+        "energy-conversion",
+        "entropy-and-exergy",
+        "wind-and-wave-engineering"
       ]
     },
     {
@@ -1609,6 +1873,11 @@
         "Roof top bus air conditioning",
         "Steady state",
         "Thermal comfort"
+      ],
+      "researchTopics": [
+        "energy-conversion",
+        "heat-transfer-and-storage",
+        "experimental-observation"
       ]
     },
     {
@@ -1641,6 +1910,13 @@
         "Diluents gas",
         "Natural gas",
         "Single pulse combustion"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "vorticity-and-turbulence",
+        "heat-transfer-and-storage",
+        "combustion-and-emissions",
+        "experimental-observation"
       ]
     },
     {
@@ -1676,6 +1952,12 @@
         "Energy",
         "Energy analysis",
         "Fuel"
+      ],
+      "researchTopics": [
+        "energy-conversion",
+        "entropy-and-exergy",
+        "heat-transfer-and-storage",
+        "combustion-and-emissions"
       ]
     },
     {
@@ -1710,6 +1992,16 @@
         "Matlab",
         "Nonlinear regression",
         "Swirl flow"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "nonlinear-dynamics-and-instability",
+        "vorticity-and-turbulence",
+        "entropy-and-exergy",
+        "heat-transfer-and-storage",
+        "experimental-observation"
       ]
     },
     {
@@ -1745,6 +2037,11 @@
         "Pulse detonation engine",
         "Supersonic jet",
         "Turbulent mixing"
+      ],
+      "researchTopics": [
+        "computational-modelling",
+        "vorticity-and-turbulence",
+        "combustion-and-emissions"
       ]
     },
     {
@@ -1779,6 +2076,12 @@
         "turbulence combustion interaction",
         "Vortex flames",
         "whirling flames"
+      ],
+      "researchTopics": [
+        "computational-modelling",
+        "vorticity-and-turbulence",
+        "combustion-and-emissions",
+        "experimental-observation"
       ]
     },
     {
@@ -1813,7 +2116,20 @@
         "Energy and thermal engineering",
         "Computational methods"
       ],
-      "authorKeywords": []
+      "authorKeywords": [],
+      "researchTopics": [
+        "computational-modelling",
+        "verification-and-validation",
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "spectral-and-multiscale-transfer",
+        "geometry-and-boundary-effects",
+        "fluid-structure-interaction",
+        "vascular-haemodynamics",
+        "shear-and-viscosity",
+        "particle-transport-and-erosion",
+        "experimental-observation"
+      ]
     },
     {
       "id": "85084170689",
@@ -1849,6 +2165,13 @@
         "Hemodynamics",
         "Intracranial aneurysms",
         "Patient-specific models"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vascular-haemodynamics",
+        "shear-and-viscosity"
       ]
     },
     {
@@ -1878,6 +2201,10 @@
       "authorKeywords": [
         "Combustion",
         "Kernel Growth"
+      ],
+      "researchTopics": [
+        "combustion-and-emissions",
+        "experimental-observation"
       ]
     },
     {
@@ -1907,6 +2234,11 @@
         "Automotive waste heat recovery",
         "Energy management",
         "Thermoelectric power generation"
+      ],
+      "researchTopics": [
+        "energy-conversion",
+        "heat-transfer-and-storage",
+        "combustion-and-emissions"
       ]
     },
     {
@@ -1933,6 +2265,10 @@
         "Symmetric",
         "Urban street canyon",
         "Wind flow fields"
+      ],
+      "researchTopics": [
+        "geometry-and-boundary-effects",
+        "environmental-dispersion"
       ]
     },
     {
@@ -1966,6 +2302,16 @@
         "Numerical simulation",
         "Subsea pipeline",
         "Turbulence models"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "geometry-and-boundary-effects",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence",
+        "wind-and-wave-engineering",
+        "experimental-observation"
       ]
     },
     {
@@ -1990,7 +2336,12 @@
         "Turbulence and CFD",
         "Energy and thermal engineering"
       ],
-      "authorKeywords": []
+      "authorKeywords": [],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "vorticity-and-turbulence"
+      ]
     },
     {
       "id": "84978264424",
@@ -2023,6 +2374,9 @@
         "Greenhouse",
         "Humidification-dehumidification",
         "TPV"
+      ],
+      "researchTopics": [
+        "energy-conversion"
       ]
     },
     {
@@ -2056,6 +2410,13 @@
         "RNG k-epsilon",
         "Turbulence modelling",
         "Vortex flow"
+      ],
+      "researchTopics": [
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence",
+        "experimental-observation"
       ]
     },
     {
@@ -2090,6 +2451,13 @@
         "Discontinuity",
         "Simulation",
         "Taylor-Couette flow"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "oscillatory-and-pulsatile-transport",
+        "heat-transfer-and-storage",
+        "experimental-observation"
       ]
     },
     {
@@ -2129,6 +2497,15 @@
         "CFD",
         "marine current turbines",
         "NACA foil"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence",
+        "energy-conversion",
+        "wind-and-wave-engineering"
       ]
     },
     {
@@ -2162,6 +2539,13 @@
         "Nuclear reactor",
         "Rayleigh number",
         "Second law analysis"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "entropy-and-exergy",
+        "heat-transfer-and-storage"
       ]
     },
     {
@@ -2198,6 +2582,15 @@
         "Non-Newtonian fluid",
         "Pressure drop",
         "Shear rate"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "model-assumptions-and-closure",
+        "geometry-and-boundary-effects",
+        "vascular-haemodynamics",
+        "shear-and-viscosity"
       ]
     },
     {
@@ -2229,6 +2622,15 @@
         "LES",
         "Transitional flow",
         "Turbulence model"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "vorticity-and-turbulence",
+        "experimental-observation"
       ]
     },
     {
@@ -2258,6 +2660,11 @@
         "Energy management",
         "Malaysian road transport",
         "Wind energy"
+      ],
+      "researchTopics": [
+        "energy-conversion",
+        "combustion-and-emissions",
+        "wind-and-wave-engineering"
       ]
     },
     {
@@ -2293,6 +2700,15 @@
         "Drag reduction",
         "Trapped vortex combustors",
         "Turbulent modelling"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "combustion-and-emissions",
+        "experimental-observation"
       ]
     },
     {
@@ -2331,6 +2747,15 @@
         "NACA airfoils",
         "Sinusoidal wave",
         "Wells turbine"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "oscillatory-and-pulsatile-transport",
+        "geometry-and-boundary-effects",
+        "energy-conversion",
+        "entropy-and-exergy",
+        "wind-and-wave-engineering"
       ]
     },
     {
@@ -2366,6 +2791,15 @@
         "Numerical analysis",
         "PDF",
         "Turbulence"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "entropy-and-exergy",
+        "heat-transfer-and-storage",
+        "combustion-and-emissions"
       ]
     },
     {
@@ -2396,7 +2830,19 @@
         "Energy and thermal engineering",
         "Computational methods"
       ],
-      "authorKeywords": []
+      "authorKeywords": [],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "spectral-and-multiscale-transfer",
+        "vascular-haemodynamics",
+        "mechanobiology",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence"
+      ]
     },
     {
       "id": "80052161958",
@@ -2433,6 +2879,16 @@
         "Swirler",
         "Turbulence",
         "Vortex"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "geometry-and-boundary-effects",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence",
+        "energy-conversion",
+        "combustion-and-emissions"
       ]
     },
     {
@@ -2479,6 +2935,12 @@
         "Shear Stress",
         "Stiffness",
         "Trabecular Bone"
+      ],
+      "researchTopics": [
+        "computational-modelling",
+        "fluid-structure-interaction",
+        "mechanobiology",
+        "shear-and-viscosity"
       ]
     },
     {
@@ -2517,6 +2979,14 @@
         "Doppler ultrasound",
         "Intracranial hemodynamics",
         "Non-Newtonian flow"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vascular-haemodynamics",
+        "shear-and-viscosity",
+        "experimental-observation"
       ]
     },
     {
@@ -2548,7 +3018,16 @@
         "Turbulence and CFD",
         "Computational methods"
       ],
-      "authorKeywords": []
+      "authorKeywords": [],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "nonlinear-dynamics-and-instability",
+        "vascular-haemodynamics",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence"
+      ]
     },
     {
       "id": "84930750675",
@@ -2581,6 +3060,15 @@
         "Swirl flow",
         "Sydney swirl burner",
         "Turbulence models"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "model-assumptions-and-closure",
+        "geometry-and-boundary-effects",
+        "vorticity-and-turbulence",
+        "experimental-observation"
       ]
     },
     {
@@ -2612,6 +3100,11 @@
         "Equilibrium thermochemistry",
         "Hydrogen",
         "Hydrogen peroxide"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "heat-transfer-and-storage",
+        "combustion-and-emissions"
       ]
     },
     {
@@ -2643,6 +3136,11 @@
         "Laminar flow",
         "Slurry seawater",
         "Turbulent flow"
+      ],
+      "researchTopics": [
+        "vorticity-and-turbulence",
+        "particle-transport-and-erosion",
+        "experimental-observation"
       ]
     },
     {
@@ -2669,7 +3167,18 @@
         "Turbulence and CFD",
         "Computational methods"
       ],
-      "authorKeywords": []
+      "authorKeywords": [],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "vascular-haemodynamics",
+        "mechanobiology",
+        "vorticity-and-turbulence",
+        "experimental-observation"
+      ]
     },
     {
       "id": "85038637481",
@@ -2702,6 +3211,16 @@
         "Partially open cavity",
         "RANS",
         "Turbulent flow"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "geometry-and-boundary-effects",
+        "vorticity-and-turbulence",
+        "energy-conversion",
+        "heat-transfer-and-storage",
+        "experimental-observation"
       ]
     },
     {
@@ -2733,6 +3252,15 @@
         "haemodynamics",
         "Krieger model",
         "quasi-mechanistic model"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "model-assumptions-and-closure",
+        "vascular-haemodynamics",
+        "shear-and-viscosity",
+        "particle-transport-and-erosion"
       ]
     },
     {
@@ -2766,6 +3294,16 @@
         "Flameless combustors",
         "Gas turbine combustors",
         "Recirculation and mixing"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "nonlinear-dynamics-and-instability",
+        "geometry-and-boundary-effects",
+        "vorticity-and-turbulence",
+        "energy-conversion",
+        "combustion-and-emissions",
+        "high-performance-computing"
       ]
     },
     {
@@ -2799,6 +3337,15 @@
         "Droplet break up",
         "Population balance",
         "Turbulence"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "oscillatory-and-pulsatile-transport",
+        "vorticity-and-turbulence",
+        "environmental-dispersion",
+        "particle-transport-and-erosion",
+        "experimental-observation"
       ]
     },
     {
@@ -2833,6 +3380,11 @@
         "indoor thermal comfort",
         "PCM",
         "thermal energy storage"
+      ],
+      "researchTopics": [
+        "computational-modelling",
+        "heat-transfer-and-storage",
+        "experimental-observation"
       ]
     },
     {
@@ -2869,6 +3421,11 @@
         "mechano-miRNAs",
         "microRNA",
         "wall shear stress"
+      ],
+      "researchTopics": [
+        "vascular-haemodynamics",
+        "mechanobiology",
+        "shear-and-viscosity"
       ]
     },
     {
@@ -2904,6 +3461,15 @@
         "Stability",
         "Turbulent combustion",
         "Vortex flame"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "vorticity-and-turbulence",
+        "heat-transfer-and-storage",
+        "combustion-and-emissions",
+        "experimental-observation"
       ]
     },
     {
@@ -2934,7 +3500,12 @@
         "Cardiovascular fluid dynamics",
         "Turbulence and CFD"
       ],
-      "authorKeywords": []
+      "authorKeywords": [],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "vascular-haemodynamics"
+      ]
     },
     {
       "id": "78651456577",
@@ -2964,6 +3535,11 @@
         "Combustion",
         "Explosion",
         "Gas"
+      ],
+      "researchTopics": [
+        "model-assumptions-and-closure",
+        "combustion-and-emissions",
+        "experimental-observation"
       ]
     },
     {
@@ -2984,7 +3560,12 @@
         "Turbulence and CFD",
         "Computational methods"
       ],
-      "authorKeywords": []
+      "authorKeywords": [],
+      "researchTopics": [
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence"
+      ]
     },
     {
       "id": "105045948722",
@@ -3015,6 +3596,16 @@
         "pattern formation",
         "steady streaming",
         "Womersley flow"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "spectral-and-multiscale-transfer",
+        "fluid-structure-interaction",
+        "vascular-haemodynamics",
+        "shear-and-viscosity",
+        "environmental-dispersion"
       ]
     },
     {
@@ -3040,7 +3631,13 @@
       "topics": [
         "Turbulence and CFD"
       ],
-      "authorKeywords": []
+      "authorKeywords": [],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "vascular-haemodynamics",
+        "shear-and-viscosity"
+      ]
     },
     {
       "id": "85035111796",
@@ -3078,6 +3675,19 @@
         "Sandy environment",
         "Wind energy",
         "Wind turbine"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "model-assumptions-and-closure",
+        "nonlinear-dynamics-and-instability",
+        "vorticity-and-turbulence",
+        "energy-conversion",
+        "environmental-dispersion",
+        "wind-and-wave-engineering",
+        "particle-transport-and-erosion",
+        "experimental-observation"
       ]
     },
     {
@@ -3114,6 +3724,15 @@
         "Entropy generation",
         "NACA airfoils",
         "Wells turbine"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "energy-conversion",
+        "entropy-and-exergy",
+        "wind-and-wave-engineering",
+        "experimental-observation"
       ]
     },
     {
@@ -3149,6 +3768,13 @@
         "Pollutant formation",
         "Turbulence",
         "Turbulent diffusion flames"
+      ],
+      "researchTopics": [
+        "computational-modelling",
+        "vorticity-and-turbulence",
+        "combustion-and-emissions",
+        "environmental-dispersion",
+        "experimental-observation"
       ]
     },
     {
@@ -3176,7 +3802,15 @@
         "Ocean and renewable energy",
         "Computational methods"
       ],
-      "authorKeywords": []
+      "authorKeywords": [],
+      "researchTopics": [
+        "fluid-mechanics",
+        "oscillatory-and-pulsatile-transport",
+        "spectral-and-multiscale-transfer",
+        "geometry-and-boundary-effects",
+        "vascular-haemodynamics",
+        "wind-and-wave-engineering"
+      ]
     },
     {
       "id": "79551687152",
@@ -3213,6 +3847,14 @@
         "Jet flame",
         "OpenFOAM",
         "Turbulent"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "vorticity-and-turbulence",
+        "combustion-and-emissions",
+        "experimental-observation"
       ]
     },
     {
@@ -3247,6 +3889,15 @@
         "Swirling flow",
         "Turbulence",
         "Unsteady effects"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "oscillatory-and-pulsatile-transport",
+        "geometry-and-boundary-effects",
+        "vorticity-and-turbulence",
+        "energy-conversion",
+        "combustion-and-emissions"
       ]
     },
     {
@@ -3277,6 +3928,13 @@
         "Pulse detonation engine",
         "Shchelkin spiral",
         "thrust force"
+      ],
+      "researchTopics": [
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "combustion-and-emissions",
+        "experimental-observation",
+        "high-performance-computing"
       ]
     },
     {
@@ -3313,6 +3971,14 @@
         "Secondary flow",
         "Turbulence modeling",
         "V² f model"
+      ],
+      "researchTopics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "heat-transfer-and-storage",
+        "experimental-observation"
       ]
     }
   ]

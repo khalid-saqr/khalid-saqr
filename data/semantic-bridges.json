@@ -1,111 +1,229 @@
 {
   "identity": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr",
-  "description": "Research connections across disciplines, with sources and scope of interpretation.",
+  "description": "Documented relationships between scientific domains, with sources and scope of interpretation.",
   "bridges": [
-    {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/connections/oscillatory-flow/#concept",
-      "page": "https://khalid-saqr.github.io/khalid-saqr/connections/oscillatory-flow/",
-      "domains": [
-        "Cardiovascular physics",
-        "Wave energy"
-      ],
-      "relationship": "Shared physical mechanism",
-      "question": "How does oscillation change the way a fluid transports energy?",
-      "evidence": [
-        {
-          "id": "https://doi.org/10.1002/er.3583",
-          "type": "Journal research"
-        },
-        {
-          "id": "https://doi.org/10.1016/j.renene.2015.09.045",
-          "type": "Journal research"
-        },
-        {
-          "id": "https://doi.org/10.1063/5.0319995",
-          "type": "Journal research"
-        }
-      ],
-      "limitations": "A rotating airfoil and a deformable artery are distinct physical systems. Blade efficiency cannot be used to infer vascular health, and a Womersley calculation cannot replace turbine aerodynamics. The useful connection is the role of unsteady transport, not an equivalence of the systems.",
-      "title": "What connects a heartbeat to ocean wave power?"
-    },
     {
       "id": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/#concept",
       "page": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/",
+      "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-assumptions",
+      "title": "Model validation: why accurate simulations and AI answers can still be wrong",
       "domains": [
-        "Computational fluid dynamics",
-        "AI research evaluation"
+        "Engineering simulation",
+        "Medicine",
+        "AI"
       ],
-      "relationship": "Shared methodological problem",
-      "question": "When is a model output reliable enough to count as evidence?",
+      "relationship": "methodological connection",
+      "description": "Model validity depends on assumptions and independent tests, not precision.",
+      "limitations": "Model tests are domain-specific; no shared validation metric.",
       "evidence": [
         {
           "id": "https://doi.org/10.1177/0271678x19854640",
           "type": "Journal research"
         },
         {
-          "id": "https://doi.org/10.5281/zenodo.21478076",
-          "type": "Research archive"
+          "id": "https://doi.org/10.1007/s11517-018-1926-9",
+          "type": "Journal research"
         },
         {
-          "id": "https://www.amazon.com/dp/B0H3DWP3SP",
+          "id": "https://doi.org/10.1016/j.aej.2016.09.013",
+          "type": "Journal research"
+        },
+        {
+          "id": "https://www.researchgate.net/publication/408580943_Adjoint_Thinking_How_to_think_with_machines_without_losing_your_mind",
           "type": "Book"
         },
         {
-          "id": "https://scholarlykitchen.sspnet.org/2025/12/03/guest-post-building-an-intelligence-infrastructure-for-science/",
-          "type": "The Scholarly Kitchen commentary"
+          "id": "https://peertrust.report/",
+          "type": "Project"
         }
+      ]
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-cognition",
+      "page": "https://khalid-saqr.github.io/khalid-saqr/knowledge/ai-and-critical-thinking/",
+      "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-cognition",
+      "title": "AI and critical thinking: how to use AI without losing your ability to think",
+      "domains": [
+        "Human reasoning",
+        "Research intelligence",
+        "Engineering"
       ],
-      "limitations": "Ask what the model is intended to predict; identify assumptions and reference evidence; test the consequences of alternative assumptions; distinguish uncertainty in the input from uncertainty in the model; and document failures. These are editorial synthesis principles, not evidence that a CFD validation procedure is sufficient for evaluating AI.",
-      "title": "Why can a sophisticated simulation or AI model still be wrong?"
+      "relationship": "methodological connection",
+      "description": "Separate generation from independent verification and human judgement.",
+      "limitations": "Personal essays do not establish causal skill loss or clinical outcomes.",
+      "evidence": [
+        {
+          "id": "https://www.researchgate.net/publication/408580943_Adjoint_Thinking_How_to_think_with_machines_without_losing_your_mind",
+          "type": "Book"
+        },
+        {
+          "id": "https://ksaqr.medium.com/why-ai-is-making-us-worse-at-thinking-and-how-to-fix-it-2952d4ee6348",
+          "type": "Essay"
+        },
+        {
+          "id": "https://doi.org/10.1016/j.aej.2016.09.013",
+          "type": "Journal research"
+        },
+        {
+          "id": "https://doi.org/10.5281/zenodo.21478076",
+          "type": "Research data"
+        }
+      ]
     },
     {
       "id": "https://khalid-saqr.github.io/khalid-saqr/connections/liquidity-and-fluid-flow/#concept",
       "page": "https://khalid-saqr.github.io/khalid-saqr/connections/liquidity-and-fluid-flow/",
+      "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-market",
+      "title": "Why does market liquidity disappear? The mechanics of a liquidity crisis",
       "domains": [
-        "Fluid dynamics",
+        "Fluid mechanics",
         "Financial markets"
       ],
-      "relationship": "Conceptual analogy, not physical equivalence",
-      "question": "What can the language of flow and instability clarify about liquidity?",
+      "relationship": "bounded analogy",
+      "description": "Feedback, finite capacity and instability are a useful cross-domain lens.",
+      "limitations": "No physical equivalence or predictive investment claim.",
       "evidence": [
         {
-          "id": "https://www.amazon.com/dp/B0GCVNS4QR",
+          "id": "https://www.researchgate.net/publication/399228710_Kinetic_Markets_Financial_Mechanics_of_Liquidity_Volatility_and_Risk",
           "type": "Book"
         },
         {
           "id": "https://www.linkedin.com/posts/khalidsaqr_marketstructure-liquidity-quantitativefinance-activity-7424313775488507904-CgoC",
-          "type": "LinkedIn commentary"
+          "type": "Essay"
+        },
+        {
+          "id": "https://www.linkedin.com/posts/khalidsaqr_quantitativefinance-marketmicrostructure-activity-7421191385531207681-2VZA",
+          "type": "Essay"
         },
         {
           "id": "https://doi.org/10.5281/zenodo.19697765",
-          "type": "Research archive"
+          "type": "Research data"
         },
         {
           "id": "https://doi.org/10.1038/s41598-020-72309-8",
           "type": "Journal research"
         }
+      ]
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-blood",
+      "page": "https://khalid-saqr.github.io/khalid-saqr/knowledge/blood-flow-turbulence/",
+      "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-blood",
+      "title": "Is blood flow laminar or turbulent?",
+      "domains": [
+        "Fluid physics",
+        "Cardiovascular medicine"
       ],
-      "limitations": "An order book is not a continuous physical medium, and financial participants adapt to incentives and expectations. Viscosity, pressure and cavitation are literal physical quantities in fluid mechanics; their financial counterparts require independent definitions and empirical validation. No trading or investment recommendation follows from this analogy.",
-      "title": "Why do financial markets use the language of fluid mechanics?"
+      "relationship": "physical mechanism",
+      "description": "Pulsation, rheology and geometry motivate tests beyond steady-flow criteria.",
+      "limitations": "Disturbed, transitional and fully developed turbulence are distinct; no clinical claims.",
+      "evidence": [
+        {
+          "id": "https://doi.org/10.1038/s41598-020-72309-8",
+          "type": "Journal research"
+        },
+        {
+          "id": "https://doi.org/10.7910/dvn/om1t42",
+          "type": "Research data"
+        },
+        {
+          "id": "https://doi.org/10.1371/journal.pone.0245775",
+          "type": "Journal research"
+        },
+        {
+          "id": "https://doi.org/10.1063/5.0319995",
+          "type": "Journal research"
+        }
+      ]
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-fraud",
+      "page": "https://khalid-saqr.github.io/khalid-saqr/knowledge/citation-networks/",
+      "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-fraud",
+      "title": "Citation manipulation and research integrity: what can citation networks reveal?",
+      "domains": [
+        "Network analysis",
+        "Scholarly publishing",
+        "Due diligence"
+      ],
+      "relationship": "methodological connection",
+      "description": "Network anomalies are screening signals; combine review and provenance.",
+      "limitations": "Network metrics alone do not establish misconduct.",
+      "evidence": [
+        {
+          "id": "https://peertrust.report/",
+          "type": "Project"
+        },
+        {
+          "id": "https://xpeerd.com/how-does-xpeerd-work",
+          "type": "Project"
+        },
+        {
+          "id": "https://doi.org/10.5281/zenodo.21478076",
+          "type": "Research data"
+        },
+        {
+          "id": "https://scholarlykitchen.sspnet.org/2025/12/03/guest-post-building-an-intelligence-infrastructure-for-science/",
+          "type": "Essay"
+        }
+      ]
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/#concept",
+      "page": "https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/",
+      "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-paradigm",
+      "title": "What is a scientific paradigm shift? Thomas Kuhn, anomalies and evidence",
+      "domains": [
+        "Philosophy of science",
+        "Biomedical modelling",
+        "AI"
+      ],
+      "relationship": "conceptual and methodological connection",
+      "description": "Use the modelling dispute as a case of anomaly assessment, with K-Ontology as a separate research programme.",
+      "limitations": "No claim of a completed Kuhnian revolution or validated prediction.",
+      "evidence": [
+        {
+          "id": "https://doi.org/10.1177/0271678x19854640",
+          "type": "Journal research"
+        },
+        {
+          "id": "https://doi.org/10.1038/s41598-020-72309-8",
+          "type": "Journal research"
+        },
+        {
+          "id": "https://thomaskuhnfoundation.org/reference/k-ontology",
+          "type": "Research programme"
+        },
+        {
+          "id": "https://thomaskuhnfoundation.org/reference/kuhn-and-ai",
+          "type": "Research programme"
+        },
+        {
+          "id": "https://thomaskuhnfoundation.org/reference/scientific-revolution-atlas",
+          "type": "Research programme"
+        },
+        {
+          "id": "https://thomaskuhnfoundation.org/reference/ai-for-science-and-scientific-revolutions",
+          "type": "Research programme"
+        }
+      ]
     },
     {
       "id": "https://khalid-saqr.github.io/khalid-saqr/connections/mechanobiology/#concept",
       "page": "https://khalid-saqr.github.io/khalid-saqr/connections/mechanobiology/",
+      "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-mechanobio",
+      "title": "What is mechanotransduction? How mechanical forces change living cells",
       "domains": [
         "Fluid mechanics",
-        "Cell biology"
+        "Gene expression",
+        "Bone biomechanics"
       ],
-      "relationship": "Shared physical mechanism",
-      "title": "How do mechanical forces change living cells?",
-      "question": "Cells respond to their mechanical environment. Fluid traction, deformation and forces transmitted through surrounding structures can alter cellular signalling. This connection between mechanics and biology is known as mechanotransduction.",
-      "mechanism": "Mechanotransduction",
+      "relationship": "physical mechanism",
+      "description": "Compare shear-responsive cells and coupled fluid-solid systems.",
+      "limitations": "Do not attribute measured gene changes to theoretical forces without experiment.",
       "evidence": [
         {
           "id": "https://doi.org/10.1002/jcp.29436",
-          "type": "Journal research"
-        },
-        {
-          "id": "https://doi.org/10.1038/s41598-022-16079-5",
           "type": "Journal research"
         },
         {
@@ -115,48 +233,93 @@
         {
           "id": "https://doi.org/10.1177/14644207221080115",
           "type": "Journal research"
+        },
+        {
+          "id": "https://doi.org/10.1038/s41598-022-16079-5",
+          "type": "Journal research"
         }
-      ],
-      "limitations": "The path from a computed force or a controlled cellular experiment to a clinical outcome is not automatic. The amplitude, timing, location and biological response must be measured under suitable conditions. The research is a foundation for testing those connections, not medical advice."
+      ]
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/connections/wind-energy-ai/#concept",
-      "page": "https://khalid-saqr.github.io/khalid-saqr/connections/wind-energy-ai/",
+      "id": "https://khalid-saqr.github.io/khalid-saqr/connections/knowledge-capital-ip/#concept",
+      "page": "https://khalid-saqr.github.io/khalid-saqr/connections/knowledge-capital-ip/",
+      "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-ip",
+      "title": "Research commercialisation: how scientific ideas become economic value",
       "domains": [
-        "Renewable energy",
-        "Machine learning"
+        "Research and innovation",
+        "Economics",
+        "Intellectual property"
       ],
-      "relationship": "Method applied across disciplines",
-      "title": "How can AI and fluid dynamics improve wind turbine performance?",
-      "question": "Machine learning can approximate relationships obtained from physical simulations, reducing the cost of repeated engineering calculations. It is most useful when its predictions are checked against physics, experiments and conditions outside its training set.",
-      "mechanism": "Physics-based modelling with data-driven surrogates",
+      "relationship": "institutional connection",
+      "description": "Connect research evaluation, intellectual property and knowledge capital.",
+      "limitations": "Economic value, scientific validity and legal ownership are distinct.",
       "evidence": [
         {
-          "id": "https://doi.org/10.1063/5.0012272",
-          "type": "Journal research"
+          "id": "https://www.amazon.com/dp/B0CMK5QNW5",
+          "type": "Book"
         },
         {
-          "id": "https://doi.org/10.11113/jt.v79.11877",
-          "type": "Journal research"
+          "id": "https://books.google.com/books/about/Knowledge_Sentinels.html?id=y8LhEAAAQBAJ",
+          "type": "Book"
         },
         {
-          "id": "https://doi.org/10.1002/er.3580",
+          "id": "https://knowdyn.com/",
+          "type": "Institution"
+        },
+        {
+          "id": "https://knowdyn.com/for-researchers",
+          "type": "Institution"
+        },
+        {
+          "id": "https://peertrust.report/",
+          "type": "Project"
+        }
+      ]
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-measurement",
+      "page": "https://khalid-saqr.github.io/khalid-saqr/knowledge/womersley-flow/",
+      "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-measurement",
+      "title": "When a measurement hides the dynamics",
+      "domains": [
+        "Signal processing",
+        "Biomedical physics",
+        "Experimental science"
+      ],
+      "relationship": "methodological connection",
+      "description": "Harmonic observability and pulse aliasing motivate checking what information measurements preserve.",
+      "limitations": "Registered archive titles do not establish quantitative outcomes.",
+      "evidence": [
+        {
+          "id": "https://doi.org/10.5281/zenodo.22933783",
+          "type": "Research data"
+        },
+        {
+          "id": "https://doi.org/10.5281/zenodo.22166094",
+          "type": "Research data"
+        },
+        {
+          "id": "https://doi.org/10.5281/zenodo.22182330",
+          "type": "Research data"
+        },
+        {
+          "id": "https://doi.org/10.1063/5.0319995",
           "type": "Journal research"
         }
-      ],
-      "limitations": "The same question arises in biomedical simulation and research evaluation: an output is useful only within its tested scope. Computational efficiency should be considered alongside physical consistency, sensitivity and uncertainty."
+      ]
     },
     {
       "id": "https://khalid-saqr.github.io/khalid-saqr/connections/exergy-energy-efficiency/#concept",
       "page": "https://khalid-saqr.github.io/khalid-saqr/connections/exergy-energy-efficiency/",
+      "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-energy",
+      "title": "Why conserving energy is not enough",
       "domains": [
         "Thermodynamics",
-        "Energy systems"
+        "Power systems"
       ],
-      "relationship": "Shared mathematical framework",
-      "title": "Why is energy efficiency not enough? Understanding exergy",
-      "question": "Energy is conserved, but the capacity to turn it into useful work can be lost through irreversible processes. Exergy measures that useful-work potential relative to a reference environment, allowing engineers to identify losses that a simple energy balance does not reveal.",
-      "mechanism": "Irreversibility and useful work",
+      "relationship": "shared mathematical framework",
+      "description": "Exergy identifies useful-work losses in different technologies.",
+      "limitations": "Plant results depend on system boundaries and reference conditions.",
       "evidence": [
         {
           "id": "https://doi.org/10.1016/j.rser.2017.05.077",
@@ -170,29 +333,76 @@
           "id": "https://doi.org/10.1016/j.renene.2015.09.045",
           "type": "Journal research"
         }
+      ]
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/connections/wind-energy-ai/#concept",
+      "page": "https://khalid-saqr.github.io/khalid-saqr/connections/wind-energy-ai/",
+      "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-wind",
+      "title": "Why AI needs physics to predict wind power",
+      "domains": [
+        "Wind engineering",
+        "Machine learning"
       ],
-      "limitations": "Exergy comparisons require consistent system boundaries, reference conditions and operating data. The figures from individual power plants are case-specific results, not universal efficiencies or guaranteed savings."
+      "relationship": "method applied across domains",
+      "description": "CFD–BEM–neural-network coupling models dusty wind conditions.",
+      "limitations": "Do not extrapolate beyond the investigated regime.",
+      "evidence": [
+        {
+          "id": "https://doi.org/10.1063/5.0012272",
+          "type": "Journal research"
+        },
+        {
+          "id": "https://doi.org/10.11113/jt.v79.11877",
+          "type": "Journal research"
+        },
+        {
+          "id": "https://doi.org/10.1002/er.3580",
+          "type": "Journal research"
+        }
+      ]
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/connections/oscillatory-flow/#concept",
+      "page": "https://khalid-saqr.github.io/khalid-saqr/connections/oscillatory-flow/",
+      "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-oscillation",
+      "title": "What ocean waves and arterial pulses share",
+      "domains": [
+        "Wave power",
+        "Cardiovascular flow"
+      ],
+      "relationship": "shared physical mechanism",
+      "description": "Unsteady forcing changes transport and losses across both systems.",
+      "limitations": "Different geometry, rheology, boundary conditions and observables.",
+      "evidence": [
+        {
+          "id": "https://doi.org/10.1002/er.3583",
+          "type": "Journal research"
+        },
+        {
+          "id": "https://doi.org/10.1016/j.renene.2015.09.045",
+          "type": "Journal research"
+        },
+        {
+          "id": "https://doi.org/10.1063/5.0319995",
+          "type": "Journal research"
+        }
+      ]
     },
     {
       "id": "https://khalid-saqr.github.io/khalid-saqr/connections/turbulence-across-scales/#concept",
       "page": "https://khalid-saqr.github.io/khalid-saqr/connections/turbulence-across-scales/",
+      "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-scales",
+      "title": "Why turbulence changes across scales",
       "domains": [
-        "Arterial flow",
-        "Ocean and atmospheric physics"
+        "Oceanography",
+        "Atmospheric physics",
+        "Arterial flow"
       ],
-      "relationship": "Shared research question",
-      "title": "Does turbulence behave the same way in blood, oceans and the atmosphere?",
-      "question": "Turbulence redistributes momentum and energy across scales, but its statistics depend on the forcing, boundaries and physical regime. Blood flow, ocean transport and atmospheric motion can be studied with related mathematical tools without assuming that their spectra or governing approximations are identical.",
-      "mechanism": "Transport and energy transfer across scales",
+      "relationship": "shared research question",
+      "description": "Compare scale-dependent statistical modelling and energy transfer.",
+      "limitations": "No unified spectral law or validation claim follows from dataset registration.",
       "evidence": [
-        {
-          "id": "https://doi.org/10.1038/s41598-020-72309-8",
-          "type": "Journal research"
-        },
-        {
-          "id": "https://doi.org/10.1371/journal.pone.0245775",
-          "type": "Journal research"
-        },
         {
           "id": "https://doi.org/10.7910/dvn/bvfr7d",
           "type": "Research data"
@@ -200,91 +410,208 @@
         {
           "id": "https://doi.org/10.5281/zenodo.23460633",
           "type": "Research data"
-        }
-      ],
-      "limitations": "Fourier analysis, scale-dependent statistics and comparisons with reference models can help in all three domains. Ocean and atmospheric flows introduce effects including stratification and rotation, while arterial flows involve pulsation, rheology and vessel geometry. Each model must be tested in its own setting."
-    },
-    {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/#concept",
-      "page": "https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/",
-      "domains": [
-        "Philosophy of science",
-        "Research intelligence"
-      ],
-      "relationship": "Methodological connection",
-      "title": "How do scientists recognize a paradigm shift?",
-      "question": "A paradigm shift is a change in the assumptions, concepts or accepted methods that organize a scientific field. An anomaly alone does not establish such a shift; it must be evaluated alongside competing explanations, evidence and the response of the scientific community.",
-      "mechanism": "Anomalies, evidence and conceptual change",
-      "evidence": [
+        },
         {
-          "id": "https://doi.org/10.1177/0271678x19854640",
+          "id": "https://doi.org/10.1371/journal.pone.0245775",
           "type": "Journal research"
         },
         {
-          "id": "https://doi.org/10.1038/s41598-020-72309-8",
+          "id": "https://doi.org/10.5281/zenodo.23112597",
+          "type": "Research data"
+        }
+      ]
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-nonlinear",
+      "page": "https://khalid-saqr.github.io/khalid-saqr/knowledge/nonlinear-pulsatile-flow/",
+      "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-nonlinear",
+      "title": "How small disturbances create new flow patterns",
+      "domains": [
+        "Applied mathematics",
+        "Vascular mechanics"
+      ],
+      "relationship": "shared mathematical framework",
+      "description": "Weakly nonlinear compliant-flow models connect amplitude equations and symmetry breaking.",
+      "limitations": "Scope and asymptotic assumptions determine applicability.",
+      "evidence": [
+        {
+          "id": "https://doi.org/10.1088/1873-7005/ae7abc",
           "type": "Journal research"
         },
         {
-          "id": "https://thomaskuhnfoundation.org/",
-          "type": "Institution"
+          "id": "https://doi.org/10.5281/zenodo.21851953",
+          "type": "Research data"
         },
         {
-          "id": "https://thomaskuhnfoundation.org/reference/k-ontology",
-          "type": "Research programme"
-        },
-        {
-          "id": "https://thomaskuhnfoundation.org/reference/kuhn-and-ai",
-          "type": "Research programme"
+          "id": "https://doi.org/10.5281/zenodo.20087998",
+          "type": "Research data"
         }
-      ],
-      "limitations": "Citation counts can show attention, but not whether a result is correct, accepted or transformative. Evaluation requires the original claim, its evidence, independent attempts at replication or extension, and alternatives."
+      ]
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/connections/knowledge-capital-ip/#concept",
-      "page": "https://khalid-saqr.github.io/khalid-saqr/connections/knowledge-capital-ip/",
+      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-geometry",
+      "page": "https://khalid-saqr.github.io/khalid-saqr/knowledge/womersley-flow/",
+      "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-geometry",
+      "title": "Geometry as an active driver of flow",
       "domains": [
-        "Research and innovation",
-        "Intellectual property"
+        "Urban air quality",
+        "Wind engineering",
+        "Vascular mechanics"
       ],
-      "relationship": "Institutional and conceptual connection",
-      "title": "How does scientific knowledge become economic value?",
-      "question": "Scientific knowledge can create value through new capabilities, products, methods and decisions. Intellectual property is one way to define and manage rights associated with some of those contributions; it is not a measure of the entire scientific or social value of knowledge.",
-      "mechanism": "Knowledge capital and intellectual property",
+      "relationship": "shared physical mechanism",
+      "description": "Shape alters flow structures and transport; different geometries require different models.",
+      "limitations": "Urban and arterial flows are not equivalent.",
       "evidence": [
         {
-          "id": "https://www.amazon.com/dp/B0CMK5QNW5",
-          "type": "Book"
+          "id": "https://doi.org/10.1177/0037549714528046",
+          "type": "Journal research"
         },
         {
-          "id": "https://books.google.com/books/about/Knowledge_Sentinels.html?id=y8LhEAAAQBAJ",
-          "type": "Book description"
+          "id": "https://doi.org/10.1002/er.3580",
+          "type": "Journal research"
         },
         {
-          "id": "https://www.amazon.com/dp/B0FPD6YWYZ",
-          "type": "Book"
+          "id": "https://doi.org/10.1063/5.0319995",
+          "type": "Journal research"
         },
         {
-          "id": "https://knowdyn.com/",
-          "type": "Institution"
+          "id": "https://doi.org/10.5281/zenodo.22145009",
+          "type": "Research data"
+        }
+      ]
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-control",
+      "page": "https://khalid-saqr.github.io/khalid-saqr/knowledge/wells-turbine-wave-energy/",
+      "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-control",
+      "title": "Why flow control works by changing structure",
+      "domains": [
+        "Combustion",
+        "Wave power",
+        "Flow conditioning"
+      ],
+      "relationship": "methodological connection",
+      "description": "Flow conditioning and geometry are design levers for performance.",
+      "limitations": "Engineering objectives differ; no universal optimal configuration.",
+      "evidence": [
+        {
+          "id": "https://doi.org/10.1016/j.icheatmasstransfer.2009.06.013",
+          "type": "Journal research"
         },
         {
-          "id": "https://xpeerd.com/",
+          "id": "https://doi.org/10.1080/19942060.2009.11015291",
+          "type": "Journal research"
+        },
+        {
+          "id": "https://doi.org/10.1016/j.oceaneng.2017.03.010",
+          "type": "Journal research"
+        }
+      ]
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-thermal",
+      "page": "https://khalid-saqr.github.io/khalid-saqr/knowledge/thermoelectric-waste-heat-recovery/",
+      "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-thermal",
+      "title": "How heat becomes a resource instead of a loss",
+      "domains": [
+        "Materials",
+        "Transport",
+        "Buildings"
+      ],
+      "relationship": "shared research question",
+      "description": "Convert or store heat using thermoelectric or latent-heat mechanisms.",
+      "limitations": "Conversion and storage efficiencies are distinct.",
+      "evidence": [
+        {
+          "id": "https://doi.org/10.1007/s12239-008-0020-y",
+          "type": "Journal research"
+        },
+        {
+          "id": "https://doi.org/10.1002/er.4000",
+          "type": "Journal research"
+        },
+        {
+          "id": "https://doi.org/10.2298/tsci0903165s",
+          "type": "Journal research"
+        }
+      ]
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-erosion",
+      "page": "https://khalid-saqr.github.io/khalid-saqr/connections/wind-energy-ai/",
+      "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-erosion",
+      "title": "How particles reshape engineering performance",
+      "domains": [
+        "Multiphase flows",
+        "Asset reliability",
+        "Renewable energy"
+      ],
+      "relationship": "shared physical mechanism",
+      "description": "Particle transport and surface degradation affect reliability across settings.",
+      "limitations": "Erosion mechanisms differ; do not generalise loss figures.",
+      "evidence": [
+        {
+          "id": "https://doi.org/10.1186/s40712-014-0022-7",
+          "type": "Journal research"
+        },
+        {
+          "id": "https://doi.org/10.1063/5.0012272",
+          "type": "Journal research"
+        },
+        {
+          "id": "https://doi.org/10.1002/er.3580",
+          "type": "Journal research"
+        },
+        {
+          "id": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.003",
+          "type": "Journal research"
+        }
+      ]
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-compute",
+      "page": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/",
+      "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-compute",
+      "title": "Faster simulation is not the same as better evidence",
+      "domains": [
+        "Scientific computing",
+        "AI evaluation"
+      ],
+      "relationship": "methodological connection",
+      "description": "Separate computational throughput from reference-case validation.",
+      "limitations": "CFD and AI peer-review benchmarks are not mathematically equivalent.",
+      "evidence": [
+        {
+          "id": "https://doi.org/10.1016/j.aej.2016.09.013",
+          "type": "Journal research"
+        },
+        {
+          "id": "https://doi.org/10.1109/iccta40200.2016.9512940",
+          "type": "Journal research"
+        },
+        {
+          "id": "https://doi.org/10.5281/zenodo.21478076",
+          "type": "Research data"
+        },
+        {
+          "id": "https://xpeerd.com/how-does-xpeerd-work",
           "type": "Project"
         }
-      ],
-      "limitations": "Rights to use intellectual property, the value of a commercial asset, and the scientific reliability of a result must be distinguished. Open research and licensed technologies may have different distribution models, and publication does not itself establish legal ownership."
+      ]
     },
     {
       "id": "https://khalid-saqr.github.io/khalid-saqr/connections/computational-language-evidence/#concept",
       "page": "https://khalid-saqr.github.io/khalid-saqr/connections/computational-language-evidence/",
+      "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-law",
+      "title": "How language analysis reveals hidden patterns in institutions",
       "domains": [
-        "Natural language processing",
-        "Law and research assessment"
+        "Computational linguistics",
+        "Law",
+        "Scientific classification"
       ],
-      "relationship": "Methodological connection",
-      "title": "How can computational analysis reveal patterns in legal and scientific texts?",
-      "question": "Natural language processing can reveal patterns in large collections of documents, but the interpretation of those patterns depends on the question, the corpus and the underlying analytical categories. Expert reading remains necessary when meaning, legal authority or scientific evidence is at stake.",
-      "mechanism": "Classification, interpretation and evidence",
+      "relationship": "methodological connection",
+      "description": "Text classification supports interpretation of judicial and scientific discourse.",
+      "limitations": "Classification does not establish motive; validation requirements differ.",
       "evidence": [
         {
           "id": "https://doi.org/10.1007/s11196-025-10300-0",
@@ -295,15 +622,10 @@
           "type": "Research programme"
         },
         {
-          "id": "https://xpeerd.com/",
+          "id": "https://xpeerd.com/how-does-xpeerd-work",
           "type": "Project"
-        },
-        {
-          "id": "https://doi.org/10.5281/zenodo.21478076",
-          "type": "Research data"
         }
-      ],
-      "limitations": "Use the original corpus and its selection criteria, inspect examples of classified documents, test alternative definitions and distinguish textual observations from interpretive conclusions. These are methodological connections, not claims that the same model is validated for both domains."
+      ]
     }
   ]
 }

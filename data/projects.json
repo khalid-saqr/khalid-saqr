@@ -3,24 +3,27 @@
     "id": "project-xpeerd",
     "title": "xPeerd",
     "type": "research-system",
-    "status": "self-reported-public-evidence-pending",
-    "summary": "Source CV names xPeerd among key contributions. The public CV extract does not substantiate this entry; public evidence is pending.",
+    "status": "public-research-system",
+    "summary": "AI-assisted peer-review simulation with a registered human-reference benchmark. The deposited material supports evaluation of the system; it does not establish replacement of human review or independent scientific correctness.",
     "domains": [
       "AI-assisted research systems",
       "knowledge engineering"
     ],
     "public": true,
-    "evidenceIds": []
+    "evidenceIds": [
+      "dataset-xpeerd-benchmark",
+      "project-xpeerd-evaluation"
+    ]
   },
   {
     "id": "project-canonical-identity-console",
-    "title": "Canonical identity console",
+    "title": "Research and ideas website",
     "type": "public-identity-infrastructure",
     "status": "current-public-site",
-    "summary": "This GitHub Pages repository acts as a canonical public identity graph and machine-readable evidence bundle.",
+    "summary": "A public research biography, guides, publication catalogue and subject relationships.",
     "domains": [
-      "knowledge engineering",
-      "machine-readable identity"
+      "Research communication",
+      "Knowledge engineering"
     ],
     "public": true,
     "evidenceIds": [

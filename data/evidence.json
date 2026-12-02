@@ -1880,5 +1880,29 @@
     ],
     "checked_on": "2026-11-28",
     "scope": "Visiting Associate Professor, 2018-10-11 to 2019-01-31 only; does not establish the entire CV appointment interval."
+  },
+  {
+    "id": "dataset-xpeerd-benchmark",
+    "kind": "registered_dataset",
+    "label": "xPeerd Epistemic Benchmark: Re3-Sci2 (v4 parallel results)",
+    "url": "https://doi.org/10.5281/zenodo.21478076",
+    "evidence_level": "datacite-registered-deposit",
+    "supports_claim_ids": []
+  },
+  {
+    "id": "project-xpeerd-evaluation",
+    "kind": "public_project",
+    "label": "xPeerd evaluation repository",
+    "url": "https://github.com/khalid-saqr/xPeerd_Evaluation",
+    "evidence_level": "project documentation",
+    "supports_claim_ids": []
+  },
+  {
+    "id": "book-knowledge-sentinels-listing",
+    "kind": "book_listing",
+    "label": "Knowledge Sentinels — Google Books",
+    "url": "https://books.google.com/books/about/Knowledge_Sentinels.html?id=y8LhEAAAQBAJ",
+    "evidence_level": "bibliographic listing",
+    "supports_claim_ids": []
   }
 ]

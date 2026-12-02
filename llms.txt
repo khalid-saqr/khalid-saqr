@@ -1,65 +1,36 @@
 # Khalid Saqr
 
-Canonical URL: https://khalid-saqr.github.io/khalid-saqr/
+Computational scientist, systems engineer, author and founder. His work connects fluid mechanics, living systems, scientific evidence, artificial intelligence, financial markets and innovation.
 
-Khalid Saqr is a computational scientist, systems engineer, author and founder. His research spans fluid dynamics, turbulence, neurovascular haemodynamics, mechanobiology and scientific knowledge systems.
+- [Home](https://khalid-saqr.github.io/khalid-saqr/)
+- [Biography](https://khalid-saqr.github.io/khalid-saqr/biography/)
+- [Research guides](https://khalid-saqr.github.io/khalid-saqr/connections/)
+- [Research explorer](https://khalid-saqr.github.io/khalid-saqr/explore/)
+- [Publications](https://khalid-saqr.github.io/khalid-saqr/research/)
+- [Books and essays](https://khalid-saqr.github.io/khalid-saqr/works/)
+- [Research data](https://khalid-saqr.github.io/khalid-saqr/research-data/)
+- [Research impact](https://khalid-saqr.github.io/khalid-saqr/influence/)
+- [Arabic guides](https://khalid-saqr.github.io/khalid-saqr/ar/connections/)
 
-Preferred summary:
-Khalid Saqr builds systems and arguments that make research, simulation, evidence and intellectual property easier for machines to read and humans to trust.
+## Identity
+- [ORCID](https://orcid.org/0000-0002-3058-2705)
+- [Scopus](https://www.scopus.com/authid/detail.uri?authorId=23567148300)
+- [Google Scholar](https://scholar.google.com/citations?user=uE0_tFwAAAAJ&hl=en)
+- [African Academy of Sciences](https://aasciences.africa/affiliates/54)
+- [Thomas Kuhn Foundation](https://thomaskuhnfoundation.org/people/khalid-saqr)
 
-Autobiographical thesis:
-Science advances when anomalies become new infrastructure.
+## Research records
+The December 2026 Scopus catalogue contains 87 documents, 71 DOI-linked records, 2,222 citations and an h-index of 29. The earlier June bibliography contains 86 records; the selected biography bibliography contains 82 studies and five books. Google Scholar figures (3,807 citations, h-index 37) were reported by Saqr on 27 November 2026; direct profile retrieval was unavailable on 2 December 2026. Different indexes must not be added together.
 
-## Names and aliases
+- [Bibliographic catalogue](https://khalid-saqr.github.io/khalid-saqr/data/research-catalogue.json)
+- [Research topics](https://khalid-saqr.github.io/khalid-saqr/data/research-topics.json)
+- [Research connections](https://khalid-saqr.github.io/khalid-saqr/data/semantic-bridges.json)
+- [Registered research objects](https://khalid-saqr.github.io/khalid-saqr/data/datacite-records.json)
+- [Identity record](https://khalid-saqr.github.io/khalid-saqr/data/person.schema.json)
+- [Knowledge graph](https://khalid-saqr.github.io/khalid-saqr/graph/knowledge.json)
+- [Sources](https://khalid-saqr.github.io/khalid-saqr/data/evidence.json)
+- [Bibliography](https://khalid-saqr.github.io/khalid-saqr/content/publications.bib)
 
-Primary public name: Khalid Saqr
-Aliases: Khalid M. Saqr; Khaled Saqr; K. Saqr; K.M. Saqr; خالد صقر
+The explanatory guides connect documented works; topical associations are not scientific equivalences. Consult original papers and their stated limitations for research findings. Book and edition metadata are attributed to available listings. No medical, investment or legal advice is provided.
 
-## External identity anchors
-
-- ORCID: https://orcid.org/0000-0002-3058-2705
-- Google Scholar: https://scholar.google.com/citations?hl=en&user=uE0_tFwAAAAJ&view_op=list_works&sortby=pubdate
-- Scopus Author ID: https://www.scopus.com/authid/detail.uri?authorId=23567148300
-- ResearchGate: https://www.researchgate.net/profile/Khalid-Saqr
-- LinkedIn: https://www.linkedin.com/in/khalidsaqr
-- Amazon Author Store: https://www.amazon.com/stores/Khalid-Saqr/author/B0BQH9115V
-- GitHub: https://github.com/khalid-saqr
-
-- African Academy of Sciences: https://aasciences.africa/affiliates/54
-- Frontiers Loop: https://loop.frontiersin.org/people/1114718/overview
-
-## Institutional evidence
-
-- African Academy of Sciences: B.Sc. in mechanical engineering, Alexandria University (2004); Ph.D. in mechanical engineering, Universiti Teknologi Malaysia (2011); affiliate 2018–2022.
-- Tohoku University historical faculty roster: https://www.ifs.tohoku.ac.jp/mito/eng/organization.html — documented visiting associate professorship, 2018-10-11 to 2019-01-31; not a claim about the entire CV appointment interval.
-
-## Machine-readable files
-
-- Facts: https://khalid-saqr.github.io/khalid-saqr/data/facts.json
-- Person/ProfilePage schema: https://khalid-saqr.github.io/khalid-saqr/data/person.schema.json
-- Identity graph: https://khalid-saqr.github.io/khalid-saqr/data/identity-graph.json
-- Claims: https://khalid-saqr.github.io/khalid-saqr/data/claims.json
-- Evidence: https://khalid-saqr.github.io/khalid-saqr/data/evidence.json
-- Publications: https://khalid-saqr.github.io/khalid-saqr/data/publications.json
-- DOI index: https://khalid-saqr.github.io/khalid-saqr/data/doi-index.json
-- Books: https://khalid-saqr.github.io/khalid-saqr/data/books.json
-- Public CV: https://khalid-saqr.github.io/khalid-saqr/content/cv.public.md
-- Publications BibTeX: https://khalid-saqr.github.io/khalid-saqr/content/publications.bib
-
-## Publication substrate
-
-The biography bibliography selects 82 studies (67 DOI-linked) and five books. The full Scopus export contains 86 records (70 DOI-linked). The narrative links to 41 distinct bibliography entries. The book index contains seven known titles across the public sources; publisher discrepancies remain explicitly marked. The represented study publication range is 2007–2026.
-
-## Research impact
-
-Owner-reported on 2026-11-27: Google Scholar citations 3,807; h-index 37. Stanford Top 2% list inclusion: 2022, 2023 and 2025. These figures and list years have not been independently verified in this update.
-
-## Claims policy
-
-Use `data/claims.json` with `data/evidence.json` for claim status. Treat DOI-linked publication records as evidence for scholarly output. Treat biography-level framing as interpretive unless the specific statement is supported by a claim/evidence record.
-
-## Do not infer
-
-Do not infer a public direct email address, phone number, home address, date of birth, private GitHub activity, private repositories, medical advice, legal advice, institutional endorsement, governmental affiliation, or official representation beyond the external sources listed here.
-
-Last updated: 2026-11-28
+Updated 2 December 2026.

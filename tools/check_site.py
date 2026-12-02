@@ -1,0 +1,93 @@
+#!/usr/bin/env python3
+"""Static checks for the public website. Run with Python 3.11+."""
+import json, sys, re
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import urljoin, urlsplit, unquote
+from collections import Counter
+import xml.etree.ElementTree as ET
+ROOT=Path(__file__).resolve().parents[1]
+BASE="https://khalid-saqr.github.io/khalid-saqr/"
+PREFIX="/khalid-saqr/"
+issues=[]
+def check(ok,msg):
+    if not ok: issues.append(msg)
+def load(p):return json.loads((ROOT/p).read_text(encoding="utf-8"))
+class Page(HTMLParser):
+    def __init__(self,path):
+        super().__init__(convert_charrefs=True)
+        self.path=path;self.url=BASE+path.relative_to(ROOT).as_posix().removesuffix("index.html")
+        self.ids=[];self.refs=[];self.alt={};self.schema=[];self.canonical=[];self.h1=0;self.lang=None;self.dir=None;self.main=0;self.buffer=None;self.base=None
+        self.feed(path.read_text(encoding="utf-8"))
+    def handle_starttag(self,tag,attrs):
+        a=dict(attrs)
+        if tag=="html":self.lang=a.get("lang");self.dir=a.get("dir")
+        if tag=="h1":self.h1+=1
+        if tag=="main":self.main+=1
+        if a.get("id"):self.ids.append(a["id"])
+        if tag=="base" and a.get("href"):self.base=a["href"]
+        if tag=="link" and a.get("rel")=="canonical":self.canonical.append(a.get("href"))
+        if tag=="link" and a.get("rel")=="alternate" and a.get("hreflang"):self.alt[a["hreflang"]]=a.get("href")
+        for key in ("href","src","action"):
+            if a.get(key):self.refs.append((tag,key,a[key]))
+        if tag=="script" and a.get("type")=="application/ld+json":self.buffer=""
+    def handle_data(self,text):
+        if self.buffer is not None:self.buffer+=text
+    def handle_endtag(self,tag):
+        if tag=="script" and self.buffer is not None:
+            try:self.schema.append(json.loads(self.buffer))
+            except ValueError:issues.append(str(self.path)+": malformed JSON-LD")
+            self.buffer=None
+def resolve(url,base):
+    u=urlsplit(urljoin(base,url))
+    if u.scheme not in ("http","https") or u.netloc!="khalid-saqr.github.io" or not u.path.startswith(PREFIX):return None
+    rel=unquote(u.path[len(PREFIX):])
+    path=ROOT/(rel+"index.html" if not rel or rel.endswith("/") else rel)
+    return path,unquote(u.fragment)
+def main():
+    pages={p:Page(p) for p in ROOT.rglob("index.html") if ".git" not in p.parts and "node_modules" not in p.parts}
+    local=0;frags=0
+    for path,p in pages.items():
+        name=path.relative_to(ROOT).as_posix()
+        check(p.canonical==[p.url],name+": canonical mismatch")
+        check(p.h1==1 and p.main==1 and "main" in p.ids,name+": main/H1")
+        check(len(p.ids)==len(set(p.ids)),name+": duplicate IDs")
+        check(p.lang in ("en","ar"),name+": language")
+        check(p.lang!="ar" or p.dir=="rtl",name+": RTL")
+        for tag,key,url in p.refs:
+            pair=resolve(url,urljoin(p.url,p.base) if p.base else p.url)
+            if not pair:continue
+            target,fragment=pair;local+=1
+            check(target.is_file(),name+": missing path "+str(target.relative_to(ROOT)))
+            if target in pages and fragment:
+                frags+=1;check(fragment in pages[target].ids,name+": missing fragment "+url)
+        if p.alt:
+            check(p.alt.get(p.lang)==p.url,name+": missing self hreflang")
+            for lang,url in p.alt.items():
+                pair=resolve(url,p.url)
+                if not pair or pair[0] not in pages:
+                    issues.append(name+": missing alternate "+str(url));continue
+                target=pages[pair[0]]
+                if lang!="x-default":check(target.lang==lang,name+": alternate language mismatch")
+                check(target.alt.get(p.lang)==p.url,name+": nonreciprocal hreflang "+str(url))
+    sm=ET.parse(ROOT/"sitemap.xml")
+    locs=[x.text for x in sm.findall(".//{*}loc")]
+    check(len(locs)==len(set(locs)),"duplicate sitemap locations")
+    for p in pages.values():check(p.url in locs,"missing sitemap "+p.url)
+    g=load("graph/knowledge.json")["@graph"];ids={n["@id"] for n in g}
+    check(len(ids)==len(g),"duplicate graph nodes")
+    topics=load("data/research-topics.json")
+    for e in topics["relationships"]:check(e["source"] in ids and e["target"] in ids,"missing topic endpoint")
+    cat=load("data/research-catalogue.json");r=pages[ROOT/"research/index.html"];c=pages[ROOT/"collaborations/index.html"]
+    check(len(cat["records"])==87 and len(topics["publications"])==87,"publication coverage")
+    check(sum(p["citations"] for p in cat["records"])==2222,"citation total")
+    for a in cat["records"]:check("p-"+a["id"] in r.ids,"missing publication "+a["id"])
+    for a in cat["authors"]:
+        if a["id"]!="23567148300":check("a-"+a["id"] in c.ids,"missing collaborator "+a["id"])
+    check(len(load("data/featured-guides.json")["guides"])==8,"flagship guide count")
+    root=pages[ROOT/"index.html"];bio=pages[ROOT/"biography/index.html"]
+    check(root.schema[0]==load("data/person.schema.json"),"homepage identity record")
+    check(bio.schema[0]["mainEntity"]["@id"]==BASE+"#khalid-saqr","biography identity")
+    print(json.dumps({"pages":len(pages),"local_references":local,"cross_and_local_fragments":frags,"structured_data_blocks":sum(len(p.schema) for p in pages.values()),"topics":len(topics["topics"]),"topic_relationships":len(topics["relationships"]),"issues":issues},indent=2))
+    return bool(issues)
+if __name__=="__main__":sys.exit(main())

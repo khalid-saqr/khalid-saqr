@@ -1,11 +1,105 @@
 {
   "@context": "https://schema.org",
-  "@type": "ProfilePage",
+  "@type": "WebPage",
   "@id": "https://khalid-saqr.github.io/khalid-saqr/#profile",
   "url": "https://khalid-saqr.github.io/khalid-saqr/",
-  "name": "Khalid Saqr — canonical public biography",
-  "dateModified": "2026-11-28",
-  "mainEntity": {
+  "name": "Khalid Saqr — Ideas across disciplines",
+  "dateModified": "2026-12-02",
+  "mentions": [
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1038/s41598-026-47474-x",
+      "name": "A transverse picoNewton force revealed in anisotropic Womersley flow",
+      "url": "https://doi.org/10.1038/s41598-026-47474-x",
+      "datePublished": "2026",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.1038/s41598-026-47474-x"
+      },
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Scientific Reports"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1063/5.0319995",
+      "name": "Resonant spectral cascade in Womersley flow triggered by arterial geometry",
+      "url": "https://doi.org/10.1063/5.0319995",
+      "datePublished": "2026",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.1063/5.0319995"
+      },
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Physics of Fluids"
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.amazon.com/dp/B0CMK5QNW5",
+      "name": "Innovation Fast Forward: Mining Human Ingenuity for Knowledge Capital",
+      "url": "https://www.amazon.com/dp/B0CMK5QNW5",
+      "datePublished": "2023",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+      },
+      "isbn": "9798853630239"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.amazon.com/dp/B0F8NH9ZSS",
+      "name": "Self-debug Your Mind: It Takes Courage and AI",
+      "url": "https://www.amazon.com/dp/B0F8NH9ZSS",
+      "datePublished": "2025",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+      },
+      "isbn": "9798283802404"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.amazon.com/dp/B0FPD6YWYZ",
+      "name": "AllMind Society",
+      "url": "https://www.amazon.com/dp/B0FPD6YWYZ",
+      "datePublished": "2025",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.amazon.com/dp/B0GCVNS4QR",
+      "name": "Kinetic Markets: Financial Mechanics of Liquidity, Volatility, and Risk",
+      "url": "https://www.amazon.com/dp/B0GCVNS4QR",
+      "datePublished": "2025",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+      },
+      "isbn": "9798241480088"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.amazon.com/dp/B0H3DWP3SP",
+      "name": "Adjoint Thinking: How to Think with Machines Without Losing Your Mind",
+      "url": "https://www.amazon.com/dp/B0H3DWP3SP",
+      "datePublished": "2026",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+      },
+      "isbn": "9798199140843"
+    }
+  ],
+  "about": {
     "@type": "Person",
     "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr",
     "name": "Khalid Saqr",
@@ -17,7 +111,7 @@
       "خالد صقر"
     ],
     "description": "Khalid Saqr is a computational scientist, systems engineer, author and founder. His research spans fluid dynamics, turbulence, neurovascular haemodynamics, mechanobiology and scientific knowledge systems.",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/",
+    "url": "https://khalid-saqr.github.io/khalid-saqr/biography/",
     "sameAs": [
       "https://github.com/khalid-saqr",
       "https://orcid.org/0000-0002-3058-2705",
@@ -123,98 +217,10 @@
       }
     ]
   },
-  "mentions": [
-    {
-      "@type": "ScholarlyArticle",
-      "@id": "https://doi.org/10.1038/s41598-026-47474-x",
-      "name": "A transverse picoNewton force revealed in anisotropic Womersley flow",
-      "url": "https://doi.org/10.1038/s41598-026-47474-x",
-      "datePublished": "2026",
-      "author": {
-        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
-      },
-      "identifier": {
-        "@type": "PropertyValue",
-        "propertyID": "DOI",
-        "value": "10.1038/s41598-026-47474-x"
-      },
-      "isPartOf": {
-        "@type": "Periodical",
-        "name": "Scientific Reports"
-      }
-    },
-    {
-      "@type": "ScholarlyArticle",
-      "@id": "https://doi.org/10.1063/5.0319995",
-      "name": "Resonant spectral cascade in Womersley flow triggered by arterial geometry",
-      "url": "https://doi.org/10.1063/5.0319995",
-      "datePublished": "2026",
-      "author": {
-        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
-      },
-      "identifier": {
-        "@type": "PropertyValue",
-        "propertyID": "DOI",
-        "value": "10.1063/5.0319995"
-      },
-      "isPartOf": {
-        "@type": "Periodical",
-        "name": "Physics of Fluids"
-      }
-    },
-    {
-      "@type": "Book",
-      "@id": "https://www.amazon.com/dp/B0CMK5QNW5",
-      "name": "Innovation Fast Forward: Mining Human Ingenuity for Knowledge Capital",
-      "url": "https://www.amazon.com/dp/B0CMK5QNW5",
-      "datePublished": "2023",
-      "author": {
-        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
-      },
-      "isbn": "9798853630239"
-    },
-    {
-      "@type": "Book",
-      "@id": "https://www.amazon.com/dp/B0F8NH9ZSS",
-      "name": "Self-debug Your Mind: It Takes Courage and AI",
-      "url": "https://www.amazon.com/dp/B0F8NH9ZSS",
-      "datePublished": "2025",
-      "author": {
-        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
-      },
-      "isbn": "9798283802404"
-    },
-    {
-      "@type": "Book",
-      "@id": "https://www.amazon.com/dp/B0FPD6YWYZ",
-      "name": "AllMind Society",
-      "url": "https://www.amazon.com/dp/B0FPD6YWYZ",
-      "datePublished": "2025",
-      "author": {
-        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
-      }
-    },
-    {
-      "@type": "Book",
-      "@id": "https://www.amazon.com/dp/B0GCVNS4QR",
-      "name": "Kinetic Markets: Financial Mechanics of Liquidity, Volatility, and Risk",
-      "url": "https://www.amazon.com/dp/B0GCVNS4QR",
-      "datePublished": "2025",
-      "author": {
-        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
-      },
-      "isbn": "9798241480088"
-    },
-    {
-      "@type": "Book",
-      "@id": "https://www.amazon.com/dp/B0H3DWP3SP",
-      "name": "Adjoint Thinking: How to Think with Machines Without Losing Your Mind",
-      "url": "https://www.amazon.com/dp/B0H3DWP3SP",
-      "datePublished": "2026",
-      "author": {
-        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
-      },
-      "isbn": "9798199140843"
-    }
-  ]
+  "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://khalid-saqr.github.io/khalid-saqr/#website",
+    "url": "https://khalid-saqr.github.io/khalid-saqr/",
+    "name": "Khalid Saqr"
+  }
 }
