@@ -1,0 +1,26 @@
+"""Static release checks for search discovery and visitor-facing copy."""
+import re
+import xml.etree.ElementTree as ET
+from pathlib import Path
+from urllib.parse import urlsplit
+ROOT=Path(__file__).resolve().parents[1]
+BASE="https://khalid-saqr.github.io/khalid-saqr/"
+def urls(name):
+    return [n.text for n in ET.parse(ROOT/name).findall(".//{*}loc")]
+def main():
+    pages=urls("sitemap.xml")
+    resources=urls("sitemap-resources.xml")
+    expected={BASE+p.relative_to(ROOT).as_posix().removesuffix("index.html") for p in ROOT.rglob("index.html") if ".git" not in p.parts and "node_modules" not in p.parts}
+    assert set(pages)==expected, (set(pages)-expected,expected-set(pages))
+    assert len(pages)==len(set(pages)) and not set(pages)&set(resources)
+    assert all(u.startswith(BASE) and (ROOT/u[len(BASE):]).is_file() for u in resources)
+    guide=(ROOT/"llms.txt").read_text(encoding="utf-8")
+    for u in pages:
+        if re.search(r"/(?:knowledge|connections)/[^/]+/$",u): assert u in guide,u
+    assert guide==(ROOT/"content/llms.md").read_text(encoding="utf-8")
+    for p in ["index.html","ar/index.html","assets/js/inquiry.js"]:
+        s=(ROOT/p).read_text(encoding="utf-8")
+        assert "Pause rotation" not in s and "Resume rotation" not in s,p
+    assert "delay=2000" in (ROOT/"assets/js/inquiry.js").read_text()
+    print(f"Discovery verified: {len(pages)} HTML pages; {len(resources)} research resources; complete guide links.")
+if __name__=="__main__":main()
