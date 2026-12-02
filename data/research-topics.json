@@ -1,0 +1,4746 @@
+{
+  "description": "Subject associations from publication titles, abstracts and keywords; curated connections are linked separately. Topic labels support discovery and are not claims of scientific equivalence.",
+  "topics": [
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "slug": "fluid-mechanics",
+      "name": "Fluid mechanics",
+      "publicationCount": 56,
+      "connectionCount": 4
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "slug": "computational-modelling",
+      "name": "Computational modelling",
+      "publicationCount": 64,
+      "connectionCount": 3
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-verification-and-validation",
+      "slug": "verification-and-validation",
+      "name": "Verification and validation",
+      "publicationCount": 19,
+      "connectionCount": 4
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-model-assumptions-and-closure",
+      "slug": "model-assumptions-and-closure",
+      "name": "Model assumptions and closure",
+      "publicationCount": 33,
+      "connectionCount": 4
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-nonlinear-dynamics-and-instability",
+      "slug": "nonlinear-dynamics-and-instability",
+      "name": "Nonlinear dynamics and instability",
+      "publicationCount": 14,
+      "connectionCount": 2
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-oscillatory-and-pulsatile-transport",
+      "slug": "oscillatory-and-pulsatile-transport",
+      "name": "Oscillatory and pulsatile transport",
+      "publicationCount": 19,
+      "connectionCount": 4
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-spectral-and-multiscale-transfer",
+      "slug": "spectral-and-multiscale-transfer",
+      "name": "Spectral and multiscale transfer",
+      "publicationCount": 7,
+      "connectionCount": 3
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-geometry-and-boundary-effects",
+      "slug": "geometry-and-boundary-effects",
+      "name": "Geometry and boundary effects",
+      "publicationCount": 20,
+      "connectionCount": 2
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-structure-interaction",
+      "slug": "fluid-structure-interaction",
+      "name": "Fluid structure interaction",
+      "publicationCount": 5,
+      "connectionCount": 2
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vascular-haemodynamics",
+      "slug": "vascular-haemodynamics",
+      "name": "Vascular haemodynamics",
+      "publicationCount": 20,
+      "connectionCount": 8
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-mechanobiology",
+      "slug": "mechanobiology",
+      "name": "Mechanobiology",
+      "publicationCount": 7,
+      "connectionCount": 1
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-shear-and-viscosity",
+      "slug": "shear-and-viscosity",
+      "name": "Shear and viscosity",
+      "publicationCount": 20,
+      "connectionCount": 2
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "slug": "vorticity-and-turbulence",
+      "name": "Vorticity and turbulence",
+      "publicationCount": 50,
+      "connectionCount": 3
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-energy-conversion",
+      "slug": "energy-conversion",
+      "name": "Energy conversion",
+      "publicationCount": 21,
+      "connectionCount": 5
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-entropy-and-exergy",
+      "slug": "entropy-and-exergy",
+      "name": "Entropy and exergy",
+      "publicationCount": 10,
+      "connectionCount": 1
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-heat-transfer-and-storage",
+      "slug": "heat-transfer-and-storage",
+      "name": "Heat transfer and storage",
+      "publicationCount": 20,
+      "connectionCount": 1
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-combustion-and-emissions",
+      "slug": "combustion-and-emissions",
+      "name": "Combustion and emissions",
+      "publicationCount": 29,
+      "connectionCount": 1
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-environmental-dispersion",
+      "slug": "environmental-dispersion",
+      "name": "Environmental dispersion",
+      "publicationCount": 7,
+      "connectionCount": 2
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-wind-and-wave-engineering",
+      "slug": "wind-and-wave-engineering",
+      "name": "Wind and wave engineering",
+      "publicationCount": 11,
+      "connectionCount": 5
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-particle-transport-and-erosion",
+      "slug": "particle-transport-and-erosion",
+      "name": "Particle transport and erosion",
+      "publicationCount": 9,
+      "connectionCount": 2
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "slug": "experimental-observation",
+      "name": "Experimental observation",
+      "publicationCount": 42,
+      "connectionCount": 1
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-high-performance-computing",
+      "slug": "high-performance-computing",
+      "name": "High performance computing",
+      "publicationCount": 4,
+      "connectionCount": 1
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-machine-learning-and-language-models",
+      "slug": "machine-learning-and-language-models",
+      "name": "Machine learning and language models",
+      "publicationCount": 2,
+      "connectionCount": 6
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-legal-discourse",
+      "slug": "legal-discourse",
+      "name": "Legal discourse",
+      "publicationCount": 1,
+      "connectionCount": 1
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-financial-dynamics",
+      "slug": "financial-dynamics",
+      "name": "Financial dynamics",
+      "publicationCount": 0,
+      "connectionCount": 1
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-research-intelligence",
+      "slug": "research-intelligence",
+      "name": "Research intelligence",
+      "publicationCount": 0,
+      "connectionCount": 6
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-knowledge-capital-and-innovation",
+      "slug": "knowledge-capital-and-innovation",
+      "name": "Knowledge capital and innovation",
+      "publicationCount": 0,
+      "connectionCount": 1
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-human-agency-and-cognition",
+      "slug": "human-agency-and-cognition",
+      "name": "Human agency and cognition",
+      "publicationCount": 0,
+      "connectionCount": 1
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-scientific-change",
+      "slug": "scientific-change",
+      "name": "Scientific change",
+      "publicationCount": 2,
+      "connectionCount": 2
+    }
+  ],
+  "publications": [
+    {
+      "publicationId": "84897727140",
+      "topics": [
+        "combustion-and-emissions"
+      ]
+    },
+    {
+      "publicationId": "84902357362",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "entropy-and-exergy",
+        "heat-transfer-and-storage",
+        "experimental-observation"
+      ]
+    },
+    {
+      "publicationId": "79958737074",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "vorticity-and-turbulence",
+        "heat-transfer-and-storage",
+        "experimental-observation"
+      ]
+    },
+    {
+      "publicationId": "85059959692",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "experimental-observation"
+      ]
+    },
+    {
+      "publicationId": "85087103579",
+      "topics": [
+        "model-assumptions-and-closure",
+        "oscillatory-and-pulsatile-transport",
+        "geometry-and-boundary-effects",
+        "fluid-structure-interaction",
+        "vascular-haemodynamics",
+        "mechanobiology",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence",
+        "experimental-observation"
+      ]
+    },
+    {
+      "publicationId": "85114035623",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "high-performance-computing"
+      ]
+    },
+    {
+      "publicationId": "84861578642",
+      "topics": [
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "combustion-and-emissions"
+      ]
+    },
+    {
+      "publicationId": "77649285874",
+      "topics": [
+        "energy-conversion",
+        "heat-transfer-and-storage"
+      ]
+    },
+    {
+      "publicationId": "85068191487",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vascular-haemodynamics",
+        "mechanobiology",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence",
+        "scientific-change"
+      ]
+    },
+    {
+      "publicationId": "85094903598",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "energy-conversion",
+        "environmental-dispersion",
+        "wind-and-wave-engineering",
+        "particle-transport-and-erosion",
+        "machine-learning-and-language-models"
+      ]
+    },
+    {
+      "publicationId": "77953542089",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "oscillatory-and-pulsatile-transport",
+        "vorticity-and-turbulence",
+        "particle-transport-and-erosion",
+        "experimental-observation"
+      ]
+    },
+    {
+      "publicationId": "84991204781",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "high-performance-computing"
+      ]
+    },
+    {
+      "publicationId": "84861571295",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "heat-transfer-and-storage",
+        "combustion-and-emissions",
+        "experimental-observation"
+      ]
+    },
+    {
+      "publicationId": "84874423888",
+      "topics": [
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "combustion-and-emissions"
+      ]
+    },
+    {
+      "publicationId": "84874399244",
+      "topics": [
+        "computational-modelling",
+        "verification-and-validation",
+        "vorticity-and-turbulence",
+        "combustion-and-emissions",
+        "experimental-observation"
+      ]
+    },
+    {
+      "publicationId": "70349876403",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "geometry-and-boundary-effects",
+        "vorticity-and-turbulence",
+        "heat-transfer-and-storage"
+      ]
+    },
+    {
+      "publicationId": "85091426040",
+      "topics": [
+        "fluid-mechanics",
+        "model-assumptions-and-closure",
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "spectral-and-multiscale-transfer",
+        "vascular-haemodynamics",
+        "vorticity-and-turbulence",
+        "experimental-observation",
+        "scientific-change"
+      ]
+    },
+    {
+      "publicationId": "84905975862",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "geometry-and-boundary-effects",
+        "environmental-dispersion",
+        "experimental-observation"
+      ]
+    },
+    {
+      "publicationId": "70249131753",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "geometry-and-boundary-effects",
+        "vorticity-and-turbulence",
+        "energy-conversion",
+        "combustion-and-emissions",
+        "experimental-observation"
+      ]
+    },
+    {
+      "publicationId": "79955793055",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "vascular-haemodynamics",
+        "vorticity-and-turbulence"
+      ]
+    },
+    {
+      "publicationId": "39549096471",
+      "topics": [
+        "energy-conversion",
+        "heat-transfer-and-storage",
+        "experimental-observation"
+      ]
+    },
+    {
+      "publicationId": "85123776815",
+      "topics": [
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "spectral-and-multiscale-transfer",
+        "geometry-and-boundary-effects",
+        "vascular-haemodynamics",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence"
+      ]
+    },
+    {
+      "publicationId": "77953782048",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "combustion-and-emissions"
+      ]
+    },
+    {
+      "publicationId": "84861882061",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence"
+      ]
+    },
+    {
+      "publicationId": "84978901288",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "oscillatory-and-pulsatile-transport",
+        "energy-conversion",
+        "wind-and-wave-engineering",
+        "experimental-observation"
+      ]
+    },
+    {
+      "publicationId": "78549241268",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "combustion-and-emissions"
+      ]
+    },
+    {
+      "publicationId": "84977139296",
+      "topics": [
+        "computational-modelling",
+        "geometry-and-boundary-effects",
+        "energy-conversion",
+        "combustion-and-emissions",
+        "wind-and-wave-engineering",
+        "particle-transport-and-erosion",
+        "experimental-observation"
+      ]
+    },
+    {
+      "publicationId": "105007886037",
+      "topics": [
+        "computational-modelling",
+        "machine-learning-and-language-models",
+        "legal-discourse"
+      ]
+    },
+    {
+      "publicationId": "85074774552",
+      "topics": [
+        "vorticity-and-turbulence",
+        "energy-conversion",
+        "entropy-and-exergy",
+        "combustion-and-emissions"
+      ]
+    },
+    {
+      "publicationId": "77956055710",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "experimental-observation"
+      ]
+    },
+    {
+      "publicationId": "105035817120",
+      "topics": [
+        "fluid-mechanics",
+        "model-assumptions-and-closure",
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "spectral-and-multiscale-transfer",
+        "geometry-and-boundary-effects",
+        "vascular-haemodynamics",
+        "mechanobiology",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence"
+      ]
+    },
+    {
+      "publicationId": "84879295444",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "entropy-and-exergy",
+        "heat-transfer-and-storage",
+        "combustion-and-emissions",
+        "experimental-observation"
+      ]
+    },
+    {
+      "publicationId": "105008214100",
+      "topics": [
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "geometry-and-boundary-effects",
+        "fluid-structure-interaction",
+        "vascular-haemodynamics",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence",
+        "particle-transport-and-erosion",
+        "experimental-observation"
+      ]
+    },
+    {
+      "publicationId": "85015370407",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "oscillatory-and-pulsatile-transport",
+        "geometry-and-boundary-effects",
+        "vorticity-and-turbulence",
+        "energy-conversion",
+        "entropy-and-exergy",
+        "wind-and-wave-engineering"
+      ]
+    },
+    {
+      "publicationId": "42749083798",
+      "topics": [
+        "energy-conversion",
+        "heat-transfer-and-storage",
+        "experimental-observation"
+      ]
+    },
+    {
+      "publicationId": "79958710577",
+      "topics": [
+        "fluid-mechanics",
+        "vorticity-and-turbulence",
+        "heat-transfer-and-storage",
+        "combustion-and-emissions",
+        "experimental-observation"
+      ]
+    },
+    {
+      "publicationId": "85019608741",
+      "topics": [
+        "energy-conversion",
+        "entropy-and-exergy",
+        "heat-transfer-and-storage",
+        "combustion-and-emissions"
+      ]
+    },
+    {
+      "publicationId": "84960921677",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "nonlinear-dynamics-and-instability",
+        "vorticity-and-turbulence",
+        "entropy-and-exergy",
+        "heat-transfer-and-storage",
+        "experimental-observation"
+      ]
+    },
+    {
+      "publicationId": "79952602810",
+      "topics": [
+        "computational-modelling",
+        "vorticity-and-turbulence",
+        "combustion-and-emissions"
+      ]
+    },
+    {
+      "publicationId": "78549258493",
+      "topics": [
+        "computational-modelling",
+        "vorticity-and-turbulence",
+        "combustion-and-emissions",
+        "experimental-observation"
+      ]
+    },
+    {
+      "publicationId": "85130286764",
+      "topics": [
+        "computational-modelling",
+        "verification-and-validation",
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "spectral-and-multiscale-transfer",
+        "geometry-and-boundary-effects",
+        "fluid-structure-interaction",
+        "vascular-haemodynamics",
+        "shear-and-viscosity",
+        "particle-transport-and-erosion",
+        "experimental-observation"
+      ]
+    },
+    {
+      "publicationId": "85084170689",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vascular-haemodynamics",
+        "shear-and-viscosity"
+      ]
+    },
+    {
+      "publicationId": "78549254896",
+      "topics": [
+        "combustion-and-emissions",
+        "experimental-observation"
+      ]
+    },
+    {
+      "publicationId": "41749105498",
+      "topics": [
+        "energy-conversion",
+        "heat-transfer-and-storage",
+        "combustion-and-emissions"
+      ]
+    },
+    {
+      "publicationId": "84866646545",
+      "topics": [
+        "geometry-and-boundary-effects",
+        "environmental-dispersion"
+      ]
+    },
+    {
+      "publicationId": "85017518630",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "geometry-and-boundary-effects",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence",
+        "wind-and-wave-engineering",
+        "experimental-observation"
+      ]
+    },
+    {
+      "publicationId": "79551650496",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "vorticity-and-turbulence"
+      ]
+    },
+    {
+      "publicationId": "84978264424",
+      "topics": [
+        "energy-conversion"
+      ]
+    },
+    {
+      "publicationId": "77956062230",
+      "topics": [
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence",
+        "experimental-observation"
+      ]
+    },
+    {
+      "publicationId": "70449641178",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "oscillatory-and-pulsatile-transport",
+        "heat-transfer-and-storage",
+        "experimental-observation"
+      ]
+    },
+    {
+      "publicationId": "85029513880",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence",
+        "energy-conversion",
+        "wind-and-wave-engineering"
+      ]
+    },
+    {
+      "publicationId": "84903123887",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "entropy-and-exergy",
+        "heat-transfer-and-storage"
+      ]
+    },
+    {
+      "publicationId": "85087088876",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "model-assumptions-and-closure",
+        "geometry-and-boundary-effects",
+        "vascular-haemodynamics",
+        "shear-and-viscosity"
+      ]
+    },
+    {
+      "publicationId": "70349868321",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "vorticity-and-turbulence",
+        "experimental-observation"
+      ]
+    },
+    {
+      "publicationId": "79955897168",
+      "topics": [
+        "energy-conversion",
+        "combustion-and-emissions",
+        "wind-and-wave-engineering"
+      ]
+    },
+    {
+      "publicationId": "85043375294",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "combustion-and-emissions",
+        "experimental-observation"
+      ]
+    },
+    {
+      "publicationId": "84942756725",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "oscillatory-and-pulsatile-transport",
+        "geometry-and-boundary-effects",
+        "energy-conversion",
+        "entropy-and-exergy",
+        "wind-and-wave-engineering"
+      ]
+    },
+    {
+      "publicationId": "84884799215",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "entropy-and-exergy",
+        "heat-transfer-and-storage",
+        "combustion-and-emissions"
+      ]
+    },
+    {
+      "publicationId": "85100390540",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "spectral-and-multiscale-transfer",
+        "vascular-haemodynamics",
+        "mechanobiology",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence"
+      ]
+    },
+    {
+      "publicationId": "80052161958",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "geometry-and-boundary-effects",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence",
+        "energy-conversion",
+        "combustion-and-emissions"
+      ]
+    },
+    {
+      "publicationId": "85125525290",
+      "topics": [
+        "computational-modelling",
+        "fluid-structure-interaction",
+        "mechanobiology",
+        "shear-and-viscosity"
+      ]
+    },
+    {
+      "publicationId": "85058119744",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vascular-haemodynamics",
+        "shear-and-viscosity",
+        "experimental-observation"
+      ]
+    },
+    {
+      "publicationId": "85080839553",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "nonlinear-dynamics-and-instability",
+        "vascular-haemodynamics",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence"
+      ]
+    },
+    {
+      "publicationId": "84930750675",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "model-assumptions-and-closure",
+        "geometry-and-boundary-effects",
+        "vorticity-and-turbulence",
+        "experimental-observation"
+      ]
+    },
+    {
+      "publicationId": "79958750544",
+      "topics": [
+        "fluid-mechanics",
+        "heat-transfer-and-storage",
+        "combustion-and-emissions"
+      ]
+    },
+    {
+      "publicationId": "84921469929",
+      "topics": [
+        "vorticity-and-turbulence",
+        "particle-transport-and-erosion",
+        "experimental-observation"
+      ]
+    },
+    {
+      "publicationId": "85135267892",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "vascular-haemodynamics",
+        "mechanobiology",
+        "vorticity-and-turbulence",
+        "experimental-observation"
+      ]
+    },
+    {
+      "publicationId": "85038637481",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "geometry-and-boundary-effects",
+        "vorticity-and-turbulence",
+        "energy-conversion",
+        "heat-transfer-and-storage",
+        "experimental-observation"
+      ]
+    },
+    {
+      "publicationId": "85084996952",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "model-assumptions-and-closure",
+        "vascular-haemodynamics",
+        "shear-and-viscosity",
+        "particle-transport-and-erosion"
+      ]
+    },
+    {
+      "publicationId": "85050944141",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "nonlinear-dynamics-and-instability",
+        "geometry-and-boundary-effects",
+        "vorticity-and-turbulence",
+        "energy-conversion",
+        "combustion-and-emissions",
+        "high-performance-computing"
+      ]
+    },
+    {
+      "publicationId": "77953456318",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "oscillatory-and-pulsatile-transport",
+        "vorticity-and-turbulence",
+        "environmental-dispersion",
+        "particle-transport-and-erosion",
+        "experimental-observation"
+      ]
+    },
+    {
+      "publicationId": "85041135728",
+      "topics": [
+        "computational-modelling",
+        "heat-transfer-and-storage",
+        "experimental-observation"
+      ]
+    },
+    {
+      "publicationId": "85077840479",
+      "topics": [
+        "vascular-haemodynamics",
+        "mechanobiology",
+        "shear-and-viscosity"
+      ]
+    },
+    {
+      "publicationId": "79551687597",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "vorticity-and-turbulence",
+        "heat-transfer-and-storage",
+        "combustion-and-emissions",
+        "experimental-observation"
+      ]
+    },
+    {
+      "publicationId": "85083051249",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "vascular-haemodynamics"
+      ]
+    },
+    {
+      "publicationId": "78651456577",
+      "topics": [
+        "model-assumptions-and-closure",
+        "combustion-and-emissions",
+        "experimental-observation"
+      ]
+    },
+    {
+      "publicationId": "80052182008",
+      "topics": [
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence"
+      ]
+    },
+    {
+      "publicationId": "105045948722",
+      "topics": [
+        "fluid-mechanics",
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "spectral-and-multiscale-transfer",
+        "fluid-structure-interaction",
+        "vascular-haemodynamics",
+        "shear-and-viscosity",
+        "environmental-dispersion"
+      ]
+    },
+    {
+      "publicationId": "85060343666",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "vascular-haemodynamics",
+        "shear-and-viscosity"
+      ]
+    },
+    {
+      "publicationId": "85035111796",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "model-assumptions-and-closure",
+        "nonlinear-dynamics-and-instability",
+        "vorticity-and-turbulence",
+        "energy-conversion",
+        "environmental-dispersion",
+        "wind-and-wave-engineering",
+        "particle-transport-and-erosion",
+        "experimental-observation"
+      ]
+    },
+    {
+      "publicationId": "84905693180",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "energy-conversion",
+        "entropy-and-exergy",
+        "wind-and-wave-engineering",
+        "experimental-observation"
+      ]
+    },
+    {
+      "publicationId": "77953543707",
+      "topics": [
+        "computational-modelling",
+        "vorticity-and-turbulence",
+        "combustion-and-emissions",
+        "environmental-dispersion",
+        "experimental-observation"
+      ]
+    },
+    {
+      "publicationId": "105035588677",
+      "topics": [
+        "fluid-mechanics",
+        "oscillatory-and-pulsatile-transport",
+        "spectral-and-multiscale-transfer",
+        "geometry-and-boundary-effects",
+        "vascular-haemodynamics",
+        "wind-and-wave-engineering"
+      ]
+    },
+    {
+      "publicationId": "79551687152",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "vorticity-and-turbulence",
+        "combustion-and-emissions",
+        "experimental-observation"
+      ]
+    },
+    {
+      "publicationId": "77953442048",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "oscillatory-and-pulsatile-transport",
+        "geometry-and-boundary-effects",
+        "vorticity-and-turbulence",
+        "energy-conversion",
+        "combustion-and-emissions"
+      ]
+    },
+    {
+      "publicationId": "84874417842",
+      "topics": [
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "combustion-and-emissions",
+        "experimental-observation",
+        "high-performance-computing"
+      ]
+    },
+    {
+      "publicationId": "79958759506",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "heat-transfer-and-storage",
+        "experimental-observation"
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "key": "assumptions",
+      "topics": [
+        "computational-modelling",
+        "verification-and-validation",
+        "model-assumptions-and-closure",
+        "vascular-haemodynamics",
+        "machine-learning-and-language-models",
+        "research-intelligence"
+      ]
+    },
+    {
+      "key": "cognition",
+      "topics": [
+        "verification-and-validation",
+        "model-assumptions-and-closure",
+        "machine-learning-and-language-models",
+        "research-intelligence",
+        "human-agency-and-cognition"
+      ]
+    },
+    {
+      "key": "market",
+      "topics": [
+        "nonlinear-dynamics-and-instability",
+        "financial-dynamics"
+      ]
+    },
+    {
+      "key": "blood",
+      "topics": [
+        "fluid-mechanics",
+        "model-assumptions-and-closure",
+        "oscillatory-and-pulsatile-transport",
+        "spectral-and-multiscale-transfer",
+        "vascular-haemodynamics",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence"
+      ]
+    },
+    {
+      "key": "fraud",
+      "topics": [
+        "verification-and-validation",
+        "research-intelligence",
+        "scientific-change"
+      ]
+    },
+    {
+      "key": "paradigm",
+      "topics": [
+        "model-assumptions-and-closure",
+        "vascular-haemodynamics",
+        "machine-learning-and-language-models",
+        "research-intelligence",
+        "scientific-change"
+      ]
+    },
+    {
+      "key": "mechanobio",
+      "topics": [
+        "fluid-mechanics",
+        "fluid-structure-interaction",
+        "vascular-haemodynamics",
+        "mechanobiology",
+        "shear-and-viscosity"
+      ]
+    },
+    {
+      "key": "ip",
+      "topics": [
+        "research-intelligence",
+        "knowledge-capital-and-innovation"
+      ]
+    },
+    {
+      "key": "measurement",
+      "topics": [
+        "oscillatory-and-pulsatile-transport",
+        "spectral-and-multiscale-transfer",
+        "vascular-haemodynamics",
+        "experimental-observation"
+      ]
+    },
+    {
+      "key": "energy",
+      "topics": [
+        "energy-conversion",
+        "entropy-and-exergy"
+      ]
+    },
+    {
+      "key": "wind",
+      "topics": [
+        "computational-modelling",
+        "energy-conversion",
+        "wind-and-wave-engineering",
+        "particle-transport-and-erosion",
+        "machine-learning-and-language-models"
+      ]
+    },
+    {
+      "key": "oscillation",
+      "topics": [
+        "fluid-mechanics",
+        "oscillatory-and-pulsatile-transport",
+        "vascular-haemodynamics",
+        "energy-conversion",
+        "wind-and-wave-engineering"
+      ]
+    },
+    {
+      "key": "scales",
+      "topics": [
+        "fluid-mechanics",
+        "spectral-and-multiscale-transfer",
+        "vorticity-and-turbulence",
+        "environmental-dispersion"
+      ]
+    },
+    {
+      "key": "nonlinear",
+      "topics": [
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "fluid-structure-interaction",
+        "vascular-haemodynamics"
+      ]
+    },
+    {
+      "key": "geometry",
+      "topics": [
+        "geometry-and-boundary-effects",
+        "vascular-haemodynamics",
+        "environmental-dispersion",
+        "wind-and-wave-engineering"
+      ]
+    },
+    {
+      "key": "control",
+      "topics": [
+        "geometry-and-boundary-effects",
+        "vorticity-and-turbulence",
+        "energy-conversion",
+        "combustion-and-emissions",
+        "wind-and-wave-engineering"
+      ]
+    },
+    {
+      "key": "thermal",
+      "topics": [
+        "energy-conversion",
+        "heat-transfer-and-storage"
+      ]
+    },
+    {
+      "key": "erosion",
+      "topics": [
+        "wind-and-wave-engineering",
+        "particle-transport-and-erosion"
+      ]
+    },
+    {
+      "key": "compute",
+      "topics": [
+        "computational-modelling",
+        "verification-and-validation",
+        "high-performance-computing",
+        "machine-learning-and-language-models"
+      ]
+    },
+    {
+      "key": "law",
+      "topics": [
+        "machine-learning-and-language-models",
+        "legal-discourse",
+        "research-intelligence"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "source": "https://doi.org/10.1016/j.rser.2014.01.079",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-combustion-and-emissions",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.applthermaleng.2014.05.059",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.applthermaleng.2014.05.059",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.applthermaleng.2014.05.059",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-model-assumptions-and-closure",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.applthermaleng.2014.05.059",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.applthermaleng.2014.05.059",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-entropy-and-exergy",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.applthermaleng.2014.05.059",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-heat-transfer-and-storage",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.applthermaleng.2014.05.059",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-79958737074",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-79958737074",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-79958737074",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-79958737074",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-heat-transfer-and-storage",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-79958737074",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1080/19942060.2009.11015291",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1080/19942060.2009.11015291",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1080/19942060.2009.11015291",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-model-assumptions-and-closure",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1080/19942060.2009.11015291",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1080/19942060.2009.11015291",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1007/s00348-020-02998-4",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-model-assumptions-and-closure",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1007/s00348-020-02998-4",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-oscillatory-and-pulsatile-transport",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1007/s00348-020-02998-4",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-geometry-and-boundary-effects",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1007/s00348-020-02998-4",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-structure-interaction",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1007/s00348-020-02998-4",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vascular-haemodynamics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1007/s00348-020-02998-4",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-mechanobiology",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1007/s00348-020-02998-4",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-shear-and-viscosity",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1007/s00348-020-02998-4",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1007/s00348-020-02998-4",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1109/iccta40200.2016.9512940",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1109/iccta40200.2016.9512940",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1109/iccta40200.2016.9512940",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-high-performance-computing",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.020",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.020",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-model-assumptions-and-closure",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.020",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.020",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-combustion-and-emissions",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.2298/tsci0903165s",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-energy-conversion",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.2298/tsci0903165s",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-heat-transfer-and-storage",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1177/0271678x19854640",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1177/0271678x19854640",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1177/0271678x19854640",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-model-assumptions-and-closure",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1177/0271678x19854640",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vascular-haemodynamics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1177/0271678x19854640",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-mechanobiology",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1177/0271678x19854640",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-shear-and-viscosity",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1177/0271678x19854640",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1177/0271678x19854640",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-scientific-change",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0012272",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0012272",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0012272",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-verification-and-validation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0012272",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-energy-conversion",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0012272",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-environmental-dispersion",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0012272",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-wind-and-wave-engineering",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0012272",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-particle-transport-and-erosion",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0012272",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-machine-learning-and-language-models",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.003",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.003",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.003",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-oscillatory-and-pulsatile-transport",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.003",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.003",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-particle-transport-and-erosion",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.003",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.aej.2016.09.013",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.aej.2016.09.013",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.aej.2016.09.013",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-verification-and-validation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.aej.2016.09.013",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-high-performance-computing",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.009",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.009",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.009",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-verification-and-validation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.009",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-model-assumptions-and-closure",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.009",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.009",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-heat-transfer-and-storage",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.009",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-combustion-and-emissions",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.009",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/1.4704242",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/1.4704242",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-model-assumptions-and-closure",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/1.4704242",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/1.4704242",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-combustion-and-emissions",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/1.4704240",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/1.4704240",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-verification-and-validation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/1.4704240",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/1.4704240",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-combustion-and-emissions",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/1.4704240",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-70349876403",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-70349876403",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-70349876403",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-verification-and-validation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-70349876403",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-geometry-and-boundary-effects",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-70349876403",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-70349876403",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-heat-transfer-and-storage",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-020-72309-8",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-020-72309-8",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-model-assumptions-and-closure",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-020-72309-8",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-nonlinear-dynamics-and-instability",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-020-72309-8",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-oscillatory-and-pulsatile-transport",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-020-72309-8",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-spectral-and-multiscale-transfer",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-020-72309-8",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vascular-haemodynamics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-020-72309-8",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-020-72309-8",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-020-72309-8",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-scientific-change",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1177/0037549714528046",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1177/0037549714528046",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1177/0037549714528046",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-geometry-and-boundary-effects",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1177/0037549714528046",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-environmental-dispersion",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1177/0037549714528046",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2009.06.013",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2009.06.013",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2009.06.013",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-verification-and-validation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2009.06.013",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-geometry-and-boundary-effects",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2009.06.013",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2009.06.013",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-energy-conversion",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2009.06.013",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-combustion-and-emissions",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2009.06.013",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1007/s00701-010-0886-0",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1007/s00701-010-0886-0",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1007/s00701-010-0886-0",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vascular-haemodynamics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1007/s00701-010-0886-0",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-39549096471",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-energy-conversion",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-39549096471",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-heat-transfer-and-storage",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-39549096471",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0076271",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0076271",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-model-assumptions-and-closure",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0076271",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-nonlinear-dynamics-and-instability",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0076271",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-oscillatory-and-pulsatile-transport",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0076271",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-spectral-and-multiscale-transfer",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0076271",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-geometry-and-boundary-effects",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0076271",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vascular-haemodynamics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0076271",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-shear-and-viscosity",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0076271",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.3923/jas.2010.1476.1480",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.3923/jas.2010.1476.1480",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.3923/jas.2010.1476.1480",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-combustion-and-emissions",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.apm.2011.11.082",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.apm.2011.11.082",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.apm.2011.11.082",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-model-assumptions-and-closure",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.apm.2011.11.082",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1002/er.3583",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1002/er.3583",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1002/er.3583",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-oscillatory-and-pulsatile-transport",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1002/er.3583",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-energy-conversion",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1002/er.3583",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-wind-and-wave-engineering",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1002/er.3583",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/1.3464941",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/1.3464941",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/1.3464941",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-model-assumptions-and-closure",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/1.3464941",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/1.3464941",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-combustion-and-emissions",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1002/er.3580",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1002/er.3580",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-geometry-and-boundary-effects",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1002/er.3580",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-energy-conversion",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1002/er.3580",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-combustion-and-emissions",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1002/er.3580",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-wind-and-wave-engineering",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1002/er.3580",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-particle-transport-and-erosion",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1002/er.3580",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1007/s11196-025-10300-0",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1007/s11196-025-10300-0",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-machine-learning-and-language-models",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1007/s11196-025-10300-0",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-legal-discourse",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1002/ep.13362",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1002/ep.13362",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-energy-conversion",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1002/ep.13362",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-entropy-and-exergy",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1002/ep.13362",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-combustion-and-emissions",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.06.021",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.06.021",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.06.021",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-model-assumptions-and-closure",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.06.021",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.06.021",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-026-47474-x",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-026-47474-x",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-model-assumptions-and-closure",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-026-47474-x",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-nonlinear-dynamics-and-instability",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-026-47474-x",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-oscillatory-and-pulsatile-transport",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-026-47474-x",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-spectral-and-multiscale-transfer",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-026-47474-x",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-geometry-and-boundary-effects",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-026-47474-x",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vascular-haemodynamics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-026-47474-x",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-mechanobiology",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-026-47474-x",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-shear-and-viscosity",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-026-47474-x",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-84879295444",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-84879295444",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-84879295444",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-verification-and-validation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-84879295444",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-model-assumptions-and-closure",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-84879295444",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-84879295444",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-entropy-and-exergy",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-84879295444",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-heat-transfer-and-storage",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-84879295444",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-combustion-and-emissions",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-84879295444",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.medengphy.2025.104381",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-nonlinear-dynamics-and-instability",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.medengphy.2025.104381",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-oscillatory-and-pulsatile-transport",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.medengphy.2025.104381",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-geometry-and-boundary-effects",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.medengphy.2025.104381",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-structure-interaction",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.medengphy.2025.104381",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vascular-haemodynamics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.medengphy.2025.104381",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-shear-and-viscosity",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.medengphy.2025.104381",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.medengphy.2025.104381",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-particle-transport-and-erosion",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.medengphy.2025.104381",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.oceaneng.2017.03.010",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.oceaneng.2017.03.010",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.oceaneng.2017.03.010",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-oscillatory-and-pulsatile-transport",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.oceaneng.2017.03.010",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-geometry-and-boundary-effects",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.oceaneng.2017.03.010",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.oceaneng.2017.03.010",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-energy-conversion",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.oceaneng.2017.03.010",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-entropy-and-exergy",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.oceaneng.2017.03.010",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-wind-and-wave-engineering",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.enconman.2007.12.032",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-energy-conversion",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.enconman.2007.12.032",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-heat-transfer-and-storage",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.enconman.2007.12.032",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-79958710577",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-79958710577",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-79958710577",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-heat-transfer-and-storage",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-79958710577",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-combustion-and-emissions",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-79958710577",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.rser.2017.05.077",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-energy-conversion",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.rser.2017.05.077",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-entropy-and-exergy",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.rser.2017.05.077",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-heat-transfer-and-storage",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.rser.2017.05.077",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-combustion-and-emissions",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.applthermaleng.2016.02.014",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.applthermaleng.2016.02.014",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.applthermaleng.2016.02.014",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-verification-and-validation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.applthermaleng.2016.02.014",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-nonlinear-dynamics-and-instability",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.applthermaleng.2016.02.014",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.applthermaleng.2016.02.014",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-entropy-and-exergy",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.applthermaleng.2016.02.014",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-heat-transfer-and-storage",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.applthermaleng.2016.02.014",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-79952602810",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-79952602810",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-79952602810",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-combustion-and-emissions",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/1.3464845",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/1.3464845",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/1.3464845",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-combustion-and-emissions",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/1.3464845",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0085417",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0085417",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-verification-and-validation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0085417",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-nonlinear-dynamics-and-instability",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0085417",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-oscillatory-and-pulsatile-transport",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0085417",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-spectral-and-multiscale-transfer",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0085417",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-geometry-and-boundary-effects",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0085417",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-structure-interaction",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0085417",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vascular-haemodynamics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0085417",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-shear-and-viscosity",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0085417",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-particle-transport-and-erosion",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0085417",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-85084170689",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-85084170689",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-85084170689",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-model-assumptions-and-closure",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-85084170689",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vascular-haemodynamics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-85084170689",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-shear-and-viscosity",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/1.3464861",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-combustion-and-emissions",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/1.3464861",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1007/s12239-008-0020-y",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-energy-conversion",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1007/s12239-008-0020-y",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-heat-transfer-and-storage",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1007/s12239-008-0020-y",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-combustion-and-emissions",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-84866646545",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-geometry-and-boundary-effects",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-84866646545",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-environmental-dispersion",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1177/1475090216632017",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1177/1475090216632017",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1177/1475090216632017",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-model-assumptions-and-closure",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1177/1475090216632017",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-geometry-and-boundary-effects",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1177/1475090216632017",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-shear-and-viscosity",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1177/1475090216632017",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1177/1475090216632017",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-wind-and-wave-engineering",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1177/1475090216632017",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.ijhydene.2010.11.001",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.ijhydene.2010.11.001",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.ijhydene.2010.11.001",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.solener.2016.07.017",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-energy-conversion",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-77956062230",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-77956062230",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-model-assumptions-and-closure",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-77956062230",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-shear-and-viscosity",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-77956062230",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-77956062230",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1109/icsps.2009.191",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1109/icsps.2009.191",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1109/icsps.2009.191",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-oscillatory-and-pulsatile-transport",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1109/icsps.2009.191",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-heat-transfer-and-storage",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1109/icsps.2009.191",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.egypro.2017.07.143",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.egypro.2017.07.143",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.egypro.2017.07.143",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-model-assumptions-and-closure",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.egypro.2017.07.143",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-shear-and-viscosity",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.egypro.2017.07.143",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.egypro.2017.07.143",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-energy-conversion",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.egypro.2017.07.143",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-wind-and-wave-engineering",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.enconman.2014.05.093",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.enconman.2014.05.093",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.enconman.2014.05.093",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-verification-and-validation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.enconman.2014.05.093",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-entropy-and-exergy",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.enconman.2014.05.093",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-heat-transfer-and-storage",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.37934/arfmts.69.1.148162",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.37934/arfmts.69.1.148162",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.37934/arfmts.69.1.148162",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-verification-and-validation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.37934/arfmts.69.1.148162",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-model-assumptions-and-closure",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.37934/arfmts.69.1.148162",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-geometry-and-boundary-effects",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.37934/arfmts.69.1.148162",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vascular-haemodynamics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.37934/arfmts.69.1.148162",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-shear-and-viscosity",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-70349868321",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-70349868321",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-70349868321",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-model-assumptions-and-closure",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-70349868321",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-nonlinear-dynamics-and-instability",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-70349868321",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-oscillatory-and-pulsatile-transport",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-70349868321",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-70349868321",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.enpol.2011.03.034",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-energy-conversion",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.enpol.2011.03.034",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-combustion-and-emissions",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.enpol.2011.03.034",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-wind-and-wave-engineering",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-85043375294",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-85043375294",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-85043375294",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-verification-and-validation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-85043375294",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-model-assumptions-and-closure",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-85043375294",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-85043375294",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-combustion-and-emissions",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-85043375294",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.renene.2015.09.045",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.renene.2015.09.045",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.renene.2015.09.045",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-oscillatory-and-pulsatile-transport",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.renene.2015.09.045",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-geometry-and-boundary-effects",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.renene.2015.09.045",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-energy-conversion",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.renene.2015.09.045",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-entropy-and-exergy",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.renene.2015.09.045",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-wind-and-wave-engineering",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.4028/www.scientific.net/amm.388.280",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.4028/www.scientific.net/amm.388.280",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.4028/www.scientific.net/amm.388.280",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-model-assumptions-and-closure",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.4028/www.scientific.net/amm.388.280",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.4028/www.scientific.net/amm.388.280",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-entropy-and-exergy",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.4028/www.scientific.net/amm.388.280",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-heat-transfer-and-storage",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.4028/www.scientific.net/amm.388.280",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-combustion-and-emissions",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1371/journal.pone.0245775",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1371/journal.pone.0245775",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1371/journal.pone.0245775",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-model-assumptions-and-closure",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1371/journal.pone.0245775",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-nonlinear-dynamics-and-instability",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1371/journal.pone.0245775",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-oscillatory-and-pulsatile-transport",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1371/journal.pone.0245775",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-spectral-and-multiscale-transfer",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1371/journal.pone.0245775",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vascular-haemodynamics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1371/journal.pone.0245775",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-mechanobiology",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1371/journal.pone.0245775",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-shear-and-viscosity",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1371/journal.pone.0245775",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2011.05.017",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2011.05.017",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2011.05.017",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-model-assumptions-and-closure",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2011.05.017",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-geometry-and-boundary-effects",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2011.05.017",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-shear-and-viscosity",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2011.05.017",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2011.05.017",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-energy-conversion",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2011.05.017",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-combustion-and-emissions",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1177/14644207221080115",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1177/14644207221080115",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-structure-interaction",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1177/14644207221080115",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-mechanobiology",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1177/14644207221080115",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-shear-and-viscosity",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1007/s11517-018-1926-9",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1007/s11517-018-1926-9",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1007/s11517-018-1926-9",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-model-assumptions-and-closure",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1007/s11517-018-1926-9",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vascular-haemodynamics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1007/s11517-018-1926-9",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-shear-and-viscosity",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1007/s11517-018-1926-9",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-020-60683-2",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-020-60683-2",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-020-60683-2",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-model-assumptions-and-closure",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-020-60683-2",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-nonlinear-dynamics-and-instability",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-020-60683-2",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vascular-haemodynamics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-020-60683-2",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-shear-and-viscosity",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-020-60683-2",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-84930750675",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-84930750675",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-84930750675",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-verification-and-validation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-84930750675",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-model-assumptions-and-closure",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-84930750675",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-geometry-and-boundary-effects",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-84930750675",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-84930750675",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-79958750544",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-79958750544",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-heat-transfer-and-storage",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-79958750544",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-combustion-and-emissions",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1186/s40712-014-0022-7",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1186/s40712-014-0022-7",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-particle-transport-and-erosion",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1186/s40712-014-0022-7",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-022-16079-5",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-022-16079-5",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-022-16079-5",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-model-assumptions-and-closure",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-022-16079-5",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-nonlinear-dynamics-and-instability",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-022-16079-5",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-oscillatory-and-pulsatile-transport",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-022-16079-5",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vascular-haemodynamics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-022-16079-5",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-mechanobiology",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-022-16079-5",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-022-16079-5",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.2298/tsci150309126a",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.2298/tsci150309126a",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.2298/tsci150309126a",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-verification-and-validation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.2298/tsci150309126a",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-geometry-and-boundary-effects",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.2298/tsci150309126a",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.2298/tsci150309126a",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-energy-conversion",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.2298/tsci150309126a",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-heat-transfer-and-storage",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.2298/tsci150309126a",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1177/0954411920917531",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1177/0954411920917531",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1177/0954411920917531",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-verification-and-validation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1177/0954411920917531",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-model-assumptions-and-closure",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1177/0954411920917531",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vascular-haemodynamics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1177/0954411920917531",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-shear-and-viscosity",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1177/0954411920917531",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-particle-transport-and-erosion",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.actaastro.2018.07.054",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.actaastro.2018.07.054",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.actaastro.2018.07.054",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-nonlinear-dynamics-and-instability",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.actaastro.2018.07.054",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-geometry-and-boundary-effects",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.actaastro.2018.07.054",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.actaastro.2018.07.054",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-energy-conversion",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.actaastro.2018.07.054",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-combustion-and-emissions",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.actaastro.2018.07.054",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-high-performance-computing",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1115/1.859544.paper79",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1115/1.859544.paper79",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1115/1.859544.paper79",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-oscillatory-and-pulsatile-transport",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1115/1.859544.paper79",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1115/1.859544.paper79",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-environmental-dispersion",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1115/1.859544.paper79",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-particle-transport-and-erosion",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1115/1.859544.paper79",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1002/er.4000",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1002/er.4000",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-heat-transfer-and-storage",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1002/er.4000",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1002/jcp.29436",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vascular-haemodynamics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1002/jcp.29436",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-mechanobiology",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1002/jcp.29436",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-shear-and-viscosity",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-verification-and-validation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-heat-transfer-and-storage",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-combustion-and-emissions",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-020-62862-7",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-020-62862-7",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-020-62862-7",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vascular-haemodynamics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-78651456577",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-model-assumptions-and-closure",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-78651456577",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-combustion-and-emissions",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-78651456577",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-80052182008",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-80052182008",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-model-assumptions-and-closure",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-80052182008",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1088/1873-7005/ae7abc",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1088/1873-7005/ae7abc",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-nonlinear-dynamics-and-instability",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1088/1873-7005/ae7abc",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-oscillatory-and-pulsatile-transport",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1088/1873-7005/ae7abc",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-spectral-and-multiscale-transfer",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1088/1873-7005/ae7abc",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-structure-interaction",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1088/1873-7005/ae7abc",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vascular-haemodynamics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1088/1873-7005/ae7abc",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-shear-and-viscosity",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1088/1873-7005/ae7abc",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-environmental-dispersion",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.compbiomed.2019.01.012",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.compbiomed.2019.01.012",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.compbiomed.2019.01.012",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vascular-haemodynamics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.compbiomed.2019.01.012",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-shear-and-viscosity",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.11113/jt.v79.11877",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.11113/jt.v79.11877",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.11113/jt.v79.11877",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-verification-and-validation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.11113/jt.v79.11877",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-model-assumptions-and-closure",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.11113/jt.v79.11877",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-nonlinear-dynamics-and-instability",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.11113/jt.v79.11877",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.11113/jt.v79.11877",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-energy-conversion",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.11113/jt.v79.11877",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-environmental-dispersion",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.11113/jt.v79.11877",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-wind-and-wave-engineering",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.11113/jt.v79.11877",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-particle-transport-and-erosion",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.11113/jt.v79.11877",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.egypro.2014.06.099",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.egypro.2014.06.099",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.egypro.2014.06.099",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-verification-and-validation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.egypro.2014.06.099",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-energy-conversion",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.egypro.2014.06.099",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-entropy-and-exergy",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.egypro.2014.06.099",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-wind-and-wave-engineering",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.egypro.2014.06.099",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.008",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.008",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.008",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-combustion-and-emissions",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.008",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-environmental-dispersion",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.008",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0319995",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0319995",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-oscillatory-and-pulsatile-transport",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0319995",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-spectral-and-multiscale-transfer",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0319995",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-geometry-and-boundary-effects",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0319995",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vascular-haemodynamics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0319995",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-wind-and-wave-engineering",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.012",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.012",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.012",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-verification-and-validation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.012",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.012",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-combustion-and-emissions",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.012",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1115/1.859544.paper78",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1115/1.859544.paper78",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1115/1.859544.paper78",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-oscillatory-and-pulsatile-transport",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1115/1.859544.paper78",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-geometry-and-boundary-effects",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1115/1.859544.paper78",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1115/1.859544.paper78",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-energy-conversion",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1115/1.859544.paper78",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-combustion-and-emissions",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/1.4704344",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-nonlinear-dynamics-and-instability",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/1.4704344",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-oscillatory-and-pulsatile-transport",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/1.4704344",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-combustion-and-emissions",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/1.4704344",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://doi.org/10.1063/1.4704344",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-high-performance-computing",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-79958759506",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-79958759506",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-79958759506",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-model-assumptions-and-closure",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-79958759506",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-79958759506",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-heat-transfer-and-storage",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/#p-79958759506",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Title, abstract or keyword match"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-verification-and-validation",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-model-assumptions-and-closure",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vascular-haemodynamics",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-machine-learning-and-language-models",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-research-intelligence",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-cognition",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-verification-and-validation",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-cognition",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-model-assumptions-and-closure",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-cognition",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-machine-learning-and-language-models",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-cognition",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-research-intelligence",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-cognition",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-human-agency-and-cognition",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/liquidity-and-fluid-flow/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-nonlinear-dynamics-and-instability",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/liquidity-and-fluid-flow/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-financial-dynamics",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-blood",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-blood",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-model-assumptions-and-closure",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-blood",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-oscillatory-and-pulsatile-transport",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-blood",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-spectral-and-multiscale-transfer",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-blood",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vascular-haemodynamics",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-blood",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-shear-and-viscosity",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-blood",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-fraud",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-verification-and-validation",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-fraud",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-research-intelligence",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-fraud",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-scientific-change",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-model-assumptions-and-closure",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vascular-haemodynamics",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-machine-learning-and-language-models",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-research-intelligence",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-scientific-change",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/mechanobiology/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/mechanobiology/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-structure-interaction",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/mechanobiology/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vascular-haemodynamics",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/mechanobiology/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-mechanobiology",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/mechanobiology/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-shear-and-viscosity",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/knowledge-capital-ip/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-research-intelligence",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/knowledge-capital-ip/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-knowledge-capital-and-innovation",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-measurement",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-oscillatory-and-pulsatile-transport",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-measurement",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-spectral-and-multiscale-transfer",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-measurement",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vascular-haemodynamics",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-measurement",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/exergy-energy-efficiency/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-energy-conversion",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/exergy-energy-efficiency/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-entropy-and-exergy",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/wind-energy-ai/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/wind-energy-ai/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-energy-conversion",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/wind-energy-ai/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-wind-and-wave-engineering",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/wind-energy-ai/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-particle-transport-and-erosion",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/wind-energy-ai/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-machine-learning-and-language-models",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/oscillatory-flow/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/oscillatory-flow/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-oscillatory-and-pulsatile-transport",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/oscillatory-flow/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vascular-haemodynamics",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/oscillatory-flow/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-energy-conversion",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/oscillatory-flow/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-wind-and-wave-engineering",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/turbulence-across-scales/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/turbulence-across-scales/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-spectral-and-multiscale-transfer",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/turbulence-across-scales/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/turbulence-across-scales/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-environmental-dispersion",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-nonlinear",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-nonlinear-dynamics-and-instability",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-nonlinear",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-oscillatory-and-pulsatile-transport",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-nonlinear",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-structure-interaction",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-nonlinear",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vascular-haemodynamics",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-geometry",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-geometry-and-boundary-effects",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-geometry",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vascular-haemodynamics",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-geometry",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-environmental-dispersion",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-geometry",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-wind-and-wave-engineering",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-control",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-geometry-and-boundary-effects",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-control",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-control",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-energy-conversion",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-control",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-combustion-and-emissions",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-control",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-wind-and-wave-engineering",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-thermal",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-energy-conversion",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-thermal",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-heat-transfer-and-storage",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-erosion",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-wind-and-wave-engineering",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-erosion",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-particle-transport-and-erosion",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-compute",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-compute",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-verification-and-validation",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-compute",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-high-performance-computing",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-compute",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-machine-learning-and-language-models",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/computational-language-evidence/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-machine-learning-and-language-models",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/computational-language-evidence/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-legal-discourse",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/connections/computational-language-evidence/#concept",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-research-intelligence",
+      "relation": "relatedTopic",
+      "basis": "Editorial research connection"
+    }
+  ]
+}

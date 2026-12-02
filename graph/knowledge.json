@@ -5140,6 +5140,180 @@
       "@id": "https://www.wipo.int/technology-transfer/en/",
       "name": "WIPO: Technology Transfer",
       "url": "https://www.wipo.int/technology-transfer/en/"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "name": "Fluid mechanics",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/explore/?topic=fluid-mechanics"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "name": "Computational modelling",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/explore/?topic=computational-modelling"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-verification-and-validation",
+      "name": "Verification and validation",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/explore/?topic=verification-and-validation"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-model-assumptions-and-closure",
+      "name": "Model assumptions and closure",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/explore/?topic=model-assumptions-and-closure"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-nonlinear-dynamics-and-instability",
+      "name": "Nonlinear dynamics and instability",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/explore/?topic=nonlinear-dynamics-and-instability"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-oscillatory-and-pulsatile-transport",
+      "name": "Oscillatory and pulsatile transport",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/explore/?topic=oscillatory-and-pulsatile-transport"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-spectral-and-multiscale-transfer",
+      "name": "Spectral and multiscale transfer",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/explore/?topic=spectral-and-multiscale-transfer"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-geometry-and-boundary-effects",
+      "name": "Geometry and boundary effects",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/explore/?topic=geometry-and-boundary-effects"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-structure-interaction",
+      "name": "Fluid structure interaction",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/explore/?topic=fluid-structure-interaction"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vascular-haemodynamics",
+      "name": "Vascular haemodynamics",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/explore/?topic=vascular-haemodynamics"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-mechanobiology",
+      "name": "Mechanobiology",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/explore/?topic=mechanobiology"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-shear-and-viscosity",
+      "name": "Shear and viscosity",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/explore/?topic=shear-and-viscosity"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "name": "Vorticity and turbulence",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/explore/?topic=vorticity-and-turbulence"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-energy-conversion",
+      "name": "Energy conversion",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/explore/?topic=energy-conversion"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-entropy-and-exergy",
+      "name": "Entropy and exergy",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/explore/?topic=entropy-and-exergy"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-heat-transfer-and-storage",
+      "name": "Heat transfer and storage",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/explore/?topic=heat-transfer-and-storage"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-combustion-and-emissions",
+      "name": "Combustion and emissions",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/explore/?topic=combustion-and-emissions"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-environmental-dispersion",
+      "name": "Environmental dispersion",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/explore/?topic=environmental-dispersion"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-wind-and-wave-engineering",
+      "name": "Wind and wave engineering",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/explore/?topic=wind-and-wave-engineering"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-particle-transport-and-erosion",
+      "name": "Particle transport and erosion",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/explore/?topic=particle-transport-and-erosion"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "name": "Experimental observation",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/explore/?topic=experimental-observation"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-high-performance-computing",
+      "name": "High performance computing",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/explore/?topic=high-performance-computing"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-machine-learning-and-language-models",
+      "name": "Machine learning and language models",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/explore/?topic=machine-learning-and-language-models"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-legal-discourse",
+      "name": "Legal discourse",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/explore/?topic=legal-discourse"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-financial-dynamics",
+      "name": "Financial dynamics",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/explore/?topic=financial-dynamics"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-research-intelligence",
+      "name": "Research intelligence",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/explore/?topic=research-intelligence"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-knowledge-capital-and-innovation",
+      "name": "Knowledge capital and innovation",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/explore/?topic=knowledge-capital-and-innovation"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-human-agency-and-cognition",
+      "name": "Human agency and cognition",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/explore/?topic=human-agency-and-cognition"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-scientific-change",
+      "name": "Scientific change",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/explore/?topic=scientific-change"
     }
   ]
 }
