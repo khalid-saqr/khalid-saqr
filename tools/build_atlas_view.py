@@ -25,7 +25,7 @@ def build(old):
     qs=[]
     for e in inquiry["entries"]:
         prior=oldq.get(e["key"],{})
-        ar=e.get("ar",{})
+        ar=e.get("ar") or {}
         b=bridges[e["key"]]
         domains=[edge["target"] for edge in graph["edges"] if edge["source"]==b["id"] and edge["relation"]=="connectsDomain"]
         assert set(domains)<=dids
