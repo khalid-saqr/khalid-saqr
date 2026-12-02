@@ -31,11 +31,16 @@ def main():
                     page.locator("#inquiry-actions").wait_for(state="visible")
                     assert page.locator("#inquiry-choices a").count()==20
                     assert page.locator("#inquiry-title").inner_text()=="Is blood flow laminar or turbulent?"
+                    assert page.locator("#field-threads .field-thread").count()==3
+                    assert page.locator("#inquiry-field path").count()>3
+                    page.locator("#field-threads .thread-compare").first.click()
+                    assert page.locator("#comparison-heading").is_visible()
                     page.locator('[data-mode="decompose"]').click()
                     assert page.locator("#inquiry-output ol li").count()==3
                     page.locator('[data-mode="connect"]').click()
                     page.locator("#inquiry-output .compare-action").first.click()
                     assert page.locator("#comparison-heading").is_visible()
+                    page.locator("#question-index summary").click()
                     page.locator('[data-inquiry="market"]').click()
                     page.locator('[data-mode="challenge"]').click()
                     assert "No physical equivalence" in page.locator("#inquiry-output").inner_text()
