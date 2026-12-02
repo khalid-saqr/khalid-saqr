@@ -34,9 +34,15 @@ def main():
                     page.goto(base)
                     page.locator("#inquiry-rotation").wait_for(state="visible")
                     page.locator(".semantic-interactive").wait_for(state="visible")
+                    assert page.locator("[data-density-contour]").count()==6
+                    assert page.locator("[data-atlas-scale=topics] [data-node-key]").count()==29
                     page.locator("[data-field-topic]").select_option("vascular-haemodynamics")
                     page.locator("[data-field-scale]").select_option("questions")
                     page.locator("[data-field-map] button").first.click()
+                    assert page.locator("[data-field-inspector] a").count()>0
+                    page.locator("[data-field-scale]").select_option("papers")
+                    page.locator("[data-atlas-scale=papers] [data-node-key]").first.focus()
+                    page.keyboard.press("Enter")
                     assert page.locator("[data-field-inspector] a").count()>0
                     assert page.locator("#inquiry-choices a").count()==20
                     assert page.locator("#inquiry-title").inner_text()=="Why does market liquidity disappear?"
