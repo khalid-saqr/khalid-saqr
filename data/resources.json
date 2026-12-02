@@ -275,5 +275,16 @@
       "machines"
     ],
     "description": "Mirror of llms.txt."
+  },
+  {
+    "label": "DOI and citation graph",
+    "path": "graph/citations.json",
+    "url": "https://khalid-saqr.github.io/khalid-saqr/graph/citations.json",
+    "format": "JSON",
+    "audience": [
+      "humans",
+      "machines"
+    ],
+    "description": "Conservative title-year internal citation matches, exact shared-reference associations and publisher-resolved external DOI references."
   }
 ]

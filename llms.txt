@@ -164,3 +164,7 @@ The December 2026 Scopus catalogue contains 87 documents, 71 DOI-linked records,
 The explanatory guides connect documented works; topical associations are not scientific equivalences. Consult original papers and their stated limitations for research findings. Book and edition metadata are attributed to available listings. No medical, investment or legal advice is provided.
 
 Updated 2 December 2026.
+
+## Literature and DOI discovery
+- [Citation connections and DOI search](https://khalid-saqr.github.io/khalid-saqr/research/citations/)
+- [DOI-centered citation graph](https://khalid-saqr.github.io/khalid-saqr/graph/citations.json): 87 publications (71 DOI-identified), 126 conservative title-and-year reference matches, 68 pairs sharing at least two exact normalized reference strings, and 12 citation occurrences of two publisher-resolved external DOI records. Bibliographic coupling is not evidence of direct citation. The supplied Scopus export contains outbound bibliographies and aggregate incoming counts, not a full citing-document list.
