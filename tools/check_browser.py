@@ -31,12 +31,15 @@ def main():
                     page.goto(base)
                     page.locator("#inquiry-rotation").wait_for(state="visible")
                     assert page.locator("#inquiry-choices a").count()==20
-                    assert page.locator("#inquiry-title").inner_text()=="Is blood flow laminar or turbulent?"
-                    assert page.locator("#inquiry-field ellipse").count()==36
+                    assert page.locator("#inquiry-title").inner_text()=="Why do markets suddenly become unstable?"
+                    assert page.locator("#inquiry-field path").count()>=66
+                    assert page.locator("#inquiry-follow").inner_text()=="How can tiny disturbances reshape a flow?"
+                    page.locator("#inquiry-follow").click()
+                    assert page.locator("#inquiry-title").inner_text()=="How can tiny disturbances reshape a flow?"
                     assert page.locator("#inquiry-rotation button").count()==2
                     page.locator("#question-index summary").click()
                     page.locator('[data-inquiry="market"]').click()
-                    assert page.locator("#inquiry-title").inner_text()=="Why does market liquidity disappear?"
+                    assert page.locator("#inquiry-title").inner_text()=="Why do markets suddenly become unstable?"
                     assert page.locator("#inquiry-guide").get_attribute("href").endswith("liquidity-and-fluid-flow/")
                     assert page.locator(".impact-source").first.inner_text().startswith("Google Scholar")
                     page.locator("#home-search").fill("why do stock markets crash")

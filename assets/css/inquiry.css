@@ -20,3 +20,81 @@
 html[lang=ar] .human-question h2,html[lang=ar] .human-copy h1{font-family:Georgia,serif;letter-spacing:0;line-height:1.35}
 @media(max-width:740px){.human-home .nav-inner{min-height:68px;gap:10px;flex-wrap:wrap;padding:15px 0}.human-home .site-header nav{gap:6px 15px}.human-home .site-header nav a{padding:5px 0;font-size:.75rem}.human-home .site-header nav .lang{padding-inline-start:9px}.human-home .wordmark{font-size:1.15rem}.human-stage{position:relative;display:flex;flex-direction:column;align-items:stretch;justify-content:center;min-height:480px;padding:32px 0 30px;gap:0}.human-art{position:absolute;width:85%;inset-inline-end:-24%;top:18%;opacity:.26;pointer-events:none}.human-copy h1{font-size:1.25rem}.human-question{margin-top:32px;min-height:245px}.human-question h2{font-size:clamp(2.55rem,9.5vw,4rem);max-width:14ch;line-height:1.07}.human-question #inquiry-description{font-size:.98rem;max-width:34ch;margin-top:18px}.human-actions{gap:22px;margin-top:16px}.human-bottom{gap:14px;align-items:flex-start}.question-index{max-width:52%}.question-index[open]{max-width:100%;flex-basis:100%}.human-bottom:has(.question-index[open]){flex-wrap:wrap}#inquiry-choices{grid-template-columns:1fr;gap:3px}.human-search{max-width:48%}.human-about{grid-template-columns:1fr;gap:32px}.impact-row{gap:7px;grid-template-columns:minmax(80px,1fr) minmax(80px,1fr) auto;font-size:.72rem}.impact-row strong{font-size:.95rem}.reading-list article{grid-template-columns:25px minmax(0,1fr) 16px;gap:10px;padding:18px 0}.human-book{grid-template-columns:minmax(75px,112px) minmax(0,1fr)}.human-book h2{font-size:1.7rem}.human-book p{font-size:.9rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Crossings: the approved cinematic homepage. All supporting pages retain their reading layouts. */
+body.crossings-home{--paper:#090a18;--ink:#f8f7ff;--teal:#e5d9fd;--line:#ffffff23;--sans:Inter,"Helvetica Neue",Arial,system-ui,sans-serif;--serif:var(--sans);--max:1450px;background:#090a18;color:#f8f7ff;font-family:var(--sans);direction:ltr}
+.crossings-home .frame{width:min(1450px,calc(100% - 96px))}
+.crossings-home .site-header{background:#090a18;border:0;color:#f8f7ff}
+.crossings-home .nav-inner{min-height:86px;gap:25px}
+.crossings-home .wordmark{font:650 1.04rem/1.2 var(--sans);letter-spacing:-.045em;color:#f8f7ff;gap:12px}
+.crossings-mark{width:32px;height:32px;flex:none}
+.crossings-home .site-header nav{gap:clamp(18px,3vw,42px)}
+.crossings-home .site-header nav a{color:#d2ccdf;font-size:.86rem;font-weight:500}
+.crossings-home .site-header nav a:hover{color:#fff}
+.crossings-home .site-header nav .lang{border:1px solid #ffffff36;padding:8px 14px;border-radius:100px}
+.crossings-hero{--cross-a:#ffb27c;--cross-b:#a696ff;position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:center;min-height:680px;height:min(790px,calc(100svh - 86px));background:#090a18;color:#f8f7ff;padding:0;overflow:visible}
+.crossings-hero:before{display:none}
+.crossings-atmosphere{position:absolute;inset:0;z-index:-2;overflow:hidden;background:radial-gradient(ellipse at 51% 48%,#35244e 0%,#13162f 31%,#090a18 75%)}
+.crossings-atmosphere svg{width:100%;height:100%;display:block;position:absolute;inset:0}
+.crossings-atmosphere:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#090a18f5 0%,#090a1880 25%,transparent 50%,#090a1855 76%,#090a18e8 100%),linear-gradient(0deg,#090a18 0%,transparent 25%,transparent 88%,#090a1870 100%);pointer-events:none}
+.crossings-discovery{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(100px,.42fr) minmax(0,.8fr);gap:28px;align-items:center;padding:75px 0 110px;direction:ltr}
+.crossings-identity{position:absolute;top:0;left:0;display:flex;align-items:center;gap:12px;color:#c6bfd5;font-size:.85rem;letter-spacing:.01em;margin:0}
+.crossings-identity:before{content:"";width:22px;height:1px;background:var(--cross-a);flex:none}
+.crossings-focus,.crossings-destination{min-width:0}
+.crossings-focus h1{margin:0;font:550 clamp(3.2rem,5.5vw,6.4rem)/.99 var(--sans);letter-spacing:-.069em;text-wrap:balance;max-width:12ch;color:#f8f7ff;overflow-wrap:break-word}
+.crossings-destination{align-self:center;margin-top:90px}
+.crossings-destination h2{margin:0;font:450 clamp(1.75rem,2.7vw,3.3rem)/1.12 var(--sans);letter-spacing:-.052em;text-wrap:balance;color:#eae3fb}
+.crossings-destination button{display:block;background:none;color:inherit;border:0;padding:0;text-align:left;cursor:pointer;font:inherit;letter-spacing:inherit;line-height:inherit}
+.crossings-destination button:hover{color:#fff}
+.crossings-hero a{color:#e2d8f2;text-decoration:none}
+.crossings-hero :focus-visible{outline:2px solid #fff;outline-offset:5px}
+.crossings-focus .crossings-read{margin-top:35px;display:inline-flex;align-items:center;gap:25px;font-size:.93rem;font-weight:600;background:#f6f1fb;color:#171229;padding:15px 21px;border-radius:50px;box-shadow:0 8px 30px #16122640}
+.crossings-focus .crossings-read:hover{background:#fff;color:#171229}
+.crossings-related{display:inline-flex;gap:10px;align-items:center;margin-top:23px;color:#dbd0fa!important;font-size:.85rem;padding:9px 0}
+.crossings-related:hover{text-decoration:underline}
+.crossings-hero .crossings-bridge{grid-column:1/-1;max-width:540px;width:80%;position:absolute;bottom:22px;left:50%;transform:translateX(-50%);font-size:clamp(.9rem,1.2vw,1.03rem);line-height:1.6;text-align:center;color:#f1dfeb;text-wrap:balance;margin:0}
+.crossings-bridge:before{content:"";display:block;width:35px;height:1px;margin:0 auto 16px;background:linear-gradient(90deg,var(--cross-a),var(--cross-b))}
+.crossings-controls{position:absolute;bottom:0;left:0;right:0;border-top:1px solid #ffffff23;padding:20px 0 22px;display:flex;align-items:center;justify-content:space-between;gap:22px;direction:ltr}
+.crossings-controls .inquiry-rotation:not([hidden]){display:flex;align-items:center;gap:10px}
+.crossings-controls .inquiry-rotation button{width:42px;height:42px;min-width:42px;min-height:42px;border-radius:50%;color:#f5edff;border:1px solid #ffffff39;background:#ffffff08;display:grid;place-items:center}
+.crossings-controls .inquiry-rotation button:hover{background:#ffffff1b;border-color:#e2d8f2}
+.crossings-progress{height:2px;width:90px;background:#ffffff24;margin:0 10px;overflow:hidden;border-radius:2px}
+.crossings-progress i{display:block;width:0;height:100%;background:linear-gradient(90deg,var(--cross-a),var(--cross-b))}
+.crossings-controls .question-index{position:relative;min-width:0;max-width:65%;z-index:4}
+.crossings-controls .question-index[open]{flex:0 1 auto}
+.crossings-controls .question-index summary{cursor:pointer;color:#e2d8f2;font-size:.87rem;white-space:nowrap}
+.crossings-controls #inquiry-choices{position:absolute;bottom:42px;left:50%;transform:translateX(-50%);width:min(390px,80vw);max-height:300px;overflow:auto;background:#201b35;border:1px solid #ffffff35;border-radius:12px;padding:12px;display:grid;grid-template-columns:1fr;gap:0;margin:0}
+.crossings-controls #inquiry-choices a{padding:12px 10px;color:#ece5fa;border-bottom:1px solid #ffffff20;font-size:.88rem}
+.crossings-controls #inquiry-choices a:hover{background:#ffffff10}
+.crossings-controls .human-search{display:flex;align-items:center;gap:12px;border-bottom:1px solid #ffffff39;padding:6px 0;width:220px;max-width:42%;margin:0;flex-wrap:nowrap}
+.crossings-controls .human-search input{background:transparent;color:#fff;border:0;width:100%;min-width:0;font-size:.87rem;padding:4px 0}
+.crossings-controls .human-search input::placeholder{color:#c9c4d5}
+.crossings-controls .human-search button{background:transparent;color:#fff;border:0;min-width:32px;padding:4px}
+.crossings-archive{--paper:#f2f0f8;--ink:#19152b;--teal:#624081;--line:#cdc7dd;background:#f2f0f8;color:#19152b;padding:30px 0 20px}
+.crossings-archive .human-about,.crossings-archive .human-reading,.crossings-archive .human-book{padding-block:65px;border-bottom:1px solid #cdc7dd}
+.crossings-archive .human-about h2,.crossings-archive .human-reading h2,.crossings-archive .human-book h2{font:550 clamp(2.3rem,4.2vw,4.8rem)/1.03 var(--sans);letter-spacing:-.06em}
+.crossings-archive .human-about p,.crossings-archive .human-book p{color:#514a60}
+.crossings-archive a{color:#624081}
+.crossings-archive .impact-ledger.proof-panel{border-color:#b8adc9;color:#19152b}
+.crossings-archive .impact-ledger h3{font:550 1.25rem/1.2 var(--sans);color:#19152b}
+.crossings-archive .impact-source a{color:#624081}
+.crossings-archive .impact-row,.crossings-archive .impact-ledger details{color:#534962}
+.crossings-archive .impact-row strong{color:#201733}
+.crossings-archive .reading-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;border-top:1px solid #cdc7dd;padding-top:30px}
+.crossings-archive .reading-list article{display:block;border:0;border-inline-end:1px solid #cdc7dd;padding:10px 25px 20px 0}
+.crossings-archive .reading-list article:last-child{border:0}
+.crossings-archive .reading-number,.crossings-archive .reading-arrow{display:none}
+.crossings-archive .reading-list article p{color:#624081;font-size:.76rem;font-weight:650;margin:0 0 14px}
+.crossings-archive .reading-list article h3{font:550 clamp(1.25rem,2.2vw,2.1rem)/1.12 var(--sans);letter-spacing:-.045em}
+.crossings-archive .reading-list article a{color:#19152b}
+.crossings-archive .human-book .human-identity{color:#624081}
+.crossings-home .site-footer{background:#090a18;color:#bdb6cb;border:0}
+.crossings-home .site-footer a,.crossings-home .site-footer p,.crossings-home .site-footer .footer-name{color:#d9d1e8}
+html[lang=ar] .crossings-focus h1,html[lang=ar] .crossings-destination h2,html[lang=ar] .crossings-destination button{letter-spacing:0;line-height:1.28;font-family:var(--sans);text-align:left}
+html[lang=ar] .crossings-focus h1{max-width:15ch}
+html[lang=ar] .crossings-hero .crossings-bridge{text-align:center}
+html[lang=ar] .crossings-identity{direction:ltr}
+html[lang=ar] .crossings-archive :is(h2,h3){letter-spacing:0;line-height:1.35}
+@media(max-width:900px){.crossings-home .frame{width:calc(100% - 48px)}.crossings-discovery{grid-template-columns:minmax(0,1fr) minmax(0,.67fr);gap:34px}.crossings-focus h1{font-size:clamp(3rem,7vw,5rem)}.crossings-spacer{display:none}.crossings-hero{height:auto;min-height:690px}.crossings-destination h2{font-size:clamp(1.7rem,3.5vw,2.8rem)}.crossings-home .site-header nav{gap:16px}}
+@media(max-width:610px){.crossings-home .frame{width:calc(100% - 36px)}.crossings-home .nav-inner{height:auto;min-height:84px;gap:12px;flex-wrap:wrap;padding:19px 0}.crossings-home .wordmark{font-size:1rem}.crossings-home .site-header nav{gap:8px 13px;font-size:.76rem}.crossings-home .site-header nav a{font-size:.76rem}.crossings-home .site-header nav .lang{padding:5px 10px}.crossings-hero{min-height:0;height:auto;padding:35px 0 100px}.crossings-discovery{grid-template-columns:1fr;gap:30px;padding:40px 0 35px}.crossings-identity{font-size:.75rem}.crossings-focus h1{font-size:clamp(2.75rem,11vw,4.2rem);max-width:15ch;min-height:2.1em}.crossings-focus .crossings-read{margin-top:20px;padding:12px 18px;font-size:.84rem}.crossings-destination{margin:0;max-width:90%;border-top:1px solid #ffffff32;padding-top:25px}.crossings-destination h2{font-size:1.75rem;max-width:17ch}.crossings-related{margin-top:10px}.crossings-hero .crossings-bridge{position:static;grid-column:1;transform:none;width:auto;max-width:32ch;text-align:left;font-size:.86rem;color:#ddd1ee;grid-row:2}.crossings-bridge:before{margin:0 0 12px}.crossings-atmosphere:after{background:linear-gradient(90deg,#090a18dd,transparent),linear-gradient(0deg,#090a18,transparent 65%)}.crossings-atmosphere svg{width:160%;left:-25%;height:110%;max-width:none}.crossings-controls{padding:12px 0;gap:8px;flex-wrap:wrap}.crossings-controls .inquiry-rotation:not([hidden]){gap:6px}.crossings-progress{display:none}.crossings-controls .human-search{width:100%;max-width:100%;flex-basis:100%}.crossings-controls #inquiry-choices{left:auto;right:0;transform:none}.crossings-archive{padding:10px 0}.crossings-archive .human-about,.crossings-archive .human-reading,.crossings-archive .human-book{padding-block:44px}.crossings-archive .reading-list{grid-template-columns:1fr;gap:0;padding-top:0}.crossings-archive .reading-list article{border:0;border-bottom:1px solid #cdc7dd;padding:20px 0}.crossings-archive .human-book h2{font-size:1.9rem}html[lang=ar] .crossings-hero .crossings-bridge{text-align:left}}
+@media(prefers-reduced-motion:reduce){.crossings-home *{animation:none!important;transition:none!important}}
