@@ -1,0 +1,2364 @@
+{
+  "source": "Crossref outgoing deposited references; not complete Scopus bibliographies",
+  "records": [
+    {
+      "id": "77956055710",
+      "doi": "10.1016/j.icheatmasstransfer.2010.06.021",
+      "referenceCount": 58,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1017/s0001924000060371",
+          "title": "On the closed motion of a fluid in a square cavity",
+          "year": "1965",
+          "author": "Mills",
+          "journal": "Journal of the Royal Aeronautical Society",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.icheatmasstransfer.2009.08.013",
+          "title": "Numerical study of mixed convection flows in a square lid-driven cavity utilizing nanofluid",
+          "year": "2010",
+          "author": "Talebi",
+          "journal": "International Communications in Heat and Mass Transfer",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1108/09615531011008163",
+          "title": "Simulation of mixed convection in slender rectangular cavity with lattice Boltzmann method",
+          "year": "2010",
+          "author": "Guo",
+          "journal": "International Journal of Numerical Methods for Heat and Fluid Flow",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1002/(sici)1097-0363(19961130)23:10<1073::aid-fld464>3.0.co;2-f",
+          "title": "Numerical simulation of three-dimensional incompressible flow by a new formulation",
+          "year": "1996",
+          "author": "Ho",
+          "journal": "International Journal for Numerical Methods in Fluids",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1080/713836153",
+          "title": "A new high-order-accurate and bounded scheme for incompressible flow",
+          "year": "2003",
+          "author": "Wei",
+          "journal": "Numerical Heat Transfer, Part B: Fundamentals",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1023/a:1004255329158",
+          "title": "Direct numerical simulation of turbulence at lower costs",
+          "year": "1997",
+          "author": "Verstappen",
+          "journal": "Journal of Engineering Mathematics",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1017/s0022112097008203",
+          "title": "High-Reynolds-number Batchelor-model asymptotics of a flow past an aerofoil with a vortex trappen in a cavity",
+          "year": "1998",
+          "author": "Bunyakin",
+          "journal": "Journal of Fluid Mechanics",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0017-9310(98)00224-5",
+          "title": "Lid-driven cavity with heat and mass transport",
+          "year": "1999",
+          "author": "Alleborn",
+          "journal": "International Journal of Heat and Mass Transfer",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1134/s0869864308030128",
+          "title": "Numerical analysis of vortex dynamics and unsteady turbulent heat transfer in lid-driven square cavity",
+          "year": "2008",
+          "author": "Isaev",
+          "journal": "Thermophysics and Aeromechanics",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.compfluid.2005.08.006",
+          "title": "Vortex structure of steady flow in a rectangular cavity",
+          "year": "2006",
+          "author": "Cheng",
+          "journal": "Computers and Fluids",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/bf02681739",
+          "title": "Numerical and physical modeling of a low-velocity air flow in a channel with a circular vortex cell",
+          "year": "2000",
+          "author": "Isaev",
+          "journal": "Journal of Engineering Physics and Thermophysics",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1023/a:1026682629971",
+          "title": "Numerical and physical modelling of the circulation flow in a vortex cell in the wall of a rectilinear channel",
+          "year": "2000",
+          "author": "Baranov",
+          "journal": "Fluid Dynamics",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.compfluid.2004.12.004",
+          "title": "The 2D lid-driven cavity problem revisited",
+          "year": "2006",
+          "author": "Bruneau",
+          "journal": "Computers & Fluids",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.euromechflu.2008.02.001",
+          "title": "Vortex formation in lid-driven arc-shape cavity flows at high Reynolds numbers",
+          "year": "2009",
+          "author": "Mercan",
+          "journal": "European Journal of Mechanics, B/Fluids",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/s00348-008-0575-4",
+          "title": "Vortex flows in open cylinderical-section cavities",
+          "year": "2009",
+          "author": "Savelsberg",
+          "journal": "Experiments in Fluids",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1086/498426",
+          "title": "Low mach number modeling of type Ia supernovae. I. Hydrodynamics",
+          "year": "2006",
+          "author": "Almgren",
+          "journal": "The Astrophysical Journal",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.icheatmasstransfer.2009.06.013",
+          "title": "CFD insight of the flow dynamics in a novel swirler for gas turbine combustors",
+          "year": "2009",
+          "author": "Eldrainy",
+          "journal": "International Communications in Heat and Mass Transfer",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1615/atomizspr.v16.i2.50",
+          "title": "Numerical and experimental study on cylindrical swirl atomizers",
+          "year": "2006",
+          "author": "Halder",
+          "journal": "Atomization and Sprays",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/1.1805539",
+          "title": "Local velocity measurements and computational fluid dynamics (CFD) simulations of swirling flow in a cylindrical cyclone separator",
+          "year": "2004",
+          "author": "Erdal",
+          "journal": "Journal of Energy Resources Technology, Transactions of the ASME",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1103/physrevlett.57.1722",
+          "title": "Renormalization-group analysis of turbulence",
+          "year": "1986",
+          "author": "Yakhot",
+          "journal": "Physical Review Letters",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/bf01061452",
+          "title": "Renormalization group analysis of turbulence. I. Basic theory",
+          "year": "1986",
+          "author": "Yakhot",
+          "journal": "Journal of Scientific Computing",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0169-5983(96)00045-7",
+          "title": "Renormalization group theory for turbulence: assessment of the Yakhot–Orszag–Smith theory",
+          "year": "1997",
+          "author": "Nagano",
+          "journal": "Fluid Dynamics Research",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1063/1.869156",
+          "title": "Renormalization group theory for turbulence: eddy-viscosity type model based on an iterative averaging method",
+          "year": "1997",
+          "author": "Nagano",
+          "journal": "Physics of Fluids",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1063/1.868131",
+          "title": "The renormalization group method in statistical hydrodynamics",
+          "year": "1994",
+          "author": "Eyink",
+          "journal": "Physics of Fluids",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/bf02040784",
+          "title": "On the Yakhot–Orszag theory of turbulence",
+          "year": "1995",
+          "author": "Teodorovich",
+          "journal": "Fluid Dynamics",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.fluiddyn.2003.08.001",
+          "title": "Cross-term and ε-expansion in RNG theory of turbulence",
+          "year": "2003",
+          "author": "Sukoriansky",
+          "journal": "Fluid Dynamics Research",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1103/physreve.48.r37",
+          "title": "One modification to the Yakhot–Orszag calculation in the renormalization-group theory of turbulence",
+          "year": "1993",
+          "author": "Wang",
+          "journal": "Physical Review E",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.ijheatmasstransfer.2009.05.031",
+          "title": "Numerical simulation of turbulent flow in a Ranque–Hilsch vortex tube",
+          "year": "2009",
+          "author": "Secchiaroli",
+          "journal": "International Journal of Heat and Mass Transfer",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.icheatmasstransfer.2007.05.017",
+          "title": "CFD investigation of the flow and heat transfer characteristics in a tangential inlet cyclone",
+          "year": "2007",
+          "author": "Karagoz",
+          "journal": "International Communications in Heat and Mass Transfer",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1081/drt-120038737",
+          "title": "Simulation of a spray dryer fitted with a rotary disk atomizer using a three-dimensional computional fluid dynamic model",
+          "year": "2004",
+          "author": "Huang",
+          "journal": "Drying Technology",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.ijheatfluidflow.2006.04.005",
+          "title": "Three-dimensional turbulent swirling flow in a cylinder: experiments and computations",
+          "year": "2007",
+          "author": "Gupta",
+          "journal": "International Journal of Heat and Fluid Flow",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.mineng.2007.10.012",
+          "title": "Strongly swirling flows in a cylindrical separator",
+          "year": "2008",
+          "author": "Jawarneh",
+          "journal": "Minerals Engineering",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/bf01060210",
+          "title": "The renormalization group, the e{open}-expansion and derivation of turbulence models",
+          "year": "1992",
+          "author": "Yakhot",
+          "journal": "Journal of Scientific Computing",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0045-7825(74)90029-2",
+          "title": "The numerical computation of turbulent flows",
+          "year": "1974",
+          "author": "Launder",
+          "journal": "Computer Methods in Applied Mechanics and Engineering",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.icheatmasstransfer.2010.02.008",
+          "title": "Effect of Free Stream Turbulence on NOx and Soot Formation in Turbulent Diffusion CH4-Air Flames",
+          "year": "2010",
+          "author": "Saqr",
+          "journal": "International Communications on Heat and Mass Transfer",
+          "assertedBy": "crossref"
+        }
+      ]
+    },
+    {
+      "id": "77649285874",
+      "doi": "10.2298/tsci0903165s",
+      "referenceCount": 0,
+      "error": null,
+      "references": []
+    },
+    {
+      "id": "85087103579",
+      "doi": "10.1007/s00348-020-02998-4",
+      "referenceCount": 48,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1371/journal.pone.0188323",
+          "title": null,
+          "year": "2018",
+          "author": "O Amili",
+          "journal": "PLoS ONE",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3174/ajnr.a4734",
+          "title": null,
+          "year": "2016",
+          "author": "R Blankena",
+          "journal": "Am J Neuroradiol",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s00348-014-1746-0",
+          "title": null,
+          "year": "2014",
+          "author": "P Bouillot",
+          "journal": "Exp Fluids",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1136/neurintsurg-2014-011468",
+          "title": null,
+          "year": "2016",
+          "author": "P Bouillot",
+          "journal": "J Neurointerv Surg",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1152/physrev.00047.2009",
+          "title": null,
+          "year": "2011",
+          "author": "JJ Chiu",
+          "journal": "Physiol Rev",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1136/neurintsurg-2012-010479.rep",
+          "title": null,
+          "year": "2013",
+          "author": "AHY Chiu",
+          "journal": "J Neurointerv Surg",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3174/ajnr.a5764",
+          "title": null,
+          "year": "2018",
+          "author": "BJ Chung",
+          "journal": "Am J Neuroradiol",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/978-3-642-14515-5_123",
+          "title": "IFMBE Proceedings",
+          "year": "2010",
+          "author": "DH Doh",
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3171/jns.1970.33.5.0485",
+          "title": null,
+          "year": "1970",
+          "author": "GG Ferguson",
+          "journal": "J Neurosurg",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3233/thc-161132",
+          "title": null,
+          "year": "2016",
+          "author": "SV Frolov",
+          "journal": "Technol Health Care",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.phymed.2007.06.002",
+          "title": null,
+          "year": "2007",
+          "author": "JCF Galduróz",
+          "journal": "Phytomedicine",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1088/0957-0233/12/9/307",
+          "title": null,
+          "year": "2001",
+          "author": "L Graftieaux",
+          "journal": "Meas Sci Technol",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1038/jcbfm.2009.176",
+          "title": null,
+          "year": "2009",
+          "author": "MN Gwilliam",
+          "journal": "J Cereb Blood Flow Metab",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1118/1.4964793",
+          "title": null,
+          "year": "2016",
+          "author": "K Jain",
+          "journal": "Med Phys",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.compfluid.2015.12.011",
+          "title": null,
+          "year": "2016",
+          "author": "K Jain",
+          "journal": "Comput Fluids",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/978-3-540-92841-6_397",
+          "title": "IFMBE Proceedings",
+          "year": "2009",
+          "author": "A Kamoda",
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1299/jfst.3.533",
+          "title": null,
+          "year": "2008",
+          "author": "H Kosukegawa",
+          "journal": "J Fluid Sci Technol",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1038/nphys3675",
+          "title": null,
+          "year": "2016",
+          "author": "G Lemoult",
+          "journal": "Nat Phys",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s10439-013-0808-4",
+          "title": null,
+          "year": "2013",
+          "author": "D Ma",
+          "journal": "Ann Biomed Eng",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1115/imece2018-87362",
+          "title": "Proceedings of the ASME 2018 international mechanical engineering congress and exposition",
+          "year": "2018",
+          "author": "M Matsuura",
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1088/0967-3334/36/11/2301",
+          "title": null,
+          "year": "2015",
+          "author": "PM McGah",
+          "journal": "Physiol Meas",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s10665-009-9270-6",
+          "title": null,
+          "year": "2009",
+          "author": "G Mulder",
+          "journal": "J Eng Math",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3171/jns.2002.97.5.1233",
+          "title": null,
+          "year": "2002",
+          "author": "H Murakami",
+          "journal": "J Neurosurg",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3233/thc-2004-12302",
+          "title": null,
+          "year": "2004",
+          "author": "M Ohta",
+          "journal": "Technol Heal Care",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s12573-011-0035-2",
+          "title": null,
+          "year": "2011",
+          "author": "K Okada",
+          "journal": "J Biorheol",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1002/jcp.29436",
+          "title": null,
+          "year": "2020",
+          "author": "S Rashad",
+          "journal": "J Cell Physiol",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1177/0271678x19854640",
+          "title": null,
+          "year": "2019",
+          "author": "KM Saqr",
+          "journal": "J Cereb Blood Flow Metab",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3171/2019.4.focus19221",
+          "title": null,
+          "year": "2019",
+          "author": "DL Sheinberg",
+          "journal": "Neurosurg Focus",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1115/imece2011-64388",
+          "title": "Proceedings of the ASME 2011 international mechanical engineering congress and exposition",
+          "year": "2011",
+          "author": "S Shida",
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/01.str.0000144648.89172.0f",
+          "title": null,
+          "year": "2004",
+          "author": "M Shojima",
+          "journal": "Stroke",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3171/2016.3.jns152264",
+          "title": null,
+          "year": "2017",
+          "author": "M Tsuji",
+          "journal": "J Neurosurg",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3311/ppme.7392",
+          "title": null,
+          "year": "2014",
+          "author": "Á Ugron",
+          "journal": "Period Polytech Mech Eng",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jbiomech.2011.08.015",
+          "title": null,
+          "year": "2011",
+          "author": "K Valen-Sendstad",
+          "journal": "J Biomech",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1098/rsif.2017.0021",
+          "title": null,
+          "year": "2017",
+          "author": "N Varble",
+          "journal": "J R Soc Interface",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/strokeaha.117.019929",
+          "title": null,
+          "year": "2018",
+          "author": "N Varble",
+          "journal": "Stroke",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1155/2016/9854539",
+          "title": null,
+          "year": "2016",
+          "author": "S Voß",
+          "journal": "Comput Math Methods Med",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1038/jcbfm.2014.219",
+          "title": null,
+          "year": "2015",
+          "author": "EAH Warnert",
+          "journal": "J Cereb Blood Flow Metab",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3233/thc-161135",
+          "title": null,
+          "year": "2016",
+          "author": "L Xu",
+          "journal": "Technol Health Care",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1098/rsif.2012.1031",
+          "title": null,
+          "year": "2013",
+          "author": "T Yagi",
+          "journal": "J R Soc Interface",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.4236/jfcmv.2019.72006",
+          "title": null,
+          "year": "2019",
+          "author": "R Yamaguchi",
+          "journal": "J Flow Control Meas Vis",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1038/jcbfm.2014.241",
+          "title": null,
+          "year": "2015",
+          "author": "L Zarrinkoob",
+          "journal": "J Cereb Blood Flow Metab",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1186/s12938-016-0250-6",
+          "title": null,
+          "year": "2016",
+          "author": "Q Zhang",
+          "journal": "Biomed Eng Online",
+          "assertedBy": "publisher"
+        }
+      ]
+    },
+    {
+      "id": "80052161958",
+      "doi": "10.1016/j.icheatmasstransfer.2011.05.017",
+      "referenceCount": 34,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1016/s0082-0784(96)80110-x",
+          "title": "The effects of fuel-air mixing on NOx formation in non-premixed swirl burners",
+          "year": "1996",
+          "author": "Terasaki",
+          "journal": "Symposium (International) on Combustion",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1080/00102209208947221",
+          "title": "A review of NOx formation under gas-turbine combustion conditions",
+          "year": "1993",
+          "author": "Correa",
+          "journal": "Combustion Science and Technology",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0010-2180(74)90057-1",
+          "title": "Combustion in swirling flows: a review",
+          "year": "1974",
+          "author": "Syred",
+          "journal": "Combustion and Flame",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/1.1339987",
+          "title": "Swirl effects on combustion characteristics of premixed flames",
+          "year": "2001",
+          "author": "Gupta",
+          "journal": "Journal of Engineering for Gas Turbines and Power",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0082-0784(77)80317-2",
+          "title": "Pollutant formation and energy release in confined turbulent diffusion flames",
+          "year": "1977",
+          "author": "Owen",
+          "journal": "Symposium (International) on Combustion",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/s10494-009-9236-9",
+          "title": "LES of a multi-burner annular gas turbine combustor",
+          "year": "2010",
+          "author": "Fureby",
+          "journal": "Flow, Turbulence and Combustion",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.crme.2009.06.003",
+          "title": "Massively parallel LES of azimuthal thermo-acoustic instabilities in annular gas turbines",
+          "year": "2009",
+          "author": "Wolf",
+          "journal": "Comptes Rendus-Mecanique",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1098/rsta.2009.0064",
+          "title": "Large eddy simulation applications in gas turbines",
+          "year": "2009",
+          "author": "Menzies",
+          "journal": "Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1017/s0022112007006155",
+          "title": "Large-eddy simulations of gas-turbine swirl injector flow dynamics",
+          "year": "2007",
+          "author": "Wang",
+          "journal": "Journal of Fluid Mechanics",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/1.2743665",
+          "title": "Experimental and numerical investigation of a swirl stabilized premixed combustor under cold-flow conditions",
+          "year": "2007",
+          "author": "Strakey",
+          "journal": "Journal of Fluids Engineering, Transactions of the ASME",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/1.3059703",
+          "title": "Assessment measures for engineering LES applications",
+          "year": "2009",
+          "author": "Celik",
+          "journal": "Journal of Fluids Engineering, Transactions of the ASME",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/1.1990201",
+          "title": "Index of resolution quality for large eddy simulations",
+          "year": "2005",
+          "author": "Celik",
+          "journal": "Journal of Fluids Engineering, Transactions of the ASME",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1088/1367-2630/6/1/035",
+          "title": "Ten questions concerning the large-eddy simulation of turbulent flows",
+          "year": "2004",
+          "author": "Pope",
+          "journal": "New Journal of Physics",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0360-1285(86)90016-x",
+          "title": "Modeling of swirl in turbulent flow systems",
+          "year": "1986",
+          "author": "Sloan",
+          "journal": "Progress in Energy and Combustion Science",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1615/atomizspr.v16.i2.50",
+          "title": "Numerical and experimental study on cylindrical swirl atomizers",
+          "year": "2006",
+          "author": "Halder",
+          "journal": "Atomization and Sprays",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.icheatmasstransfer.2010.06.021",
+          "title": "Computations of shear driven vortex flow in a cylindrical cavity using a modified k-e turbulence model",
+          "year": "2010",
+          "author": "Saqr",
+          "journal": "Int Commun Heat Mass",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.icheatmasstransfer.2009.06.013",
+          "title": "CFD insight of the flow dynamics in a novel swirler for gas turbine combustors",
+          "year": "2009",
+          "author": "Eldrainy",
+          "journal": "International Communications in Heat and Mass Transfer",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.fuproc.2010.11.011",
+          "title": "Numerical modelling of the carrier gas phase in a laboratory-scale coal classifier model",
+          "year": "2011",
+          "author": "Afolabi",
+          "journal": "Fuel Processing Technology",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1002/fld.2120",
+          "title": "3D tangentially injected swirling recirculating flow in a nozzle with a slotted-tube-effects of groove parameters",
+          "year": "2010",
+          "author": "Guo",
+          "journal": "International Journal for Numerical Methods in Fluids",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.compfluid.2009.05.001",
+          "title": "Simulation of the effect of geometric parameters on tangentially injected swirling pipe airflow",
+          "year": "2009",
+          "author": "Guo",
+          "journal": "Computers and Fluids",
+          "assertedBy": "crossref"
+        }
+      ]
+    },
+    {
+      "id": "84905693180",
+      "doi": "10.1016/j.egypro.2014.06.099",
+      "referenceCount": 21,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1063/1.362674",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/978-3-540-74895-3",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0029-8018(01)00099-3",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0960-1481(00)00163-4",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.oceaneng.2006.10.009",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0960-1481(00)00210-x",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.renene.2005.02.005",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/gt2008-50815",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.energy.2010.10.021",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enconman.2003.08.021",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.oceaneng.2004.03.002",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1063/1.362674",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.2514/3.60084",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        }
+      ]
+    },
+    {
+      "id": "84978264424",
+      "doi": "10.1016/j.solener.2016.07.017",
+      "referenceCount": 44,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1016/j.renene.2005.07.013",
+          "title": "Dynamic modeling of the environment in a naturally ventilated, fog-cooled greenhouse",
+          "year": "2006",
+          "author": "Abdel-Ghany",
+          "journal": "Renew. Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.sjbs.2010.09.005",
+          "title": "Performance evaluation of three different types of local evaporative cooling pads in greenhouses in Sudan",
+          "year": "2011",
+          "author": "Ahmed",
+          "journal": "Sudan J. Biol. Sci.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enbuild.2015.04.013",
+          "title": "Modified thermal model to predict the natural ventilation of greenhouses",
+          "year": "2015",
+          "author": "Al-Helal",
+          "journal": "Energy Build.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s1537-5110(02)00216-7",
+          "title": "Combination of forced ventilation and fogging systems for cooling greenhouses",
+          "year": "2003",
+          "author": "Arbel",
+          "journal": "Biosyst. Eng.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.solener.2015.06.040",
+          "title": "Efficiency evaluation of a solar water heating system applied to the greenhouse climate",
+          "year": "2015",
+          "author": "Attar",
+          "journal": "Sol. Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enbuild.2011.07.020",
+          "title": "Thermal performance of a greenhouse with a phase change material north wall",
+          "year": "2011",
+          "author": "Berroug",
+          "journal": "Energy Build.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1006/jaer.1995.1027",
+          "title": "Natural ventilation of a greenhouse with continuous roof vents: measurements and data analysis",
+          "year": "1995",
+          "author": "Boulard",
+          "journal": "J. Agric. Eng. Res.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0168-1923(95)02266-x",
+          "title": "The mechanisms involved in the natural ventilation of greenhouses",
+          "year": "1996",
+          "author": "Boulard",
+          "journal": "Agric. For. Meteorol.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1006/jaer.1997.0167",
+          "title": "Natural ventilation performance of six greenhouse and tunnel types",
+          "year": "1997",
+          "author": "Boulard",
+          "journal": "J. Agric. Eng. Res.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0011-9164(00)00028-x",
+          "title": "Analysis by simulation of a solar still integrated in a greenhouse roof",
+          "year": "2000",
+          "author": "Chaibi",
+          "journal": "Desalination",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.solener.2003.12.008",
+          "title": "System design, operation and performance of roof-integrated desalination in greenhouses",
+          "year": "2004",
+          "author": "Chaibi",
+          "journal": "Sol. Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.solener.2005.02.001",
+          "title": "A solar cooling system for greenhouse food production in hot climates",
+          "year": "2005",
+          "author": "Davies",
+          "journal": "Sol. Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1093/ijlct/1.2.183",
+          "title": "The Seawater Greenhouse: background, theory and current status",
+          "year": "2006",
+          "author": "Davies",
+          "journal": "Int. J. Low Carbon Technol.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.desal.2005.09.038",
+          "title": "On the possible techniques to cool the condenser of seawater greenhouses",
+          "year": "2006",
+          "author": "Dawoud",
+          "journal": "Desalination",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0196-8904(94)90026-4",
+          "title": "Transient analysis of naturally ventilated greenhouse with built-in solar still and waste heat and mass recovery system",
+          "year": "1994",
+          "author": "Fath",
+          "journal": "Energy Convers. manage.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.solener.2015.07.019",
+          "title": "A numerical simulation of the photovoltaic greenhouse microclimate",
+          "year": "2015",
+          "author": "Fatnassi",
+          "journal": "Sol. Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.agrformet.2006.05.002",
+          "title": "Evaporative cooling of a ventilated greenhouse rose crop",
+          "year": "2006",
+          "author": "Fuchs",
+          "journal": "Agric. For. Meteorol.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enbuild.2006.12.003",
+          "title": "Modeling and analysis of a fan-pad ventilated floricultural greenhouse",
+          "year": "2007",
+          "author": "Ganguly",
+          "journal": "Energy Build.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0378-7788(02)00242-6",
+          "title": "Modeling and experimental validation of a greenhouse with evaporative cooling by moving water film over external shade cloth",
+          "year": "2003",
+          "author": "Ghosal",
+          "journal": "Energy Build.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.solener.2003.07.007",
+          "title": "Solar energy desalination for arid coastal regions: development of a humidification–dehumidification seawater greenhouse",
+          "year": "2003",
+          "author": "Goosen",
+          "journal": "Sol. Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0196-8904(01)00151-0",
+          "title": "Modeling and optimal design of evaporative cooling system in controlled environment greenhouse",
+          "year": "2002",
+          "author": "Jain",
+          "journal": "Energy Convers. Manage.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.jestch.2014.12.003",
+          "title": "Water production for irrigation and drinking needs in remote arid communities using closed-system greenhouse: a review",
+          "year": "2015",
+          "author": "Kabeel",
+          "journal": "Eng. Sci Technol. Int. J.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1006/jaer.2000.0653",
+          "title": "Influence of greenhouse ventilation regime on the microclimate and energy partitioning of a rose canopy during summer conditions",
+          "year": "2001",
+          "author": "Kittas",
+          "journal": "J. Agric. Eng. Res.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s1537-5110(03)00018-7",
+          "title": "Temperature gradients in a partially shaded large greenhouse equipped with evaporative cooling pads",
+          "year": "2003",
+          "author": "Kittas",
+          "journal": "Biosyst. Eng.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enbuild.2004.10.009",
+          "title": "Air temperature regime in a forced ventilated greenhouse with rose crop",
+          "year": "2005",
+          "author": "Kittas",
+          "journal": "Energy Build.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.solener.2015.02.041",
+          "title": "The effect of nocturnal shutter on insulated greenhouse using a solar air heater with latent storage energy",
+          "year": "2015",
+          "author": "Kooli",
+          "journal": "Sol. Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.solener.2015.08.014",
+          "title": "Comparative study of conventional and solar heating systems under tunnel Tunisian greenhouses: thermal performance and economic analysis",
+          "year": "2015",
+          "author": "Lazaar",
+          "journal": "Sol. Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.energy.2012.02.021",
+          "title": "Modelling and experimental verification of a solar-powered liquid desiccant cooling system for greenhouse food production in hot climates",
+          "year": "2012",
+          "author": "Lychnos",
+          "journal": "Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.rser.2010.03.024",
+          "title": "Improving the performance of a Seawater Greenhouse desalination system by assessment of simulation models for different condensers",
+          "year": "2010",
+          "author": "Mahmoudi",
+          "journal": "Renew. Sustain. Energy Rev.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.biosystemseng.2003.12.004",
+          "title": "Natural ventilation of parral greenhouses",
+          "year": "2004",
+          "author": "Pérez Parra",
+          "journal": "Biosyst. Eng.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.solener.2015.08.004",
+          "title": "Numerical study of thermal environment of a greenhouse dedicated to amaranth seed cultivation",
+          "year": "2015",
+          "author": "Serrano-Arellano",
+          "journal": "Sol. Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.solener.2008.05.018",
+          "title": "On the selection of shape and orientation of a greenhouse: thermal modeling and experimental validation",
+          "year": "2009",
+          "author": "Sethi",
+          "journal": "Sol. Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0196-8904(98)00100-9",
+          "title": "Temperature distribution in different zones of the micro-climate of a greenhouse: a dynamic model",
+          "year": "1999",
+          "author": "Sharma",
+          "journal": "Energy Convers. Manage.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.solener.2007.04.003",
+          "title": "Experimental study of effect of an inner thermal curtain in evaporative cooling system of a cascade greenhouse",
+          "year": "2008",
+          "author": "Shukla",
+          "journal": "Sol. Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0196-8904(99)00095-3",
+          "title": "Thermal heating of controlled environment greenhouse: a transient analysis",
+          "year": "2000",
+          "author": "Singh",
+          "journal": "Energy Convers. Manage.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0168-1923(99)00041-6",
+          "title": "Natural ventilation of greenhouses : experiments and model",
+          "year": "1999",
+          "author": "Teitel",
+          "journal": "Agric. Forest Meteorol.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s1537-5110(02)00270-2",
+          "title": "Cooling fan-ventilated greenhouses: a modelling study",
+          "year": "2003",
+          "author": "Willits",
+          "journal": "Biosyst. Eng.",
+          "assertedBy": "crossref"
+        }
+      ]
+    },
+    {
+      "id": "85058119744",
+      "doi": "10.1007/s11517-018-1926-9",
+      "referenceCount": 63,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1109/embc.2012.6347268",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s13239-015-0250-x",
+          "title": null,
+          "year": "2016",
+          "author": "H Avari",
+          "journal": "Cardiovasc Eng Technol",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/strokeaha.108.521617",
+          "title": null,
+          "year": "2008",
+          "author": "L Boussel",
+          "journal": "Stroke",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1152/jappl.1970.28.2.172",
+          "title": null,
+          "year": "1970",
+          "author": "DE Brooks",
+          "journal": "J Appl Physiol",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1115/1.4028946",
+          "title": null,
+          "year": "2015",
+          "author": "L Campo-Deano",
+          "journal": "Appl Mech Rev",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1122/1.549276",
+          "title": null,
+          "year": "1972",
+          "author": "PJ Carreau",
+          "journal": "Trans Soc Rheol",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3174/ajnr.a2398",
+          "title": null,
+          "year": "2011",
+          "author": "JR Cebral",
+          "journal": "Am J Neuroradiol",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3174/ajnr.a2419",
+          "title": null,
+          "year": "2011",
+          "author": "JR Cebral",
+          "journal": "Am J Neuroradiol",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1038/jcbfm.2012.84",
+          "title": null,
+          "year": "2012",
+          "author": "N Chalouhi",
+          "journal": "J Cereb Blood Flow Metab",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1152/physrev.00047.2009",
+          "title": null,
+          "year": "2011",
+          "author": "J-J Chiu",
+          "journal": "Physiol Rev",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s00234-016-1661-6",
+          "title": null,
+          "year": "2016",
+          "author": "MC Verdier De",
+          "journal": "Neuroradiology",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1073/pnas.96.6.3154",
+          "title": null,
+          "year": "1999",
+          "author": "N DePaola",
+          "journal": "Proc Natl Acad Sci U S A",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1115/1.3138276",
+          "title": null,
+          "year": "1981",
+          "author": "JCF Dewey",
+          "journal": "J Biomech Eng",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/01.atv.19.3.656",
+          "title": null,
+          "year": "1999",
+          "author": "S Dimmeler",
+          "journal": "Arterioscler Thromb Vasc Biol",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s10439-011-0267-8",
+          "title": null,
+          "year": "2011",
+          "author": "JM Dolan",
+          "journal": "Ann Biomed Eng",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1152/ajpcell.00369.2011",
+          "title": null,
+          "year": "2012",
+          "author": "JM Dolan",
+          "journal": "Am J Physiol Cell Physiol",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1152/ajpcell.00315.2012",
+          "title": null,
+          "year": "2013",
+          "author": "JM Dolan",
+          "journal": "Am J Physiol Cell Physiol",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1017/cbo9780511526459",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.3233/thc-161132",
+          "title": null,
+          "year": "2016",
+          "author": "SV Frolov",
+          "journal": "Technol Health Care",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s00401-011-0939-3",
+          "title": null,
+          "year": "2012",
+          "author": "J Frösen",
+          "journal": "Acta Neuropathol",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s40477-014-0139-9",
+          "title": null,
+          "year": "2015",
+          "author": "M Gassner",
+          "journal": "J Ultrasound",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1136/jcp.37.10.1147",
+          "title": null,
+          "year": "1984",
+          "author": "Haematology ICfSi",
+          "journal": "J Clin Pathol",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1002/mrm.21774",
+          "title": null,
+          "year": "2009",
+          "author": "A Harloff",
+          "journal": "Magn Reson Med",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/bf01432034",
+          "title": null,
+          "year": "1926",
+          "author": "WH Herschel",
+          "journal": "Kolloid-Zeitschrift",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jbiomech.2014.09.027",
+          "title": null,
+          "year": "2014",
+          "author": "JE Hippelheuser",
+          "journal": "J Biomech",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3171/jns.2004.101.4.0676",
+          "title": null,
+          "year": "2004",
+          "author": "Y Hoi",
+          "journal": "J Neurosurg",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/978-3-319-46407-7",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1515/jmbm-2013-0001",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/strokeaha.107.503698",
+          "title": null,
+          "year": "2008",
+          "author": "JG Isaksen",
+          "journal": "Stroke",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3174/ajnr.a1180",
+          "title": null,
+          "year": "2008",
+          "author": "LD Jou",
+          "journal": "Am J Neuroradiol",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.2176/nmc.ra.2014-0337",
+          "title": null,
+          "year": "2015",
+          "author": "H Kataoka",
+          "journal": "Neurol Med Chir",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.mri.2015.12.016",
+          "title": null,
+          "year": "2016",
+          "author": "JM Kellawan",
+          "journal": "Magn Reson Imaging",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jbiomech.2004.09.030",
+          "title": null,
+          "year": "2005",
+          "author": "Y-SJ Li",
+          "journal": "J Biomech",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/strokeaha.106.481234",
+          "title": null,
+          "year": "2007",
+          "author": "H Meng",
+          "journal": "Stroke",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.medengphy.2011.11.013",
+          "title": null,
+          "year": "2012",
+          "author": "MM Molla",
+          "journal": "Med Eng Phys",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jbiomech.2013.06.034",
+          "title": null,
+          "year": "2013",
+          "author": "HG Morales",
+          "journal": "J Biomech",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1678/rheology.45.243",
+          "title": null,
+          "year": "2017",
+          "author": "T Otani",
+          "journal": "Nihon Reoroji Gakkaishi",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1096/fj.06-8059com",
+          "title": null,
+          "year": "2007",
+          "author": "J Partridge",
+          "journal": "FASEB J",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3171/2016.10.jns161695",
+          "title": null,
+          "year": "2018",
+          "author": "S Rashad",
+          "journal": "J Neurosurg",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1227/neu.0b013e3181f9a93b",
+          "title": null,
+          "year": "2010",
+          "author": "CM Schirmer",
+          "journal": "Neurosurgery",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1146/annurev.fluid.40.111406.102126",
+          "title": null,
+          "year": "2009",
+          "author": "DM Sforza",
+          "journal": "Annu Rev Fluid Mech",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/01.str.0000144648.89172.0f",
+          "title": null,
+          "year": "2004",
+          "author": "M Shojima",
+          "journal": "Stroke",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/01.str.0000144648.89172.0f",
+          "title": null,
+          "year": "2004",
+          "author": "M Shojima",
+          "journal": "Stroke",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3233/thc-161245",
+          "title": null,
+          "year": "2017",
+          "author": "T Suzuki",
+          "journal": "Technol Health Care",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/01.res.86.9.967",
+          "title": null,
+          "year": "2000",
+          "author": "Y Taba",
+          "journal": "Circ Res",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s003480050277",
+          "title": null,
+          "year": "1999",
+          "author": "Y Takeda",
+          "journal": "Exp Fluids",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/atvbaha.107.150920",
+          "title": null,
+          "year": "2007",
+          "author": "SL Tressel",
+          "journal": "Arterioscler Thromb Vasc Biol",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/circulationaha.113.001444",
+          "title": null,
+          "year": "2014",
+          "author": "AS Turjman",
+          "journal": "Circulation",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1097/00006123-199907000-00028",
+          "title": null,
+          "year": "1999",
+          "author": "H Ujiie",
+          "journal": "Neurosurgery",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.medengphy.2007.04.011",
+          "title": null,
+          "year": "2008",
+          "author": "A Valencia",
+          "journal": "Med Eng Phys",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3233/bir-1976-13307",
+          "title": null,
+          "year": "1976",
+          "author": "FJ Walburn",
+          "journal": "Biorheology",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s00701-015-2696-x",
+          "title": null,
+          "year": "2016",
+          "author": "C Wang",
+          "journal": "Acta Neurochir",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/978-1-4419-6363-5",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/strokeaha.110.592923",
+          "title": null,
+          "year": "2010",
+          "author": "J Xiang",
+          "journal": "Stroke",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/strokeaha.110.592923",
+          "title": null,
+          "year": "2011",
+          "author": "J Xiang",
+          "journal": "Stroke",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1136/neurintsurg-2011-010089",
+          "title": null,
+          "year": "2012",
+          "author": "J Xiang",
+          "journal": "J Neurointerv Surg",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1111/jon.12133",
+          "title": null,
+          "year": "2015",
+          "author": "X Zhao",
+          "journal": "J Neuroimaging",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1038/s41598-017-05886-w",
+          "title": null,
+          "year": "2017",
+          "author": "G Zhou",
+          "journal": "Sci Rep",
+          "assertedBy": "publisher"
+        }
+      ]
+    },
+    {
+      "id": "84902357362",
+      "doi": "10.1016/j.applthermaleng.2014.05.059",
+      "referenceCount": 32,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1016/j.ijhydene.2010.08.048",
+          "title": "Analysis of entropy generation in hydrogen-enriched ultra-lean counter-flow methane-air non-premixed combustion",
+          "year": "2010",
+          "author": "Chen",
+          "journal": "Int. J. Hydrogen Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0017-9310(99)00066-6",
+          "title": "Second law analysis of a swirling flow in a circular duct with restriction",
+          "year": "1999",
+          "author": "Yilbas",
+          "journal": "Int. J. Heat Mass Transf.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0360-5442(80)90039-0",
+          "title": "Conservation of available work (exergy) by using promoters of swirl flow in forced convection heat transfer",
+          "year": "1980",
+          "author": "Oullette",
+          "journal": "Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.apm.2011.11.082",
+          "title": "Computational study of decaying annular vortex flow using the R ε/k–ε turbulence model",
+          "year": "2012",
+          "author": "Saqr",
+          "journal": "Appl. Math. Model.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.icheatmasstransfer.2010.12.001",
+          "title": "Computational and experimental investigations of turbulent asymmetric vortex flames",
+          "year": "2011",
+          "author": "Saqr",
+          "journal": "Int. Commun. Heat Mass Transf.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0017-9310(00)00126-5",
+          "title": "Enhancement of heat transfer by a combination of three-start spirally corrugated tubes with a twisted tape",
+          "year": "2001",
+          "author": "Zimparov",
+          "journal": "Int. J. Heat Mass Transf.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0894-1777(01)00112-1",
+          "title": "Enhancement of heat transfer by a combination of a single-start spirally corrugated tubes with a twisted tape",
+          "year": "2002",
+          "author": "Zimparov",
+          "journal": "Exp. Therm. Fluid Sci.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1002/er.810",
+          "title": "Energy conservation through heat transfer enhancement techniques",
+          "year": "2002",
+          "author": "Zimparov",
+          "journal": "Int. J. Energy Res.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.applthermaleng.2004.03.008",
+          "title": "The effects of vortex characteristics on performance of coiled wire turbulators used for heat transfer augmentation",
+          "year": "2004",
+          "author": "Yakut",
+          "journal": "Appl. Therm. Eng.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.ijthermalsci.2006.06.003",
+          "title": "Effect of propeller type swirl generators on the entropy generation and efficiency of heat exchangers",
+          "year": "2007",
+          "author": "Kurtbaş",
+          "journal": "Int. J. Therm. Sci.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.applthermaleng.2008.04.008",
+          "title": "The investigation of groove geometry effect on heat transfer for internally grooved tubes",
+          "year": "2009",
+          "author": "Bilen",
+          "journal": "Appl. Therm. Eng.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0045-7930(94)00032-t",
+          "title": "A new k–ε Eddy-viscosity model for high Reynolds number turbulent flows – model development and validation",
+          "year": "1995",
+          "author": "Shih",
+          "journal": "Comput. Fluids",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.icheatmasstransfer.2012.03.020",
+          "title": "Effects of hydrogen addition on the structure and pollutant emissions of a turbulent unconfined swirling flame",
+          "year": "2012",
+          "author": "Rohani",
+          "journal": "Int. Commun. Heat Mass Transf.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.icheatmasstransfer.2011.05.017",
+          "title": "Large eddy simulation and preliminary modeling of the flow downstream a variable geometry swirler for gas turbine combustors",
+          "year": "2011",
+          "author": "Eldrainy",
+          "journal": "Int. Commun. Heat Mass Transf.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1023/b:appl.0000004913.82057.81",
+          "title": "Three-dimensional laser-Doppler velocimeter measurements in swirling turbulent pipe flow",
+          "year": "2003",
+          "author": "Rocklage-Marliani",
+          "journal": "Flow Turbul. Combust.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.ijmecsci.2011.06.011",
+          "title": "Numerical investigations on swirl intensity decay rate for turbulent swirling flow in a fixed pipe",
+          "year": "2011",
+          "author": "Najafi",
+          "journal": "Int. J. Mech. Sci.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.icheatmasstransfer.2009.06.013",
+          "title": "CFD insight of the flow dynamics in a novel swirler for gas turbine combustors",
+          "year": "2009",
+          "author": "Eldrainy",
+          "journal": "Int. Commun. Heat Mass Transf.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0017-9310(72)90054-3",
+          "title": "A calculation procedure for heat, mass and momentum transfer in three-dimensional parabolic flows",
+          "year": "1972",
+          "author": "Patankar",
+          "journal": "Int. J. Heat Mass Transf.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1615/atomizspr.v16.i2.50",
+          "title": "Numerical and experimental study on cylindrical swirl atomizers",
+          "year": "2006",
+          "author": "Halder",
+          "journal": "Atomization Sprays",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.icheatmasstransfer.2010.06.021",
+          "title": "Computations of shear driven vortex flow in a cylindrical cavity using a modified k–ε turbulence model",
+          "year": "2010",
+          "author": "Saqr",
+          "journal": "Int. Commun. Heat Mass Transf.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0196-8904(99)00030-8",
+          "title": "Enhancement of heat transfer by turbulent decaying swirl flow",
+          "year": "1999",
+          "author": "Yilmaz",
+          "journal": "Energy Convers. Manag.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1063/1.362674",
+          "title": "Entropy generation minimization: the new thermodynamics of finite-size devices and finite-time processes",
+          "year": "1996",
+          "author": "Bejan",
+          "journal": "J. Appl. Phys.",
+          "assertedBy": "crossref"
+        }
+      ]
+    },
+    {
+      "id": "79955897168",
+      "doi": "10.1016/j.enpol.2011.03.034",
+      "referenceCount": 39,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1111/1467-9701.00250",
+          "title": "Outward orientation and economic development in Malaysia",
+          "year": "1999",
+          "author": "Athukorala",
+          "journal": "World Economy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s1361-9209(02)00016-0",
+          "title": "A parametric study of the energy demands of car transportation: a case study of two competing commuter routes in the UK",
+          "year": "2003",
+          "author": "Burgess",
+          "journal": "Transportation Research Part D: Transport and Environment",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.applthermaleng.2003.10.011",
+          "title": "Energy and exergy utilization in transportation sector of Saudi Arabia",
+          "year": "2004",
+          "author": "Dincer",
+          "journal": "Applied Thermal Engineering",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.energy.2004.05.025",
+          "title": "Energy, exergy, and extended-exergy analysis of the Norwegian society 2000",
+          "year": "2005",
+          "author": "Ertesvåg",
+          "journal": "Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0038-092x(86)90143-x",
+          "title": "The wind energy potential of Malaysia",
+          "year": "1986",
+          "author": "Exell",
+          "journal": "Solar Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enpol.2008.04.004",
+          "title": "Energy analysis and exergy utilization in the transportation sector of Jordan",
+          "year": "2008",
+          "author": "Jaber",
+          "journal": "Energy Policy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0360-3199(02)00240-9",
+          "title": "Initiating hydrogen infrastructures: preliminary analysis of a sufficient number of initial hydrogen stations in the US",
+          "year": "2003",
+          "author": "Melaina",
+          "journal": "International Journal of Hydrogen Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0360-3199(97)00061-x",
+          "title": "Hydrogen infrastructure for fuel cell transportation",
+          "year": "1998",
+          "author": "Moore",
+          "journal": "International Journal of Hydrogen Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.3141/1880-15",
+          "title": "Using geographic information systems to evaluate siting and networks of hydrogen stations",
+          "year": "2004",
+          "author": "Nicholas",
+          "journal": "Journal of the Transportation Research Board",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0360-3199(98)00131-1",
+          "title": "Developing an infrastructure for hydrogen vehicles: a Southern California case study",
+          "year": "1999",
+          "author": "Ogden",
+          "journal": "International Journal of Hydrogen Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.rser.2009.12.003",
+          "title": "Energy policy and alternative energy in Malaysia: issues and challenges for sustainable growth",
+          "year": "2010",
+          "author": "Oh",
+          "journal": "Renewable and Sustainable Energy Reviews",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0301-4215(89)90070-0",
+          "title": "China's potential as an energy exporter",
+          "year": "1989",
+          "author": "Owen",
+          "journal": "Energy Policy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enpol.2005.04.003",
+          "title": "Energy for sustainable development in Malaysia: energy policy and alternative energy",
+          "year": "2006",
+          "author": "Rahman Mohamed",
+          "journal": "Energy Policy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1243/pime_proc_1993_207_155_02",
+          "title": "Factors affecting car fuel consumption",
+          "year": "1993",
+          "author": "Redsell",
+          "journal": "Proceedings imechE Part D. Journal of Automotive Engineering",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enpol.2007.02.008",
+          "title": "An estimation of the energy and exergy efficiencies for the energy resources consumption in the transportation sector in Malaysia",
+          "year": "2007",
+          "author": "Saidur",
+          "journal": "Energy Policy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/s12239-008-0020-y",
+          "title": "Thermal design of automobile exhaust based thermoelectric generators: Objectives and Challenges",
+          "year": "2008",
+          "author": "Saqr",
+          "journal": "International Journal of Automotive Technology",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.2298/tsci0903165s",
+          "title": "Critical review of thermoelectrics in modern power generation applications",
+          "year": "2009",
+          "author": "Saqr",
+          "journal": "Thermal Science",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.techsoc.2003.09.024",
+          "title": "The hydrogen economy, fuel cells, and electric cars",
+          "year": "2003",
+          "author": "Shinnar",
+          "journal": "Technology in Society",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.rser.2007.06.006",
+          "title": "Utilization of oil palm as a source of renewable energy in Malaysia",
+          "year": "2008",
+          "author": "Sumathi",
+          "journal": "Renewable and Sustainable Energy Reviews",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enpol.2004.12.011",
+          "title": "Assessment of the energy utilization efficiency in the Turkish transportation sector between 2000 and 2020 using energy and exergy analysis method",
+          "year": "2006",
+          "author": "Utlu",
+          "journal": "Energy Policy",
+          "assertedBy": "crossref"
+        }
+      ]
+    },
+    {
+      "id": "84861882061",
+      "doi": "10.1016/j.apm.2011.11.082",
+      "referenceCount": 63,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1615/atomizspr.v14.i1.20",
+          "title": "Spray dispersion in a counter-swirling double-annular air flow at gas turbine conditions",
+          "year": "2004",
+          "author": "Becker",
+          "journal": "Atomization Sprays",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0894-1777(01)00089-9",
+          "title": "Effect of swirl on the flow characteristics in the outer annulus of a prototype reverse-flow gas turbine combustor",
+          "year": "2001",
+          "author": "Bharani",
+          "journal": "Exp. Therm. Fluid Sci.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.icheatmasstransfer.2007.03.021",
+          "title": "Numerical simulation of 3D turbulent isothermal flow in a vortex combustor",
+          "year": "2007",
+          "author": "Ridluan",
+          "journal": "Int. Commun. Heat Mass Transfer",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1002/aic.10354",
+          "title": "Studies on strongly swirling flows in the full space of a volute cyclone separator",
+          "year": "2005",
+          "author": "Hu",
+          "journal": "AIChE J.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0735-1933(04)00072-7",
+          "title": "Heat transfer enhancements in a concentric double pipe exchanger equipped with swirl elements",
+          "year": "2004",
+          "author": "Kavak Akpinar",
+          "journal": "Int. Commun. Heat Mass Transfer",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s1359-4311(01)00078-3",
+          "title": "Investigation of heat transfer and pressure drop in a concentric heat exchanger with snail entrance",
+          "year": "2002",
+          "author": "Durmuş",
+          "journal": "Appl. Therm. Eng.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.2514/6.1984-1376",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.2514/6.1984-1376",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.2514/2.1560",
+          "title": "Modeling rotating and swirling turbulent flows: a perpetual challenge",
+          "year": "2002",
+          "author": "Jakirlić",
+          "journal": "AIAA J.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/1.2938274",
+          "title": "Nonlinear versus linear stress–strain relations in engine turbulence modeling under swirl and squish flow conditions",
+          "year": "2008",
+          "author": "Baratta",
+          "journal": "J. Eng. Gas Turbines Power",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0735-1933(94)90082-5",
+          "title": "Hydrodynamics and mass transfer in decaying annular swirl flow",
+          "year": "1994",
+          "author": "Yapici",
+          "journal": "Int. Commun. Heat Mass Transfer",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1017/s0022112069001583",
+          "title": "The analogy between streamline curvature and buoyancy in turbulent shear flow",
+          "year": "1969",
+          "author": "Bradshaw",
+          "journal": "J. Fluid Mech.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1002/(sici)1097-0363(19990415)29:7<791::aid-fld817>3.0.co;2-h",
+          "title": "Computations of recirculation zones of a confined annular swirling flow",
+          "year": "1999",
+          "author": "Young",
+          "journal": "Int. J. Numer. Methods Fluids",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1299/kikaib.55.865",
+          "title": "Near-field aerodynamics of swirl burners (Part 3. Isothermal annular swirling flows with and without primary air injection)",
+          "year": "1989",
+          "author": "Hagiwara",
+          "journal": "Nippon Kikai Gakkai Ronbunshu, B Hen/Trans. Jpn. Soc. Mech. Eng. B",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.2514/3.61109",
+          "title": "Observations of the oscillatory behavior of a confined ring vortex",
+          "year": "1979",
+          "author": "Escudier",
+          "journal": "AIAA J.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/1.3447070",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.expthermflusci.2006.06.001",
+          "title": "Hysteresis in flow patterns in annular swirling jets",
+          "year": "2007",
+          "author": "Vanierschot",
+          "journal": "Exp. Therm. Fluid Sci.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.ijheatfluidflow.2006.03.015",
+          "title": "LES of a free annular swirling jet – Dependence of coherent structures on a pilot jet and the level of swirl",
+          "year": "2006",
+          "author": "Garcia-Villalba",
+          "journal": "Int. J. Heat Fluid Flow",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/ht-fed2004-56239",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1080/01496395.2010.531491",
+          "title": "A modified Eulerian–Lagrangian approach applied to a compact down-hole sub-sea gas–liquid separator",
+          "year": "2011",
+          "author": "Ahmed",
+          "journal": "Sep. Sci. Technol.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/s003480000181",
+          "title": "Particle image velocimetry investigation of the flow-field of a 3D turbulent annular swirling decaying flow induced by means of a tangential inlet",
+          "year": "2000",
+          "author": "Pruvost",
+          "journal": "Exp. Fluids",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.icheatmasstransfer.2010.06.021",
+          "title": "Computations of shear driven vortex flow in a cylindrical cavity using a modified k−e turbulence model",
+          "year": "2010",
+          "author": "Saqr",
+          "journal": "Int. Commun. Heat Mass Transfer",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0045-7825(74)90029-2",
+          "title": "The numerical computation of turbulent flows",
+          "year": "1974",
+          "author": "Launder",
+          "journal": "Comput. Methods Appl. Mech. Eng.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/1.2037084",
+          "title": "Will RANS survive LES? A view of perspectives",
+          "year": "2005",
+          "author": "Hanjalic",
+          "journal": "J. Fluids Eng. Trans. ASME",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/b978-008044544-1/50071-6",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.2514/6.2003-1349",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/pvp2002-1590",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1615/atomizspr.v16.i2.50",
+          "title": "Numerical and experimental study on cylindrical swirl atomizers",
+          "year": "2006",
+          "author": "Halder",
+          "journal": "Atomization Sprays",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0360-1285(86)90016-x",
+          "title": "Modeling of swirl in turbulent flow systems",
+          "year": "1986",
+          "author": "Sloan",
+          "journal": "Prog. Energy Combust. Sci.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/1.2926540",
+          "title": "Local anisotropy in strained turbulence at high Reynolds numbers",
+          "year": "1991",
+          "author": "Durbin",
+          "journal": "J. Fluids Eng. Trans. ASME",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1023/a:1023293402652",
+          "title": "Two-equation RNG transport modeling of high reynolds number pipe flow",
+          "year": "1998",
+          "author": "Zhang",
+          "journal": "J. Sci. Comput.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.icheatmasstransfer.2010.12.001",
+          "title": "Computational and experimental investigations of turbulent asymmetric vortex flames",
+          "year": "2011",
+          "author": "Saqr",
+          "journal": "Int. Commun. Heat Mass Transfer",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/1.3448204",
+          "title": "Decaying annular swirl flow with inlet solid body rotation",
+          "year": "1976",
+          "author": "Scott",
+          "journal": "J. Fluids Eng. Trans. ASME",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/bf00209357",
+          "title": "An experimental study of fluid flow and heat transfer in decaying swirl through a heated annulus",
+          "year": "1995",
+          "author": "Solnordal",
+          "journal": "Exp. Fluids",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/1.3450390",
+          "title": "Heat transfer in free swirling flow in a pipe",
+          "year": "1975",
+          "author": "Hay",
+          "journal": "J. Heat Transfer",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.icheatmasstransfer.2009.06.013",
+          "title": "CFD insight of the flow dynamics in a novel swirler for gas turbine combustors",
+          "year": "2009",
+          "author": "Eldrainy",
+          "journal": "Int. Commun. Heat Mass Transfer",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1252/jcej.13.6",
+          "title": "Turbulent swirling flow in a circular pipe",
+          "year": "1980",
+          "author": "Ito",
+          "journal": "J. Chem. Eng. Jpn.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/bf00252086",
+          "title": "Experimental comparison of electrochemical and dot-paint methods for the study of decaying swirling flow",
+          "year": "1994",
+          "author": "Aouabed",
+          "journal": "J. Appl. Electrochem.",
+          "assertedBy": "crossref"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2683 @@
+{
+  "source": "Crossref outgoing deposited references; not complete Scopus bibliographies",
+  "records": [
+    {
+      "id": "85094903598",
+      "doi": "10.1063/5.0012272",
+      "referenceCount": 54,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1016/j.renene.2006.12.010",
+          "title": "Fluid dynamics wind turbine design: Critical analysis, optimization and application of BEM theory",
+          "year": "2007",
+          "author": null,
+          "journal": "Renewable Energy",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.renene.2011.08.008",
+          "title": "BEM Theory: How to take into account the radial flow inside of a 1D numerical code",
+          "year": "2012",
+          "author": null,
+          "journal": "Renewable Energy",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.rser.2013.05.009",
+          "title": "Optimization of power coefficient on a horizontal axis wind turbine using BEM theory",
+          "year": "2013",
+          "author": null,
+          "journal": "Renewable Sustainable Energy Rev.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jweia.2014.03.012",
+          "title": "Considering induction factor using BEM method in wind farm layout optimization",
+          "year": "2014",
+          "author": null,
+          "journal": "J. Wind Eng. Ind. Aerodyn.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.rser.2016.05.078",
+          "title": "Review of computational and experimental approaches to analysis of aerodynamic performance in horizontal-axis wind turbines (HAWTs)",
+          "year": "2016",
+          "author": null,
+          "journal": "Renewable Sustainable Energy Rev.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jweia.2013.06.006",
+          "title": "Numerical analysis of flow field around NREL Phase II wind turbine by a hybrid CFD/BEM method",
+          "year": "2013",
+          "author": null,
+          "journal": "J. Wind Eng. Ind. Aerodyn.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.renene.2014.05.002",
+          "title": "Prediction of the wind turbine performance by using BEM with airfoil data extracted from CFD",
+          "year": "2014",
+          "author": null,
+          "journal": "Renewable Energy",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.renene.2015.09.045",
+          "title": "Performance analysis of wells turbine blades using the entropy generation minimization method",
+          "year": "2016",
+          "author": null,
+          "journal": "Renewable Energy",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.renene.2014.10.047",
+          "title": "Comparison of BEM-CFD and full rotor geometry simulations for the performance and flow field of a marine current turbine",
+          "year": "2015",
+          "author": null,
+          "journal": "Renewable Energy",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.apenergy.2011.04.037",
+          "title": "Numerical modeling of an S809 airfoil under dynamic stall, erosion and high reduced frequencies",
+          "year": "2012",
+          "author": null,
+          "journal": "Appl. Energy",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1002/er.3580",
+          "title": "On the role of surface roughness in the aerodynamic performance and energy conversion of horizontal wind turbine blades: A review",
+          "year": "2016",
+          "author": null,
+          "journal": "Int. J. Energy Res.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.renene.2017.09.076",
+          "title": "Experimental and theoretical investigation of micro wind turbine for low wind speed regions",
+          "year": "2018",
+          "author": null,
+          "journal": "Renewable Energy",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.eswa.2010.02.068",
+          "title": "An adaptive neuro-fuzzy inference system approach for prediction of tip speed ratio in wind turbines",
+          "year": "2010",
+          "author": null,
+          "journal": "Expert Syst. Appl.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.energy.2005.09.007",
+          "title": "Assessment of optimum tip speed ratio in wind turbines using artificial neural networks",
+          "year": "2006",
+          "author": null,
+          "journal": "Energy",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jweia.2014.10.009",
+          "title": "A pareto optimal multi-objective optimization for a horizontal axis wind turbine blade airfoil sections utilizing exergy analysis and neural networks",
+          "year": "2015",
+          "author": null,
+          "journal": "J. Wind Eng. Ind. Aerodyn.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.eswa.2009.11.006",
+          "title": "Incipient gear box fault diagnosis using discrete wavelet transform (DWT) for feature extraction and classification using artificial neural network (ANN)",
+          "year": "2010",
+          "author": null,
+          "journal": "Expert Syst. Appl.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.4236/ojapps.2018.86018",
+          "title": "Automatic fault prediction of wind turbine main bearing based on SCADA data and artificial neural network",
+          "year": "2018",
+          "author": null,
+          "journal": "Open J. Appl. Sci.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.renene.2012.10.007",
+          "title": "Wind turbine CFD modeling using a correlation-based transitional model",
+          "year": "2013",
+          "author": null,
+          "journal": "Renewable Energy",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1017/s0022112072001806",
+          "title": "An investigation of particle trajectories in two phase flow systems",
+          "year": "1972",
+          "author": null,
+          "journal": "J. Fluid Mech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s0142-727x(03)00055-9",
+          "title": "Turbulence modulation in dispersed two-phase flow laden with solids from a Lagrangian perspective",
+          "year": "2003",
+          "author": null,
+          "journal": "Int. J. Heat Fluid Flow",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1017/s0022112084000422",
+          "title": "LDV measurements of an air–solid two-phase flow in a vertical pipe",
+          "year": "1984",
+          "author": null,
+          "journal": "J. Fluid Mech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1063/1.2166456",
+          "title": "Small particles in homogenous turbulence: Settling velocity enhancement by two-way coupling",
+          "year": "2006",
+          "author": null,
+          "journal": "Phys. Fluids",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1103/physrevfluids.2.104302",
+          "title": "Settling velocity and preferential concentration of heavy particles under two-way coupling effects in homogenous turbulence",
+          "year": "2017",
+          "author": null,
+          "journal": "Phys. Rev. Fluids",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.ijheatfluidflow.2017.07.006",
+          "title": "Dissipation and inter-scale transfer in fully coupled particle and fluid motions in homogeneous isotropic forced turbulence",
+          "year": "2017",
+          "author": null,
+          "journal": "Int. J. Heat Fluid Flow",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1103/physrevfluids.4.074309",
+          "title": "Experimental estimation of turbulence modification by internal particles at moderate Rel",
+          "year": "2019",
+          "author": null,
+          "journal": "Phys. Rev. Fluids",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1017/jfm.2014.366",
+          "title": "Deformation statistics of sub-Kolmorogorov-scale ellipsoidal neutrally buoyant drops in isotropic turbulence",
+          "year": "2014",
+          "author": null,
+          "journal": "J. Fluid Mech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1017/jfm.2016.694",
+          "title": "Deformation and orientation statistics of neutrally buoyant sub-Kolmorogorov ellipsoidal droplets in turbulent Taylor-Couette flow",
+          "year": "2016",
+          "author": null,
+          "journal": "J. Fluid Mech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/0954-1810(94)00011-s",
+          "title": "Back-propagation neural networks for modeling complex systems",
+          "year": "1995",
+          "author": null,
+          "journal": "Artif. Intell. Eng.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.renene.2007.12.020",
+          "title": "Effect of direction on wind speed estimation in complex terrain using neural networks",
+          "year": "2008",
+          "author": null,
+          "journal": "Renewable Energy",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.apenergy.2009.09.005",
+          "title": "The application of artificial neural networks to mapping of wind speed profile for energy application in Nigeria",
+          "year": "2010",
+          "author": null,
+          "journal": "Appl. Energy",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.rser.2015.04.166",
+          "title": "Artificial neural networks applications in wind energy systems: A review",
+          "year": "2015",
+          "author": null,
+          "journal": "Renewable Sustainable Energy Rev.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1177/1687814016647317",
+          "title": "Artificial intelligence metamodel comparison and application to wind turbine airfoil uncertainty analysis",
+          "year": "2016",
+          "author": null,
+          "journal": "Adv. Mech. Eng.",
+          "assertedBy": "publisher"
+        }
+      ]
+    },
+    {
+      "id": "85080839553",
+      "doi": "10.1038/s41598-020-60683-2",
+      "referenceCount": 66,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1001/archneur.1969.00480090076012",
+          "title": null,
+          "year": "1969",
+          "author": "J Suzuki",
+          "journal": "Archives of neurology",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/strokeaha.107.490714",
+          "title": null,
+          "year": "2008",
+          "author": "S Kuriyama",
+          "journal": "Stroke",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s10143-016-0734-7",
+          "title": null,
+          "year": "2016",
+          "author": "S Rashad",
+          "journal": "Neurosurgical review",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1159/000448314",
+          "title": null,
+          "year": "2016",
+          "author": "M Fujimura",
+          "journal": "Front Neurol. Neurosci.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.2176/nmc.52.245",
+          "title": null,
+          "year": "2012",
+          "author": "RCOTPATOSOOTCOWHLSRGFROMFIDTOS Occlusion",
+          "journal": "Neurol. Med. Chir. (Tokyo)",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.2176/nmc.52.327",
+          "title": null,
+          "year": "2012",
+          "author": "M Fujimura",
+          "journal": "Neurol Med Chir (Tokyo)",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s00701-012-1472-4",
+          "title": null,
+          "year": "2012",
+          "author": "Y Kaku",
+          "journal": "Acta neurochirurgica",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/strokeaha.114.004761",
+          "title": null,
+          "year": "2014",
+          "author": "S Ryoo",
+          "journal": "Stroke",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.neulet.2014.10.021",
+          "title": null,
+          "year": "2015",
+          "author": "M Yuan",
+          "journal": "Neuroscience letters",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/bf02155663",
+          "title": null,
+          "year": "1981",
+          "author": "K Oka",
+          "journal": "Virchows Arch A Pathol Anat Histol",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.2176/nmc.47.1",
+          "title": null,
+          "year": "2007",
+          "author": "Y Takagi",
+          "journal": "Neurol Med Chir (Tokyo)",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1177/0271678x19854640",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/strokeaha.116.013555",
+          "title": null,
+          "year": "2016",
+          "author": "S Sugiyama",
+          "journal": "Stroke",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1177/0271678x16671321",
+          "title": null,
+          "year": "2017",
+          "author": "J Liu",
+          "journal": "Journal of cerebral blood flow and metabolism: official journal of the International Society of Cerebral Blood Flow and Metabolism",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1111/micc.12355",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jbiomech.2003.09.032",
+          "title": null,
+          "year": "2004",
+          "author": "I Marshall",
+          "journal": "Journal of biomechanics",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3171/2016.10.jns161695",
+          "title": null,
+          "year": "2018",
+          "author": "S Rashad",
+          "journal": "Journal of neurosurgery",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.applthermaleng.2014.05.059",
+          "title": null,
+          "year": "2014",
+          "author": "KM Saqr",
+          "journal": "Appl. Therm. Eng.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.apm.2011.11.082",
+          "title": null,
+          "year": "2012",
+          "author": "KM Saqr",
+          "journal": "Appl. Math. Model.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.icheatmasstransfer.2011.05.017",
+          "title": null,
+          "year": "2011",
+          "author": "YA Eldrainy",
+          "journal": "Int. Commun. Heat Mass Transf.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s10143-017-0845-9",
+          "title": null,
+          "year": "2017",
+          "author": "XK Tu",
+          "journal": "Neurosurgical review",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1620/tjem.236.45",
+          "title": null,
+          "year": "2015",
+          "author": "M Fujimura",
+          "journal": "Tohoku. J. Exp. Med.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.2176/nmc.oa.2014-0424",
+          "title": null,
+          "year": "2015",
+          "author": "H Kataoka",
+          "journal": "Neurol. Med. Chir. (Tokyo)",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.mbs.2016.07.007",
+          "title": null,
+          "year": "2016",
+          "author": "CC Mei",
+          "journal": "Mathematical biosciences",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1115/1.1828050",
+          "title": null,
+          "year": "2005",
+          "author": "MS Ghidaoui",
+          "journal": "Applied Mechanics Reviews",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/0025-5564(76)90102-4",
+          "title": null,
+          "year": "1976",
+          "author": "T Damşa",
+          "journal": "Mathematical Biosciences",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1088/1468-5248/1/1/011",
+          "title": null,
+          "year": "2000",
+          "author": "Y Dubief",
+          "journal": "Journal of turbulence",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1103/physrevfluids.4.064604",
+          "title": null,
+          "year": "2019",
+          "author": "HJ Seybold",
+          "journal": "Physical Review Fluids",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s0021-9290(99)00014-7",
+          "title": null,
+          "year": "1999",
+          "author": "F Gijsen",
+          "journal": "Journal of biomechanics",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s10439-014-1097-2",
+          "title": null,
+          "year": "2015",
+          "author": "X Liu",
+          "journal": "Annals of biomedical engineering",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/0025-5564(76)90102-4",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.mbs.2018.06.009",
+          "title": null,
+          "year": "2018",
+          "author": "GP Chuiko",
+          "journal": "Mathematical Biosciences",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.euromechflu.2018.01.004",
+          "title": null,
+          "year": "2018",
+          "author": "CC Mei",
+          "journal": "Journal of Mechanics, B/Fluids",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3171/2014.10.jns142297",
+          "title": null,
+          "year": "2015",
+          "author": "S Rossitti",
+          "journal": "Journal of neurosurgery",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.mbs.2015.03.013",
+          "title": null,
+          "year": "2015",
+          "author": "P Tazraei",
+          "journal": "Mathematical Biosciences",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1175/waf1026.1",
+          "title": null,
+          "year": "2007",
+          "author": "JA Knaff",
+          "journal": "Weather Forecast.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s10439-015-1492-3",
+          "title": null,
+          "year": "2016",
+          "author": "N Vorobtsova",
+          "journal": "Annals of biomedical engineering",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s10047-011-0612-6",
+          "title": null,
+          "year": "2012",
+          "author": "CP Li",
+          "journal": "J. Artif. Organs",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3233/ch-141866",
+          "title": null,
+          "year": "2015",
+          "author": "M Ranucci",
+          "journal": "Clin. Hemorheol. Microcirc.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.59566/ijbs.2012.8188",
+          "title": null,
+          "year": "2012",
+          "author": "MA Elblbesy",
+          "journal": "Int. J. Biomed. Sci.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1111/j.1538-79333.2004.0615f.x",
+          "title": null,
+          "year": "2004",
+          "author": "RS Rosenson",
+          "journal": "Journal of Thrombosis and Haemostasis",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1186/s12883-019-1315-5",
+          "title": null,
+          "year": "2019",
+          "author": "C-H Lee",
+          "journal": "BMC neurology",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1186/s12917-016-0738-0",
+          "title": null,
+          "year": "2016",
+          "author": "N Ma",
+          "journal": "BMC Veterinary Research",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.2335/scs.46.1",
+          "title": null,
+          "year": "2018",
+          "author": "T Tominaga",
+          "journal": "Surgery for Cerebral Stroke",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1063/1.2757710",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jbiomech.2011.11.039",
+          "title": null,
+          "year": "2012",
+          "author": "J Lantz",
+          "journal": "Journal of biomechanics",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.medengphy.2011.11.013",
+          "title": null,
+          "year": "2012",
+          "author": "MM Molla",
+          "journal": "Medical Engineering and Physics",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.medengphy.2008.04.014",
+          "title": null,
+          "year": "2009",
+          "author": "MC Paul",
+          "journal": "Medical Engineering and Physics",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s11517-018-1926-9",
+          "title": null,
+          "year": "2019",
+          "author": "KM Saqr",
+          "journal": "Medical and Biological Engineering and Computing",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s0021-9290(99)00015-9",
+          "title": null,
+          "year": "1999",
+          "author": "FJH Gijsen",
+          "journal": "Journal of biomechanics",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1098/rsfs.2012.0094",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.camwa.2009.02.019",
+          "title": null,
+          "year": "2009",
+          "author": "J Bernsdorf",
+          "journal": "Computers and Mathematics with Applications",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1088/1367-2630/6/1/035",
+          "title": null,
+          "year": "2004",
+          "author": "SB Pope",
+          "journal": "New journal of Physics",
+          "assertedBy": "publisher"
+        }
+      ]
+    },
+    {
+      "id": "85077840479",
+      "doi": "10.1002/jcp.29436",
+      "referenceCount": 68,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.18632/oncotarget.19842",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/circresaha.108.184663",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.molmed.2017.07.007",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.cell.2018.03.006",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3171/2015.11.jns151841",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3174/ajnr.a4951",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3174/ajnr.a4951",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1038/jcbfm.2012.84",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/strokeaha.113.002390",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1093/annonc/mdv615",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1152/physrev.00047.2009",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1115/1.2834303",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1089/ars.2010.3522",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1080/09168451.2015.1107460",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s10439‐011‐0267‐8",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.yjmcc.2018.08.004",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1093/nar/gkw288",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1038/ncomms2530",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1158/0008‐5472.can‐16‐2524",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1101/gr.082701.108",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1038/mt.2015.10",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1038/ncb2441",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1186/s12918‐018‐0633‐3",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1201/b18979",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1186/s12882‐017‐0600‐z",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1115/1.3138567",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s11060‐018‐2835‐3",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3892/mmr.2017.7908",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1038/srep36104",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/circresaha.115.307674",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1038/srep22910",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3174/ajnr.a3558",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.18632/oncotarget.12031",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.niox.2016.08.004",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1093/nar/29.9.e45",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1371/journal.pone.0070033",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s11239‐018‐1684‐4",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.neuroscience.2018.05.015",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.brainres.2018.06.029",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3171/2016.10.jns161695",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.devcel.2014.12.016",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.bbrc.2010.04.002",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s0008-6363(98)00074-1",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s11517‐018‐1926‐9",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1177/0271678x19854640",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/jaha.118.008543",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1038/nrcardio.2015.38",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1371/journal.pone.0145930",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1101/gr.1239303",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/01.str.0000144648.89172.0f",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3171/2014.5.jns131572",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.wneu.2016.09.040",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1146/annurev‐bioeng‐071813‐104908",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jbiomech.2012.10.042",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3174/ajnr.a3793",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.4049/jimmunol.1501171",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s10616‐007‐9101‐4",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.gene.2016.06.035",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/strokeaha.110.592923",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.2220/biomedres.26.21",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1186/s12967‐018‐1537‐0",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/circresaha.110.226357",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s12041‐018‐0881‐4",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1172/jci66056",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1038/s41598‐017‐05886‐w",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1038/s41467‐019‐09234‐6",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        }
+      ]
+    },
+    {
+      "id": "84960921677",
+      "doi": "10.1016/j.applthermaleng.2016.02.014",
+      "referenceCount": 56,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1016/j.rser.2012.11.021",
+          "title": "A comprehensive review on passive heat transfer enhancements in pipe exchangers",
+          "year": "2013",
+          "author": "Liu",
+          "journal": "Renew. Sustain. Energy Rev",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1017/s0022112076002012",
+          "title": "An experimental and theoretical study of natural convection in the annulus between horizontal concentric cylinders",
+          "year": "1976",
+          "author": "Kuehn",
+          "journal": "J. Fluid Mech",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0045-7825(98)00040-1",
+          "title": "Finite-element simulation of laminar swirling decaying flow induced by means of a tangential inlet in an annulus",
+          "year": "1998",
+          "author": "de Parias Neto",
+          "journal": "Comput. Methods Appl. Mech. Eng",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.applthermaleng.2006.01.008",
+          "title": "Experimental studies on heat transfer and friction factor characteristics of laminar flow through a circular tube fitted with helical screw-tape inserts",
+          "year": "2006",
+          "author": "Sivashanmugam",
+          "journal": "Appl. Therm. Eng",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0065-2717(02)80007-7",
+          "title": "Swirl flow heat transfer and pressure drop with twisted-tape inserts",
+          "year": "2003",
+          "author": "Manglik",
+          "journal": "Adv. Heat Transfer",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/s12206-014-1044-z",
+          "title": "Heat transfer enhancement by helical screw tape coupled with rib turbulators",
+          "year": "2014",
+          "author": "Nanan",
+          "journal": "J. Mech. Sci. Technol",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0142-727x(94)00016-6",
+          "title": "Mechanisms of heat transfer enhancement and slow decay of swirl in tubes using tangential injection",
+          "year": "1995",
+          "author": "Chang",
+          "journal": "Int. J. Heat Fluid Fl",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1017/s0022112073000406",
+          "title": "Experiments on swirling turbulent flows. Part 1. Similarity in swirling flows",
+          "year": "1973",
+          "author": "Yajnik",
+          "journal": "J. Fluid Mech",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1017/s0022112091002124",
+          "title": "Experimental study of turbulent swirling flow in a straight pipe",
+          "year": "1991",
+          "author": "Kitoh",
+          "journal": "J. Fluid Mech",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s1359-4311(01)00078-3",
+          "title": "Investigation of heat transfer and pressure drop in a concentric heat exchanger with snail entrance",
+          "year": "2002",
+          "author": "Durmuş",
+          "journal": "Appl. Therm. Eng",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0196-8904(02)00053-5",
+          "title": "Heat transfer and friction characteristics in decaying swirl flow generated by different radial guide vane swirl generators",
+          "year": "2003",
+          "author": "Yilmaz",
+          "journal": "Energy Convers. Manag",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/s11012-009-9228-9",
+          "title": "An experimental study and CFD analysis towards heat transfer and fluid flow characteristics of decaying swirl pipe flow generated by axial vanes",
+          "year": "2010",
+          "author": "Ahmadvand",
+          "journal": "Meccanica",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0142-727x(87)90062-2",
+          "title": "The thermodynamic design of heat and mass transfer processes and devices",
+          "year": "1987",
+          "author": "Bejan",
+          "journal": "Int. J. Heat Fluid Fl",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0065-2717(08)70172-2",
+          "title": "Second-law analysis in heat transfer and thermal design",
+          "year": "1982",
+          "author": "Bejan",
+          "journal": "Adv. Heat Transfer",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0017-9310(97)00129-4",
+          "title": "Experiments and entropy generation minimization analysis of a cross-flow heat exchanger",
+          "year": "1998",
+          "author": "Ogulata",
+          "journal": "Int. J. Heat Mass Transf",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1002/1099-114x(200008)24:10<843::aid-er620>3.0.co;2-m",
+          "title": "Entropy generation minimization in parallel-plates counterflow heat exchangers",
+          "year": "2000",
+          "author": "Ordóñez",
+          "journal": "Int. J. Energy Res",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0142-727x(01)00129-1",
+          "title": "Thermodynamic optimization of finned crossflow heat exchangers for aircraft environmental control systems",
+          "year": "2001",
+          "author": "Vargas",
+          "journal": "Int. J. Heat Fluid Fl",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1002/er.810",
+          "title": "Energy conservation through heat transfer enhancement techniques",
+          "year": "2002",
+          "author": "Zimparov",
+          "journal": "Int. J. Energy Res",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.ijheatmasstransfer.2010.06.016",
+          "title": "Entropy generation due to flow and heat transfer in nanofluids",
+          "year": "2010",
+          "author": "Singh",
+          "journal": "Int. J. Heat Mass Transf",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/1.4002599",
+          "title": "Cost and entropy generation minimization of a cross-flow plate fin heat exchanger using multi-objective genetic algorithm",
+          "year": "2011",
+          "author": "Ahmadi",
+          "journal": "J. Heat Transfer",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0360-1285(03)00020-0",
+          "title": "Thermodynamic limits on production or consumption of mechanical energy in practical and industrial systems",
+          "year": "2003",
+          "author": "Sieniutycz",
+          "journal": "Prog. Energ. Combust",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1063/1.362674",
+          "title": "Entropy generation minimization: the new thermodynamics of finite-size devices and finite-time processes",
+          "year": "1996",
+          "author": "Bejan",
+          "journal": "J. Appl. Phys",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.applthermaleng.2004.03.008",
+          "title": "The effects of vortex characteristics on performance of coiled wire turbulators used for heat transfer augmentation",
+          "year": "2004",
+          "author": "Yakut",
+          "journal": "Appl. Therm. Eng",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.ijthermalsci.2006.06.003",
+          "title": "Effect of propeller type swirl generators on the entropy generation and efficiency of heat exchangers",
+          "year": "2007",
+          "author": "Kurtbaş",
+          "journal": "Int. J. Therm. Sci",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1080/08916152.2013.803175",
+          "title": "Effect of swirl generator inserted into a tube on exergy transfer: decaying flow",
+          "year": "2014",
+          "author": "Kurtbaş",
+          "journal": "Exp. Heat Transfer",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1504/ijex.2008.016013",
+          "title": "Exergy analysis of heat transfer in a turbulent pipe flow by a decaying swirl generator",
+          "year": "2008",
+          "author": "Bali",
+          "journal": "Int. J. Exergy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.icheatmasstransfer.2009.06.013",
+          "title": "CFD insight of the flow dynamics in a novel swirler for gas turbine combustors",
+          "year": "2009",
+          "author": "Eldrainy",
+          "journal": "Int. Commun. Heat Mass",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.applthermaleng.2014.05.059",
+          "title": "Effects of swirl intensity on heat transfer and entropy generation in turbulent decaying swirl flow",
+          "year": "2014",
+          "author": "Saqr",
+          "journal": "Appl. Therm. Eng",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.icheatmasstransfer.2012.03.020",
+          "title": "Effects of hydrogen addition on the structure and pollutant emissions of a turbulent unconfined swirling flame",
+          "year": "2012",
+          "author": "Rohani",
+          "journal": "Int. Commun. Heat Mass",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.icheatmasstransfer.2011.05.017",
+          "title": "Large eddy simulation and preliminary modeling of the flow downstream a variable geometry swirler for gas turbine combustors",
+          "year": "2011",
+          "author": "Eldrainy",
+          "journal": "Int. Commun. Heat Mass",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1023/b:appl.0000004913.82057.81",
+          "title": "Three-dimensional laser-doppler velocimeter measurements in swirling turbulent pipe flow",
+          "year": "2003",
+          "author": "Rocklage-Marliani",
+          "journal": "Flow Turbul. Combust",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0045-7930(94)00032-t",
+          "title": "A new k-ε eddy-viscosity model for high Reynolds number turbulent flows – model development and validation",
+          "year": "1995",
+          "author": "Shih",
+          "journal": "Comput. Fluids",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.ijhydene.2010.08.048",
+          "title": "Analysis of entropy generation in hydrogen-enriched ultra-lean counter-flow methane-air non-premixed combustion",
+          "year": "2010",
+          "author": "Chen",
+          "journal": "Int. J. Hydrogen Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0017-9310(99)00066-6",
+          "title": "Second law analysis of a swirling flow in a circular duct with restriction",
+          "year": "1999",
+          "author": "Yilbas",
+          "journal": "Int. J. Heat Mass Transf",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.apm.2011.11.082",
+          "title": "Computational study of decaying annular vortex flow using the R ε/k-ε turbulence model",
+          "year": "2012",
+          "author": "Saqr",
+          "journal": "Appl. Math. Model",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0017-9310(72)90054-3",
+          "title": "A calculation procedure for heat, mass and momentum transfer in three-dimensional parabolic flows",
+          "year": "1972",
+          "author": "Patankar",
+          "journal": "Int. J. Heat Mass Transf",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0045-7825(74)90029-2",
+          "title": "The numerical computation of turbulent flows",
+          "year": "1974",
+          "author": "Launder",
+          "journal": "Comput. Methods Appl. Mech. Eng",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.3901/jme.2009.12.305",
+          "title": "Numerical simulation of gas-particle two phase flow field for swirl burner",
+          "year": "2009",
+          "author": "Chen",
+          "journal": "Jixie Gongcheng Xuebao/J. Mech. Eng",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1002/fld.1872",
+          "title": "3D numerical simulation of compressible swirling flow induced by means of tangential inlets",
+          "year": "2009",
+          "author": "Guo",
+          "journal": "Int. J. Numer. Methods Fluids",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.cherd.2011.05.001",
+          "title": "Numerical investigation of swirling flow in cylindrical cyclones",
+          "year": "2011",
+          "author": "Hreiz",
+          "journal": "Chem. Eng. Res. Design",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.applthermaleng.2013.06.004",
+          "title": "A numerical approach to reduction of NOx emission from swirl premix burner in a gas turbine combustor",
+          "year": "2013",
+          "author": "Cho",
+          "journal": "Appl. Therm. Eng",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.applthermaleng.2015.05.048",
+          "title": "CFD simulation of straight and slightly swirling turbulent free jets using different RANS-turbulence models",
+          "year": "2015",
+          "author": "Miltner",
+          "journal": "Appl. Therm. Eng",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.applthermaleng.2014.09.076",
+          "title": "The application of exergy destruction minimization in convective heat transfer optimization",
+          "year": "2015",
+          "author": "Wang",
+          "journal": "Appl. Therm. Eng",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.applthermaleng.2008.02.016",
+          "title": "Thermal performance of a premixed impinging circular flame jet array with induced-swirl",
+          "year": "2009",
+          "author": "Zhao",
+          "journal": "Appl. Therm. Eng",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/1.3451063",
+          "title": "A study of entropy generation in fundamental convective heat transfer",
+          "year": "1979",
+          "author": "Bejan",
+          "journal": "J. Heat Transfer",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/1.2819661",
+          "title": "An experimental and numerical study of turbulent swirling pipe flows",
+          "year": "1998",
+          "author": "Parchen",
+          "journal": "J. Fluid. Eng.-T. ASME",
+          "assertedBy": "crossref"
+        }
+      ]
+    },
+    {
+      "id": "84921469929",
+      "doi": "10.1186/s40712-014-0022-7",
+      "referenceCount": 23,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1201/9780203911150",
+          "title": "Piping and pipeline engineering",
+          "year": "2003",
+          "author": "GA Antaki",
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jfluidstructs.2010.04.005",
+          "title": null,
+          "year": "2010",
+          "author": "CQ Guo",
+          "journal": "Journal of Fluids and Structures",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.wear.2009.07.023",
+          "title": null,
+          "year": "2009",
+          "author": "X Hu",
+          "journal": "Wear",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.corsci.2014.04.051",
+          "title": null,
+          "year": "2014",
+          "author": "JL Li",
+          "journal": "Corrosion Science",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.corsci.2010.09.054",
+          "title": null,
+          "year": "2011",
+          "author": "BT Lu",
+          "journal": "Corrosion Science",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.corsci.2010.11.034",
+          "title": null,
+          "year": "2011",
+          "author": "BT Lu",
+          "journal": "Corrosion Science",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.wear.2009.06.041",
+          "title": null,
+          "year": "2009",
+          "author": "A Nivelle",
+          "journal": "Wear",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/0043-1648(91)90368-5",
+          "title": null,
+          "year": "1991",
+          "author": "G Sundararajan",
+          "journal": "Wear",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.wear.2011.12.010",
+          "title": null,
+          "year": "2012",
+          "author": "Y Yang",
+          "journal": "Wear",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.corsci.2014.04.045",
+          "title": null,
+          "year": "2014",
+          "author": "L Zeng",
+          "journal": "Corrosion Science",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.corsci.2014.07.043",
+          "title": null,
+          "year": "2014",
+          "author": "ZB Zheng",
+          "journal": "Corrosion Science",
+          "assertedBy": "publisher"
+        }
+      ]
+    },
+    {
+      "id": "42749083798",
+      "doi": "10.1016/j.enconman.2007.12.032",
+      "referenceCount": 20,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1016/s0140-7007(99)00022-5",
+          "title": "Evaluation of supplementary/retrofit refrigerants for automobile air-conditioners charged with CFC12",
+          "year": "1999",
+          "author": "Jung",
+          "journal": "Int J Refrig",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0140-7007(99)00047-x",
+          "title": "Performance analysis and simulation of automobile air conditioning system",
+          "year": "2000",
+          "author": "Lee",
+          "journal": "Int J Refrig",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s1359-4311(99)00080-0",
+          "title": "An experimental analysis of cycling in an automotive air conditioning system",
+          "year": "2000",
+          "author": "Ratts",
+          "journal": "Appl Therm Eng",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1002/(sici)1099-114x(200005)24:6<467::aid-er592>3.0.co;2-r",
+          "title": "Retrofitting R-12 car air conditioner with R-134a refrigerant",
+          "year": "2000",
+          "author": "Al-Rabghi",
+          "journal": "Int J Energy Res",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0140-7007(02)00002-6",
+          "title": "Modelling and experimental evaluation of an automotive air conditioning system with a variable capacity compressor",
+          "year": "2003",
+          "author": "Jabardo",
+          "journal": "Int J Refrig",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0196-8904(03)00051-7",
+          "title": "Experimental and computer performance study of an automotive air conditioning system with alternative refrigerants",
+          "year": "2003",
+          "author": "Joudi",
+          "journal": "Energy Convers Manage",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0735-1933(03)00038-1",
+          "title": "An experimental analysis of automotive air conditioning system",
+          "year": "2003",
+          "author": "Kaynakli",
+          "journal": "Int Commun Heat Mass Transfer",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enconman.2004.12.012",
+          "title": "Numerical simulation on performance band of automotive air conditioning system with a variable displacement compressor",
+          "year": "2005",
+          "author": "Changqing",
+          "journal": "Energy Convers Manage",
+          "assertedBy": "crossref"
+        }
+      ]
+    },
+    {
+      "id": "85035111796",
+      "doi": "10.11113/jt.v79.11877",
+      "referenceCount": 0,
+      "error": null,
+      "references": []
+    },
+    {
+      "id": "84874399244",
+      "doi": "10.1063/1.4704240",
+      "referenceCount": 0,
+      "error": null,
+      "references": []
+    },
+    {
+      "id": "85084996952",
+      "doi": "10.1177/0954411920917531",
+      "referenceCount": 57,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1016/j.compbiomed.2014.07.006",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.compbiomed.2018.08.004",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.bbe.2018.01.004",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3233/thc-161245",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3233/thc-161132",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s40846-016-0142-z",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1115/1.4028946",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1088/1742-6596/1084/1/012001",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3174/ajnr.a3710",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1159/000339678",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jocn.2011.02.014",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3174/ajnr.a2534",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1177/0271678x19854640.",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3174/ajnr.a3558",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1038/s41598-017-05886-w",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3171/2013.2.jns12968",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1002/jcp.29436",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1152/ajpheart.01156.2007",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s00234-007-0295-0",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3171/2016.10.jns161695",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s10072-017-2904-y",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3389/fneur.2016.00219",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1136/neurintsurg-2011-010089",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s00707-015-1380-9",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1115/1.2816816",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1017/cbo9781139095143",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jmaa.2009.04.027",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.compbiomed.2019.01.012",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1678/rheology.45.243",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3934/mbe.2011.8.409",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1177/09544119jeim894",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.camwa.2009.02.019",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s1001-6058(09)60098-6",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1227/neu.0b013e3181f9a93b",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1115/1.3148470",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s11517-018-1926-9",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1002/fld.1124",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3390/fluids2010010",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1111/j.1525-1594.2010.01078.x",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1213/00000539-200009000-00007",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.compfluid.2015.12.011",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1118/1.4964793",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1098/rsif.2014.1394",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.compfluid.2013.12.009",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jbiomech.2011.08.015",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1098/rsif.2017.0021",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3174/ajnr.a5397",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3174/ajnr.a4951",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.wneu.2017.01.096",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s00276-018-1987-3",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jbiomech.2014.09.027",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        }
+      ]
+    },
+    {
+      "id": "85123776815",
+      "doi": "10.1063/5.0076271",
+      "referenceCount": 63,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1115/1.2895545",
+          "title": "The role of fluid mechanics in the localization and detection of atherosclerosis",
+          "year": "1993",
+          "author": null,
+          "journal": "J. Biomech. Eng.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1001/jama.280.12.1055",
+          "title": "Importance of hemodynamic factors in the prognosis of symptomatic carotid occlusion",
+          "year": "1998",
+          "author": null,
+          "journal": "J. Am. Med. Assoc.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1177/1591019918754380",
+          "title": "Hemodynamic impingement and the initiation of intracranial side-wall aneurysms",
+          "year": "2018",
+          "author": null,
+          "journal": "Intervent. Neuroradiol.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/circulationaha.118.033895",
+          "title": "Shear-induced CCN1 promotes atheroprone endothelial phenotypes and atherosclerosis",
+          "year": "2019",
+          "author": null,
+          "journal": "Circulation",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1073/pnas.0406073101",
+          "title": "Distinct endothelial phenotypes evoked by arterial waveforms derived from atherosclerosis-susceptible and -resistant regions of human vasculature",
+          "year": "2004",
+          "author": null,
+          "journal": "Proc. Natl. Acad. Sci. U. S. A.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/circresaha.115.306301",
+          "title": "Endothelial cell dysfunction and the pathobiology of atherosclerosis",
+          "year": "2016",
+          "author": null,
+          "journal": "Circ. Res.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jbiomech.2008.03.038",
+          "title": "Direct numerical simulation of transitional flow in a stenosed carotid bifurcation",
+          "year": "2008",
+          "author": null,
+          "journal": "J. Biomech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1177/0954411916644474",
+          "title": "Numerical analysis of blood flow through an elliptic stenosis using large eddy simulation",
+          "year": "2016",
+          "author": null,
+          "journal": "Proc. Inst. Mech. Eng., Part H",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.amc.2010.07.054",
+          "title": "On the shear-thinning and viscoelastic effects of blood flow under various flow rates",
+          "year": "2011",
+          "author": null,
+          "journal": "Appl. Math. Comput.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1142/s021951941450016x",
+          "title": "Simulation of stenosis growth in the carotid artery by lattice Boltzmann method",
+          "year": "2014",
+          "author": null,
+          "journal": "J. Mech. Med. Biol.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/0021-9290(95)00151-4",
+          "title": "Pulsatile flow of non-Newtonian fluids through arterial stenoses",
+          "year": "1996",
+          "author": null,
+          "journal": "J. Biomech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s0169-5983(97)00041-5",
+          "title": "Effect of non-Newtonian property of blood on flow through a stenosed tube",
+          "year": "1998",
+          "author": null,
+          "journal": "Fluid Dyn. Res.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1088/0031-9155/52/20/009",
+          "title": "Comparison of Newtonian and non-Newtonian flows in a two-dimensional carotid artery model using the lattice Boltzmann method",
+          "year": "2007",
+          "author": null,
+          "journal": "Phys. Med. Biol.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jbiomech.2011.04.023",
+          "title": "Numerical simulation of blood pulsatile flow in a stenosed carotid artery using different rheological models",
+          "year": "2011",
+          "author": null,
+          "journal": "J. Biomech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s11517-014-1197-z",
+          "title": "Toward hemodynamic diagnosis of carotid artery stenosis based on ultrasound image data and computational modeling",
+          "year": "2014",
+          "author": null,
+          "journal": "Med. Biol. Eng. Comput.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s13246-010-0050-4",
+          "title": "Experimental and numerical study on the hemodynamics of stenosed carotid bifurcation",
+          "year": "2010",
+          "author": null,
+          "journal": "Australas. Phys. Eng. Sci. Med.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1109/jbhi.2014.2305575",
+          "title": "Impact of head rotation on the individualized common carotid flow and carotid bifurcation hemodynamics",
+          "year": "2014",
+          "author": null,
+          "journal": "IEEE J. Biomed. Health Inf.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s11517-012-0985-6",
+          "title": "Effect of head posture on the healthy human carotid bifurcation hemodynamics",
+          "year": "2013",
+          "author": null,
+          "journal": "Med. Biol. Eng. Comput.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s11517-018-1926-9",
+          "title": "Evidence for non-Newtonian behavior of intracranial blood flow from Doppler ultrasonography measurements",
+          "year": "2019",
+          "author": null,
+          "journal": "Med. Biol. Eng. Comput.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1177/0271678x19854640",
+          "title": "What does computational fluid dynamics tell us about intracranial aneurysms? A meta-analysis and critical review",
+          "year": "2019",
+          "author": null,
+          "journal": "J. Cereb. Blood Flow Metab.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jbiomech.2003.09.032",
+          "title": "MRI and CFD studies of pulsatile flow in healthy and stenosed carotid bifurcation models",
+          "year": "2004",
+          "author": null,
+          "journal": "J. Biomech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3171/2009.10.jns09759",
+          "title": "The critical role of hemodynamics in the development of cerebral vascular disease: A review",
+          "year": "2010",
+          "author": null,
+          "journal": "J. Neurosurg.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.compbiomed.2019.01.012",
+          "title": "Wall shear stress in the Navier-Stokes equation: A commentary",
+          "year": "2019",
+          "author": null,
+          "journal": "Comput. Biol. Med.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/0741-5214(91)90190-6",
+          "title": "Computer simulation of blood flow patterns in arteries of various geometries",
+          "year": "1991",
+          "author": null,
+          "journal": "J. Vasc. Surg.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.4015/s1016237213500233",
+          "title": "Simulation of pulsatile blood flow through stenotic artery considering different blood rheologies: Comparison of 3D and 2D-axisymmetric models",
+          "year": "2013",
+          "author": null,
+          "journal": "Biomed. Eng. Appl., Basis Commun.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.medengphy.2018.12.023",
+          "title": "Study of the effect of stenosis severity and non-Newtonian viscosity on multidirectional wall shear stress and flow disturbances in the carotid artery using particle image velocimetry",
+          "year": "2019",
+          "author": null,
+          "journal": "Med. Eng. Phys.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1126/science.1203223",
+          "title": "The onset of turbulence in pipe flow",
+          "year": "2011",
+          "author": null,
+          "journal": "Science",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1063/1.5021472",
+          "title": "Pulsatile pipe flow transition: Flow waveform effects",
+          "year": "2018",
+          "author": null,
+          "journal": "Phys. Fluids",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s10494-012-9420-1",
+          "title": "An updated portrait of transition to turbulence in laminar pipe flows with periodic time dependence (a correlation study)",
+          "year": "2012",
+          "author": null,
+          "journal": "Flow, Turbul. Combust.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1115/1.4003782",
+          "title": "Comparison of LES of steady transitional flow in an idealized stenosed axisymmetric artery model with a RANS transitional model",
+          "year": "2011",
+          "author": null,
+          "journal": "J. Biomech. Eng.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1002/cnm.2868",
+          "title": "Large eddy simulations for blood dynamics in realistic stenotic carotids",
+          "year": "2017",
+          "author": null,
+          "journal": "Int. J. Numer. Methods Biomed. Eng.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s13239-019-00410-9",
+          "title": "High-frequency fluctuations in post-stenotic patient specific carotid stenosis fluid dynamics: A computational fluid dynamics strategy study",
+          "year": "2019",
+          "author": null,
+          "journal": "Cardiovasc. Eng. Technol.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.cmpb.2021.106253",
+          "title": "Simulation of turbulence induced sound generation inside stenosed femoral artery models with different severities and eccentricities",
+          "year": "2021",
+          "author": null,
+          "journal": "Comput. Methods Programs Biomed.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1038/s41598-020-72309-8",
+          "title": "Physiologic blood flow is turbulent",
+          "year": "2020",
+          "author": null,
+          "journal": "Sci. Rep.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1177/0271678x19854640",
+          "title": "What does computational fluid dynamics tell us about intracranial aneurysms? A meta-analysis and critical review",
+          "year": "2020",
+          "author": null,
+          "journal": "J. Cereb. Blood Flow Metab.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1002/jcp.29436",
+          "title": "Epigenetic response of endothelial cells to different wall shear stress magnitudes: A report of new mechano-miRNAs",
+          "year": "2020",
+          "author": null,
+          "journal": "J. Cell. Physiol.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1088/1367-2630/6/1/035",
+          "title": "Ten questions concerning the large-eddy simulation of turbulent flows",
+          "year": "2004",
+          "author": null,
+          "journal": "New J. Phys.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3171/2016.10.jns161695",
+          "title": "Impact of bifurcation angle and inflow coefficient on the rupture risk of bifurcation type basilar artery tip aneurysms",
+          "year": "2018",
+          "author": null,
+          "journal": "J. Neurosurg.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1038/s41598-020-60683-2",
+          "title": "The hemodynamic complexities underlying transient ischemic attacks in early-stage Moyamoya disease: An exploratory CFD study",
+          "year": "2020",
+          "author": null,
+          "journal": "Sci. Rep.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jfluidstructs.2013.03.012",
+          "title": "Large eddy simulation of vortex shedding and pressure fluctuation in aerostatic bearings",
+          "year": "2013",
+          "author": null,
+          "journal": "J. Fluids Struct.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.icheatmasstransfer.2011.05.017",
+          "title": "Large eddy simulation and preliminary modeling of the flow downstream a variable geometry swirler for gas turbine combustors",
+          "year": "2011",
+          "author": null,
+          "journal": "Int. Commun. Heat Mass Transfer.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1678/rheology.45.243",
+          "title": "Computational study of the non-Newtonian effect of blood on flow stagnation in a coiled cerebral aneurysm",
+          "year": "2017",
+          "author": null,
+          "journal": "Nihon Reoroji Gakkaishi",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3233/thc-161245",
+          "title": "Variability of hemodynamic parameters using the common viscosity assumption in a computational fluid dynamics analysis of intracranial aneurysms",
+          "year": "2017",
+          "author": null,
+          "journal": "Technol. Health Care",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.camwa.2009.02.019",
+          "title": "Non-Newtonian blood flow simulation in cerebral aneurysms",
+          "year": "2009",
+          "author": null,
+          "journal": "Comput. Math. Appl.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1098/rsfs.2012.0094",
+          "title": "Impact of blood rheology on wall shear stress in a model of the middle cerebral artery",
+          "year": "2013",
+          "author": null,
+          "journal": "Interface Focus",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s0021-9290(99)00015-9",
+          "title": "The influence of the non-Newtonian properties of blood on the flow in large arteries: Steady flow in a carotid bifurcation model",
+          "year": "1999",
+          "author": null,
+          "journal": "J. Biomech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1002/aic.690010409",
+          "title": "Flow of non-Newtonian fluids—Correlation of the laminar, transition, and turbulent-flow regions",
+          "year": "1955",
+          "author": null,
+          "journal": "AIChE J.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jbiomech.2016.12.037",
+          "title": "On the quantification and visualization of transient periodic instabilities in pulsatile flows",
+          "year": "2017",
+          "author": null,
+          "journal": "J. Biomech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1063/1.3638620",
+          "title": "Robust inverse energy cascade and turbulence structure in three-dimensional layers of fluid",
+          "year": "2011",
+          "author": null,
+          "journal": "Phys. Fluids",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1080/00221686.2007.9521743",
+          "title": "Resonant responses in periodic turbulent flows: Computations using a k–ε eddy viscosity model",
+          "year": "2007",
+          "author": null,
+          "journal": "J. Hydraul. Res.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1017/s0022112084000100",
+          "title": "The resonant interaction of disturbances at laminar-turbulent transition in a boundary layer",
+          "year": "1984",
+          "author": null,
+          "journal": "J. Fluid Mech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1152/physrev.00047.2009",
+          "title": "Effects of disturbed flow on vascular endothelium: Pathophysiological basis and clinical perspectives",
+          "year": "2011",
+          "author": null,
+          "journal": "Physiol. Rev.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1091/mbc.e13-12-0707",
+          "title": "Force is a signal that cells cannot ignore",
+          "year": "2014",
+          "author": null,
+          "journal": "Mol. Biol. Cell",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1098/rsob.210256",
+          "title": "Mechanotransduction as a major driver of cell behaviour: Mechanisms, and relevance to cell organization and future research",
+          "year": "2021",
+          "author": null,
+          "journal": "Open Biol.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s0008-6363(97)00326-x",
+          "title": "Endothelial regrowth after arterial injury: From vascular repair to therapeutics",
+          "year": "1998",
+          "author": null,
+          "journal": "Cardiovasc. Res.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1111/jcmm.13936",
+          "title": "The effects of stenting on coronary endothelium from a molecular biological view: Time for improvement?",
+          "year": "2019",
+          "author": null,
+          "journal": "J. Cell. Mol. Med.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1177/0003319706294611",
+          "title": "Vascular remodeling after carotid artery stenting",
+          "year": "2007",
+          "author": null,
+          "journal": "Angiology",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.5551/jat.23093",
+          "title": "The values of wall shear stress, turbulence kinetic energy and blood pressure gradient are associated with atherosclerotic plaque erosion in rabbits",
+          "year": "2014",
+          "author": null,
+          "journal": "J. Atheroscler. Thromb.",
+          "assertedBy": "publisher"
+        }
+      ]
+    }
+  ]
+}

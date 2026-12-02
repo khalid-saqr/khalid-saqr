@@ -1,0 +1,1047 @@
+{
+  "source": "Crossref outgoing deposited references; not complete Scopus bibliographies",
+  "records": [
+    {
+      "id": "85038637481",
+      "doi": "10.2298/tsci150309126a",
+      "referenceCount": 0,
+      "error": null,
+      "references": []
+    },
+    {
+      "id": "85083051249",
+      "doi": "10.1038/s41598-020-62862-7",
+      "referenceCount": 0,
+      "error": null,
+      "references": []
+    },
+    {
+      "id": "105035588677",
+      "doi": "10.1063/5.0319995",
+      "referenceCount": 36,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1038/s41598-020-72309-8",
+          "title": "Physiologic blood flow is turbulent",
+          "year": "2020",
+          "author": null,
+          "journal": "Sci. Rep.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1371/journal.pone.0245775",
+          "title": "Numerical study on the energy cascade of pulsatile Newtonian and power-law flow models in an ICA bifurcation",
+          "year": "2021",
+          "author": null,
+          "journal": "PLoS One",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1063/5.0042601",
+          "title": "Effect of artery curvature on the coronary fractional flow reserve: A computational study",
+          "year": "2021",
+          "author": null,
+          "journal": "Phys. Fluids",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1063/5.0085417",
+          "title": "Characteristic effect of wall elasticity on flow instability and wall shear stress of a full-scale, patient-specific aneurysm model in the middle cerebral artery: An experimental approach",
+          "year": "2022",
+          "author": null,
+          "journal": "J. Appl. Phys.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s00348-020-02998-4",
+          "title": "Effects of wall compliance on multiharmonic pulsatile flow in idealized cerebral aneurysm models: Comparative PIV experiments",
+          "year": "2020",
+          "author": null,
+          "journal": "Exp. Fluids",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1063/5.0076271",
+          "title": "Non-Kolmogorov turbulence in carotid artery stenosis and the impact of carotid stenting on near-wall turbulence",
+          "year": "2022",
+          "author": null,
+          "journal": "AIP Adv.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1038/s41598-022-16079-5",
+          "title": "On non-Kolmogorov turbulence in blood flow and its possible role in mechanobiological stimulation",
+          "year": "2022",
+          "author": null,
+          "journal": "Sci. Rep.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.arr.2021.101255",
+          "title": "Elastic fibers during aging and disease",
+          "year": "2021",
+          "author": null,
+          "journal": "Ageing Res. Rev.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.spinee.2015.04.031",
+          "title": "Age-related morphologic changes of the vertebral artery in the transverse process. Analysis by multidetector computed tomography angiography",
+          "year": "2015",
+          "author": null,
+          "journal": "Spine J.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s1350-4533(00)00074-6",
+          "title": "A quantitative index for the measurement of the tortuosity of blood vessels",
+          "year": "2000",
+          "author": null,
+          "journal": "Med. Eng. Phys.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1017/s002211208300258x",
+          "title": "Pulsatile entrance flow in a curved pipe",
+          "year": "1983",
+          "author": null,
+          "journal": "J. Fluid Mech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1017/s0022112088002319",
+          "title": "Fully developed pulsatile flow in a curved pipe",
+          "year": "1988",
+          "author": null,
+          "journal": "J. Fluid Mech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1299/jsme1958.27.2714",
+          "title": "Pulsating flow in curved pipes: 2nd report, experiments",
+          "year": "1984",
+          "author": null,
+          "journal": "Bull. JSME",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1017/jfm.2020.1114",
+          "title": "The effect of Dean, Reynolds, and Womersley number on the flow in a spherical cavity on a curved round pipe. Part 1. Fluid mechanics in the cavity as a canonical flow representing intracranial aneurysms",
+          "year": "2021",
+          "author": null,
+          "journal": "J. Fluid Mech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.bea.2025.100171",
+          "title": "A review of fluid-structure interaction: Blood flow in arteries",
+          "year": "2025",
+          "author": null,
+          "journal": "Biomed. Eng. Adv.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3390/fluids7050179",
+          "title": "Impact of modelling surface roughness in an arterial stenosis model on wall shear stress metrics",
+          "year": "2022",
+          "author": null,
+          "journal": "Fluids",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1098/rsif.2020.0327",
+          "title": "Assessment of surface roughness and blood rheology on local coronary haemodynamics—A multiscale CFD study",
+          "year": "2020",
+          "author": null,
+          "journal": "J. R. Soc. Interface",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3390/mi14122202",
+          "title": "The physics and manipulation of Dean vortices in curved microchannels: A review",
+          "year": "2023",
+          "author": null,
+          "journal": "Micromachines",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s13239-024-00723-4",
+          "title": "Literature survey for in-vivo Reynolds and Womersley numbers of various arteries and implications for compliant in-vitro modelling",
+          "year": "2024",
+          "author": null,
+          "journal": "Cardiovasc. Eng. Technol.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1017/jfm.2020.940",
+          "title": "Non-modal transient growth of disturbances in pulsatile and oscillatory pipe flows",
+          "year": "2021",
+          "author": null,
+          "journal": "J. Fluid Mech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1103/physrevfluids.9.043906",
+          "title": "Floquet stability analysis of pulsatile flow in toroidal pipes",
+          "year": "2024",
+          "author": null,
+          "journal": "Phys. Rev. Fluids",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1109/ojemb.2023.3343083",
+          "title": "Fractional-order modeling of arterial compliance in vascular aging: A computational biomechanical approach for investigating cardiovascular dynamics",
+          "year": "2023",
+          "author": null,
+          "journal": "IEEE Open J. Eng. Med. Biol.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.compbiomed.2025.111101",
+          "title": "Comparative assessment of classical and fractional Casson models for hemodynamic flow in inclined vessels",
+          "year": "2025",
+          "author": null,
+          "journal": "Comput. Biol. Med.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.icheatmasstransfer.2024.107313",
+          "title": "Applications of neuro-computing and fractional calculus to blood streaming conveying modified trihybrid nanoparticles with interfacial nanolayer aspect inside a diseased ciliated artery under electroosmotic and Lorentz forces",
+          "year": "2024",
+          "author": null,
+          "journal": "Int. Commun. Heat Mass Transfer",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jbiomech.2004.06.015",
+          "title": "Combined effects of pulsatile flow and dynamic curvature on wall shear stress in a coronary artery bifurcation model",
+          "year": "2005",
+          "author": null,
+          "journal": "J. Biomech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s0021-9290(02)00072-6",
+          "title": "The influence of out-of-plane geometry on pulsatile flow within a distal end-to-side anastomosis",
+          "year": "2002",
+          "author": null,
+          "journal": "J. Biomech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1115/1.429630",
+          "title": "The influence of out-of-plane geometry on the flow within a distal end-to-side anastomosis",
+          "year": "2000",
+          "author": null,
+          "journal": "J. Biomech. Eng.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/978-3-540-36841-0_863",
+          "title": "Intravascular turbulence in a diseased carotid bifurcation: Numerical study",
+          "year": "2007",
+          "author": null,
+          "journal": "IFMBE Proc.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1017/s0022112007005848",
+          "title": "Direct numerical simulation of stenotic flows. Part 1. Steady flow",
+          "year": "2007",
+          "author": null,
+          "journal": "J. Fluid Mech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.ultrasmedbio.2004.12.013",
+          "title": "Real-time numerical simulation of Doppler ultrasound in the presence of nonaxial flow",
+          "year": "2005",
+          "author": null,
+          "journal": "Ultrasound Med. Biol.",
+          "assertedBy": "publisher"
+        }
+      ]
+    },
+    {
+      "id": "84874417842",
+      "doi": "10.1063/1.4704344",
+      "referenceCount": 0,
+      "error": null,
+      "references": []
+    },
+    {
+      "id": "85114035623",
+      "doi": "10.1109/iccta40200.2016.9512940",
+      "referenceCount": 19,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1016/j.jpdc.2004.10.007",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/978-3-642-56026-2",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1109/99.660313",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/bf01407876",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/0021-9991(82)90058-4",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1002/fld.953",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1145/1465482.1465560",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1002/cpe.590",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.parco.2007.12.003",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1002/(sici)1097-0363(19990830)30:8<995::aid-fld874>3.0.co;2-k",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1137/03060076x",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1137/040608258",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1137/0705044",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1002/fld.930",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        }
+      ]
+    },
+    {
+      "id": "79955793055",
+      "doi": "10.1007/s00701-010-0886-0",
+      "referenceCount": 7,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1017/cbo9780511606205",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1108/02644400710833314",
+          "title": null,
+          "year": "2007",
+          "author": "CH Min",
+          "journal": "Eng Comput",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0045-7930(93)90006-u",
+          "title": null,
+          "year": "1993",
+          "author": "JJ McGuirk",
+          "journal": "Comput Fluids",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.jbiomech.2006.03.024",
+          "title": null,
+          "year": "2007",
+          "author": "S-W Lee",
+          "journal": "J Biomech",
+          "assertedBy": "crossref"
+        }
+      ]
+    },
+    {
+      "id": "105035817120",
+      "doi": "10.1038/s41598-026-47474-x",
+      "referenceCount": 47,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1038/ncpcardio1397",
+          "title": null,
+          "year": "2009",
+          "author": "PF Davies",
+          "journal": "Nat. Clin. Pract. Cardiovasc. Med.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1038/nrm2596",
+          "title": null,
+          "year": "2009",
+          "author": "C Hahn",
+          "journal": "Nat. Rev. Mol. Cell Biol.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/circulationaha.112.096438",
+          "title": null,
+          "year": "2012",
+          "author": "PH Stone",
+          "journal": "Circulation",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1093/eurheartj/ehz551",
+          "title": null,
+          "year": "2019",
+          "author": "FJH Gijsen",
+          "journal": "Eur. Heart J.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3174/ajnr.a3558",
+          "title": null,
+          "year": "2014",
+          "author": "H Meng",
+          "journal": "Am. J. Neuroradiol.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/strokeaha.110.592923",
+          "title": null,
+          "year": "2011",
+          "author": "J Xiang",
+          "journal": "Stroke",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1001/jama.282.21.2035",
+          "title": null,
+          "year": "1999",
+          "author": "AM Malek",
+          "journal": "J. Am. Med. Assoc.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1152/physrev.00047.2009",
+          "title": null,
+          "year": "2011",
+          "author": "J-J Chiu",
+          "journal": "Physiol. Rev.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.compbiomed.2019.01.012",
+          "title": null,
+          "year": "2019",
+          "author": "KM Saqr",
+          "journal": "Comput. Biol. Med.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1177/0271678x19854640",
+          "title": null,
+          "year": "2020",
+          "author": "KM Saqr",
+          "journal": "J. Cereb. Blood Flow Metab.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1038/s41598-022-16079-5",
+          "title": null,
+          "year": "2022",
+          "author": "KM Saqr",
+          "journal": "Sci. Rep.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1038/s41598-020-72309-8",
+          "title": null,
+          "year": "2020",
+          "author": "KM Saqr",
+          "journal": "Sci. Rep.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1371/journal.pone.0245775",
+          "title": null,
+          "year": "2021",
+          "author": "SA Mahrous",
+          "journal": "PLoS ONE",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1063/5.0203658",
+          "title": null,
+          "year": "2024",
+          "author": "D Büchner",
+          "journal": "Phys. Fluids",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3390/membranes12020217",
+          "title": null,
+          "year": "2022",
+          "author": "T Takahashi",
+          "journal": "Membranes",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1111/j.1549-8719.2010.00056.x",
+          "title": null,
+          "year": "2010",
+          "author": "DA Fedosov",
+          "journal": "Microcirculation",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s10439-012-0648-7",
+          "title": null,
+          "year": "2013",
+          "author": "DA Reasor",
+          "journal": "Ann. Biomed. Eng.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3389/fphys.2019.01329",
+          "title": null,
+          "year": "2019",
+          "author": "E Nader",
+          "journal": "Front. Physiol.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/978-3-642-88382-8",
+          "title": "Tensor Analysis and Continuum Mechanics",
+          "year": "1972",
+          "author": "W Flügge",
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.4208/cicp.030714.101014a",
+          "title": null,
+          "year": "2015",
+          "author": "C Cherubini",
+          "journal": "Commun. Comput. Phys.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1152/physrev.00047.2009",
+          "title": null,
+          "year": "2011",
+          "author": "J-J Chiu",
+          "journal": "Physiol. Rev.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1002/jcp.29436",
+          "title": null,
+          "year": "2020",
+          "author": "S Rashad",
+          "journal": "J. Cell. Physiol.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.7554/elife.04645",
+          "title": null,
+          "year": "2015",
+          "author": "N Baeyens",
+          "journal": "eLife",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1038/nature03952",
+          "title": null,
+          "year": "2005",
+          "author": "E Tzima",
+          "journal": "Nature",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1017/cbo9780511800955",
+          "title": "An Introduction to Fluid Dynamics",
+          "year": "1967",
+          "author": "GK Batchelor",
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/c2010-0-64810-7",
+          "title": "Fluid Mechanics",
+          "year": "2015",
+          "author": "PK Kundu",
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1126/science.168.3934.977",
+          "title": null,
+          "year": "1970",
+          "author": "S Chien",
+          "journal": "Science",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1152/ajpheart.1992.263.6.h1770",
+          "title": null,
+          "year": "1992",
+          "author": "AR Pries",
+          "journal": "Am. J. Physiol. Heart Circ. Physiol.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1371/journal.pone.0199911",
+          "title": null,
+          "year": "2018",
+          "author": "R Mehri",
+          "journal": "PLoS ONE",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1017/jfm.2019.380",
+          "title": null,
+          "year": "2019",
+          "author": "N Takeishi",
+          "journal": "J. Fluid Mech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3390/ma13184184",
+          "title": null,
+          "year": "2020",
+          "author": "K Giannokostas",
+          "journal": "Materials",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1152/ajpheart.00175.2015",
+          "title": null,
+          "year": "2015",
+          "author": "M Willemet",
+          "journal": "Am. J. Physiol. Heart Circ. Physiol.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1080/14786440708564324",
+          "title": null,
+          "year": "1927",
+          "author": "WR Dean",
+          "journal": "Philos. Mag.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1080/14786440408564513",
+          "title": null,
+          "year": "1928",
+          "author": "WR Dean",
+          "journal": "Philos. Mag.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1088/0967-3334/32/12/001",
+          "title": null,
+          "year": "2011",
+          "author": "A Manbachi",
+          "journal": "Physiol. Meas.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1063/5.0042601",
+          "title": null,
+          "year": "2021",
+          "author": "N Freidoonimehr",
+          "journal": "Phys. Fluids",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s00276-012-1042-8",
+          "title": null,
+          "year": "2013",
+          "author": "C Zhang",
+          "journal": "Surg. Radiol. Anat.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3174/ajnr.a2584",
+          "title": null,
+          "year": "2011",
+          "author": "RS Heller",
+          "journal": "Am. J. Neuroradiol.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.semcdb.2017.06.018",
+          "title": null,
+          "year": "2017",
+          "author": "JL Nourse",
+          "journal": "Semin. Cell Dev. Biol.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1021/acs.nanolett.7b00177",
+          "title": null,
+          "year": "2017",
+          "author": "BM Gaub",
+          "journal": "Nano Lett.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1074/jbc.m110.196485",
+          "title": null,
+          "year": "2011",
+          "author": "KK Sarangapani",
+          "journal": "J. Biol. Chem.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.immuni.2007.01.002",
+          "title": null,
+          "year": "2007",
+          "author": "R Alon",
+          "journal": "Immunity",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/01.cir.103.13.1740",
+          "title": null,
+          "year": "2001",
+          "author": "JJ Wentzel",
+          "journal": "Circulation",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.mvr.2025.104859",
+          "title": null,
+          "year": "2025",
+          "author": "M Salame",
+          "journal": "Microvasc. Res.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/978-3-8348-2376-2",
+          "title": "Computer Simulation Study of Collective Phenomena in Dense Suspensions of Red Blood Cells",
+          "year": "2012",
+          "author": "T Krüger",
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1114/1.1617985",
+          "title": null,
+          "year": "2003",
+          "author": "C Pozrikidis",
+          "journal": "Ann. Biomed. Eng.",
+          "assertedBy": "publisher"
+        }
+      ]
+    },
+    {
+      "id": "78549258493",
+      "doi": "10.1063/1.3464845",
+      "referenceCount": 0,
+      "error": null,
+      "references": []
+    },
+    {
+      "id": "78549254896",
+      "doi": "10.1063/1.3464861",
+      "referenceCount": 0,
+      "error": null,
+      "references": []
+    },
+    {
+      "id": "77953456318",
+      "doi": "10.1115/1.859544.paper79",
+      "referenceCount": 0,
+      "error": null,
+      "references": []
+    },
+    {
+      "id": "105045948722",
+      "doi": "10.1088/1873-7005/ae7abc",
+      "referenceCount": 28,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1103/physrevfluids.9.043905",
+          "title": "Transient energy growth in channel flow with compliant walls",
+          "year": "2024",
+          "author": "Alizard",
+          "journal": "Phys. Rev. Fluids",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1103/revmodphys.74.99",
+          "title": "The world of the complex Ginzburg-Landau equation",
+          "year": "2002",
+          "author": "Aranson",
+          "journal": "Rev. Mod. Phys.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1017/jfm.2023.1026",
+          "title": "Floquet stability analysis of a two-layer oscillatory flow near a flexible wall",
+          "year": "2024",
+          "author": "Bárcenas-Luque",
+          "journal": "J. Fluid Mech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1017/jfm.2014.61",
+          "title": "Weakly nonlinear stability of a fluid-loaded elastic panel",
+          "year": "2014",
+          "author": "Chini",
+          "journal": "J. Fluid Mech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1088/1361-648x/ac327d",
+          "title": "Soft hydraulics: from Newtonian to complex fluid flows through compliant conduits",
+          "year": "2022",
+          "author": "Christov",
+          "journal": "J. Phys.: Condens. Matter",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1017/s0022112076002176",
+          "title": "Stability of slowly diverging jet flow",
+          "year": "1976",
+          "author": "Crighton",
+          "journal": "J. Fluid Mech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1103/revmodphys.65.851",
+          "title": "Pattern formation outside of equilibrium",
+          "year": "1993",
+          "author": "Cross",
+          "journal": "Rev. Mod. Phys.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1146/annurev.fluid.36.050802.121918",
+          "title": "Biofluid mechanics in flexible tubes",
+          "year": "2004",
+          "author": "Grotberg",
+          "journal": "Annu. Rev. Fluid Mech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.physd.2007.05.009",
+          "title": "Pulses in a complex Ginzburg-Landau system: persistence under coupling with slow diffusion",
+          "year": "2007",
+          "author": "Hek",
+          "journal": "Physica D",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1017/jfm.2021.602",
+          "title": "Stability and the transition to turbulence in the flow through conduits with compliant walls",
+          "year": "2021",
+          "author": "Kumaran",
+          "journal": "J. Fluid Mech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1017/jfm.2022.658",
+          "title": "Linear instabilities of pulsatile plane channel flow between compliant walls",
+          "year": "2022",
+          "author": "Lebbal",
+          "journal": "J. Fluid Mech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1017/jfm.2022.658",
+          "title": "Linear instabilities of pulsatile plane channel flow between compliant walls",
+          "year": "2022",
+          "author": "Lebbal",
+          "journal": "J. Fluid Mech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1103/physrevfluids.7.023903",
+          "title": "Revisiting the linear instabilities of plane channel flow between compliant walls",
+          "year": "2022",
+          "author": "Lebbal",
+          "journal": "Phys. Rev. Fluids",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1017/s0022112069000176",
+          "title": "Finite bandwidth, finite amplitude convection",
+          "year": "1969",
+          "author": "Newell",
+          "journal": "J. Fluid Mech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1017/jfm.2021.702",
+          "title": "Optimal energy growth in pulsatile channel and pipe flows",
+          "year": "2021",
+          "author": "Pier",
+          "journal": "J. Fluid Mech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1146/annurev.fluid.33.1.43",
+          "title": null,
+          "year": "2001",
+          "author": "Riley",
+          "journal": "Annu. Rev. Fluid Mech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1038/s41598-020-72309-8",
+          "title": "Physiologic blood flow is turbulent",
+          "year": "2020",
+          "author": "Saqr",
+          "journal": "Sci. Rep.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1038/s41598-022-16079-5",
+          "title": "On non-Kolmogorov turbulence in blood flow and its possible role in mechanobiological stimulation",
+          "year": "2022",
+          "author": "Saqr",
+          "journal": "Sci. Rep.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1017/s0022112099005960",
+          "title": "Stability of fluid flow in a flexible tube to non-axisymmetric disturbances",
+          "year": "1999",
+          "author": "Shankar",
+          "journal": "J. Fluid Mech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1063/5.0264380",
+          "title": "A theoretical and experimental study of an oscillatory flow through a compliant tube",
+          "year": "2025",
+          "author": "Sidnawi",
+          "journal": "Phys. Fluids",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1017/s002211206000116x",
+          "title": "On the non-linear mechanics of wave disturbances in stable and unstable parallel flows. Part 1. The basic behaviour in plane Poiseuille flow",
+          "year": "1960",
+          "author": "Stuart",
+          "journal": "J. Fluid Mech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s00348-020-02998-4",
+          "title": "Effects of wall compliance on multiharmonic pulsatile flow in idealized cerebral aneurysm models: comparative PIV experiments",
+          "year": "2020",
+          "author": "Tupin",
+          "journal": "Exp. Fluids",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1113/jphysiol.1955.sp005276",
+          "title": "Method for the calculation of velocity, rate of flow and viscous drag in arteries when the pressure gradient is known",
+          "year": "1955",
+          "author": "Womersley",
+          "journal": "J. Physiol.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1073/pnas.1913716117",
+          "title": "Nonlinear hydrodynamic instability and turbulence in pulsatile flow",
+          "year": "2020",
+          "author": "Xu",
+          "journal": "Proc. Natl. Acad. Sci. USA",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1063/5.0085417",
+          "title": "Characteristic effect of wall elasticity on flow instability and wall shear stress of a full-scale, patient-specific aneurysm model in the middle cerebral artery: An experimental approach",
+          "year": "2022",
+          "author": "Yamaguchi",
+          "journal": "J. Appl. Phys.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1103/ymqr-dbsw",
+          "title": "Fluid structure interaction in pulsatile flow through an elastic pipe segment",
+          "year": "2025",
+          "author": "Zeugin",
+          "journal": "Phys. Rev. Fluids",
+          "assertedBy": "publisher"
+        }
+      ]
+    }
+  ]
+}
