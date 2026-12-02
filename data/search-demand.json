@@ -34300,6 +34300,314 @@
       "kind": "external-reference-doi",
       "origin": "Crossref outgoing reference DOI; shared literature index",
       "volume": null
+    },
+    {
+      "query": "فيزياء تدفق الدم",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/blood-flow/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
+    },
+    {
+      "query": "متى يكون تدفق الدم مضطرباً؟",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/blood-flow/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
+    },
+    {
+      "query": "عدد وومرسلي",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/blood-flow/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
+    },
+    {
+      "query": "من التدفق إلى التعرض الميكانيكي",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/blood-flow/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
+    },
+    {
+      "query": "الاضطراب وانتقال الطاقة",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/turbulence/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
+    },
+    {
+      "query": "انتقال الطاقة وافتراضات كولموغوروف",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/turbulence/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
+    },
+    {
+      "query": "الاضطراب غير الكولموغوروفي",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/turbulence/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
+    },
+    {
+      "query": "اختيار نموذج الاضطراب",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/turbulence/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
+    },
+    {
+      "query": "النمذجة الرياضية والديناميات اللاخطية",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/mathematical-modelling/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
+    },
+    {
+      "query": "التشابه اللابعدي",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/mathematical-modelling/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
+    },
+    {
+      "query": "الاستقرار الخطي وغير الخطي",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/mathematical-modelling/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
+    },
+    {
+      "query": "قابلية الرصد وتعيين المعاملات",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/mathematical-modelling/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
+    },
+    {
+      "query": "الحوسبة العلمية والتحقق من النماذج",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/computational-science/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
+    },
+    {
+      "query": "التحقق والصلاحية",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/computational-science/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
+    },
+    {
+      "query": "الاختبارات المرجعية والتقارب",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/computational-science/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
+    },
+    {
+      "query": "الأداء وقابلية إعادة الإنتاج",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/computational-science/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
+    },
+    {
+      "query": "الميكانيكا الحيوية والقوى الخلوية",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/mechanobiology/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
+    },
+    {
+      "query": "تحويل الإشارة الميكانيكية",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/mechanobiology/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
+    },
+    {
+      "query": "القص عند بطانة الأوعية",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/mechanobiology/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
+    },
+    {
+      "query": "تفاعل السائل والبنية",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/mechanobiology/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
+    },
+    {
+      "query": "الذكاء الاصطناعي والتفكير البشري",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/artificial-intelligence/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
+    },
+    {
+      "query": "التوليد ليس دليلاً",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/artificial-intelligence/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
+    },
+    {
+      "query": "التفكير النقدي وتفويض العمل الذهني",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/artificial-intelligence/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
+    },
+    {
+      "query": "التقييم مرتبط بالمهمة",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/artificial-intelligence/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
+    },
+    {
+      "query": "ميكانيكا الأسواق والسيولة المالية",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/financial-mechanics/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
+    },
+    {
+      "query": "عمق السوق وسعر التنفيذ",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/financial-mechanics/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
+    },
+    {
+      "query": "التغذية الراجعة وعدم الاستقرار",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/financial-mechanics/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
+    },
+    {
+      "query": "السيولة والتقلب",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/financial-mechanics/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
+    },
+    {
+      "query": "فلسفة العلم وتغير النماذج",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/philosophy-of-science/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
+    },
+    {
+      "query": "العلم العادي والشذوذ",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/philosophy-of-science/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
+    },
+    {
+      "query": "مقارنة النماذج",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/philosophy-of-science/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
+    },
+    {
+      "query": "برامج البحث والدليل",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/philosophy-of-science/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
+    },
+    {
+      "query": "ذكاء البحث العلمي والنزاهة",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/research-intelligence/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
+    },
+    {
+      "query": "الاستشهاد والمراجع المشتركة",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/research-intelligence/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
+    },
+    {
+      "query": "الأنماط غير المعتادة",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/research-intelligence/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
+    },
+    {
+      "query": "حدود شبكة الاستشهادات",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/research-intelligence/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
+    },
+    {
+      "query": "رأس المال المعرفي والملكية الفكرية",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/knowledge-economics/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
+    },
+    {
+      "query": "من النتيجة إلى التكنولوجيا",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/knowledge-economics/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
+    },
+    {
+      "query": "الملكية الفكرية والإفصاح",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/knowledge-economics/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
+    },
+    {
+      "query": "القيمة وعدم اليقين",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/knowledge-economics/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
+    },
+    {
+      "query": "هندسة الطاقة والديناميكا الحرارية",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/energy-engineering/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
+    },
+    {
+      "query": "الطاقة والإكسرجي",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/energy-engineering/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
+    },
+    {
+      "query": "تحويل طاقة الرياح والأمواج",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/energy-engineering/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
+    },
+    {
+      "query": "استرجاع الحرارة وتخزينها",
+      "destination": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/energy-engineering/",
+      "kind": "subject-ar",
+      "origin": "Arabic subject reference",
+      "volume": null
     }
   ]
 }

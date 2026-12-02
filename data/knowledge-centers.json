@@ -20,7 +20,8 @@
         "reynolds",
         "womersley",
         "wall-shear"
-      ]
+      ],
+      "arUrl": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/blood-flow/"
     },
     {
       "slug": "turbulence",
@@ -40,7 +41,8 @@
       "tools": [
         "reynolds",
         "kolmogorov"
-      ]
+      ],
+      "arUrl": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/turbulence/"
     },
     {
       "slug": "mathematical-modelling",
@@ -62,7 +64,8 @@
         "womersley",
         "sampling",
         "oscillator"
-      ]
+      ],
+      "arUrl": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/mathematical-modelling/"
     },
     {
       "slug": "computational-science",
@@ -82,7 +85,8 @@
       "tools": [
         "grid-convergence",
         "speedup"
-      ]
+      ],
+      "arUrl": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/computational-science/"
     },
     {
       "slug": "mechanobiology",
@@ -100,7 +104,8 @@
       ],
       "tools": [
         "wall-shear"
-      ]
+      ],
+      "arUrl": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/mechanobiology/"
     },
     {
       "slug": "artificial-intelligence",
@@ -120,7 +125,8 @@
       ],
       "tools": [
         "classification"
-      ]
+      ],
+      "arUrl": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/artificial-intelligence/"
     },
     {
       "slug": "financial-mechanics",
@@ -136,7 +142,8 @@
       ],
       "tools": [
         "market-depth"
-      ]
+      ],
+      "arUrl": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/financial-mechanics/"
     },
     {
       "slug": "philosophy-of-science",
@@ -153,7 +160,8 @@
         "assumptions",
         "fraud"
       ],
-      "tools": []
+      "tools": [],
+      "arUrl": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/philosophy-of-science/"
     },
     {
       "slug": "research-intelligence",
@@ -173,7 +181,8 @@
       "tools": [
         "classification",
         "citation-overlap"
-      ]
+      ],
+      "arUrl": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/research-intelligence/"
     },
     {
       "slug": "knowledge-economics",
@@ -188,7 +197,8 @@
         "ip",
         "cognition"
       ],
-      "tools": []
+      "tools": [],
+      "arUrl": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/knowledge-economics/"
     },
     {
       "slug": "energy-engineering",
@@ -215,7 +225,8 @@
         "exergy",
         "wind-power",
         "thermal-storage"
-      ]
+      ],
+      "arUrl": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/energy-engineering/"
     }
   ],
   "books": [
