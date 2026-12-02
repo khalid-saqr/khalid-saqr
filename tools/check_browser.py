@@ -30,6 +30,11 @@ def main():
                         results.append({"page":path,"width":width,"overflow":False})
                     page.goto(base)
                     page.locator("#inquiry-rotation").wait_for(state="visible")
+                    page.locator(".semantic-interactive").wait_for(state="visible")
+                    page.locator("[data-field-topic]").select_option("vascular-haemodynamics")
+                    page.locator("[data-field-scale]").select_option("questions")
+                    page.locator("[data-field-map] button").first.click()
+                    assert page.locator("[data-field-inspector] a").count()>0
                     assert page.locator("#inquiry-choices a").count()==20
                     assert page.locator("#inquiry-title").inner_text()=="Why does market liquidity disappear?"
                     assert page.locator("#atlas-domains a").count()==2
@@ -84,6 +89,11 @@ def main():
                 rotation_page.goto(base)
                 rotation_page.locator("#inquiry-rotation").wait_for(state="visible")
                 initial=rotation_page.locator("#inquiry-title").inner_text()
+                assert rotation_page.locator("#inquiry-rotation").get_attribute("data-state")=="paused"
+                rotation_page.clock.fast_forward(10000)
+                assert rotation_page.locator("#inquiry-title").inner_text()==initial,"question changed without consent"
+                rotation_page.locator("#rotation-toggle").click()
+                rotation_page.mouse.move(0,0)
                 rotation_page.wait_for_function("document.querySelector('#inquiry-rotation').dataset.state==='running'")
                 rotation_page.clock.fast_forward(5001)
                 second=rotation_page.locator("#inquiry-title").inner_text()
