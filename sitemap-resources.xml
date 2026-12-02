@@ -33,4 +33,7 @@
   <url><loc>https://khalid-saqr.github.io/khalid-saqr/data/inquiry.json</loc></url>
   <url><loc>https://khalid-saqr.github.io/khalid-saqr/feed.xml</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://khalid-saqr.github.io/khalid-saqr/graph/citations.json</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://khalid-saqr.github.io/khalid-saqr/data/search-demand.json</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://khalid-saqr.github.io/khalid-saqr/data/knowledge-centers.json</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://khalid-saqr.github.io/khalid-saqr/graph/discovery.json</loc><lastmod>2026-12-03</lastmod></url>
 </urlset>
