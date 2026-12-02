@@ -34,7 +34,10 @@ def main():
                                 issues.append({"page":path,"rule":v["id"],"impact":v["impact"],"nodes":[{"target":n["target"],"summary":n.get("failureSummary","")} for n in v["nodes"][:4]],"count":len(v["nodes"])})
                         if width in (1440,390) and path in ("","explore/","knowledge/blood-flow-turbulence/","ar/","biography/"):
                             name=(path.strip("/").replace("/","-") or "home")+"-"+str(width)+".jpg"
-                            page.screenshot(path=str(out/name),type="jpeg",quality=65)
+                            page.screenshot(path=str(out/name),type="jpeg",quality=85)
+                            if path in ("","ar/"):
+                                page.screenshot(path=str(out/("full-"+name)),type="jpeg",quality=80,full_page=True)
+                                page.locator(".impact-ledger").screenshot(path=str(out/("impact-"+name)),type="jpeg",quality=90)
                     page.close()
                 for path in ["","explore/","research/","biography/","ar/","ar/connections/"]:
                     page=browser.new_page(java_script_enabled=False,viewport={"width":390,"height":844})

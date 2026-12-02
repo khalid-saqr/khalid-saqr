@@ -1,0 +1,1037 @@
+{
+  "entries": [
+    {
+      "key": "assumptions",
+      "title": "Model validation: why accurate simulations and AI answers can still be wrong",
+      "short": "When models fail",
+      "description": "Model validity depends on assumptions and independent tests, not precision.",
+      "limit": "Model tests are domain-specific; no shared validation metric.",
+      "page": "/khalid-saqr/connections/model-validity/",
+      "domains": [
+        "Engineering simulation",
+        "Medicine",
+        "AI"
+      ],
+      "topics": [
+        "computational-modelling",
+        "verification-and-validation",
+        "model-assumptions-and-closure",
+        "vascular-haemodynamics",
+        "machine-learning-and-language-models",
+        "research-intelligence"
+      ],
+      "evidence": [
+        {
+          "url": "https://doi.org/10.1177/0271678x19854640",
+          "type": "Journal research",
+          "title": "What does computational fluid dynamics tell us about intracranial aneurysms? A meta-analysis and critical review"
+        },
+        {
+          "url": "https://doi.org/10.1007/s11517-018-1926-9",
+          "type": "Journal research",
+          "title": "Evidence for non-Newtonian behavior of intracranial blood flow from Doppler ultrasonography measurements"
+        },
+        {
+          "url": "https://doi.org/10.1016/j.aej.2016.09.013",
+          "type": "Journal research",
+          "title": "Revisiting the lid-driven cavity flow problem: Review and new steady state benchmarking results using GPU accelerated code"
+        },
+        {
+          "url": "https://www.researchgate.net/publication/408580943_Adjoint_Thinking_How_to_think_with_machines_without_losing_your_mind",
+          "type": "Book",
+          "title": "Book · www.researchgate.net"
+        },
+        {
+          "url": "https://peertrust.report/",
+          "type": "Project",
+          "title": "PeerTrust"
+        }
+      ],
+      "ar": {
+        "title": "لماذا قد تكون المحاكاة الدقيقة خاطئة؟",
+        "description": "تعتمد صلاحية النموذج على افتراضاته واختبارات مستقلة، لا على الدقة العددية وحدها.",
+        "limit": "تختلف اختبارات الصلاحية بين التخصصات.",
+        "page": "/khalid-saqr/ar/connections/model-validity/",
+        "mechanisms": [
+          "التحقق الحسابي يختبر حل المعادلات المقصودة.",
+          "التحقق التجريبي يقارن التنبؤات بأدلة مستقلة.",
+          "تعتمد الدقة المطلوبة على غرض الاستخدام."
+        ]
+      },
+      "mechanisms": [
+        "Verification asks whether a model solves the intended equations.",
+        "Validation asks whether its predictions agree with independent evidence.",
+        "The relevant accuracy depends on the intended use."
+      ]
+    },
+    {
+      "key": "cognition",
+      "title": "AI and critical thinking: how to use AI without losing your ability to think",
+      "short": "Thinking with machines",
+      "description": "Separate generation from independent verification and human judgement.",
+      "limit": "Personal essays do not establish causal skill loss or clinical outcomes.",
+      "page": "/khalid-saqr/knowledge/ai-and-critical-thinking/",
+      "domains": [
+        "Human reasoning",
+        "Research intelligence",
+        "Engineering"
+      ],
+      "topics": [
+        "verification-and-validation",
+        "model-assumptions-and-closure",
+        "machine-learning-and-language-models",
+        "research-intelligence",
+        "human-agency-and-cognition"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.researchgate.net/publication/408580943_Adjoint_Thinking_How_to_think_with_machines_without_losing_your_mind",
+          "type": "Book",
+          "title": "Book · www.researchgate.net"
+        },
+        {
+          "url": "https://ksaqr.medium.com/why-ai-is-making-us-worse-at-thinking-and-how-to-fix-it-2952d4ee6348",
+          "type": "Essay",
+          "title": "Why AI is Making Us Worse at Thinking (and How to Fix It)"
+        },
+        {
+          "url": "https://doi.org/10.1016/j.aej.2016.09.013",
+          "type": "Journal research",
+          "title": "Revisiting the lid-driven cavity flow problem: Review and new steady state benchmarking results using GPU accelerated code"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.21478076",
+          "type": "Research data",
+          "title": "xPeerd Epistemic Benchmark: Re3-Sci2 (v4 parallel results)"
+        }
+      ],
+      "ar": {
+        "title": "كيف نفكر مع الذكاء الاصطناعي؟",
+        "description": "افصل بين توليد الإجابات والتحقق المستقل والحكم البشري.",
+        "limit": "لا تثبت المقالات الشخصية وجود علاقة سببية بفقدان المهارات.",
+        "page": "/khalid-saqr/ar/knowledge/ai-and-critical-thinking/",
+        "mechanisms": [
+          "افصل توليد الإجابة عن اختبار ادعاءاتها.",
+          "اكتب تفسيرك الأولي قبل الاعتماد على الآلة.",
+          "اختبره بمصادر مستقلة أو مسائل قابلة للحل."
+        ]
+      },
+      "mechanisms": [
+        "Separate generation of an answer from testing its claims.",
+        "Write a working explanation before relying on AI output.",
+        "Check the explanation against sources or independently solvable examples."
+      ]
+    },
+    {
+      "key": "market",
+      "title": "Why does market liquidity disappear? The mechanics of a liquidity crisis",
+      "short": "Vanishing liquidity",
+      "description": "Feedback, finite capacity and instability are a useful cross-domain lens.",
+      "limit": "No physical equivalence or predictive investment claim.",
+      "page": "/khalid-saqr/connections/liquidity-and-fluid-flow/",
+      "domains": [
+        "Fluid mechanics",
+        "Financial markets"
+      ],
+      "topics": [
+        "nonlinear-dynamics-and-instability",
+        "financial-dynamics"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.researchgate.net/publication/399228710_Kinetic_Markets_Financial_Mechanics_of_Liquidity_Volatility_and_Risk",
+          "type": "Book",
+          "title": "Book · www.researchgate.net"
+        },
+        {
+          "url": "https://www.linkedin.com/posts/khalidsaqr_marketstructure-liquidity-quantitativefinance-activity-7424313775488507904-CgoC",
+          "type": "Essay",
+          "title": "Cavitation in Markets: When Liquidity Evaporates"
+        },
+        {
+          "url": "https://www.linkedin.com/posts/khalidsaqr_quantitativefinance-marketmicrostructure-activity-7421191385531207681-2VZA",
+          "type": "Essay",
+          "title": "Modeling Market Turbulence with Physics"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.19697765",
+          "type": "Research data",
+          "title": "Structural Consensus Analysis of EGX30 and EGX100 EWI: Research Data and Reproduction Package (2022–2026)"
+        },
+        {
+          "url": "https://doi.org/10.1038/s41598-020-72309-8",
+          "type": "Journal research",
+          "title": "Physiologic blood flow is turbulent"
+        }
+      ],
+      "ar": {
+        "title": "لماذا تختفي سيولة السوق؟",
+        "description": "توضح التغذية الراجعة ومحدودية السعة وعدم الاستقرار أوجه التشابه بين أنظمة مختلفة.",
+        "limit": "لا تعني المقارنة تكافؤاً فيزيائياً أو قدرة على التنبؤ بالاستثمار.",
+        "page": "/khalid-saqr/ar/connections/liquidity-and-fluid-flow/",
+        "mechanisms": [
+          "يحدد عدد الأوامر المتاحة عمق السوق عند كل سعر.",
+          "قد تتحرك الأسعار بشدة حين يتجاوز الطلب العاجل العمق المتاح.",
+          "قد تضخم التغذية الراجعة وسحب الأوامر حركة الأسعار."
+        ]
+      },
+      "mechanisms": [
+        "Available orders set the depth at different prices.",
+        "When urgent demand exceeds that depth, prices can move sharply.",
+        "Feedback and order withdrawal can amplify price changes."
+      ]
+    },
+    {
+      "key": "blood",
+      "title": "Is blood flow laminar or turbulent?",
+      "short": "Blood in motion",
+      "description": "Pulsation, rheology and geometry motivate tests beyond steady-flow criteria.",
+      "limit": "Disturbed, transitional and fully developed turbulence are distinct; no clinical claims.",
+      "page": "/khalid-saqr/knowledge/blood-flow-turbulence/",
+      "domains": [
+        "Fluid physics",
+        "Cardiovascular medicine"
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "model-assumptions-and-closure",
+        "oscillatory-and-pulsatile-transport",
+        "spectral-and-multiscale-transfer",
+        "vascular-haemodynamics",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence"
+      ],
+      "evidence": [
+        {
+          "url": "https://doi.org/10.1038/s41598-020-72309-8",
+          "type": "Journal research",
+          "title": "Physiologic blood flow is turbulent"
+        },
+        {
+          "url": "https://doi.org/10.7910/dvn/om1t42",
+          "type": "Research data",
+          "title": "Replication Data for: Physiologic blood flow is turbulent"
+        },
+        {
+          "url": "https://doi.org/10.1371/journal.pone.0245775",
+          "type": "Journal research",
+          "title": "Numerical study on the energy cascade of pulsatile Newtonian and power-law flow models in an ICA bifurcation"
+        },
+        {
+          "url": "https://doi.org/10.1063/5.0319995",
+          "type": "Journal research",
+          "title": "Resonant spectral cascade in Womersley flow triggered by arterial geometry"
+        }
+      ],
+      "ar": {
+        "title": "هل تدفق الدم صفحي أم مضطرب؟",
+        "description": "تؤثر النبضات وخواص الدم وهندسة الأوعية في صلاحية معايير التدفق المستقر.",
+        "limit": "التدفق غير المنتظم والانتقالي والمضطرب ظواهر مختلفة؛ ولا يمكن استنتاج تشخيص طبي.",
+        "page": "/khalid-saqr/ar/knowledge/blood-flow-turbulence/",
+        "mechanisms": [
+          "تغير النبضات السرعة والضغط خلال دورة القلب.",
+          "تؤثر خواص الدم وهندسة الأوعية في طبيعة التدفق.",
+          "لا يكفي تغير الإشارة بمرور الزمن لإثبات الاضطراب."
+        ]
+      },
+      "mechanisms": [
+        "Pulsation changes velocity and pressure throughout each heartbeat.",
+        "Blood rheology and vessel geometry affect the flow regime.",
+        "A time-varying signal is not by itself proof of turbulence."
+      ]
+    },
+    {
+      "key": "fraud",
+      "title": "Citation manipulation and research integrity: what can citation networks reveal?",
+      "short": "Patterns in citations",
+      "description": "Network anomalies are screening signals; combine review and provenance.",
+      "limit": "Network metrics alone do not establish misconduct.",
+      "page": "/khalid-saqr/knowledge/citation-networks/",
+      "domains": [
+        "Network analysis",
+        "Scholarly publishing",
+        "Due diligence"
+      ],
+      "topics": [
+        "verification-and-validation",
+        "research-intelligence",
+        "scientific-change"
+      ],
+      "evidence": [
+        {
+          "url": "https://peertrust.report/",
+          "type": "Project",
+          "title": "PeerTrust"
+        },
+        {
+          "url": "https://xpeerd.com/how-does-xpeerd-work",
+          "type": "Project",
+          "title": "How xPeerd works"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.21478076",
+          "type": "Research data",
+          "title": "xPeerd Epistemic Benchmark: Re3-Sci2 (v4 parallel results)"
+        },
+        {
+          "url": "https://scholarlykitchen.sspnet.org/2025/12/03/guest-post-building-an-intelligence-infrastructure-for-science/",
+          "type": "Essay",
+          "title": "Building an Intelligence Infrastructure for Science"
+        }
+      ],
+      "ar": {
+        "title": "ماذا تكشف شبكات الاستشهادات؟",
+        "description": "تدعو الأنماط غير المعتادة إلى فحص الأبحاث والأدلة.",
+        "limit": "لا تثبت مؤشرات الشبكة وحدها وقوع سوء سلوك.",
+        "page": "/khalid-saqr/ar/knowledge/citation-networks/",
+        "mechanisms": [
+          "قد تشير كثافة الاستشهادات غير المعتادة إلى موضوع للفحص.",
+          "راجع الدراسات وسياق الاستشهادات.",
+          "لا تثبت بنية الشبكة وحدها سوء السلوك."
+        ]
+      },
+      "mechanisms": [
+        "Unusual citation concentrations can guide further investigation.",
+        "Inspect the cited and citing papers and their research context.",
+        "Network structure alone cannot establish intent or misconduct."
+      ]
+    },
+    {
+      "key": "paradigm",
+      "title": "What is a scientific paradigm shift? Thomas Kuhn, anomalies and evidence",
+      "short": "Scientific change",
+      "description": "Use the modelling dispute as a case of anomaly assessment, with K-Ontology as a separate research programme.",
+      "limit": "No claim of a completed Kuhnian revolution or validated prediction.",
+      "page": "/khalid-saqr/connections/scientific-paradigm-shifts/",
+      "domains": [
+        "Philosophy of science",
+        "Biomedical modelling",
+        "AI"
+      ],
+      "topics": [
+        "model-assumptions-and-closure",
+        "vascular-haemodynamics",
+        "machine-learning-and-language-models",
+        "research-intelligence",
+        "scientific-change"
+      ],
+      "evidence": [
+        {
+          "url": "https://doi.org/10.1177/0271678x19854640",
+          "type": "Journal research",
+          "title": "What does computational fluid dynamics tell us about intracranial aneurysms? A meta-analysis and critical review"
+        },
+        {
+          "url": "https://doi.org/10.1038/s41598-020-72309-8",
+          "type": "Journal research",
+          "title": "Physiologic blood flow is turbulent"
+        },
+        {
+          "url": "https://thomaskuhnfoundation.org/reference/k-ontology",
+          "type": "Research programme",
+          "title": "K-Ontology"
+        },
+        {
+          "url": "https://thomaskuhnfoundation.org/reference/kuhn-and-ai",
+          "type": "Research programme",
+          "title": "Kuhn and AI"
+        },
+        {
+          "url": "https://thomaskuhnfoundation.org/reference/scientific-revolution-atlas",
+          "type": "Research programme",
+          "title": "Scientific Revolution Atlas"
+        },
+        {
+          "url": "https://thomaskuhnfoundation.org/reference/ai-for-science-and-scientific-revolutions",
+          "type": "Research programme",
+          "title": "AI for Science and scientific revolutions"
+        }
+      ],
+      "ar": {
+        "title": "كيف تتغير النماذج العلمية؟",
+        "description": "يمكن دراسة الخلاف حول النماذج باعتباره مثالاً على فحص الظواهر المخالفة.",
+        "limit": "لا يثبت ذلك وقوع ثورة علمية مكتملة.",
+        "page": "/khalid-saqr/ar/connections/scientific-paradigm-shifts/",
+        "mechanisms": [
+          "قارن المشاهدات بتنبؤات النموذج السائد.",
+          "افحص مدى ثبات الظواهر المخالفة ودور الافتراضات.",
+          "يحتاج البديل المقترح إلى أدلة واختبارات."
+        ]
+      },
+      "mechanisms": [
+        "Compare the observations with what the prevailing model predicts.",
+        "Examine whether anomalies are robust or attributable to assumptions.",
+        "A proposed alternative requires evidence and testing."
+      ]
+    },
+    {
+      "key": "mechanobio",
+      "title": "What is mechanotransduction? How mechanical forces change living cells",
+      "short": "Forces in living cells",
+      "description": "Compare shear-responsive cells and coupled fluid-solid systems.",
+      "limit": "Do not attribute measured gene changes to theoretical forces without experiment.",
+      "page": "/khalid-saqr/connections/mechanobiology/",
+      "domains": [
+        "Fluid mechanics",
+        "Gene expression",
+        "Bone biomechanics"
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "fluid-structure-interaction",
+        "vascular-haemodynamics",
+        "mechanobiology",
+        "shear-and-viscosity"
+      ],
+      "evidence": [
+        {
+          "url": "https://doi.org/10.1002/jcp.29436",
+          "type": "Journal research",
+          "title": "Epigenetic response of endothelial cells to different wall shear stress magnitudes: A report of new mechano-miRNAs"
+        },
+        {
+          "url": "https://doi.org/10.1038/s41598-026-47474-x",
+          "type": "Journal research",
+          "title": "A transverse picoNewton force revealed in anisotropic Womersley flow"
+        },
+        {
+          "url": "https://doi.org/10.1177/14644207221080115",
+          "type": "Journal research",
+          "title": "Influence of bone marrow characteristic and trabecular bone morphology on bone remodelling process with FSI approach"
+        },
+        {
+          "url": "https://doi.org/10.1038/s41598-022-16079-5",
+          "type": "Journal research",
+          "title": "On non-Kolmogorov turbulence in blood flow and its possible role in mechanobiological stimulation"
+        }
+      ],
+      "ar": {
+        "title": "كيف تؤثر القوى في الخلايا الحية؟",
+        "description": "تتيح المقارنة دراسة استجابة الخلايا لقوى القص واقتران الموائع بالأجسام الصلبة.",
+        "limit": "لا يمكن إسناد تغيرات التعبير الجيني إلى قوى نظرية دون تجارب.",
+        "page": "/khalid-saqr/ar/connections/mechanobiology/",
+        "mechanisms": [
+          "تولد حركة الموائع قوى ميكانيكية على الأنسجة.",
+          "يمكن للخلايا الاستجابة للمؤثرات الميكانيكية عبر الإشارات.",
+          "يلزم التجريب لربط قوى محددة باستجابات مقاسة."
+        ]
+      },
+      "mechanisms": [
+        "Fluid motion produces mechanical loading at tissue surfaces.",
+        "Cells can respond to mechanical stimuli through signalling pathways.",
+        "Experiments are needed to link specific forces to measured responses."
+      ]
+    },
+    {
+      "key": "ip",
+      "title": "Research commercialisation: how scientific ideas become economic value",
+      "short": "Value of ideas",
+      "description": "Connect research evaluation, intellectual property and knowledge capital.",
+      "limit": "Economic value, scientific validity and legal ownership are distinct.",
+      "page": "/khalid-saqr/connections/knowledge-capital-ip/",
+      "domains": [
+        "Research and innovation",
+        "Economics",
+        "Intellectual property"
+      ],
+      "topics": [
+        "research-intelligence",
+        "knowledge-capital-and-innovation"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.amazon.com/dp/B0CMK5QNW5",
+          "type": "Book",
+          "title": "Innovation Fast Forward: Mining Human Ingenuity for Knowledge Capital"
+        },
+        {
+          "url": "https://books.google.com/books/about/Knowledge_Sentinels.html?id=y8LhEAAAQBAJ",
+          "type": "Book",
+          "title": "Knowledge Sentinels: Intellectual Property Guide for Academics"
+        },
+        {
+          "url": "https://knowdyn.com/",
+          "type": "Institution",
+          "title": "KNOWDYN"
+        },
+        {
+          "url": "https://knowdyn.com/for-researchers",
+          "type": "Institution",
+          "title": "KNOWDYN for researchers"
+        },
+        {
+          "url": "https://peertrust.report/",
+          "type": "Project",
+          "title": "PeerTrust"
+        }
+      ],
+      "ar": {
+        "title": "كيف تتحول الأفكار إلى قيمة اقتصادية؟",
+        "description": "يرتبط تقييم البحث بالملكية الفكرية ورأس المال المعرفي.",
+        "limit": "القيمة الاقتصادية والصلاحية العلمية والملكية القانونية أمور مختلفة.",
+        "page": "/khalid-saqr/ar/connections/knowledge-capital-ip/",
+        "mechanisms": [
+          "يتناول تقييم البحث الأدلة العلمية.",
+          "تتناول الملكية الفكرية الحقوق القانونية.",
+          "تتعلق القيمة التجارية بالاستخدام والطلب والعوامل الاقتصادية."
+        ]
+      },
+      "mechanisms": [
+        "Research evaluation examines the scientific evidence.",
+        "Intellectual property addresses legal rights and ownership.",
+        "Commercial value depends on practical use, demand and other economic conditions."
+      ]
+    },
+    {
+      "key": "measurement",
+      "title": "When a measurement hides the dynamics",
+      "short": "What measurements miss",
+      "description": "Harmonic observability and pulse aliasing motivate checking what information measurements preserve.",
+      "limit": "Registered archive titles do not establish quantitative outcomes.",
+      "page": "/khalid-saqr/knowledge/womersley-flow/",
+      "domains": [
+        "Signal processing",
+        "Biomedical physics",
+        "Experimental science"
+      ],
+      "topics": [
+        "oscillatory-and-pulsatile-transport",
+        "spectral-and-multiscale-transfer",
+        "vascular-haemodynamics",
+        "experimental-observation"
+      ],
+      "evidence": [
+        {
+          "url": "https://doi.org/10.5281/zenodo.22933783",
+          "type": "Research data",
+          "title": "Reproducibility package for \"When is a temporal harmonic experimentally observable in repeated-cycle PIV?\""
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22166094",
+          "type": "Research data",
+          "title": "VascularAge: Executed Evidence From the In-Silico Trial of Cross-Age Pulse Aliasing and Measurement Rescue"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22182330",
+          "type": "Research data",
+          "title": "Harmonic information required to preserve cyclic arterial pressure–deformation work in a virtual population: dataset and reproducibility archive"
+        },
+        {
+          "url": "https://doi.org/10.1063/5.0319995",
+          "type": "Journal research",
+          "title": "Resonant spectral cascade in Womersley flow triggered by arterial geometry"
+        }
+      ],
+      "ar": null,
+      "mechanisms": [
+        "Pulsatile signals contain a range of temporal harmonics.",
+        "Sampling can hide variation or produce aliasing.",
+        "Assess which features are preserved before interpreting measurements."
+      ]
+    },
+    {
+      "key": "energy",
+      "title": "Why conserving energy is not enough",
+      "short": "Useful energy",
+      "description": "Exergy identifies useful-work losses in different technologies.",
+      "limit": "Plant results depend on system boundaries and reference conditions.",
+      "page": "/khalid-saqr/connections/exergy-energy-efficiency/",
+      "domains": [
+        "Thermodynamics",
+        "Power systems"
+      ],
+      "topics": [
+        "energy-conversion",
+        "entropy-and-exergy"
+      ],
+      "evidence": [
+        {
+          "url": "https://doi.org/10.1016/j.rser.2017.05.077",
+          "type": "Journal research",
+          "title": "Exergy analysis of Garri “2” 180 MW combined cycle power plant"
+        },
+        {
+          "url": "https://doi.org/10.1002/ep.13362",
+          "type": "Journal research",
+          "title": "Exergy analysis of large and impounded hydropower plants: Case study El Roseires Dam (280 MW)"
+        },
+        {
+          "url": "https://doi.org/10.1016/j.renene.2015.09.045",
+          "type": "Journal research",
+          "title": "Performance analysis of wells turbine blades using the entropy generation minimization method"
+        }
+      ],
+      "ar": null,
+      "mechanisms": [
+        "Conservation of energy does not imply conservation of useful work.",
+        "Exergy depends on a specified reference environment.",
+        "Irreversibility reduces useful-work potential."
+      ]
+    },
+    {
+      "key": "wind",
+      "title": "Why AI needs physics to predict wind power",
+      "short": "Wind and prediction",
+      "description": "CFD–BEM–neural-network coupling models dusty wind conditions.",
+      "limit": "Do not extrapolate beyond the investigated regime.",
+      "page": "/khalid-saqr/connections/wind-energy-ai/",
+      "domains": [
+        "Wind engineering",
+        "Machine learning"
+      ],
+      "topics": [
+        "computational-modelling",
+        "energy-conversion",
+        "wind-and-wave-engineering",
+        "particle-transport-and-erosion",
+        "machine-learning-and-language-models"
+      ],
+      "evidence": [
+        {
+          "url": "https://doi.org/10.1063/5.0012272",
+          "type": "Journal research",
+          "title": "Performance of a wind turbine blade in sandstorms using a CFD-BEM based neural network"
+        },
+        {
+          "url": "https://doi.org/10.11113/jt.v79.11877",
+          "type": "Journal research",
+          "title": "Computational fluid dynamics study of dusty air flow over NACA 63415 airfoil for wind turbine applications"
+        },
+        {
+          "url": "https://doi.org/10.1002/er.3580",
+          "type": "Journal research",
+          "title": "On the role of surface roughness in the aerodynamic performance and energy conversion of horizontal wind turbine blades: a review"
+        }
+      ],
+      "ar": null,
+      "mechanisms": [
+        "Flow simulations describe aerodynamic behaviour under specified conditions.",
+        "Reduced-order aerodynamic and learning models can combine complementary information.",
+        "Test predictions against appropriate reference data."
+      ]
+    },
+    {
+      "key": "oscillation",
+      "title": "What ocean waves and arterial pulses share",
+      "short": "Waves and pulses",
+      "description": "Unsteady forcing changes transport and losses across both systems.",
+      "limit": "Different geometry, rheology, boundary conditions and observables.",
+      "page": "/khalid-saqr/connections/oscillatory-flow/",
+      "domains": [
+        "Wave power",
+        "Cardiovascular flow"
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "oscillatory-and-pulsatile-transport",
+        "vascular-haemodynamics",
+        "energy-conversion",
+        "wind-and-wave-engineering"
+      ],
+      "evidence": [
+        {
+          "url": "https://doi.org/10.1002/er.3583",
+          "type": "Journal research",
+          "title": "Wells turbine for wave energy conversion: a review"
+        },
+        {
+          "url": "https://doi.org/10.1016/j.renene.2015.09.045",
+          "type": "Journal research",
+          "title": "Performance analysis of wells turbine blades using the entropy generation minimization method"
+        },
+        {
+          "url": "https://doi.org/10.1063/5.0319995",
+          "type": "Journal research",
+          "title": "Resonant spectral cascade in Womersley flow triggered by arterial geometry"
+        }
+      ],
+      "ar": null,
+      "mechanisms": [
+        "Ocean waves and arterial pulses impose time-dependent forcing.",
+        "Viscosity and inertia affect oscillatory transport and losses.",
+        "The physical geometry and boundary conditions determine the response."
+      ]
+    },
+    {
+      "key": "scales",
+      "title": "Why turbulence changes across scales",
+      "short": "Turbulence across scales",
+      "description": "Compare scale-dependent statistical modelling and energy transfer.",
+      "limit": "No unified spectral law or validation claim follows from dataset registration.",
+      "page": "/khalid-saqr/connections/turbulence-across-scales/",
+      "domains": [
+        "Oceanography",
+        "Atmospheric physics",
+        "Arterial flow"
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "spectral-and-multiscale-transfer",
+        "vorticity-and-turbulence",
+        "environmental-dispersion"
+      ],
+      "evidence": [
+        {
+          "url": "https://doi.org/10.7910/dvn/bvfr7d",
+          "type": "Research data",
+          "title": "Dataset and code for \"Scale-Aware Stochastic Closure of Ocean Relative Dispersion\""
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.23460633",
+          "type": "Research data",
+          "title": "Supporting data and computational notebooks for \"Atmospheric turbulence intermittency exceeds predictions from local Gaussian state mixtures\""
+        },
+        {
+          "url": "https://doi.org/10.1371/journal.pone.0245775",
+          "type": "Journal research",
+          "title": "Numerical study on the energy cascade of pulsatile Newtonian and power-law flow models in an ICA bifurcation"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.23112597",
+          "type": "Research data",
+          "title": "Reproducibility package for bidirectional interscale energy transfer in intracranial blood flow"
+        }
+      ],
+      "ar": null,
+      "mechanisms": [
+        "Turbulent motion contains fluctuations across multiple scales.",
+        "Statistical models describe selected aspects of that motion.",
+        "Energy transfer and spectral behaviour must be evaluated within each flow regime."
+      ]
+    },
+    {
+      "key": "nonlinear",
+      "title": "How small disturbances create new flow patterns",
+      "short": "Small disturbances",
+      "description": "Weakly nonlinear compliant-flow models connect amplitude equations and symmetry breaking.",
+      "limit": "Scope and asymptotic assumptions determine applicability.",
+      "page": "/khalid-saqr/knowledge/nonlinear-pulsatile-flow/",
+      "domains": [
+        "Applied mathematics",
+        "Vascular mechanics"
+      ],
+      "topics": [
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "fluid-structure-interaction",
+        "vascular-haemodynamics"
+      ],
+      "evidence": [
+        {
+          "url": "https://doi.org/10.1088/1873-7005/ae7abc",
+          "type": "Journal research",
+          "title": "The organizing principle for nonlinear pulsatile flow: Ginzburg–Landau universality and the structure of steady streaming in compliant tubes"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.21851953",
+          "type": "Research data",
+          "title": "Reproducibility code and dataset for \"Symmetry breaking in pulsatile flow through compliant tubes\""
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.20087998",
+          "type": "Research data",
+          "title": "The organizing principle for nonlinear pulsatile flow"
+        }
+      ],
+      "ar": null,
+      "mechanisms": [
+        "Small perturbations can grow or change flow symmetry.",
+        "Weakly nonlinear models describe amplitudes near specified regimes.",
+        "Their assumptions constrain the patterns they can predict."
+      ]
+    },
+    {
+      "key": "geometry",
+      "title": "Geometry as an active driver of flow",
+      "short": "Shape and motion",
+      "description": "Shape alters flow structures and transport; different geometries require different models.",
+      "limit": "Urban and arterial flows are not equivalent.",
+      "page": "/khalid-saqr/knowledge/womersley-flow/",
+      "domains": [
+        "Urban air quality",
+        "Wind engineering",
+        "Vascular mechanics"
+      ],
+      "topics": [
+        "geometry-and-boundary-effects",
+        "vascular-haemodynamics",
+        "environmental-dispersion",
+        "wind-and-wave-engineering"
+      ],
+      "evidence": [
+        {
+          "url": "https://doi.org/10.1177/0037549714528046",
+          "type": "Journal research",
+          "title": "A review on the flow structure and pollutant dispersion in urban street canyons for urban planning strategies"
+        },
+        {
+          "url": "https://doi.org/10.1002/er.3580",
+          "type": "Journal research",
+          "title": "On the role of surface roughness in the aerodynamic performance and energy conversion of horizontal wind turbine blades: a review"
+        },
+        {
+          "url": "https://doi.org/10.1063/5.0319995",
+          "type": "Journal research",
+          "title": "Resonant spectral cascade in Womersley flow triggered by arterial geometry"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22145009",
+          "type": "Research data",
+          "title": "Solution dataset for \"Spectral signatures of incipient stenotic and fusiform geometry changes in pulsatile arterial flow\""
+        }
+      ],
+      "ar": null,
+      "mechanisms": [
+        "Boundary shape changes velocity gradients and flow structures.",
+        "Flow behaviour depends on geometry and forcing together.",
+        "Compare mechanisms without assuming that urban and arterial flows are equivalent."
+      ]
+    },
+    {
+      "key": "control",
+      "title": "Why flow control works by changing structure",
+      "short": "Controlling flow",
+      "description": "Flow conditioning and geometry are design levers for performance.",
+      "limit": "Engineering objectives differ; no universal optimal configuration.",
+      "page": "/khalid-saqr/knowledge/wells-turbine-wave-energy/",
+      "domains": [
+        "Combustion",
+        "Wave power",
+        "Flow conditioning"
+      ],
+      "topics": [
+        "geometry-and-boundary-effects",
+        "vorticity-and-turbulence",
+        "energy-conversion",
+        "combustion-and-emissions",
+        "wind-and-wave-engineering"
+      ],
+      "evidence": [
+        {
+          "url": "https://doi.org/10.1016/j.icheatmasstransfer.2009.06.013",
+          "type": "Journal research",
+          "title": "CFD insight of the flow dynamics in a novel swirler for gas turbine combustors"
+        },
+        {
+          "url": "https://doi.org/10.1080/19942060.2009.11015291",
+          "type": "Journal research",
+          "title": "CFD analysis of incompressible turbulent swirling flow through Zanker plate"
+        },
+        {
+          "url": "https://doi.org/10.1016/j.oceaneng.2017.03.010",
+          "type": "Journal research",
+          "title": "Passive flow control for aerodynamic performance enhancement of airfoil with its application in Wells turbine – Under oscillating flow condition"
+        }
+      ],
+      "ar": null,
+      "mechanisms": [
+        "Geometry and flow conditioning can alter transport and losses.",
+        "Engineering interventions have different objectives and constraints.",
+        "Assess performance in the specific configuration being studied."
+      ]
+    },
+    {
+      "key": "thermal",
+      "title": "How heat becomes a resource instead of a loss",
+      "short": "Recovering heat",
+      "description": "Convert or store heat using thermoelectric or latent-heat mechanisms.",
+      "limit": "Conversion and storage efficiencies are distinct.",
+      "page": "/khalid-saqr/knowledge/thermoelectric-waste-heat-recovery/",
+      "domains": [
+        "Materials",
+        "Transport",
+        "Buildings"
+      ],
+      "topics": [
+        "energy-conversion",
+        "heat-transfer-and-storage"
+      ],
+      "evidence": [
+        {
+          "url": "https://doi.org/10.1007/s12239-008-0020-y",
+          "type": "Journal research",
+          "title": "Thermal design of automobile exhaust based thermoelectric generators: Objectives and challenges"
+        },
+        {
+          "url": "https://doi.org/10.1002/er.4000",
+          "type": "Journal research",
+          "title": "Improving indoor thermal comfort by using phase change materials: A review"
+        },
+        {
+          "url": "https://doi.org/10.2298/tsci0903165s",
+          "type": "Journal research",
+          "title": "Critical review of thermoelectrics in modern power generation applications"
+        }
+      ],
+      "ar": null,
+      "mechanisms": [
+        "Thermoelectric systems convert a temperature difference into electrical output.",
+        "Phase-change materials store and release heat.",
+        "Conversion efficiency and storage capacity describe different outcomes."
+      ]
+    },
+    {
+      "key": "erosion",
+      "title": "How particles reshape engineering performance",
+      "short": "Particles and surfaces",
+      "description": "Particle transport and surface degradation affect reliability across settings.",
+      "limit": "Erosion mechanisms differ; do not generalise loss figures.",
+      "page": "/khalid-saqr/connections/wind-energy-ai/",
+      "domains": [
+        "Multiphase flows",
+        "Asset reliability",
+        "Renewable energy"
+      ],
+      "topics": [
+        "wind-and-wave-engineering",
+        "particle-transport-and-erosion"
+      ],
+      "evidence": [
+        {
+          "url": "https://doi.org/10.1186/s40712-014-0022-7",
+          "type": "Journal research",
+          "title": "Experimental investigation of erosion-corrosion phenomena in a steel fitting due to plain and slurry seawater flow"
+        },
+        {
+          "url": "https://doi.org/10.1063/5.0012272",
+          "type": "Journal research",
+          "title": "Performance of a wind turbine blade in sandstorms using a CFD-BEM based neural network"
+        },
+        {
+          "url": "https://doi.org/10.1002/er.3580",
+          "type": "Journal research",
+          "title": "On the role of surface roughness in the aerodynamic performance and energy conversion of horizontal wind turbine blades: a review"
+        },
+        {
+          "url": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.003",
+          "type": "Journal research",
+          "title": "A mathematical model for predicting spray atomization characteristics in an Eulerian-Eulerian framework"
+        }
+      ],
+      "ar": null,
+      "mechanisms": [
+        "Particles are transported by the surrounding fluid.",
+        "Particle impact and surface degradation can change performance.",
+        "Material, particle and operating conditions influence erosion."
+      ]
+    },
+    {
+      "key": "compute",
+      "title": "Faster simulation is not the same as better evidence",
+      "short": "Speed and evidence",
+      "description": "Separate computational throughput from reference-case validation.",
+      "limit": "CFD and AI peer-review benchmarks are not mathematically equivalent.",
+      "page": "/khalid-saqr/connections/model-validity/",
+      "domains": [
+        "Scientific computing",
+        "AI evaluation"
+      ],
+      "topics": [
+        "computational-modelling",
+        "verification-and-validation",
+        "high-performance-computing",
+        "machine-learning-and-language-models"
+      ],
+      "evidence": [
+        {
+          "url": "https://doi.org/10.1016/j.aej.2016.09.013",
+          "type": "Journal research",
+          "title": "Revisiting the lid-driven cavity flow problem: Review and new steady state benchmarking results using GPU accelerated code"
+        },
+        {
+          "url": "https://doi.org/10.1109/iccta40200.2016.9512940",
+          "type": "Journal research",
+          "title": "Acceleration of Computational Fluid Dynamics Simulations by Parallelization of the Linear Equation Solver Using Wavefront Technique"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.21478076",
+          "type": "Research data",
+          "title": "xPeerd Epistemic Benchmark: Re3-Sci2 (v4 parallel results)"
+        },
+        {
+          "url": "https://xpeerd.com/how-does-xpeerd-work",
+          "type": "Project",
+          "title": "How xPeerd works"
+        }
+      ],
+      "ar": null,
+      "mechanisms": [
+        "Faster computation can make more detailed simulations feasible.",
+        "Numerical accuracy and physical validity are distinct.",
+        "Reference cases help assess whether an output is reliable."
+      ]
+    },
+    {
+      "key": "law",
+      "title": "How language analysis reveals hidden patterns in institutions",
+      "short": "Language as evidence",
+      "description": "Text classification supports interpretation of judicial and scientific discourse.",
+      "limit": "Classification does not establish motive; validation requirements differ.",
+      "page": "/khalid-saqr/connections/computational-language-evidence/",
+      "domains": [
+        "Computational linguistics",
+        "Law",
+        "Scientific classification"
+      ],
+      "topics": [
+        "machine-learning-and-language-models",
+        "legal-discourse",
+        "research-intelligence"
+      ],
+      "evidence": [
+        {
+          "url": "https://doi.org/10.1007/s11196-025-10300-0",
+          "type": "Journal research",
+          "title": "Judicial Authority and Rhetorical Strategies in Egyptian Abortion Rulings: A Computational Forensic Analysis"
+        },
+        {
+          "url": "https://thomaskuhnfoundation.org/reference/k-ontology",
+          "type": "Research programme",
+          "title": "K-Ontology"
+        },
+        {
+          "url": "https://xpeerd.com/how-does-xpeerd-work",
+          "type": "Project",
+          "title": "How xPeerd works"
+        }
+      ],
+      "ar": null,
+      "mechanisms": [
+        "Text classification can help identify recurring language patterns.",
+        "The categories and evaluation data constrain interpretation.",
+        "Classification does not establish motive."
+      ]
+    }
+  ],
+  "topics": {
+    "fluid-mechanics": "Fluid mechanics",
+    "computational-modelling": "Computational modelling",
+    "verification-and-validation": "Verification and validation",
+    "model-assumptions-and-closure": "Model assumptions and closure",
+    "nonlinear-dynamics-and-instability": "Nonlinear dynamics and instability",
+    "oscillatory-and-pulsatile-transport": "Oscillatory and pulsatile transport",
+    "spectral-and-multiscale-transfer": "Spectral and multiscale transfer",
+    "geometry-and-boundary-effects": "Geometry and boundary effects",
+    "fluid-structure-interaction": "Fluid structure interaction",
+    "vascular-haemodynamics": "Vascular haemodynamics",
+    "mechanobiology": "Mechanobiology",
+    "shear-and-viscosity": "Shear and viscosity",
+    "vorticity-and-turbulence": "Vorticity and turbulence",
+    "energy-conversion": "Energy conversion",
+    "entropy-and-exergy": "Entropy and exergy",
+    "heat-transfer-and-storage": "Heat transfer and storage",
+    "combustion-and-emissions": "Combustion and emissions",
+    "environmental-dispersion": "Environmental dispersion",
+    "wind-and-wave-engineering": "Wind and wave engineering",
+    "particle-transport-and-erosion": "Particle transport and erosion",
+    "experimental-observation": "Experimental observation",
+    "high-performance-computing": "High performance computing",
+    "machine-learning-and-language-models": "Machine learning and language models",
+    "legal-discourse": "Legal discourse",
+    "financial-dynamics": "Financial dynamics",
+    "research-intelligence": "Research intelligence",
+    "knowledge-capital-and-innovation": "Knowledge capital and innovation",
+    "human-agency-and-cognition": "Human agency and cognition",
+    "scientific-change": "Scientific change"
+  }
+}
