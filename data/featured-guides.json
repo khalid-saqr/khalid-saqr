@@ -1,0 +1,316 @@
+{
+  "guides": [
+    {
+      "id": "cognition",
+      "path": "knowledge/ai-and-critical-thinking/",
+      "title": "How to use AI without losing your ability to think",
+      "description": "Separate fluent answers from reliable reasoning. A practical guide to checking claims, exposing assumptions and retaining human judgement.",
+      "theme": "Intelligence",
+      "related": [
+        "assumptions",
+        "fraud"
+      ],
+      "sources": [
+        {
+          "type": "book",
+          "title": "Adjoint Thinking: How to Think with Machines Without Losing Your Mind",
+          "url": "https://www.researchgate.net/publication/408580943_Adjoint_Thinking_How_to_think_with_machines_without_losing_your_mind"
+        },
+        {
+          "type": "essay",
+          "title": "Why AI is Making Us Worse at Thinking (and How to Fix It)",
+          "url": "https://ksaqr.medium.com/why-ai-is-making-us-worse-at-thinking-and-how-to-fix-it-2952d4ee6348"
+        },
+        {
+          "type": "Journal research",
+          "title": "Revisiting the lid-driven cavity flow problem: Review and new steady state benchmarking results using GPU accelerated code",
+          "url": "https://doi.org/10.1016/j.aej.2016.09.013",
+          "year": 2017
+        },
+        {
+          "type": "Research data",
+          "title": "xPeerd Epistemic Benchmark: Re3-Sci2 (v4 parallel results)",
+          "url": "https://doi.org/10.5281/zenodo.21478076",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "id": "blood",
+      "path": "knowledge/blood-flow-turbulence/",
+      "title": "Is blood flow really turbulent?",
+      "description": "Why pulsation, blood rheology and arterial geometry complicate the familiar distinction between laminar and turbulent flow.",
+      "theme": "Living systems",
+      "related": [
+        "mechanobio",
+        "assumptions"
+      ],
+      "sources": [
+        {
+          "type": "Journal research",
+          "title": "Physiologic blood flow is turbulent",
+          "url": "https://doi.org/10.1038/s41598-020-72309-8",
+          "year": 2020
+        },
+        {
+          "type": "Research data",
+          "title": "Replication Data for: Physiologic blood flow is turbulent",
+          "url": "https://doi.org/10.7910/dvn/om1t42",
+          "year": 2020
+        },
+        {
+          "type": "Journal research",
+          "title": "Numerical study on the energy cascade of pulsatile Newtonian and power-law flow models in an ICA bifurcation",
+          "url": "https://doi.org/10.1371/journal.pone.0245775",
+          "year": 2021
+        },
+        {
+          "type": "Journal research",
+          "title": "Resonant spectral cascade in Womersley flow triggered by arterial geometry",
+          "url": "https://doi.org/10.1063/5.0319995",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "id": "market",
+      "path": "connections/liquidity-and-fluid-flow/",
+      "title": "Why liquidity vanishes when markets need it most",
+      "description": "How finite trading capacity, changing orders and feedback can amplify price movement; what physics can and cannot explain.",
+      "theme": "Markets",
+      "related": [
+        "blood",
+        "assumptions"
+      ],
+      "sources": [
+        {
+          "type": "book",
+          "title": "Kinetic Markets: Financial Mechanics of Liquidity, Volatility, and Risk",
+          "url": "https://www.researchgate.net/publication/399228710_Kinetic_Markets_Financial_Mechanics_of_Liquidity_Volatility_and_Risk"
+        },
+        {
+          "type": "book",
+          "title": "Kinetic Markets, second edition",
+          "url": "https://www.amazon.com/gp/product/B0HKGJBHQ7"
+        },
+        {
+          "type": "essay",
+          "title": "Cavitation in Markets: When Liquidity Evaporates",
+          "url": "https://www.linkedin.com/posts/khalidsaqr_marketstructure-liquidity-quantitativefinance-activity-7424313775488507904-CgoC"
+        },
+        {
+          "type": "Research data",
+          "title": "Structural Consensus Analysis of EGX30 and EGX100 EWI: Research Data and Reproduction Package (2022–2026)",
+          "url": "https://doi.org/10.5281/zenodo.19697765",
+          "year": 2026
+        },
+        {
+          "type": "Journal research",
+          "title": "Physiologic blood flow is turbulent",
+          "url": "https://doi.org/10.1038/s41598-020-72309-8",
+          "year": 2020
+        }
+      ]
+    },
+    {
+      "id": "assumptions",
+      "path": "connections/model-validity/",
+      "title": "When models get the right answer to the wrong question",
+      "description": "How verification, validation and decision adequacy differ in engineering, vascular research and artificial intelligence.",
+      "theme": "Evidence",
+      "related": [
+        "cognition",
+        "blood",
+        "paradigm"
+      ],
+      "sources": [
+        {
+          "type": "Journal research",
+          "title": "What does computational fluid dynamics tell us about intracranial aneurysms? A meta-analysis and critical review",
+          "url": "https://doi.org/10.1177/0271678x19854640",
+          "year": 2020
+        },
+        {
+          "type": "Journal research",
+          "title": "Evidence for non-Newtonian behavior of intracranial blood flow from Doppler ultrasonography measurements",
+          "url": "https://doi.org/10.1007/s11517-018-1926-9",
+          "year": 2019
+        },
+        {
+          "type": "Journal research",
+          "title": "Revisiting the lid-driven cavity flow problem: Review and new steady state benchmarking results using GPU accelerated code",
+          "url": "https://doi.org/10.1016/j.aej.2016.09.013",
+          "year": 2017
+        },
+        {
+          "type": "Research data",
+          "title": "xPeerd Epistemic Benchmark: Re3-Sci2 (v4 parallel results)",
+          "url": "https://doi.org/10.5281/zenodo.21478076",
+          "year": 2026
+        },
+        {
+          "type": "reference",
+          "title": "NASA: verification assessment",
+          "url": "https://www.grc.nasa.gov/www/wind/valid/tutorial/verassess.html"
+        }
+      ]
+    },
+    {
+      "id": "fraud",
+      "path": "knowledge/citation-networks/",
+      "title": "Can citation networks reveal unreliable science?",
+      "description": "What citation anomalies can reveal about research integrity, and why network signals are not evidence of misconduct by themselves.",
+      "theme": "Evidence",
+      "related": [
+        "assumptions",
+        "paradigm",
+        "cognition"
+      ],
+      "sources": [
+        {
+          "type": "project",
+          "title": "PeerTrust",
+          "url": "https://peertrust.report/"
+        },
+        {
+          "type": "project",
+          "title": "How xPeerd works",
+          "url": "https://xpeerd.com/how-does-xpeerd-work"
+        },
+        {
+          "type": "Research data",
+          "title": "xPeerd Epistemic Benchmark: Re3-Sci2 (v4 parallel results)",
+          "url": "https://doi.org/10.5281/zenodo.21478076",
+          "year": 2026
+        },
+        {
+          "type": "essay",
+          "title": "Building an Intelligence Infrastructure for Science",
+          "url": "https://scholarlykitchen.sspnet.org/2025/12/03/guest-post-building-an-intelligence-infrastructure-for-science/"
+        }
+      ]
+    },
+    {
+      "id": "paradigm",
+      "path": "connections/scientific-paradigm-shifts/",
+      "title": "How scientific models break and change",
+      "description": "Thomas Kuhn, anomalies in scientific models and the challenge of studying scientific change with computational methods.",
+      "theme": "Science",
+      "related": [
+        "blood",
+        "fraud",
+        "assumptions"
+      ],
+      "sources": [
+        {
+          "type": "Journal research",
+          "title": "What does computational fluid dynamics tell us about intracranial aneurysms? A meta-analysis and critical review",
+          "url": "https://doi.org/10.1177/0271678x19854640",
+          "year": 2020
+        },
+        {
+          "type": "Journal research",
+          "title": "Physiologic blood flow is turbulent",
+          "url": "https://doi.org/10.1038/s41598-020-72309-8",
+          "year": 2020
+        },
+        {
+          "type": "institution",
+          "title": "K-Ontology",
+          "url": "https://thomaskuhnfoundation.org/reference/k-ontology"
+        },
+        {
+          "type": "institution",
+          "title": "Kuhn and AI",
+          "url": "https://thomaskuhnfoundation.org/reference/kuhn-and-ai"
+        },
+        {
+          "type": "institution",
+          "title": "Scientific Revolution Atlas",
+          "url": "https://thomaskuhnfoundation.org/reference/scientific-revolution-atlas"
+        },
+        {
+          "type": "reference",
+          "title": "Thomas Kuhn, Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/thomas-kuhn/"
+        }
+      ]
+    },
+    {
+      "id": "mechanobio",
+      "path": "connections/mechanobiology/",
+      "title": "How mechanical forces become biological signals",
+      "description": "From arterial flow and gene expression to bone biomechanics: the science of mechanotransduction.",
+      "theme": "Living systems",
+      "related": [
+        "blood",
+        "assumptions"
+      ],
+      "sources": [
+        {
+          "type": "Journal research",
+          "title": "Epigenetic response of endothelial cells to different wall shear stress magnitudes: A report of new mechano-miRNAs",
+          "url": "https://doi.org/10.1002/jcp.29436",
+          "year": 2020
+        },
+        {
+          "type": "Journal research",
+          "title": "On non-Kolmogorov turbulence in blood flow and its possible role in mechanobiological stimulation",
+          "url": "https://doi.org/10.1038/s41598-022-16079-5",
+          "year": 2022
+        },
+        {
+          "type": "Journal research",
+          "title": "A transverse picoNewton force revealed in anisotropic Womersley flow",
+          "url": "https://doi.org/10.1038/s41598-026-47474-x",
+          "year": 2026
+        },
+        {
+          "type": "Journal research",
+          "title": "Influence of bone marrow characteristic and trabecular bone morphology on bone remodelling process with FSI approach",
+          "url": "https://doi.org/10.1177/14644207221080115",
+          "year": 2022
+        }
+      ]
+    },
+    {
+      "id": "capital",
+      "path": "connections/knowledge-capital-ip/",
+      "title": "How scientific ideas become economic value",
+      "description": "How research, intellectual property, evidence and technology transfer connect scientific work to usable capabilities.",
+      "theme": "Innovation",
+      "related": [
+        "fraud",
+        "assumptions",
+        "paradigm"
+      ],
+      "sources": [
+        {
+          "type": "book",
+          "title": "Innovation Fast Forward",
+          "url": "https://www.amazon.com/dp/B0CMK5QNW5"
+        },
+        {
+          "type": "book",
+          "title": "Knowledge Sentinels: Intellectual Property Guide for Academics",
+          "url": "https://books.google.com/books/about/Knowledge_Sentinels.html?id=y8LhEAAAQBAJ"
+        },
+        {
+          "type": "institution",
+          "title": "KNOWDYN",
+          "url": "https://knowdyn.com/"
+        },
+        {
+          "type": "institution",
+          "title": "Strategic Framework for Deep Technology R&D",
+          "url": "https://knowdyn.com/strategic-framework-for-deep-technology-rd"
+        },
+        {
+          "type": "reference",
+          "title": "WIPO: Technology Transfer",
+          "url": "https://www.wipo.int/technology-transfer/en/"
+        }
+      ]
+    }
+  ]
+}
