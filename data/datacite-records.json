@@ -1,0 +1,834 @@
+{
+  "source": "DataCite ORCID query 0000-0002-3058-2705",
+  "asOf": "2026-12-02",
+  "coverage": "Returned records only; family groupings use registered relationships or DOI conventions, not claims of scientific equivalence. Version completeness not guaranteed. No license inferred.",
+  "records": [
+    {
+      "doi": "10.5281/zenodo.23486783",
+      "family": "10.5281/zenodo.23486783",
+      "title": "Reproducibility dataset for \"Lamb-Vector Similarity and Endothelial-Scale Forcing in Pulsatile Arterial Flow\"",
+      "creators": [
+        "Hamouda, Mohamed",
+        "Seitz, Hermann",
+        "Yamin, Muhammad Asad",
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 4,
+      "year": 2026,
+      "type": "Dataset",
+      "repository": "Zenodo",
+      "version": "1.0.0",
+      "licenses": [
+        "cc-by-4.0"
+      ],
+      "source": "https://zenodo.org/doi/10.5281/zenodo.23486783"
+    },
+    {
+      "doi": "10.5281/zenodo.23486784",
+      "family": "10.5281/zenodo.23486783",
+      "title": "Reproducibility dataset for \"Lamb-Vector Similarity and Endothelial-Scale Forcing in Pulsatile Arterial Flow\"",
+      "creators": [
+        "Hamouda, Mohamed",
+        "Seitz, Hermann",
+        "Yamin, Muhammad Asad",
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 4,
+      "year": 2026,
+      "type": "Dataset",
+      "repository": "Zenodo",
+      "version": "1.0.0",
+      "licenses": [
+        "cc-by-4.0"
+      ],
+      "source": "https://zenodo.org/doi/10.5281/zenodo.23486784"
+    },
+    {
+      "doi": "10.5281/zenodo.23811636",
+      "family": "10.5281/zenodo.23811636",
+      "title": "Cardioacoustic mechanical input to the arterial endothelium: a VascuQuest virtual-population dataset",
+      "creators": [
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 1,
+      "year": 2026,
+      "type": "Dataset",
+      "repository": "Zenodo",
+      "version": "1.0.0",
+      "licenses": [
+        "cc-by-nc-nd-4.0"
+      ],
+      "source": "https://zenodo.org/doi/10.5281/zenodo.23811636"
+    },
+    {
+      "doi": "10.5281/zenodo.23811637",
+      "family": "10.5281/zenodo.23811636",
+      "title": "Cardioacoustic mechanical input to the arterial endothelium: a VascuQuest virtual-population dataset",
+      "creators": [
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 1,
+      "year": 2026,
+      "type": "Dataset",
+      "repository": "Zenodo",
+      "version": "1.0.0",
+      "licenses": [
+        "cc-by-nc-nd-4.0"
+      ],
+      "source": "https://zenodo.org/doi/10.5281/zenodo.23811637"
+    },
+    {
+      "doi": "10.5281/zenodo.23604523",
+      "family": "10.5281/zenodo.23604523",
+      "title": "Reproducibility dataset for: Experimental validation of spectral redistribution signatures in intracranial aneurysm and aortic valve flow",
+      "creators": [
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 1,
+      "year": 2026,
+      "type": "Dataset",
+      "repository": "Zenodo",
+      "version": "1.0.0",
+      "licenses": [
+        "cc-by-nc-nd-4.0"
+      ],
+      "source": "https://zenodo.org/doi/10.5281/zenodo.23604523"
+    },
+    {
+      "doi": "10.5281/zenodo.23604524",
+      "family": "10.5281/zenodo.23604523",
+      "title": "Reproducibility dataset for: Experimental validation of spectral redistribution signatures in intracranial aneurysm and aortic valve flow",
+      "creators": [
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 1,
+      "year": 2026,
+      "type": "Dataset",
+      "repository": "Zenodo",
+      "version": "1.0.0",
+      "licenses": [
+        "cc-by-nc-nd-4.0"
+      ],
+      "source": "https://zenodo.org/doi/10.5281/zenodo.23604524"
+    },
+    {
+      "doi": "10.7910/dvn/bvfr7d",
+      "family": "10.7910/dvn/bvfr7d",
+      "title": "Dataset and code for \"Scale-Aware Stochastic Closure of Ocean Relative Dispersion\"",
+      "creators": [
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 1,
+      "year": 2026,
+      "type": "Dataset",
+      "repository": "Harvard Dataverse",
+      "version": "1.1",
+      "licenses": [
+        "cc0-1.0"
+      ],
+      "source": "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/BVFR7D"
+    },
+    {
+      "doi": "10.5281/zenodo.23484908",
+      "family": "10.5281/zenodo.23484907",
+      "title": "OFVD: Objective finite-volume deformation analysis and tomographic-PIV reproducibility package",
+      "creators": [
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 1,
+      "year": 2026,
+      "type": "Software",
+      "repository": "Zenodo",
+      "version": "1.0.0",
+      "licenses": [
+        "cc-by-4.0",
+        "mit"
+      ],
+      "source": "https://zenodo.org/doi/10.5281/zenodo.23484908"
+    },
+    {
+      "doi": "10.5281/zenodo.23484907",
+      "family": "10.5281/zenodo.23484907",
+      "title": "OFVD: Objective finite-volume deformation analysis and tomographic-PIV reproducibility package",
+      "creators": [
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 1,
+      "year": 2026,
+      "type": "Software",
+      "repository": "Zenodo",
+      "version": "1.0.0",
+      "licenses": [
+        "cc-by-4.0",
+        "mit"
+      ],
+      "source": "https://zenodo.org/doi/10.5281/zenodo.23484907"
+    },
+    {
+      "doi": "10.5281/zenodo.23460633",
+      "family": "10.5281/zenodo.23460633",
+      "title": "Supporting data and computational notebooks for \"Atmospheric turbulence intermittency exceeds predictions from local Gaussian state mixtures\"",
+      "creators": [
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 1,
+      "year": 2026,
+      "type": "Dataset",
+      "repository": "Zenodo",
+      "version": "1.0.0",
+      "licenses": [
+        "cc-by-4.0"
+      ],
+      "source": "https://zenodo.org/doi/10.5281/zenodo.23460633"
+    },
+    {
+      "doi": "10.5281/zenodo.23460634",
+      "family": "10.5281/zenodo.23460633",
+      "title": "Supporting data and computational notebooks for \"Atmospheric turbulence intermittency exceeds predictions from local Gaussian state mixtures\"",
+      "creators": [
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 1,
+      "year": 2026,
+      "type": "Dataset",
+      "repository": "Zenodo",
+      "version": "1.0.0",
+      "licenses": [
+        "cc-by-4.0"
+      ],
+      "source": "https://zenodo.org/doi/10.5281/zenodo.23460634"
+    },
+    {
+      "doi": "10.5281/zenodo.23125159",
+      "family": "10.5281/zenodo.23125159",
+      "title": "Supporting Data and Analysis for \"Fundamental-mode closure reveals distinct nonlinear transport states downstream of aortic valves\"",
+      "creators": [
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 1,
+      "year": 2026,
+      "type": "Dataset",
+      "repository": "Zenodo",
+      "version": "1.0",
+      "licenses": [
+        "cc-by-nc-nd-4.0"
+      ],
+      "source": "https://zenodo.org/doi/10.5281/zenodo.23125159"
+    },
+    {
+      "doi": "10.5281/zenodo.23125160",
+      "family": "10.5281/zenodo.23125159",
+      "title": "Supporting Data and Analysis for \"Fundamental-mode closure reveals distinct nonlinear transport states downstream of aortic valves\"",
+      "creators": [
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 1,
+      "year": 2026,
+      "type": "Dataset",
+      "repository": "Zenodo",
+      "version": "1.0",
+      "licenses": [
+        "cc-by-nc-nd-4.0"
+      ],
+      "source": "https://zenodo.org/doi/10.5281/zenodo.23125160"
+    },
+    {
+      "doi": "10.5281/zenodo.23112598",
+      "family": "10.5281/zenodo.23112597",
+      "title": "Reproducibility package for bidirectional interscale energy transfer in intracranial blood flow",
+      "creators": [
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 1,
+      "year": 2026,
+      "type": "Dataset",
+      "repository": "Zenodo",
+      "version": "1.0",
+      "licenses": [
+        "cc-by-4.0"
+      ],
+      "source": "https://zenodo.org/doi/10.5281/zenodo.23112598"
+    },
+    {
+      "doi": "10.5281/zenodo.23112597",
+      "family": "10.5281/zenodo.23112597",
+      "title": "Reproducibility package for bidirectional interscale energy transfer in intracranial blood flow",
+      "creators": [
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 1,
+      "year": 2026,
+      "type": "Dataset",
+      "repository": "Zenodo",
+      "version": "1.0",
+      "licenses": [
+        "cc-by-4.0"
+      ],
+      "source": "https://zenodo.org/doi/10.5281/zenodo.23112597"
+    },
+    {
+      "doi": "10.5281/zenodo.22933783",
+      "family": "10.5281/zenodo.22933783",
+      "title": "Reproducibility package for \"When is a temporal harmonic experimentally observable in repeated-cycle PIV?\"",
+      "creators": [
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 1,
+      "year": 2026,
+      "type": "Software",
+      "repository": "Zenodo",
+      "version": "1.0.0",
+      "licenses": [
+        "polyform-noncommercial-1.0.0",
+        "cc-by-nc-4.0"
+      ],
+      "source": "https://zenodo.org/doi/10.5281/zenodo.22933783"
+    },
+    {
+      "doi": "10.5281/zenodo.22933784",
+      "family": "10.5281/zenodo.22933783",
+      "title": "Reproducibility package for \"When is a temporal harmonic experimentally observable in repeated-cycle PIV?\"",
+      "creators": [
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 1,
+      "year": 2026,
+      "type": "Software",
+      "repository": "Zenodo",
+      "version": "1.0.0",
+      "licenses": [
+        "polyform-noncommercial-1.0.0",
+        "cc-by-nc-4.0"
+      ],
+      "source": "https://zenodo.org/doi/10.5281/zenodo.22933784"
+    },
+    {
+      "doi": "10.5281/zenodo.22303898",
+      "family": "10.5281/zenodo.22182330",
+      "title": "Harmonic information required to preserve cyclic arterial pressure–deformation work in a virtual population: dataset and reproducibility archive",
+      "creators": [
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 1,
+      "year": 2026,
+      "type": "Dataset",
+      "repository": "Zenodo",
+      "version": "2.1",
+      "licenses": [
+        "cc-by-nc-sa-4.0"
+      ],
+      "source": "https://zenodo.org/doi/10.5281/zenodo.22303898"
+    },
+    {
+      "doi": "10.5281/zenodo.22182331",
+      "family": "10.5281/zenodo.22182330",
+      "title": "Arterial wall-work spectroscopy across a virtual cardiovascular population: derived dataset and reproducibility archive",
+      "creators": [
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 1,
+      "year": 2026,
+      "type": "Dataset",
+      "repository": "Zenodo",
+      "version": "1.0.0",
+      "licenses": [
+        "cc-by-nc-sa-4.0"
+      ],
+      "source": "https://zenodo.org/doi/10.5281/zenodo.22182331"
+    },
+    {
+      "doi": "10.5281/zenodo.22182330",
+      "family": "10.5281/zenodo.22182330",
+      "title": "Harmonic information required to preserve cyclic arterial pressure–deformation work in a virtual population: dataset and reproducibility archive",
+      "creators": [
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 1,
+      "year": 2026,
+      "type": "Dataset",
+      "repository": "Zenodo",
+      "version": "2.1",
+      "licenses": [
+        "cc-by-nc-sa-4.0"
+      ],
+      "source": "https://zenodo.org/doi/10.5281/zenodo.22182330"
+    },
+    {
+      "doi": "10.5281/zenodo.22166094",
+      "family": "10.5281/zenodo.22166094",
+      "title": "VascularAge: Executed Evidence From the In-Silico Trial of Cross-Age Pulse Aliasing and Measurement Rescue",
+      "creators": [
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 1,
+      "year": 2026,
+      "type": "Dataset",
+      "repository": "Zenodo",
+      "version": "1.0.0",
+      "licenses": [
+        "cc-by-nc-sa-4.0"
+      ],
+      "source": "https://zenodo.org/doi/10.5281/zenodo.22166094"
+    },
+    {
+      "doi": "10.5281/zenodo.22166095",
+      "family": "10.5281/zenodo.22166094",
+      "title": "VascularAge: Executed Evidence From the In-Silico Trial of Cross-Age Pulse Aliasing and Measurement Rescue",
+      "creators": [
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 1,
+      "year": 2026,
+      "type": "Dataset",
+      "repository": "Zenodo",
+      "version": "1.0.0",
+      "licenses": [
+        "cc-by-nc-sa-4.0"
+      ],
+      "source": "https://zenodo.org/doi/10.5281/zenodo.22166095"
+    },
+    {
+      "doi": "10.5281/zenodo.22145009",
+      "family": "10.5281/zenodo.22145009",
+      "title": "Solution dataset for \"Spectral signatures of incipient stenotic and fusiform geometry changes in pulsatile arterial flow\"",
+      "creators": [
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 1,
+      "year": 2026,
+      "type": "Dataset",
+      "repository": "Zenodo",
+      "version": "1",
+      "licenses": [
+        "cc-by-nc-nd-4.0"
+      ],
+      "source": "https://zenodo.org/doi/10.5281/zenodo.22145009"
+    },
+    {
+      "doi": "10.5281/zenodo.22145010",
+      "family": "10.5281/zenodo.22145009",
+      "title": "Solution dataset for \"Spectral signatures of incipient stenotic and fusiform geometry changes in pulsatile arterial flow\"",
+      "creators": [
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 1,
+      "year": 2026,
+      "type": "Dataset",
+      "repository": "Zenodo",
+      "version": "1",
+      "licenses": [
+        "cc-by-nc-nd-4.0"
+      ],
+      "source": "https://zenodo.org/doi/10.5281/zenodo.22145010"
+    },
+    {
+      "doi": "10.5281/zenodo.21851954",
+      "family": "10.5281/zenodo.21851953",
+      "title": "Reproducibility code and dataset for \"Symmetry breaking in pulsatile flow through compliant tubes\"",
+      "creators": [
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 1,
+      "year": 2026,
+      "type": "ComputationalNotebook",
+      "repository": "Zenodo",
+      "version": "1.0.0",
+      "licenses": [
+        "mit",
+        "cc-by-nc-nd-4.0"
+      ],
+      "source": "https://zenodo.org/doi/10.5281/zenodo.21851954"
+    },
+    {
+      "doi": "10.5281/zenodo.21851953",
+      "family": "10.5281/zenodo.21851953",
+      "title": "Reproducibility code and dataset for \"Symmetry breaking in pulsatile flow through compliant tubes\"",
+      "creators": [
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 1,
+      "year": 2026,
+      "type": "ComputationalNotebook",
+      "repository": "Zenodo",
+      "version": "1.0.0",
+      "licenses": [
+        "mit",
+        "cc-by-nc-nd-4.0"
+      ],
+      "source": "https://zenodo.org/doi/10.5281/zenodo.21851953"
+    },
+    {
+      "doi": "10.5281/zenodo.21736086",
+      "family": "10.5281/zenodo.21736085",
+      "title": "Code and derived data for \"Pressure-Hessian Organisation and Temporal Precedence in Turbulent Vortex-Stretching Dynamics\"",
+      "creators": [
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 1,
+      "year": 2026,
+      "type": "Dataset",
+      "repository": "Zenodo",
+      "version": "1.0.0",
+      "licenses": [
+        "cc-by-4.0",
+        "mit"
+      ],
+      "source": "https://zenodo.org/doi/10.5281/zenodo.21736086"
+    },
+    {
+      "doi": "10.5281/zenodo.21736085",
+      "family": "10.5281/zenodo.21736085",
+      "title": "Code and derived data for \"Pressure-Hessian Organisation and Temporal Precedence in Turbulent Vortex-Stretching Dynamics\"",
+      "creators": [
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 1,
+      "year": 2026,
+      "type": "Dataset",
+      "repository": "Zenodo",
+      "version": "1.0.0",
+      "licenses": [
+        "cc-by-4.0",
+        "mit"
+      ],
+      "source": "https://zenodo.org/doi/10.5281/zenodo.21736085"
+    },
+    {
+      "doi": "10.5281/zenodo.21479700",
+      "family": "10.5281/zenodo.21478076",
+      "title": "xPeerd Epistemic Benchmark: Re3-Sci2 (v4 parallel results)",
+      "creators": [
+        "KNOWDYN",
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 2,
+      "year": 2026,
+      "type": "Dataset",
+      "repository": "Zenodo",
+      "version": "4",
+      "licenses": [
+        "cc-by-nc-nd-4.0"
+      ],
+      "source": "https://zenodo.org/doi/10.5281/zenodo.21479700"
+    },
+    {
+      "doi": "10.5281/zenodo.21478076",
+      "family": "10.5281/zenodo.21478076",
+      "title": "xPeerd Epistemic Benchmark: Re3-Sci2 (v4 parallel results)",
+      "creators": [
+        "KNOWDYN",
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 2,
+      "year": 2026,
+      "type": "Dataset",
+      "repository": "Zenodo",
+      "version": "4",
+      "licenses": [
+        "cc-by-nc-nd-4.0"
+      ],
+      "source": "https://zenodo.org/doi/10.5281/zenodo.21478076"
+    },
+    {
+      "doi": "10.5281/zenodo.21478077",
+      "family": "10.5281/zenodo.21478076",
+      "title": "xPeerd Epistemic Benchmark: Re\\u00b3-Sci 2.0 (v3.1 parallel results)",
+      "creators": [
+        "KNOWDYN",
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 2,
+      "year": 2026,
+      "type": "Dataset",
+      "repository": "Zenodo",
+      "version": "3.1",
+      "licenses": [
+        "cc-by-nc-nd-4.0"
+      ],
+      "source": "https://zenodo.org/doi/10.5281/zenodo.21478077"
+    },
+    {
+      "doi": "10.5281/zenodo.20087999",
+      "family": "10.5281/zenodo.20087998",
+      "title": "The organizing principle for nonlinear pulsatile flow",
+      "creators": [
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 1,
+      "year": 2026,
+      "type": "Dataset",
+      "repository": "Zenodo",
+      "version": "2",
+      "licenses": [],
+      "source": "https://zenodo.org/doi/10.5281/zenodo.20087999"
+    },
+    {
+      "doi": "10.5281/zenodo.20087998",
+      "family": "10.5281/zenodo.20087998",
+      "title": "The organizing principle for nonlinear pulsatile flow",
+      "creators": [
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 1,
+      "year": 2026,
+      "type": "Dataset",
+      "repository": "Zenodo",
+      "version": "2",
+      "licenses": [],
+      "source": "https://zenodo.org/doi/10.5281/zenodo.20087998"
+    },
+    {
+      "doi": "10.5281/zenodo.19697765",
+      "family": "10.5281/zenodo.19697765",
+      "title": "Structural Consensus Analysis of EGX30 and EGX100 EWI: Research Data and Reproduction Package (2022–2026)",
+      "creators": [
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 1,
+      "year": 2026,
+      "type": "Dataset",
+      "repository": "Zenodo",
+      "version": "1",
+      "licenses": [],
+      "source": "https://zenodo.org/doi/10.5281/zenodo.19697765"
+    },
+    {
+      "doi": "10.5281/zenodo.19697766",
+      "family": "10.5281/zenodo.19697765",
+      "title": "Structural Consensus Analysis of EGX30 and EGX100 EWI: Research Data and Reproduction Package (2022–2026)",
+      "creators": [
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 1,
+      "year": 2026,
+      "type": "Dataset",
+      "repository": "Zenodo",
+      "version": "1",
+      "licenses": [],
+      "source": "https://zenodo.org/doi/10.5281/zenodo.19697766"
+    },
+    {
+      "doi": "10.5281/zenodo.19143556",
+      "family": "10.5281/zenodo.19143555",
+      "title": "Code and data for \"Pressure-driven geometric precedence in turbulent topological transitions\"",
+      "creators": [
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 1,
+      "year": 2026,
+      "type": "ComputationalNotebook",
+      "repository": "Zenodo",
+      "version": "4",
+      "licenses": [],
+      "source": "https://zenodo.org/doi/10.5281/zenodo.19143556"
+    },
+    {
+      "doi": "10.5281/zenodo.19143555",
+      "family": "10.5281/zenodo.19143555",
+      "title": "Code and data for \"Pressure-driven geometric precedence in turbulent topological transitions\"",
+      "creators": [
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 1,
+      "year": 2026,
+      "type": "ComputationalNotebook",
+      "repository": "Zenodo",
+      "version": "4",
+      "licenses": [],
+      "source": "https://zenodo.org/doi/10.5281/zenodo.19143555"
+    },
+    {
+      "doi": "10.7910/dvn/ko0ibu",
+      "family": "10.7910/dvn/ko0ibu",
+      "title": "Simulation of Non-Ordinary Consciousness",
+      "creators": [
+        "M. Saqr, Khalid"
+      ],
+      "creatorCount": 1,
+      "year": 2025,
+      "type": "Dataset",
+      "repository": "Harvard Dataverse",
+      "version": "1.0",
+      "licenses": [
+        "cc-by-nc-nd-4.0"
+      ],
+      "source": "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/KO0IBU"
+    },
+    {
+      "doi": "10.7910/dvn/jpyakg",
+      "family": "10.7910/dvn/jpyakg",
+      "title": "Narratives of Divide",
+      "creators": [
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 1,
+      "year": 2025,
+      "type": "Dataset",
+      "repository": "Harvard Dataverse",
+      "version": "1.0",
+      "licenses": [
+        "cc-by-nc-nd-4.0"
+      ],
+      "source": "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JPYAKG"
+    },
+    {
+      "doi": "10.7910/dvn/krdy8x",
+      "family": "10.7910/dvn/krdy8x",
+      "title": "Ownwerx: A Cryptocurrency Backed by Science",
+      "creators": [
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 1,
+      "year": 2025,
+      "type": "Dataset",
+      "repository": "Harvard Dataverse",
+      "version": "1.0",
+      "licenses": [
+        "cc0-1.0"
+      ],
+      "source": "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/KRDY8X"
+    },
+    {
+      "doi": "10.60692/7q3jr-86080",
+      "family": "10.60692/09yqz-f7d28",
+      "title": "Numerical study on the energy cascade of pulsatile Newtonian and power-law flow models in an ICA bifurcation",
+      "creators": [
+        "Samar A. Mahrous",
+        "Nor Azwadi Che Sidik",
+        "Khalid M. Saqr"
+      ],
+      "creatorCount": 3,
+      "year": 2021,
+      "type": "Text",
+      "repository": "Greater South Information System",
+      "version": "v1",
+      "licenses": [],
+      "source": "https://gresis.osc.int//doi/10.60692/7q3jr-86080"
+    },
+    {
+      "doi": "10.60692/09yqz-f7d28",
+      "family": "10.60692/09yqz-f7d28",
+      "title": "Numerical study on the energy cascade of pulsatile Newtonian and power-law flow models in an ICA bifurcation",
+      "creators": [
+        "Samar A. Mahrous",
+        "Nor Azwadi Che Sidik",
+        "Khalid M. Saqr"
+      ],
+      "creatorCount": 3,
+      "year": 2021,
+      "type": "Text",
+      "repository": "Greater South Information System",
+      "version": "v1",
+      "licenses": [],
+      "source": "https://gresis.osc.int//doi/10.60692/09yqz-f7d28"
+    },
+    {
+      "doi": "10.6084/m9.figshare.21801199.v1",
+      "family": "10.6084/m9.figshare.21801199",
+      "title": "Large eddy simulation of blood flow in a realistic model of the Circle of Willis",
+      "creators": [
+        "Zidane, Iham",
+        "AlDajani, Sharif",
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 3,
+      "year": 2022,
+      "type": "Dataset",
+      "repository": "figshare Academic Research System",
+      "version": null,
+      "licenses": [
+        "cc-by-4.0"
+      ],
+      "source": "https://figshare.com/articles/dataset/Large_eddy_simulation_of_blood_flow_in_a_realistic_model_of_the_Circle_of_Willis/21801199/1"
+    },
+    {
+      "doi": "10.6084/m9.figshare.21801199",
+      "family": "10.6084/m9.figshare.21801199",
+      "title": "Large eddy simulation of blood flow in a realistic model of the Circle of Willis",
+      "creators": [
+        "Zidane, Iham",
+        "AlDajani, Sharif",
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 3,
+      "year": 2022,
+      "type": "Dataset",
+      "repository": "figshare Academic Research System",
+      "version": null,
+      "licenses": [
+        "cc-by-4.0"
+      ],
+      "source": "https://figshare.com/articles/dataset/Large_eddy_simulation_of_blood_flow_in_a_realistic_model_of_the_Circle_of_Willis/21801199"
+    },
+    {
+      "doi": "10.7910/dvn/om1t42",
+      "family": "10.7910/dvn/om1t42",
+      "title": "Replication Data for: Physiologic blood flow is turbulent",
+      "creators": [
+        "Saqr, Khalid",
+        "Tupin, Simon",
+        "Ohta, Makoto"
+      ],
+      "creatorCount": 3,
+      "year": 2020,
+      "type": "Dataset",
+      "repository": "Harvard Dataverse",
+      "version": "1.2",
+      "licenses": [
+        "cc0-1.0"
+      ],
+      "source": "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/OM1T42"
+    },
+    {
+      "doi": "10.7910/dvn/om1t42/2cbnau",
+      "family": "10.7910/dvn/om1t42",
+      "title": "velocity_carotid_1634.mat",
+      "creators": [
+        "Saqr, Khalid",
+        "Tupin, Simon",
+        "Ohta, Makoto"
+      ],
+      "creatorCount": 3,
+      "year": 2020,
+      "type": "Dataset",
+      "repository": "Harvard Dataverse",
+      "version": null,
+      "licenses": [],
+      "source": "https://dataverse.harvard.edu/file.xhtml?persistentId=doi:10.7910/DVN/OM1T42/2CBNAU"
+    },
+    {
+      "doi": "10.7910/dvn/om1t42/ecfvu3",
+      "family": "10.7910/dvn/om1t42",
+      "title": "flow_carotid_1634.tab",
+      "creators": [
+        "Saqr, Khalid",
+        "Tupin, Simon",
+        "Ohta, Makoto"
+      ],
+      "creatorCount": 3,
+      "year": 2020,
+      "type": "Dataset",
+      "repository": "Harvard Dataverse",
+      "version": null,
+      "licenses": [],
+      "source": "https://dataverse.harvard.edu/file.xhtml?persistentId=doi:10.7910/DVN/OM1T42/ECFVU3"
+    },
+    {
+      "doi": "10.7910/dvn/d84izm",
+      "family": "10.7910/dvn/d84izm",
+      "title": "Practical Introduction to Computational Fluid Dynamics",
+      "creators": [
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 1,
+      "year": 2020,
+      "type": "Dataset",
+      "repository": "Harvard Dataverse",
+      "version": "1.0",
+      "licenses": [
+        "cc0-1.0"
+      ],
+      "source": "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/D84IZM"
+    }
+  ]
+}
