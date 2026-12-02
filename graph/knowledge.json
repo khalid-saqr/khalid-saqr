@@ -4624,6 +4624,311 @@
           "@id": "https://doi.org/10.1038/s41598-020-72309-8"
         }
       ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://thomaskuhnfoundation.org/",
+      "url": "https://thomaskuhnfoundation.org/",
+      "name": "Thomas Kuhn Foundation"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://knowdyn.com/",
+      "url": "https://knowdyn.com/",
+      "name": "KNOWDYN"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://xpeerd.com/",
+      "url": "https://xpeerd.com/",
+      "name": "xPeerd: peer review simulation"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://thomaskuhnfoundation.org/reference/k-ontology",
+      "url": "https://thomaskuhnfoundation.org/reference/k-ontology",
+      "name": "K-Ontology and epistemic classification"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://thomaskuhnfoundation.org/reference/kuhn-and-ai",
+      "url": "https://thomaskuhnfoundation.org/reference/kuhn-and-ai",
+      "name": "Thomas Kuhn and AI: K-Ontology, KGX3 and Science Intelligence"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://books.google.com/books/about/Knowledge_Sentinels.html?id=y8LhEAAAQBAJ",
+      "url": "https://books.google.com/books/about/Knowledge_Sentinels.html?id=y8LhEAAAQBAJ",
+      "name": "Knowledge Sentinels: Intellectual Property Guide for Academics"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://blogs.mtu.edu/computing/2022/10/18/khalid-saqr-to-present-icc-distinguished-lecture-on-november-18/",
+      "url": "https://blogs.mtu.edu/computing/2022/10/18/khalid-saqr-to-present-icc-distinguished-lecture-on-november-18/",
+      "name": "Michigan Tech: Khalid Saqr to present ICC distinguished lecture"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/mechanobiology/#concept",
+      "name": "Mechanotransduction",
+      "description": "From blood flow to gene regulation and bone remodelling: how mechanical forces become biological signals.",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/mechanobiology/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/mechanobiology/#page",
+      "name": "How do mechanical forces change living cells?",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/mechanobiology/",
+      "description": "From blood flow to gene regulation and bone remodelling: how mechanical forces become biological signals.",
+      "inLanguage": "en",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/mechanobiology/#concept"
+      },
+      "mentions": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://doi.org/10.1002/jcp.29436"
+        },
+        {
+          "@id": "https://doi.org/10.1038/s41598-022-16079-5"
+        },
+        {
+          "@id": "https://doi.org/10.1038/s41598-026-47474-x"
+        },
+        {
+          "@id": "https://doi.org/10.1177/14644207221080115"
+        }
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/wind-energy-ai/#concept",
+      "name": "Physics-based modelling with data-driven surrogates",
+      "description": "How wind turbine simulations, blade element momentum theory and neural networks connect energy engineering with artificial intelligence.",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/wind-energy-ai/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/wind-energy-ai/#page",
+      "name": "How can AI and fluid dynamics improve wind turbine performance?",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/wind-energy-ai/",
+      "description": "How wind turbine simulations, blade element momentum theory and neural networks connect energy engineering with artificial intelligence.",
+      "inLanguage": "en",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/wind-energy-ai/#concept"
+      },
+      "mentions": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://doi.org/10.1063/5.0012272"
+        },
+        {
+          "@id": "https://doi.org/10.11113/jt.v79.11877"
+        },
+        {
+          "@id": "https://doi.org/10.1002/er.3580"
+        }
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/exergy-energy-efficiency/#concept",
+      "name": "Irreversibility and useful work",
+      "description": "Exergy and entropy generation explain where useful energy is lost in power plants, hydropower and wave-energy turbines.",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/exergy-energy-efficiency/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/exergy-energy-efficiency/#page",
+      "name": "Why is energy efficiency not enough? Understanding exergy",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/exergy-energy-efficiency/",
+      "description": "Exergy and entropy generation explain where useful energy is lost in power plants, hydropower and wave-energy turbines.",
+      "inLanguage": "en",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/exergy-energy-efficiency/#concept"
+      },
+      "mentions": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://doi.org/10.1016/j.rser.2017.05.077"
+        },
+        {
+          "@id": "https://doi.org/10.1002/ep.13362"
+        },
+        {
+          "@id": "https://doi.org/10.1016/j.renene.2015.09.045"
+        }
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/turbulence-across-scales/#concept",
+      "name": "Transport and energy transfer across scales",
+      "description": "Explore how multiscale turbulence links arterial flows, atmospheric intermittency and ocean dispersion, while retaining the differences between systems.",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/turbulence-across-scales/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/turbulence-across-scales/#page",
+      "name": "Does turbulence behave the same way in blood, oceans and the atmosphere?",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/turbulence-across-scales/",
+      "description": "Explore how multiscale turbulence links arterial flows, atmospheric intermittency and ocean dispersion, while retaining the differences between systems.",
+      "inLanguage": "en",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/turbulence-across-scales/#concept"
+      },
+      "mentions": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://doi.org/10.1038/s41598-020-72309-8"
+        },
+        {
+          "@id": "https://doi.org/10.1371/journal.pone.0245775"
+        },
+        {
+          "@id": "https://doi.org/10.7910/dvn/bvfr7d"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.23460633"
+        }
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/#concept",
+      "name": "Anomalies, evidence and conceptual change",
+      "description": "Connect Thomas Kuhn's philosophy of science with a documented challenge to blood-flow models and contemporary research intelligence.",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/#page",
+      "name": "How do scientists recognize a paradigm shift?",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/",
+      "description": "Connect Thomas Kuhn's philosophy of science with a documented challenge to blood-flow models and contemporary research intelligence.",
+      "inLanguage": "en",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/#concept"
+      },
+      "mentions": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://doi.org/10.1177/0271678x19854640"
+        },
+        {
+          "@id": "https://doi.org/10.1038/s41598-020-72309-8"
+        },
+        {
+          "@id": "https://thomaskuhnfoundation.org/"
+        },
+        {
+          "@id": "https://thomaskuhnfoundation.org/reference/k-ontology"
+        },
+        {
+          "@id": "https://thomaskuhnfoundation.org/reference/kuhn-and-ai"
+        }
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/knowledge-capital-ip/#concept",
+      "name": "Knowledge capital and intellectual property",
+      "description": "From academic research and collaborative invention to intellectual property, licensing and knowledge capital.",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/knowledge-capital-ip/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/knowledge-capital-ip/#page",
+      "name": "How does scientific knowledge become economic value?",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/knowledge-capital-ip/",
+      "description": "From academic research and collaborative invention to intellectual property, licensing and knowledge capital.",
+      "inLanguage": "en",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/knowledge-capital-ip/#concept"
+      },
+      "mentions": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://www.amazon.com/dp/B0CMK5QNW5"
+        },
+        {
+          "@id": "https://books.google.com/books/about/Knowledge_Sentinels.html?id=y8LhEAAAQBAJ"
+        },
+        {
+          "@id": "https://www.amazon.com/dp/B0FPD6YWYZ"
+        },
+        {
+          "@id": "https://knowdyn.com/"
+        },
+        {
+          "@id": "https://xpeerd.com/"
+        }
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/computational-language-evidence/#concept",
+      "name": "Classification, interpretation and evidence",
+      "description": "How computational forensic linguistics and research intelligence use structured representations of text, without replacing expert judgement.",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/computational-language-evidence/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/computational-language-evidence/#page",
+      "name": "How can computational analysis reveal patterns in legal and scientific texts?",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/connections/computational-language-evidence/",
+      "description": "How computational forensic linguistics and research intelligence use structured representations of text, without replacing expert judgement.",
+      "inLanguage": "en",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/computational-language-evidence/#concept"
+      },
+      "mentions": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://doi.org/10.1007/s11196-025-10300-0"
+        },
+        {
+          "@id": "https://thomaskuhnfoundation.org/reference/k-ontology"
+        },
+        {
+          "@id": "https://xpeerd.com/"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.21478076"
+        }
+      ]
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.amazon.com/gp/product/B0HKGJBHQ7",
+      "url": "https://www.amazon.com/gp/product/B0HKGJBHQ7",
+      "name": "Kinetic Markets: Why Prices Move, Liquidity Vanishes, and Crashes Spread",
+      "bookEdition": "Second edition",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+      },
+      "exampleOfWork": {
+        "@id": "https://www.amazon.com/dp/B0GCVNS4QR"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ASIN",
+        "value": "B0HKGJBHQ7"
+      }
     }
   ]
 }

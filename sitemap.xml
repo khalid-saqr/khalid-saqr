@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://khalid-saqr.github.io/khalid-saqr/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://khalid-saqr.github.io/khalid-saqr/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://khalid-saqr.github.io/khalid-saqr/llms.txt</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://khalid-saqr.github.io/khalid-saqr/data/facts.json</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://khalid-saqr.github.io/khalid-saqr/data/person.schema.json</loc><lastmod>2026-11-28</lastmod></url>
@@ -45,4 +45,11 @@
   <url><loc>https://khalid-saqr.github.io/khalid-saqr/connections/oscillatory-flow/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://khalid-saqr.github.io/khalid-saqr/connections/liquidity-and-fluid-flow/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://khalid-saqr.github.io/khalid-saqr/connections/mechanobiology/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://khalid-saqr.github.io/khalid-saqr/connections/wind-energy-ai/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://khalid-saqr.github.io/khalid-saqr/connections/exergy-energy-efficiency/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://khalid-saqr.github.io/khalid-saqr/connections/turbulence-across-scales/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://khalid-saqr.github.io/khalid-saqr/connections/knowledge-capital-ip/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://khalid-saqr.github.io/khalid-saqr/connections/computational-language-evidence/</loc><lastmod>2026-12-02</lastmod></url>
 </urlset>
