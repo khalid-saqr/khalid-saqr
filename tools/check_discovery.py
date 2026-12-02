@@ -18,9 +18,9 @@ def main():
     for u in pages:
         if re.search(r"/(?:knowledge|connections)/[^/]+/$",u): assert u in guide,u
     assert guide==(ROOT/"content/llms.md").read_text(encoding="utf-8")
-    for p in ["index.html","ar/index.html","assets/js/inquiry.js"]:
+    for p in ["index.html","ar/index.html","assets/js/atlas.js"]:
         s=(ROOT/p).read_text(encoding="utf-8")
         assert "Pause rotation" not in s and "Resume rotation" not in s,p
-    assert "delay=5000" in (ROOT/"assets/js/inquiry.js").read_text()
+    assert "delay=5000" in (ROOT/"assets/js/atlas.js").read_text()
     print(f"Discovery verified: {len(pages)} HTML pages; {len(resources)} research resources; complete guide links.")
 if __name__=="__main__":main()

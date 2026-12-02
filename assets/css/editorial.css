@@ -22,3 +22,37 @@ html[lang=ar] :is(li,dt,dd):not([lang=en] *):not([dir=ltr]:not(html) *){unicode-
 html[lang=ar] [lang=en],html[lang=ar] [dir=ltr]:not(html){direction:ltr;unicode-bidi:isolate}
 html[lang=ar] .site-header,html[lang=ar] .site-header .nav-inner,html[lang=ar] .site-header nav{direction:ltr}
 html[lang=ar] .wordmark>span:not(.monogram){unicode-bidi:plaintext}
+
+/* Atlas platform: consistent navigation and a reading/search workspace, not the previous card shell. */
+body.edition:not(.atlas-home):not(.crossings-home){--ink:#253439;--paper:#f6f4ee;--muted:#53685e;--teal:#315f4b;--line:#ccd7cf;--accent:#326850;--dark:#101c2b;--max:1320px}
+.edition:not(.atlas-home):not(.crossings-home) .site-header{background:#101c2b;color:#f7f5ed;border:0}
+.edition:not(.atlas-home):not(.crossings-home) .site-header .wordmark,.edition:not(.atlas-home):not(.crossings-home) .site-header nav a{color:#e7ede9}
+.edition:not(.atlas-home):not(.crossings-home) .wordmark small{color:#c1d1ca}
+.edition:not(.atlas-home):not(.crossings-home) .monogram{border:1px solid #9bb9ad;background:#23394b;color:#f0f8f1}
+.edition:not(.atlas-home):not(.crossings-home) .site-header nav .lang{border:1px solid #687e86;border-radius:30px;padding:7px 12px}
+.edition:not(.atlas-home):not(.crossings-home) .site-footer{background:#101c2b;color:#cbd5df}
+.edition:not(.atlas-home):not(.crossings-home) .site-footer a,.edition:not(.atlas-home):not(.crossings-home) .site-footer p,.edition:not(.atlas-home):not(.crossings-home) .site-footer .footer-name{color:#cbd5df}
+.atlas-reading-layout{display:grid;grid-template-columns:190px minmax(0,1fr);gap:clamp(28px,5vw,85px);align-items:start;margin-top:35px}
+.atlas-reading-layout .atlas-reading-content{min-width:0;max-width:900px}
+.atlas-reading-rail{position:sticky;top:26px;min-width:0;border-inline-start:1px solid #b4c5b8;padding-inline-start:14px}
+.atlas-reading-rail summary{font-size:.79rem;font-weight:700;color:#456455;cursor:pointer}
+.atlas-reading-rail nav{display:grid;gap:10px;margin-top:18px}
+.atlas-reading-rail nav a{color:#456455;font-size:.79rem;text-decoration:none;line-height:1.35}
+.atlas-reading-rail nav a:hover{text-decoration:underline}
+.atlas-reading-layout .atlas-reading-content>section,.atlas-reading-layout .atlas-reading-content>.content-panel{max-width:100%;min-width:0}
+.atlas-related-reading{padding:26px 0;border-top:1px solid #aebfb2;margin-top:32px}
+.atlas-related-reading h2{font-size:1.6rem!important;margin:0 0 14px!important}
+.atlas-related-reading a{display:block;padding:12px 0;border-bottom:1px solid #ccd7cf;text-decoration:none;font-weight:600}
+.atlas-explore-layout{display:grid;grid-template-columns:minmax(190px,245px) minmax(0,1fr);gap:36px;align-items:start}
+.atlas-explore-rail{position:sticky;top:24px;border-inline-end:1px solid #bccdbf;padding-inline-end:20px;min-width:0}
+.atlas-explore-rail h2{font:650 .92rem/1.3 var(--sans);margin:0 0 15px}
+.atlas-explore-rail button{display:block;border:0;background:transparent;color:#345a47;text-align:left;padding:9px 5px;font-size:.83rem;line-height:1.35;width:100%;cursor:pointer;border-radius:5px}
+.atlas-explore-rail button[aria-pressed=true]{background:#d4e5d6;color:#234936;font-weight:700}
+.atlas-explore-rail button:hover{background:#e0e9df}
+.atlas-explore-results{min-width:0}
+.atlas-explore-results .explorer-controls{background:transparent;border:0;padding:0 0 16px;border-bottom:1px solid #bccdbf}
+.atlas-explore-results .explorer-grid{display:block}
+.atlas-explore-results .explorer-record{background:transparent;border:0;border-bottom:1px solid #ccd7cf;padding:20px 0;overflow-wrap:anywhere}
+.atlas-explore-results .explorer-record h3{font-size:clamp(1.15rem,2vw,1.55rem)}
+.atlas-explore-results .explorer-group h2{font-size:1.9rem}
+@media(max-width:740px){.atlas-reading-layout,.atlas-explore-layout{grid-template-columns:1fr;gap:20px}.atlas-reading-rail,.atlas-explore-rail{position:static;border:0;padding:0 0 14px;border-bottom:1px solid #bccdbf}.atlas-reading-rail nav{display:grid;grid-template-columns:1fr 1fr;gap:12px}.atlas-explore-rail button{font-size:.78rem}.atlas-explore-rail .atlas-subject-options{display:grid;grid-template-columns:1fr 1fr;max-height:180px;overflow:auto}.atlas-reading-content{min-width:0}.edition:not(.atlas-home):not(.crossings-home) .site-header nav .lang{padding:5px 9px}}

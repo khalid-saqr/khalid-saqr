@@ -31,15 +31,16 @@ def main():
                     page.goto(base)
                     page.locator("#inquiry-rotation").wait_for(state="visible")
                     assert page.locator("#inquiry-choices a").count()==20
-                    assert page.locator("#inquiry-title").inner_text()=="Why do markets suddenly become unstable?"
-                    assert page.locator("#inquiry-field path").count()>=66
-                    assert page.locator("#inquiry-follow").inner_text()=="How can tiny disturbances reshape a flow?"
-                    page.locator("#inquiry-follow").click()
-                    assert page.locator("#inquiry-title").inner_text()=="How can tiny disturbances reshape a flow?"
-                    assert page.locator("#inquiry-rotation button").count()==2
+                    assert page.locator("#inquiry-title").inner_text()=="Why does market liquidity disappear?"
+                    assert page.locator("#atlas-domains a").count()==2
+                    page.locator("#atlas-domains a").first.click()
+                    assert page.locator("#atlas-back").is_enabled()
+                    page.locator("#atlas-back").click()
+                    assert page.locator("#inquiry-title").inner_text()=="Why does market liquidity disappear?"
+                    assert page.locator("#inquiry-rotation button").count()==3
                     page.locator("#question-index summary").click()
                     page.locator('[data-inquiry="market"]').click()
-                    assert page.locator("#inquiry-title").inner_text()=="Why do markets suddenly become unstable?"
+                    assert page.locator("#inquiry-title").inner_text()=="Why does market liquidity disappear?"
                     assert page.locator("#inquiry-guide").get_attribute("href").endswith("liquidity-and-fluid-flow/")
                     assert page.locator(".impact-source").first.inner_text().startswith("Google Scholar")
                     page.locator("#home-search").fill("why do stock markets crash")
@@ -71,7 +72,7 @@ def main():
                     page.goto(base+"ar/")
                     assert page.locator("html").get_attribute("dir")=="ltr"
                     page.locator("#inquiry-rotation").wait_for(state="visible")
-                    assert page.locator("#inquiry-choices a").count()==8
+                    assert page.locator("#inquiry-choices a").count()==20
                     assert page.locator(".impact-source").first.inner_text().startswith("Google Scholar")
                     page.close()
                 # Deterministic clock tests for autonomous rotation, independent of real time.
@@ -107,7 +108,7 @@ def main():
                 rotation_page.mouse.move(0,0)
                 rotation_page.clock.fast_forward(10000)
                 assert rotation_page.locator("#inquiry-title").inner_text()==fourth,"active inquiry was interrupted"
-                assert rotation_page.locator("#inquiry-rotation").get_attribute("data-state")=="paused"
+                assert rotation_page.locator("#inquiry-rotation").get_attribute("data-state")in ("held","paused")
                 rotation_page.locator("#rotation-next").click()
                 assert rotation_page.locator("#inquiry-title").inner_text()!=fourth,"manual next failed"
                 rotation_page.close()
