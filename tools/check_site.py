@@ -88,6 +88,23 @@ def main():
     root=pages[ROOT/"index.html"];bio=pages[ROOT/"biography/index.html"]
     check(root.schema[0]==load("data/person.schema.json"),"homepage identity record")
     check(bio.schema[0]["mainEntity"]["@id"]==BASE+"#khalid-saqr","biography identity")
+    inquiry=load("data/inquiry.json")
+    bridges=load("data/semantic-bridges.json")["bridges"]
+    facts=load("data/facts.json")["researchImpact"]
+    bridge_by_key={b["explorerUrl"].split("#connection-")[-1]:b for b in bridges}
+    check(set(e["key"] for e in inquiry["entries"])==set(bridge_by_key),"inquiry guide coverage")
+    for e in inquiry["entries"]:
+        b=bridge_by_key[e["key"]]
+        check(e["description"]==b["description"] and e["limit"]==b["limitations"],"inquiry scope mismatch")
+        check({s["url"] for s in e["evidence"]}=={s["id"] for s in b["evidence"]},"inquiry evidence mismatch")
+        check(bool(e["mechanisms"]),"missing inquiry mechanism")
+        if e.get("ar"):check(bool(e["ar"]["mechanisms"]),"missing Arabic mechanisms")
+    for p in ["index.html","ar/index.html"]:
+        h=(ROOT/p).read_text(encoding="utf-8")
+        panel=h.split('class="proof-panel impact-ledger"',1)[-1].split("</section>",1)[0]
+        check("Google Scholar" in panel and "Scopus" in panel and panel.index("Google Scholar")<panel.index("Scopus"),"metric order "+p)
+        for m in [facts["googleScholar"]["citations"],facts["googleScholar"]["hIndex"],facts["scopus"]["citations"],facts["scopus"]["hIndex"],facts["scopus"]["documents"]]:
+            check("<strong>"+f"{m:,}"+"</strong>" in panel,"metric mismatch "+p)
     print(json.dumps({"pages":len(pages),"local_references":local,"cross_and_local_fragments":frags,"structured_data_blocks":sum(len(p.schema) for p in pages.values()),"topics":len(topics["topics"]),"topic_relationships":len(topics["relationships"]),"issues":issues},indent=2))
     return bool(issues)
 if __name__=="__main__":sys.exit(main())

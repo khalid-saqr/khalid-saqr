@@ -28,6 +28,21 @@ def main():
                         assert size["w"]<=size["client"]+2,(path,width,size)
                         results.append({"page":path,"width":width,"overflow":False})
                     page.goto(base)
+                    page.locator("#inquiry-actions").wait_for(state="visible")
+                    assert page.locator("#inquiry-choices a").count()==20
+                    assert page.locator("#inquiry-title").inner_text()=="Is blood flow laminar or turbulent?"
+                    page.locator('[data-mode="decompose"]').click()
+                    assert page.locator("#inquiry-output ol li").count()==3
+                    page.locator('[data-mode="connect"]').click()
+                    page.locator("#inquiry-output .compare-action").first.click()
+                    assert page.locator("#comparison-heading").is_visible()
+                    page.locator('[data-inquiry="market"]').click()
+                    page.locator('[data-mode="challenge"]').click()
+                    assert "No physical equivalence" in page.locator("#inquiry-output").inner_text()
+                    assert page.locator("#inquiry-output li a").count()>0
+                    page.locator('[data-mode="reconstruct"]').click()
+                    assert page.locator("#inquiry-output ol li").count()==2
+                    assert page.locator(".impact-source").first.inner_text().startswith("Google Scholar")
                     page.locator("#home-search").fill("why do stock markets crash")
                     page.locator(".search-entry button").click()
                     page.wait_for_url("**/explore/?q=*")
@@ -56,6 +71,9 @@ def main():
                     assert page.locator("#paper-country").input_value()=="Japan"
                     page.goto(base+"ar/")
                     assert page.locator("html").get_attribute("dir")=="rtl"
+                    page.locator("#inquiry-actions").wait_for(state="visible")
+                    assert page.locator("#inquiry-choices a").count()==8
+                    assert page.locator(".impact-source").first.inner_text().startswith("Google Scholar")
                     page.close()
                 browser.close()
             assert not errors,errors

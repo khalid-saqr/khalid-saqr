@@ -51,8 +51,18 @@
         "title": "لماذا قد تكون المحاكاة الدقيقة خاطئة؟",
         "description": "تعتمد صلاحية النموذج على افتراضاته واختبارات مستقلة، لا على الدقة العددية وحدها.",
         "limit": "تختلف اختبارات الصلاحية بين التخصصات.",
-        "page": "/khalid-saqr/ar/connections/model-validity/"
-      }
+        "page": "/khalid-saqr/ar/connections/model-validity/",
+        "mechanisms": [
+          "التحقق الحسابي يختبر حل المعادلات المقصودة.",
+          "التحقق التجريبي يقارن التنبؤات بأدلة مستقلة.",
+          "تعتمد الدقة المطلوبة على غرض الاستخدام."
+        ]
+      },
+      "mechanisms": [
+        "Verification asks whether a model solves the intended equations.",
+        "Validation asks whether its predictions agree with independent evidence.",
+        "The relevant accuracy depends on the intended use."
+      ]
     },
     {
       "key": "cognition",
@@ -99,8 +109,18 @@
         "title": "كيف نفكر مع الذكاء الاصطناعي؟",
         "description": "افصل بين توليد الإجابات والتحقق المستقل والحكم البشري.",
         "limit": "لا تثبت المقالات الشخصية وجود علاقة سببية بفقدان المهارات.",
-        "page": "/khalid-saqr/ar/knowledge/ai-and-critical-thinking/"
-      }
+        "page": "/khalid-saqr/ar/knowledge/ai-and-critical-thinking/",
+        "mechanisms": [
+          "افصل توليد الإجابة عن اختبار ادعاءاتها.",
+          "اكتب تفسيرك الأولي قبل الاعتماد على الآلة.",
+          "اختبره بمصادر مستقلة أو مسائل قابلة للحل."
+        ]
+      },
+      "mechanisms": [
+        "Separate generation of an answer from testing its claims.",
+        "Write a working explanation before relying on AI output.",
+        "Check the explanation against sources or independently solvable examples."
+      ]
     },
     {
       "key": "market",
@@ -148,8 +168,18 @@
         "title": "لماذا تختفي سيولة السوق؟",
         "description": "توضح التغذية الراجعة ومحدودية السعة وعدم الاستقرار أوجه التشابه بين أنظمة مختلفة.",
         "limit": "لا تعني المقارنة تكافؤاً فيزيائياً أو قدرة على التنبؤ بالاستثمار.",
-        "page": "/khalid-saqr/ar/connections/liquidity-and-fluid-flow/"
-      }
+        "page": "/khalid-saqr/ar/connections/liquidity-and-fluid-flow/",
+        "mechanisms": [
+          "يحدد عدد الأوامر المتاحة عمق السوق عند كل سعر.",
+          "قد تتحرك الأسعار بشدة حين يتجاوز الطلب العاجل العمق المتاح.",
+          "قد تضخم التغذية الراجعة وسحب الأوامر حركة الأسعار."
+        ]
+      },
+      "mechanisms": [
+        "Available orders set the depth at different prices.",
+        "When urgent demand exceeds that depth, prices can move sharply.",
+        "Feedback and order withdrawal can amplify price changes."
+      ]
     },
     {
       "key": "blood",
@@ -197,8 +227,18 @@
         "title": "هل تدفق الدم صفحي أم مضطرب؟",
         "description": "تؤثر النبضات وخواص الدم وهندسة الأوعية في صلاحية معايير التدفق المستقر.",
         "limit": "التدفق غير المنتظم والانتقالي والمضطرب ظواهر مختلفة؛ ولا يمكن استنتاج تشخيص طبي.",
-        "page": "/khalid-saqr/ar/knowledge/blood-flow-turbulence/"
-      }
+        "page": "/khalid-saqr/ar/knowledge/blood-flow-turbulence/",
+        "mechanisms": [
+          "تغير النبضات السرعة والضغط خلال دورة القلب.",
+          "تؤثر خواص الدم وهندسة الأوعية في طبيعة التدفق.",
+          "لا يكفي تغير الإشارة بمرور الزمن لإثبات الاضطراب."
+        ]
+      },
+      "mechanisms": [
+        "Pulsation changes velocity and pressure throughout each heartbeat.",
+        "Blood rheology and vessel geometry affect the flow regime.",
+        "A time-varying signal is not by itself proof of turbulence."
+      ]
     },
     {
       "key": "fraud",
@@ -243,8 +283,18 @@
         "title": "ماذا تكشف شبكات الاستشهادات؟",
         "description": "تدعو الأنماط غير المعتادة إلى فحص الأبحاث والأدلة.",
         "limit": "لا تثبت مؤشرات الشبكة وحدها وقوع سوء سلوك.",
-        "page": "/khalid-saqr/ar/knowledge/citation-networks/"
-      }
+        "page": "/khalid-saqr/ar/knowledge/citation-networks/",
+        "mechanisms": [
+          "قد تشير كثافة الاستشهادات غير المعتادة إلى موضوع للفحص.",
+          "راجع الدراسات وسياق الاستشهادات.",
+          "لا تثبت بنية الشبكة وحدها سوء السلوك."
+        ]
+      },
+      "mechanisms": [
+        "Unusual citation concentrations can guide further investigation.",
+        "Inspect the cited and citing papers and their research context.",
+        "Network structure alone cannot establish intent or misconduct."
+      ]
     },
     {
       "key": "paradigm",
@@ -301,8 +351,18 @@
         "title": "كيف تتغير النماذج العلمية؟",
         "description": "يمكن دراسة الخلاف حول النماذج باعتباره مثالاً على فحص الظواهر المخالفة.",
         "limit": "لا يثبت ذلك وقوع ثورة علمية مكتملة.",
-        "page": "/khalid-saqr/ar/connections/scientific-paradigm-shifts/"
-      }
+        "page": "/khalid-saqr/ar/connections/scientific-paradigm-shifts/",
+        "mechanisms": [
+          "قارن المشاهدات بتنبؤات النموذج السائد.",
+          "افحص مدى ثبات الظواهر المخالفة ودور الافتراضات.",
+          "يحتاج البديل المقترح إلى أدلة واختبارات."
+        ]
+      },
+      "mechanisms": [
+        "Compare the observations with what the prevailing model predicts.",
+        "Examine whether anomalies are robust or attributable to assumptions.",
+        "A proposed alternative requires evidence and testing."
+      ]
     },
     {
       "key": "mechanobio",
@@ -349,8 +409,18 @@
         "title": "كيف تؤثر القوى في الخلايا الحية؟",
         "description": "تتيح المقارنة دراسة استجابة الخلايا لقوى القص واقتران الموائع بالأجسام الصلبة.",
         "limit": "لا يمكن إسناد تغيرات التعبير الجيني إلى قوى نظرية دون تجارب.",
-        "page": "/khalid-saqr/ar/connections/mechanobiology/"
-      }
+        "page": "/khalid-saqr/ar/connections/mechanobiology/",
+        "mechanisms": [
+          "تولد حركة الموائع قوى ميكانيكية على الأنسجة.",
+          "يمكن للخلايا الاستجابة للمؤثرات الميكانيكية عبر الإشارات.",
+          "يلزم التجريب لربط قوى محددة باستجابات مقاسة."
+        ]
+      },
+      "mechanisms": [
+        "Fluid motion produces mechanical loading at tissue surfaces.",
+        "Cells can respond to mechanical stimuli through signalling pathways.",
+        "Experiments are needed to link specific forces to measured responses."
+      ]
     },
     {
       "key": "ip",
@@ -399,8 +469,18 @@
         "title": "كيف تتحول الأفكار إلى قيمة اقتصادية؟",
         "description": "يرتبط تقييم البحث بالملكية الفكرية ورأس المال المعرفي.",
         "limit": "القيمة الاقتصادية والصلاحية العلمية والملكية القانونية أمور مختلفة.",
-        "page": "/khalid-saqr/ar/connections/knowledge-capital-ip/"
-      }
+        "page": "/khalid-saqr/ar/connections/knowledge-capital-ip/",
+        "mechanisms": [
+          "يتناول تقييم البحث الأدلة العلمية.",
+          "تتناول الملكية الفكرية الحقوق القانونية.",
+          "تتعلق القيمة التجارية بالاستخدام والطلب والعوامل الاقتصادية."
+        ]
+      },
+      "mechanisms": [
+        "Research evaluation examines the scientific evidence.",
+        "Intellectual property addresses legal rights and ownership.",
+        "Commercial value depends on practical use, demand and other economic conditions."
+      ]
     },
     {
       "key": "measurement",
@@ -442,7 +522,12 @@
           "title": "Resonant spectral cascade in Womersley flow triggered by arterial geometry"
         }
       ],
-      "ar": null
+      "ar": null,
+      "mechanisms": [
+        "Pulsatile signals contain a range of temporal harmonics.",
+        "Sampling can hide variation or produce aliasing.",
+        "Assess which features are preserved before interpreting measurements."
+      ]
     },
     {
       "key": "energy",
@@ -476,7 +561,12 @@
           "title": "Performance analysis of wells turbine blades using the entropy generation minimization method"
         }
       ],
-      "ar": null
+      "ar": null,
+      "mechanisms": [
+        "Conservation of energy does not imply conservation of useful work.",
+        "Exergy depends on a specified reference environment.",
+        "Irreversibility reduces useful-work potential."
+      ]
     },
     {
       "key": "wind",
@@ -513,7 +603,12 @@
           "title": "On the role of surface roughness in the aerodynamic performance and energy conversion of horizontal wind turbine blades: a review"
         }
       ],
-      "ar": null
+      "ar": null,
+      "mechanisms": [
+        "Flow simulations describe aerodynamic behaviour under specified conditions.",
+        "Reduced-order aerodynamic and learning models can combine complementary information.",
+        "Test predictions against appropriate reference data."
+      ]
     },
     {
       "key": "oscillation",
@@ -550,7 +645,12 @@
           "title": "Resonant spectral cascade in Womersley flow triggered by arterial geometry"
         }
       ],
-      "ar": null
+      "ar": null,
+      "mechanisms": [
+        "Ocean waves and arterial pulses impose time-dependent forcing.",
+        "Viscosity and inertia affect oscillatory transport and losses.",
+        "The physical geometry and boundary conditions determine the response."
+      ]
     },
     {
       "key": "scales",
@@ -592,7 +692,12 @@
           "title": "Reproducibility package for bidirectional interscale energy transfer in intracranial blood flow"
         }
       ],
-      "ar": null
+      "ar": null,
+      "mechanisms": [
+        "Turbulent motion contains fluctuations across multiple scales.",
+        "Statistical models describe selected aspects of that motion.",
+        "Energy transfer and spectral behaviour must be evaluated within each flow regime."
+      ]
     },
     {
       "key": "nonlinear",
@@ -628,7 +733,12 @@
           "title": "The organizing principle for nonlinear pulsatile flow"
         }
       ],
-      "ar": null
+      "ar": null,
+      "mechanisms": [
+        "Small perturbations can grow or change flow symmetry.",
+        "Weakly nonlinear models describe amplitudes near specified regimes.",
+        "Their assumptions constrain the patterns they can predict."
+      ]
     },
     {
       "key": "geometry",
@@ -670,7 +780,12 @@
           "title": "Solution dataset for \"Spectral signatures of incipient stenotic and fusiform geometry changes in pulsatile arterial flow\""
         }
       ],
-      "ar": null
+      "ar": null,
+      "mechanisms": [
+        "Boundary shape changes velocity gradients and flow structures.",
+        "Flow behaviour depends on geometry and forcing together.",
+        "Compare mechanisms without assuming that urban and arterial flows are equivalent."
+      ]
     },
     {
       "key": "control",
@@ -708,7 +823,12 @@
           "title": "Passive flow control for aerodynamic performance enhancement of airfoil with its application in Wells turbine – Under oscillating flow condition"
         }
       ],
-      "ar": null
+      "ar": null,
+      "mechanisms": [
+        "Geometry and flow conditioning can alter transport and losses.",
+        "Engineering interventions have different objectives and constraints.",
+        "Assess performance in the specific configuration being studied."
+      ]
     },
     {
       "key": "thermal",
@@ -743,7 +863,12 @@
           "title": "Critical review of thermoelectrics in modern power generation applications"
         }
       ],
-      "ar": null
+      "ar": null,
+      "mechanisms": [
+        "Thermoelectric systems convert a temperature difference into electrical output.",
+        "Phase-change materials store and release heat.",
+        "Conversion efficiency and storage capacity describe different outcomes."
+      ]
     },
     {
       "key": "erosion",
@@ -783,7 +908,12 @@
           "title": "A mathematical model for predicting spray atomization characteristics in an Eulerian-Eulerian framework"
         }
       ],
-      "ar": null
+      "ar": null,
+      "mechanisms": [
+        "Particles are transported by the surrounding fluid.",
+        "Particle impact and surface degradation can change performance.",
+        "Material, particle and operating conditions influence erosion."
+      ]
     },
     {
       "key": "compute",
@@ -824,7 +954,12 @@
           "title": "How xPeerd works"
         }
       ],
-      "ar": null
+      "ar": null,
+      "mechanisms": [
+        "Faster computation can make more detailed simulations feasible.",
+        "Numerical accuracy and physical validity are distinct.",
+        "Reference cases help assess whether an output is reliable."
+      ]
     },
     {
       "key": "law",
@@ -860,7 +995,12 @@
           "title": "How xPeerd works"
         }
       ],
-      "ar": null
+      "ar": null,
+      "mechanisms": [
+        "Text classification can help identify recurring language patterns.",
+        "The categories and evaluation data constrain interpretation.",
+        "Classification does not establish motive."
+      ]
     }
   ],
   "topics": {
