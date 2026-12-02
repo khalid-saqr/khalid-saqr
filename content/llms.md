@@ -262,3 +262,6 @@ Updated 2 December 2026.
 - [Phase-change material capacity versus charging rate](https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/pcm-storage-capacity/): Latent heat can increase storage capacity, but thermal resistance determines how quickly that capacity can be used.
 - [Thermoelectric waste-heat recovery: temperature difference and losses](https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/thermoelectric-heat-recovery/): A temperature difference can drive electrical generation, but heat availability does not determine electrical output by itself.
 - [Particle transport and erosion: why concentration is not sufficient](https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/erosion-particle-transport/): Surface damage in a particle-laden flow depends on the motion and material interaction of particles, not merely on their concentration.
+
+- [Reference note index](https://khalid-saqr.github.io/khalid-saqr/data/reference-notes.json)
+- [Discovery search index](https://khalid-saqr.github.io/khalid-saqr/data/discovery-index.json)

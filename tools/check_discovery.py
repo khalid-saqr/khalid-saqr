@@ -41,5 +41,6 @@ def main():
     assert len(doi["records"])==len({r["doi"].lower() for r in doi["records"]})==sum(bool(p["doi"]) for p in atlas["papers"])
     assert len({(e["source"],e["target"]) for e in doi["edges"]})==len(doi["edges"])
     assert all(e["sourcePublicationId"] in ids for e in doi["edges"])
+    assert all(e["url"] in pages for e in load("data/discovery-index.json")["entries"])
     print(f"Discovery verified: {len(pages)} HTML pages; {len(resources)} research resources; complete guide links.")
 if __name__=="__main__":main()

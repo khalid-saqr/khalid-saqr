@@ -30,3 +30,5 @@ Crossref reference snapshots in graph/crossref/ are source assertions, not indep
 ## Authority-building workflow
 
 Link existing ORCID, institutional biography, author profiles, permitted repository records and book-author profiles to the relevant canonical website resource where you have editing rights. Offer useful calculators and subject resources to educators and researchers who may choose to cite them. Do not buy links, mass-submit to directories, manufacture reviews, or claim backlinks without an independent export. Public book metadata should be reconciled against title pages before publishing excerpts or chapter-level content.
+
+For further private reference reconciliation, run `python tools/reconcile_scopus_references.py /private/MyScopusRecordIncludingCitingReferences.csv --output /private/doi-reconciliation.json`. The optional `--resolve-missing --max-queries 100 --mailto YOUR_EMAIL` queries Crossref for unresolved bibliographies. Review candidates before publishing and retain unresolved references explicitly. The original CSV is not uploaded by this code.
