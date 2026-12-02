@@ -5,11 +5,118 @@
       "@type": "Person",
       "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr",
       "name": "Khalid Saqr",
-      "url": "https://khalid-saqr.github.io/khalid-saqr/",
+      "alternateName": [
+        "Khalid M. Saqr",
+        "Khaled Saqr",
+        "K. Saqr",
+        "K.M. Saqr",
+        "خالد صقر"
+      ],
+      "description": "Khalid Saqr is a computational scientist, systems engineer, author and founder. His research spans fluid dynamics, turbulence, neurovascular haemodynamics, mechanobiology and scientific knowledge systems.",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/biography/",
       "sameAs": [
+        "https://github.com/khalid-saqr",
         "https://orcid.org/0000-0002-3058-2705",
-        "https://ksaqr.medium.com/",
-        "https://www.linkedin.com/in/khalidsaqr"
+        "https://scholar.google.com/citations?hl=en&user=uE0_tFwAAAAJ&view_op=list_works&sortby=pubdate",
+        "https://www.scopus.com/authid/detail.uri?authorId=23567148300",
+        "https://www.researchgate.net/profile/Khalid-Saqr",
+        "https://www.linkedin.com/in/khalidsaqr",
+        "https://www.amazon.com/stores/Khalid-Saqr/author/B0BQH9115V",
+        "https://aasciences.africa/affiliates/54",
+        "https://loop.frontiersin.org/people/1114718/overview"
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ORCID",
+          "value": "0000-0002-3058-2705",
+          "url": "https://orcid.org/0000-0002-3058-2705"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "Google Scholar author ID",
+          "value": "uE0_tFwAAAAJ"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "Scopus Author ID",
+          "value": "23567148300"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "Amazon Author ID",
+          "value": "B0BQH9115V"
+        }
+      ],
+      "knowsAbout": [
+        "Computational fluid dynamics",
+        "Biofluid mechanics",
+        "Neurovascular haemodynamics",
+        "Turbulence",
+        "Mechanobiology",
+        "High-fidelity modelling and simulation",
+        "Scientific publishing",
+        "Knowledge engineering",
+        "Innovation strategy",
+        "Intellectual property"
+      ],
+      "jobTitle": [
+        "Researcher-builder",
+        "Computational fluid dynamics researcher",
+        "Founder"
+      ],
+      "affiliation": [
+        {
+          "@type": "Organization",
+          "name": "KNOWDYN",
+          "url": "https://knowdyn.com"
+        },
+        {
+          "@type": "Organization",
+          "name": "Thomas Kuhn Foundation",
+          "url": "https://thomaskuhnfoundation.org"
+        },
+        {
+          "@type": "Organization",
+          "name": "ScienceWerx",
+          "url": "https://sciencewerx.org"
+        }
+      ],
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Alexandria University"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Universiti Teknologi Malaysia"
+        }
+      ],
+      "hasOccupation": [
+        {
+          "@type": "Occupation",
+          "name": "Computational scientist"
+        },
+        {
+          "@type": "Occupation",
+          "name": "Systems engineer"
+        },
+        {
+          "@type": "Occupation",
+          "name": "Author"
+        }
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPage",
+          "name": "African Academy of Sciences affiliate biography",
+          "url": "https://aasciences.africa/affiliates/54"
+        },
+        {
+          "@type": "WebPage",
+          "name": "Tohoku University historical faculty roster",
+          "url": "https://www.ifs.tohoku.ac.jp/mito/eng/organization.html"
+        }
       ]
     },
     {
@@ -4558,7 +4665,7 @@
     {
       "@type": "DefinedTerm",
       "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/#concept",
-      "name": "When models get the right answer to the wrong question",
+      "name": "Model validation: why accurate simulations and AI answers can still be wrong",
       "description": "Model validity depends on assumptions and independent tests, not precision.",
       "url": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-assumptions"
     },
@@ -4566,7 +4673,7 @@
       "@type": "WebPage",
       "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/#page",
       "url": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/",
-      "name": "When models get the right answer to the wrong question",
+      "name": "Model validation: why accurate simulations and AI answers can still be wrong",
       "description": "How verification, validation and decision adequacy differ in engineering, vascular research and artificial intelligence.",
       "about": {
         "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
@@ -4587,13 +4694,16 @@
         },
         {
           "@id": "https://www.grc.nasa.gov/www/wind/valid/tutorial/verassess.html"
+        },
+        {
+          "@id": "https://www.grc.nasa.gov/www/wind/valid/tutorial/valassess"
         }
       ]
     },
     {
       "@type": "DefinedTerm",
       "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/liquidity-and-fluid-flow/#concept",
-      "name": "Why liquidity vanishes when markets need it most",
+      "name": "Why does market liquidity disappear? The mechanics of a liquidity crisis",
       "description": "Feedback, finite capacity and instability are a useful cross-domain lens.",
       "url": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-market"
     },
@@ -4601,7 +4711,7 @@
       "@type": "WebPage",
       "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/liquidity-and-fluid-flow/#page",
       "url": "https://khalid-saqr.github.io/khalid-saqr/connections/liquidity-and-fluid-flow/",
-      "name": "Why liquidity vanishes when markets need it most",
+      "name": "Why does market liquidity disappear? The mechanics of a liquidity crisis",
       "description": "How finite trading capacity, changing orders and feedback can amplify price movement; what physics can and cannot explain.",
       "about": {
         "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
@@ -4622,6 +4732,9 @@
         },
         {
           "@id": "https://doi.org/10.1038/s41598-020-72309-8"
+        },
+        {
+          "@id": "https://doi.org/10.1093/rfs/hhn098"
         }
       ]
     },
@@ -4670,7 +4783,7 @@
     {
       "@type": "DefinedTerm",
       "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/mechanobiology/#concept",
-      "name": "How mechanical forces become biological signals",
+      "name": "What is mechanotransduction? How mechanical forces change living cells",
       "description": "Compare shear-responsive cells and coupled fluid-solid systems.",
       "url": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-mechanobio"
     },
@@ -4678,7 +4791,7 @@
       "@type": "WebPage",
       "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/mechanobiology/#page",
       "url": "https://khalid-saqr.github.io/khalid-saqr/connections/mechanobiology/",
-      "name": "How mechanical forces become biological signals",
+      "name": "What is mechanotransduction? How mechanical forces change living cells",
       "description": "From arterial flow and gene expression to bone biomechanics: the science of mechanotransduction.",
       "about": {
         "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
@@ -4696,6 +4809,9 @@
         },
         {
           "@id": "https://doi.org/10.1177/14644207221080115"
+        },
+        {
+          "@id": "https://pubmed.ncbi.nlm.nih.gov/34155305/"
         }
       ]
     },
@@ -4801,7 +4917,7 @@
     {
       "@type": "DefinedTerm",
       "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/#concept",
-      "name": "How scientific models break and change",
+      "name": "What is a scientific paradigm shift? Thomas Kuhn, anomalies and evidence",
       "description": "Use the modelling dispute as a case of anomaly assessment, with K-Ontology as a separate research programme.",
       "url": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-paradigm"
     },
@@ -4809,7 +4925,7 @@
       "@type": "WebPage",
       "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/#page",
       "url": "https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/",
-      "name": "How scientific models break and change",
+      "name": "What is a scientific paradigm shift? Thomas Kuhn, anomalies and evidence",
       "description": "Thomas Kuhn, anomalies in scientific models and the challenge of studying scientific change with computational methods.",
       "about": {
         "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
@@ -4839,7 +4955,7 @@
     {
       "@type": "DefinedTerm",
       "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/knowledge-capital-ip/#concept",
-      "name": "How scientific ideas become economic value",
+      "name": "Research commercialisation: how scientific ideas become economic value",
       "description": "Connect research evaluation, intellectual property and knowledge capital.",
       "url": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-ip"
     },
@@ -4847,7 +4963,7 @@
       "@type": "WebPage",
       "@id": "https://khalid-saqr.github.io/khalid-saqr/connections/knowledge-capital-ip/#page",
       "url": "https://khalid-saqr.github.io/khalid-saqr/connections/knowledge-capital-ip/",
-      "name": "How scientific ideas become economic value",
+      "name": "Research commercialisation: how scientific ideas become economic value",
       "description": "How research, intellectual property, evidence and technology transfer connect scientific work to usable capabilities.",
       "about": {
         "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
@@ -4868,6 +4984,9 @@
         },
         {
           "@id": "https://www.wipo.int/technology-transfer/en/"
+        },
+        {
+          "@id": "https://www.wipo.int/en/web/technology-transfer/"
         }
       ]
     },
@@ -4939,7 +5058,7 @@
     {
       "@type": "DefinedTerm",
       "@id": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-cognition",
-      "name": "How to use AI without losing your ability to think",
+      "name": "AI and critical thinking: how to use AI without losing your ability to think",
       "description": "Separate generation from independent verification and human judgement.",
       "url": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-cognition"
     },
@@ -4958,7 +5077,7 @@
     {
       "@type": "DefinedTerm",
       "@id": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-blood",
-      "name": "Is blood flow really turbulent?",
+      "name": "Is blood flow laminar or turbulent?",
       "description": "Pulsation, rheology and geometry motivate tests beyond steady-flow criteria.",
       "url": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-blood"
     },
@@ -4971,7 +5090,7 @@
     {
       "@type": "DefinedTerm",
       "@id": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-fraud",
-      "name": "Can citation networks reveal unreliable science?",
+      "name": "Citation manipulation and research integrity: what can citation networks reveal?",
       "description": "Network anomalies are screening signals; combine review and provenance.",
       "url": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-fraud"
     },
@@ -5046,7 +5165,7 @@
       "@type": "WebPage",
       "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/ai-and-critical-thinking/#page",
       "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/ai-and-critical-thinking/",
-      "name": "How to use AI without losing your ability to think",
+      "name": "AI and critical thinking: how to use AI without losing your ability to think",
       "description": "Separate fluent answers from reliable reasoning. A practical guide to checking claims, exposing assumptions and retaining human judgement.",
       "about": {
         "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
@@ -5064,6 +5183,9 @@
         },
         {
           "@id": "https://doi.org/10.5281/zenodo.21478076"
+        },
+        {
+          "@id": "https://doi.org/10.1145/3706598.3713778"
         }
       ]
     },
@@ -5071,7 +5193,7 @@
       "@type": "WebPage",
       "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/blood-flow-turbulence/#page",
       "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/blood-flow-turbulence/",
-      "name": "Is blood flow really turbulent?",
+      "name": "Is blood flow laminar or turbulent?",
       "description": "Why pulsation, blood rheology and arterial geometry complicate the familiar distinction between laminar and turbulent flow.",
       "about": {
         "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
@@ -5089,6 +5211,9 @@
         },
         {
           "@id": "https://doi.org/10.1063/5.0319995"
+        },
+        {
+          "@id": "https://doi.org/10.1016/j.jtha.2024.09.026"
         }
       ]
     },
@@ -5102,7 +5227,7 @@
       "@type": "WebPage",
       "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/citation-networks/#page",
       "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/citation-networks/",
-      "name": "Can citation networks reveal unreliable science?",
+      "name": "Citation manipulation and research integrity: what can citation networks reveal?",
       "description": "What citation anomalies can reveal about research integrity, and why network signals are not evidence of misconduct by themselves.",
       "about": {
         "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
@@ -5120,6 +5245,15 @@
         },
         {
           "@id": "https://scholarlykitchen.sspnet.org/2025/12/03/guest-post-building-an-intelligence-infrastructure-for-science/"
+        },
+        {
+          "@id": "https://www.wiley.com/publishing/article/editors-and-reviewers/resources/identifying-citation-manipulation"
+        },
+        {
+          "@id": "https://sciencewerx.org/news/peertrust-brings-citation-forensics-to-scientific-due-diligence"
+        },
+        {
+          "@id": "https://xsci.com/preprint/doi/10.66977/xsci.2610.000r"
         }
       ]
     },
@@ -5314,6 +5448,71 @@
       "@id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-scientific-change",
       "name": "Scientific change",
       "url": "https://khalid-saqr.github.io/khalid-saqr/explore/?topic=scientific-change"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.1145/3706598.3713778",
+      "name": "Lee et al. — The Impact of Generative AI on Critical Thinking (CHI 2025)",
+      "url": "https://doi.org/10.1145/3706598.3713778"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.1016/j.jtha.2024.09.026",
+      "name": "ISTH SSC Subcommittee on Biorheology — Recommendations for defining disturbed flow (2025)",
+      "url": "https://doi.org/10.1016/j.jtha.2024.09.026"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.1093/rfs/hhn098",
+      "name": "Brunnermeier and Pedersen — Market Liquidity and Funding Liquidity (2009)",
+      "url": "https://doi.org/10.1093/rfs/hhn098"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.grc.nasa.gov/www/wind/valid/tutorial/valassess",
+      "name": "NASA — Validation assessment",
+      "url": "https://www.grc.nasa.gov/www/wind/valid/tutorial/valassess"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wiley.com/publishing/article/editors-and-reviewers/resources/identifying-citation-manipulation",
+      "name": "Wiley — Identifying citation manipulation",
+      "url": "https://www.wiley.com/publishing/article/editors-and-reviewers/resources/identifying-citation-manipulation"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://sciencewerx.org/news/peertrust-brings-citation-forensics-to-scientific-due-diligence",
+      "name": "ScienceWerx — PeerTrust brings citation forensics to scientific due diligence",
+      "url": "https://sciencewerx.org/news/peertrust-brings-citation-forensics-to-scientific-due-diligence"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://xsci.com/preprint/doi/10.66977/xsci.2610.000r",
+      "name": "Ali et al. — PeerTrust Finds Elevated Citation-Forensic Profiles in Recent Highly Cited Research",
+      "url": "https://xsci.com/preprint/doi/10.66977/xsci.2610.000r"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://pubmed.ncbi.nlm.nih.gov/34155305/",
+      "name": "Integration of substrate- and flow-derived stresses in endothelial cell mechanobiology (2021)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34155305/"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wipo.int/en/web/technology-transfer/",
+      "name": "WIPO — Knowledge and Technology Transfer",
+      "url": "https://www.wipo.int/en/web/technology-transfer/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/biography/#profile",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/biography/",
+      "name": "Khalid Saqr — Biography",
+      "mainEntity": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+      },
+      "dateModified": "2026-12-02"
     }
   ]
 }

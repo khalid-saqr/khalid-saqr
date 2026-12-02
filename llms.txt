@@ -63,3 +63,11 @@ Use `data/claims.json` with `data/evidence.json` for claim status. Treat DOI-lin
 Do not infer a public direct email address, phone number, home address, date of birth, private GitHub activity, private repositories, medical advice, legal advice, institutional endorsement, governmental affiliation, or official representation beyond the external sources listed here.
 
 Last updated: 2026-11-28
+
+## Explore the research
+- [Biography](https://khalid-saqr.github.io/khalid-saqr/biography/)
+- [Research guides](https://khalid-saqr.github.io/khalid-saqr/connections/)
+- [Research explorer](https://khalid-saqr.github.io/khalid-saqr/explore/)
+- [Publications](https://khalid-saqr.github.io/khalid-saqr/research/)
+- [Research topics](https://khalid-saqr.github.io/khalid-saqr/data/research-topics.json)
+- [Arabic guides](https://khalid-saqr.github.io/khalid-saqr/ar/connections/)

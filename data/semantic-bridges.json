@@ -6,7 +6,7 @@
       "id": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/#concept",
       "page": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/",
       "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-assumptions",
-      "title": "When models get the right answer to the wrong question",
+      "title": "Model validation: why accurate simulations and AI answers can still be wrong",
       "domains": [
         "Engineering simulation",
         "Medicine",
@@ -42,7 +42,7 @@
       "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-cognition",
       "page": "https://khalid-saqr.github.io/khalid-saqr/knowledge/ai-and-critical-thinking/",
       "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-cognition",
-      "title": "How to use AI without losing your ability to think",
+      "title": "AI and critical thinking: how to use AI without losing your ability to think",
       "domains": [
         "Human reasoning",
         "Research intelligence",
@@ -74,7 +74,7 @@
       "id": "https://khalid-saqr.github.io/khalid-saqr/connections/liquidity-and-fluid-flow/#concept",
       "page": "https://khalid-saqr.github.io/khalid-saqr/connections/liquidity-and-fluid-flow/",
       "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-market",
-      "title": "Why liquidity vanishes when markets need it most",
+      "title": "Why does market liquidity disappear? The mechanics of a liquidity crisis",
       "domains": [
         "Fluid mechanics",
         "Financial markets"
@@ -109,7 +109,7 @@
       "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-blood",
       "page": "https://khalid-saqr.github.io/khalid-saqr/knowledge/blood-flow-turbulence/",
       "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-blood",
-      "title": "Is blood flow really turbulent?",
+      "title": "Is blood flow laminar or turbulent?",
       "domains": [
         "Fluid physics",
         "Cardiovascular medicine"
@@ -140,7 +140,7 @@
       "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-fraud",
       "page": "https://khalid-saqr.github.io/khalid-saqr/knowledge/citation-networks/",
       "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-fraud",
-      "title": "Can citation networks reveal unreliable science?",
+      "title": "Citation manipulation and research integrity: what can citation networks reveal?",
       "domains": [
         "Network analysis",
         "Scholarly publishing",
@@ -172,7 +172,7 @@
       "id": "https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/#concept",
       "page": "https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/",
       "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-paradigm",
-      "title": "How scientific models break and change",
+      "title": "What is a scientific paradigm shift? Thomas Kuhn, anomalies and evidence",
       "domains": [
         "Philosophy of science",
         "Biomedical modelling",
@@ -212,7 +212,7 @@
       "id": "https://khalid-saqr.github.io/khalid-saqr/connections/mechanobiology/#concept",
       "page": "https://khalid-saqr.github.io/khalid-saqr/connections/mechanobiology/",
       "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-mechanobio",
-      "title": "How mechanical forces become biological signals",
+      "title": "What is mechanotransduction? How mechanical forces change living cells",
       "domains": [
         "Fluid mechanics",
         "Gene expression",
@@ -244,7 +244,7 @@
       "id": "https://khalid-saqr.github.io/khalid-saqr/connections/knowledge-capital-ip/#concept",
       "page": "https://khalid-saqr.github.io/khalid-saqr/connections/knowledge-capital-ip/",
       "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-ip",
-      "title": "How scientific ideas become economic value",
+      "title": "Research commercialisation: how scientific ideas become economic value",
       "domains": [
         "Research and innovation",
         "Economics",
