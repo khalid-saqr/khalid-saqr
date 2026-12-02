@@ -21,6 +21,6 @@ def main():
     for p in ["index.html","ar/index.html","assets/js/inquiry.js"]:
         s=(ROOT/p).read_text(encoding="utf-8")
         assert "Pause rotation" not in s and "Resume rotation" not in s,p
-    assert "delay=2000" in (ROOT/"assets/js/inquiry.js").read_text()
+    assert "delay=3000" in (ROOT/"assets/js/inquiry.js").read_text()
     print(f"Discovery verified: {len(pages)} HTML pages; {len(resources)} research resources; complete guide links.")
 if __name__=="__main__":main()

@@ -91,29 +91,29 @@ def main():
                 rotation_page.locator("#inquiry-rotation").wait_for(state="visible")
                 initial=rotation_page.locator("#inquiry-title").inner_text()
                 rotation_page.wait_for_function("document.querySelector('#inquiry-rotation').dataset.state==='running'")
-                rotation_page.clock.fast_forward(2001)
+                rotation_page.clock.fast_forward(3001)
                 second=rotation_page.locator("#inquiry-title").inner_text()
                 assert second!=initial,"autonomous question did not change"
                 assert rotation_page.locator("#field-trail button").count()==1,"automatic rotation polluted inquiry history"
                 rotation_page.locator("#inquiry-title").hover()
-                rotation_page.clock.fast_forward(4000)
+                rotation_page.clock.fast_forward(6000)
                 assert rotation_page.locator("#inquiry-title").inner_text()==second,"rotation while hovering"
                 rotation_page.mouse.move(0,0)
-                rotation_page.clock.fast_forward(2001)
+                rotation_page.clock.fast_forward(3001)
                 third=rotation_page.locator("#inquiry-title").inner_text()
                 assert third not in (initial,second),"question repeated before full cycle"
                 rotation_page.locator("#rotation-toggle").click()
                 rotation_page.mouse.move(0,0)
-                rotation_page.clock.fast_forward(4000)
+                rotation_page.clock.fast_forward(6000)
                 assert rotation_page.locator("#inquiry-title").inner_text()==third,"pause failed"
                 rotation_page.locator("#rotation-toggle").click()
                 rotation_page.mouse.move(0,0)
-                rotation_page.clock.fast_forward(2001)
+                rotation_page.clock.fast_forward(3001)
                 fourth=rotation_page.locator("#inquiry-title").inner_text()
                 assert fourth not in (initial,second,third),"resume failed"
                 rotation_page.locator('[data-mode="challenge"]').click()
                 rotation_page.mouse.move(0,0)
-                rotation_page.clock.fast_forward(4000)
+                rotation_page.clock.fast_forward(6000)
                 assert rotation_page.locator("#inquiry-title").inner_text()==fourth,"active inquiry was interrupted"
                 assert rotation_page.locator("#inquiry-rotation").get_attribute("data-state")=="paused"
                 rotation_page.locator("#rotation-next").click()
@@ -126,7 +126,7 @@ def main():
                 reduced_page.locator("#inquiry-rotation").wait_for(state="visible")
                 assert reduced_page.locator("#inquiry-rotation").get_attribute("data-state")=="paused"
                 first_ar=reduced_page.locator("#inquiry-title").inner_text()
-                reduced_page.clock.fast_forward(4000)
+                reduced_page.clock.fast_forward(6000)
                 assert reduced_page.locator("#inquiry-title").inner_text()==first_ar
                 reduced_page.locator("#rotation-next").click()
                 assert reduced_page.locator("#inquiry-title").inner_text()!=first_ar
