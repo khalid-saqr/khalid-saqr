@@ -21,14 +21,14 @@ Computational scientist, systems engineer, author and founder. His work connects
 
 ## Research guides
 - [Is blood flow laminar or turbulent?](https://khalid-saqr.github.io/khalid-saqr/knowledge/blood-flow-turbulence/): Why pulsation, blood rheology and arterial geometry complicate the familiar distinction between laminar and turbulent flow.
-- [When a measurement hides the dynamics](https://khalid-saqr.github.io/khalid-saqr/knowledge/womersley-flow/): Harmonic observability and pulse aliasing motivate checking what information measurements preserve.
+- [What is Womersley flow?](https://khalid-saqr.github.io/khalid-saqr/knowledge/womersley-flow/): Pulsatile flow physics, the Womersley number, anisotropy and arterial spectral redistribution.
 - [هل تدفق الدم صفحي أم مضطرب؟](https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/blood-flow-turbulence/): تؤثر النبضات وخواص الدم وهندسة الأوعية في صلاحية معايير التدفق المستقر.
 - [ما هو تدفق وومرسلي؟](https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/womersley-flow/)
 - [Computational fluid dynamics of intracranial aneurysms](https://khalid-saqr.github.io/khalid-saqr/knowledge/intracranial-aneurysm-cfd/)
-- [Why flow control works by changing structure](https://khalid-saqr.github.io/khalid-saqr/knowledge/wells-turbine-wave-energy/): Flow conditioning and geometry are design levers for performance.
+- [Wells turbines and wave energy](https://khalid-saqr.github.io/khalid-saqr/knowledge/wells-turbine-wave-energy/): Flow conditioning and geometry are design levers for performance.
 - [Phase change materials for buildings](https://khalid-saqr.github.io/khalid-saqr/knowledge/phase-change-materials-buildings/)
-- [How heat becomes a resource instead of a loss](https://khalid-saqr.github.io/khalid-saqr/knowledge/thermoelectric-waste-heat-recovery/): Convert or store heat using thermoelectric or latent-heat mechanisms.
-- [How small disturbances create new flow patterns](https://khalid-saqr.github.io/khalid-saqr/knowledge/nonlinear-pulsatile-flow/): Weakly nonlinear compliant-flow models connect amplitude equations and symmetry breaking.
+- [Thermoelectric waste heat recovery](https://khalid-saqr.github.io/khalid-saqr/knowledge/thermoelectric-waste-heat-recovery/): Convert or store heat using thermoelectric or latent-heat mechanisms.
+- [Nonlinear pulsatile flow and steady streaming](https://khalid-saqr.github.io/khalid-saqr/knowledge/nonlinear-pulsatile-flow/): Weakly nonlinear compliant-flow models connect amplitude equations and symmetry breaking.
 - [What ocean waves and arterial pulses share](https://khalid-saqr.github.io/khalid-saqr/connections/oscillatory-flow/): Unsteady forcing changes transport and losses across both systems.
 - [Model validation: why accurate simulations and AI answers can still be wrong](https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/): How verification, validation and decision adequacy differ in engineering, vascular research and artificial intelligence.
 - [Why does market liquidity disappear? The mechanics of a liquidity crisis](https://khalid-saqr.github.io/khalid-saqr/connections/liquidity-and-fluid-flow/): How finite trading capacity, changing orders and feedback can amplify price movement; what physics can and cannot explain.
@@ -40,7 +40,7 @@ Computational scientist, systems engineer, author and founder. His work connects
 - [Research commercialisation: how scientific ideas become economic value](https://khalid-saqr.github.io/khalid-saqr/connections/knowledge-capital-ip/): How research, intellectual property, evidence and technology transfer connect scientific work to usable capabilities.
 - [How language analysis reveals hidden patterns in institutions](https://khalid-saqr.github.io/khalid-saqr/connections/computational-language-evidence/): Text classification supports interpretation of judicial and scientific discourse.
 - [كيف تؤثر القوى في الخلايا الحية؟](https://khalid-saqr.github.io/khalid-saqr/ar/connections/mechanobiology/): تتيح المقارنة دراسة استجابة الخلايا لقوى القص واقتران الموائع بالأجسام الصلبة.
-- [Wind energy ai](https://khalid-saqr.github.io/khalid-saqr/ar/connections/wind-energy-ai/)
+- [كيف يحسن الذكاء الاصطناعي وديناميكا الموائع أداء توربينات الرياح؟](https://khalid-saqr.github.io/khalid-saqr/ar/connections/wind-energy-ai/)
 - [كيف تتغير النماذج العلمية؟](https://khalid-saqr.github.io/khalid-saqr/ar/connections/scientific-paradigm-shifts/): يمكن دراسة الخلاف حول النماذج باعتباره مثالاً على فحص الظواهر المخالفة.
 - [AI and critical thinking: how to use AI without losing your ability to think](https://khalid-saqr.github.io/khalid-saqr/knowledge/ai-and-critical-thinking/): Separate fluent answers from reliable reasoning. A practical guide to checking claims, exposing assumptions and retaining human judgement.
 - [Citation manipulation and research integrity: what can citation networks reveal?](https://khalid-saqr.github.io/khalid-saqr/knowledge/citation-networks/): What citation anomalies can reveal about research integrity, and why network signals are not evidence of misconduct by themselves.
