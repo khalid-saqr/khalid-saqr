@@ -19,7 +19,7 @@ body.edition:is(.scientific-home,.scientific-guide,.scientific-observatory) .wor
 .scientific-home .atlas-stage{background:#f5f5f2;min-height:520px}
 .scientific-home .atlas-orbit svg{color:#1746a2}
 .scientific-home .atlas-question{background:rgba(245,245,242,.95);border:1px solid #d0d4d9;padding:24px}
-.scientific-home .atlas-question h1{color:var(--ink);font-family:var(--sans);font-weight:650;letter-spacing:-.05em;font-size:clamp(1.8rem,3vw,3rem)}
+.scientific-home .atlas-question h2{color:var(--ink);font-family:var(--sans);font-weight:650;letter-spacing:-.05em;font-size:clamp(1.8rem,3vw,3rem)}
 .scientific-home .atlas-current,.scientific-home .atlas-question p{color:var(--muted)}
 .scientific-home .atlas-read{background:#1746a2;color:white!important;border-radius:2px}
 .scientific-home .atlas-read:hover{background:#10347e}
@@ -67,8 +67,10 @@ body.edition:is(.scientific-home,.scientific-guide,.scientific-observatory) .wor
 .reading-depth a{border:1px solid #8295b2;padding:9px 12px;text-decoration:underline;color:#1746a2}
 .scientific-guide .guide-field{font-family:var(--sans)}
 .scientific-observatory .semantic-field{margin-top:0}
-html[lang=ar] .scientific-home .atlas-intro,html[lang=ar] .scientific-home .atlas-question h1,html[lang=ar] .scientific-guide .article-head h1{letter-spacing:0;line-height:1.45}
+html[lang=ar] .scientific-home .atlas-intro,html[lang=ar] .scientific-home .atlas-question h2,html[lang=ar] .scientific-guide .article-head h1{letter-spacing:0;line-height:1.45}
 html[lang=ar] .scientific-guide .prose{font-family:"Noto Naskh Arabic",Tahoma,serif}
 @media(max-width:740px){.scientific-home .atlas-top,.semantic-layout{grid-template-columns:1fr}.scientific-home .atlas-stage{min-height:0}.scientific-home .atlas-workspace{min-height:0}.scientific-home .atlas-path{border-inline-start:0;border-top:1px solid var(--line)}.scientific-home .atlas-intro{max-width:none}.semantic-inspector{border-inline-start:0;border-top:1px solid #d0d4d9;padding:15px 0 0}.semantic-field{padding-block:18px}.semantic-toolbar label{flex-basis:120px}}
 
 .scientific-home .atlas-footer,.scientific-home .site-footer{background:#101318;color:#f5f5f2}.scientific-home .site-footer :is(a,p){color:#f5f5f2}.scientific-home .atlas-orbit{opacity:1}.scientific-home .atlas-question{box-shadow:none}.scientific-home .atlas-path h2{font-family:var(--sans);font-weight:600;letter-spacing:-.035em}.semantic-field [hidden]{display:none!important}.semantic-map>div{display:flex;flex-wrap:wrap;gap:2px;padding:8px}.semantic-map button{max-width:100%;overflow-wrap:anywhere;font-size:.78rem;line-height:1.4}.semantic-inspector a{overflow-wrap:anywhere}.scientific-home .atlas-library .reading-list h3 a{color:#1746a2;text-decoration:underline}.scientific-home .atlas-library .reading-list article p,.scientific-home .atlas-library .human-identity{color:#525b66}.scientific-guide .lab,.scientific-guide .author-panel{border-radius:0}.scientific-observatory .atlas-explore-rail button[aria-pressed=true]{background:#e4eaf5;color:#1746a2}.scientific-observatory .atlas-explore-rail button{color:#1746a2}.scientific-observatory .subject-tag{background:#eef2f8;color:#1746a2;border-color:#a7b8d2}.scientific-observatory .explorer-record h3 a{text-decoration:underline}.scientific-home .atlas-search input:focus-visible{outline:2px solid #1746a2;outline-offset:0}
+
+.scientific-home .atlas-identity{font:700 clamp(2.6rem,5.5vw,5.1rem)/1.05 var(--sans);letter-spacing:-.055em;color:#17191c;margin:0 0 16px;overflow-wrap:anywhere}.scientific-home .atlas-intro{font:500 clamp(1.1rem,2vw,1.65rem)/1.35 var(--sans);letter-spacing:-.025em;max-width:37ch;color:#525b66;margin:0}.scientific-home .atlas-question h2{margin:0 0 14px;line-height:1.12}.scientific-home .atlas-identity::after{content:"";display:block;width:48px;height:3px;background:#1746a2;margin-block-start:16px}html[lang=ar] .scientific-home .atlas-identity{letter-spacing:normal;line-height:1.35}

@@ -25,6 +25,9 @@ def main():
                     for path in ["","connections/","explore/","research/","biography/","works/","ar/","ar/connections/","knowledge/ai-and-critical-thinking/","knowledge/blood-flow-turbulence/","connections/liquidity-and-fluid-flow/","knowledge/citation-networks/"]:
                         page.goto(base+path)
                         assert page.locator("h1").count()==1,path
+                        if path in ("","ar/"):
+                            assert page.locator("h1").inner_text()==("خالد صقر" if path=="ar/" else "Khalid Saqr")
+                            assert page.locator("h2#inquiry-title").count()==1
                         size=page.evaluate("({w:document.documentElement.scrollWidth,client:document.documentElement.clientWidth})")
                         assert size["w"]<=size["client"]+2,(path,width,size)
                         results.append({"page":path,"width":width,"overflow":False})
