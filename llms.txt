@@ -207,3 +207,6 @@ Updated 2 December 2026.
 - [Wind power calculator](https://khalid-saqr.github.io/khalid-saqr/tools/calculators/wind-power/): Estimate power available in a wind stream and idealized rotor power for a specified coefficient.
 - [Sensible and latent heat storage calculator](https://khalid-saqr.github.io/khalid-saqr/tools/calculators/thermal-storage/): Estimate a simple single-transition thermal-storage capacity.
 - [Scientific and intellectual calculators](https://khalid-saqr.github.io/khalid-saqr/tools/calculators/): Interactive educational tools for fluid mechanics, energy, computation, research networks and financial mechanics.
+
+## Publisher-deposited DOI literature graph
+- [Crossref DOI reference network](https://khalid-saqr.github.io/khalid-saqr/graph/doi-references.json): 71 DOI publications queried, 58 with references deposited, 2164 distinct directed DOI links, 1730 unique external DOI identifiers. Metadata assertions are not independently verified citations; the network does not include complete incoming citing documents.
