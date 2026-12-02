@@ -5,13 +5,13 @@ const link=(text,url)=>{const a=node("a",text);a.href=url;return a;};
 const safe=u=>{try{const x=new URL(u,location.href);return x.protocol==="https:"||x.origin===location.origin;}catch{return false;}};
 fetch("/khalid-saqr/data/inquiry.json").then(r=>{if(!r.ok)throw Error("Research unavailable");return r.json();}).then(data=>{
 const entries=data.entries.filter(e=>!ar||e.ar),byKey=new Map(entries.map(e=>[e.key,e]));let current=entries[Math.floor(Math.random()*entries.length)],mode="observe",trail=[current.key],comparison=null;
-const host=$("inquiry"),rotation=$("inquiry-rotation"),toggle=$("rotation-toggle"),next=$("rotation-next"),status=$("rotation-status"),reduced=matchMedia("(prefers-reduced-motion: reduce)"),delay=18000;
+const host=$("inquiry"),rotation=$("inquiry-rotation"),toggle=$("rotation-toggle"),next=$("rotation-next"),status=$("rotation-status"),reduced=matchMedia("(prefers-reduced-motion: reduce)"),delay=2000;
 let running=!reduced.matches,hovering=false,inView=true,timer=null,seen=new Set([current.key]),explicitPause=false;
 const rotationControl=el=>!!el?.closest?.("#inquiry-rotation");
 function focusBlocks(){return host.contains(document.activeElement)&&!rotationControl(document.activeElement);}
 function canRotate(){return running&&!hovering&&!focusBlocks()&&inView&&!document.hidden&&!$("question-index").open;}
 function updateRotation(){clearTimeout(timer);timer=null;toggle.textContent=running?L("Pause rotation","أوقف التجدد"):L("Resume rotation","استأنف التجدد");
-status.textContent=!running?L("Question held for reading","السؤال ثابت للقراءة"):canRotate()?L("A new question every 18 seconds","يتجدد السؤال كل 18 ثانية"):L("Rotation temporarily held","التجدد متوقف مؤقتاً");
+status.textContent=!running?L("Question held for reading","السؤال ثابت للقراءة"):canRotate()?L("A new question every 2 seconds","يتجدد السؤال كل ثانيتين"):L("Rotation temporarily held","التجدد متوقف مؤقتاً");
 rotation.dataset.state=canRotate()?"running":running?"held":"paused";out.setAttribute("aria-live",canRotate()?"off":"polite");
 if(canRotate())timer=setTimeout(()=>{if(canRotate())advance(false);else updateRotation();},delay);}
 function hold(){running=false;explicitPause=true;updateRotation();}
