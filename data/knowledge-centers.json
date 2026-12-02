@@ -1,0 +1,286 @@
+{
+  "centers": [
+    {
+      "slug": "blood-flow",
+      "name": "Blood flow physics",
+      "ar": "فيزياء تدفق الدم",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/blood-flow/",
+      "topics": [
+        "vascular-haemodynamics",
+        "oscillatory-and-pulsatile-transport",
+        "shear-and-viscosity"
+      ],
+      "questions": [
+        "blood",
+        "measurement",
+        "geometry",
+        "oscillation"
+      ],
+      "tools": [
+        "reynolds",
+        "womersley",
+        "wall-shear"
+      ],
+      "arUrl": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/blood-flow/"
+    },
+    {
+      "slug": "turbulence",
+      "name": "Turbulence and energy transfer",
+      "ar": "الاضطراب وانتقال الطاقة",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/turbulence/",
+      "topics": [
+        "vorticity-and-turbulence",
+        "spectral-and-multiscale-transfer",
+        "fluid-mechanics"
+      ],
+      "questions": [
+        "scales",
+        "blood",
+        "control"
+      ],
+      "tools": [
+        "reynolds",
+        "kolmogorov"
+      ],
+      "arUrl": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/turbulence/"
+    },
+    {
+      "slug": "mathematical-modelling",
+      "name": "Mathematical modelling and nonlinear dynamics",
+      "ar": "النمذجة الرياضية والديناميات اللاخطية",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/mathematical-modelling/",
+      "topics": [
+        "nonlinear-dynamics-and-instability",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "fluid-structure-interaction"
+      ],
+      "questions": [
+        "nonlinear",
+        "measurement",
+        "geometry"
+      ],
+      "tools": [
+        "womersley",
+        "sampling",
+        "oscillator"
+      ],
+      "arUrl": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/mathematical-modelling/"
+    },
+    {
+      "slug": "computational-science",
+      "name": "Computational science and model validation",
+      "ar": "الحوسبة العلمية والتحقق من النماذج",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/computational-science/",
+      "topics": [
+        "computational-modelling",
+        "verification-and-validation",
+        "high-performance-computing"
+      ],
+      "questions": [
+        "assumptions",
+        "compute",
+        "wind"
+      ],
+      "tools": [
+        "grid-convergence",
+        "speedup"
+      ],
+      "arUrl": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/computational-science/"
+    },
+    {
+      "slug": "mechanobiology",
+      "name": "Mechanobiology and cellular forces",
+      "ar": "الميكانيكا الحيوية والقوى الخلوية",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/mechanobiology/",
+      "topics": [
+        "mechanobiology",
+        "shear-and-viscosity",
+        "fluid-structure-interaction"
+      ],
+      "questions": [
+        "mechanobio",
+        "blood"
+      ],
+      "tools": [
+        "wall-shear"
+      ],
+      "arUrl": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/mechanobiology/"
+    },
+    {
+      "slug": "artificial-intelligence",
+      "name": "Artificial intelligence and human reasoning",
+      "ar": "الذكاء الاصطناعي والتفكير البشري",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/artificial-intelligence/",
+      "topics": [
+        "machine-learning-and-language-models",
+        "human-agency-and-cognition",
+        "verification-and-validation"
+      ],
+      "questions": [
+        "cognition",
+        "assumptions",
+        "compute",
+        "law"
+      ],
+      "tools": [
+        "classification"
+      ],
+      "arUrl": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/artificial-intelligence/"
+    },
+    {
+      "slug": "financial-mechanics",
+      "name": "Financial mechanics and market liquidity",
+      "ar": "ميكانيكا الأسواق والسيولة المالية",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/financial-mechanics/",
+      "topics": [
+        "financial-dynamics",
+        "nonlinear-dynamics-and-instability"
+      ],
+      "questions": [
+        "market"
+      ],
+      "tools": [
+        "market-depth"
+      ],
+      "arUrl": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/financial-mechanics/"
+    },
+    {
+      "slug": "philosophy-of-science",
+      "name": "Philosophy of science and paradigm change",
+      "ar": "فلسفة العلم وتغير النماذج",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/philosophy-of-science/",
+      "topics": [
+        "scientific-change",
+        "model-assumptions-and-closure",
+        "verification-and-validation"
+      ],
+      "questions": [
+        "paradigm",
+        "assumptions",
+        "fraud"
+      ],
+      "tools": [],
+      "arUrl": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/philosophy-of-science/"
+    },
+    {
+      "slug": "research-intelligence",
+      "name": "Research intelligence and scientific integrity",
+      "ar": "ذكاء البحث العلمي والنزاهة",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/research-intelligence/",
+      "topics": [
+        "research-intelligence",
+        "verification-and-validation",
+        "scientific-change"
+      ],
+      "questions": [
+        "fraud",
+        "law",
+        "assumptions"
+      ],
+      "tools": [
+        "classification",
+        "citation-overlap"
+      ],
+      "arUrl": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/research-intelligence/"
+    },
+    {
+      "slug": "knowledge-economics",
+      "name": "Knowledge capital and intellectual property",
+      "ar": "رأس المال المعرفي والملكية الفكرية",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/knowledge-economics/",
+      "topics": [
+        "knowledge-capital-and-innovation",
+        "research-intelligence"
+      ],
+      "questions": [
+        "ip",
+        "cognition"
+      ],
+      "tools": [],
+      "arUrl": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/knowledge-economics/"
+    },
+    {
+      "slug": "energy-engineering",
+      "name": "Energy engineering and thermodynamics",
+      "ar": "هندسة الطاقة والديناميكا الحرارية",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/energy-engineering/",
+      "topics": [
+        "energy-conversion",
+        "entropy-and-exergy",
+        "heat-transfer-and-storage",
+        "wind-and-wave-engineering",
+        "combustion-and-emissions",
+        "particle-transport-and-erosion"
+      ],
+      "questions": [
+        "energy",
+        "wind",
+        "thermal",
+        "control",
+        "erosion",
+        "oscillation"
+      ],
+      "tools": [
+        "exergy",
+        "wind-power",
+        "thermal-storage"
+      ],
+      "arUrl": "https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/centers/energy-engineering/"
+    }
+  ],
+  "books": [
+    {
+      "title": "Innovation Fast Forward: Mining Human Ingenuity for Knowledge Capital",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/works/innovation-fast-forward/",
+      "subjects": [
+        "knowledge-economics"
+      ]
+    },
+    {
+      "title": "Knowledge Sentinels: Intellectual Property Guide for Academics",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/works/knowledge-sentinels/",
+      "subjects": [
+        "knowledge-economics"
+      ]
+    },
+    {
+      "title": "Turbulent Vortex Flames: Aerodynamics and Thermochemistry of Turbulent Confined Vortex Flames",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/works/turbulent-vortex-flames/",
+      "subjects": [
+        "turbulence",
+        "energy-engineering"
+      ]
+    },
+    {
+      "title": "Self-debug Your Mind: It Takes Courage and AI",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/works/self-debug-your-mind/",
+      "subjects": [
+        "artificial-intelligence"
+      ]
+    },
+    {
+      "title": "AllMind Society",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/works/allmind-society/",
+      "subjects": [
+        "artificial-intelligence",
+        "knowledge-economics"
+      ]
+    },
+    {
+      "title": "Kinetic Markets: Financial Mechanics of Liquidity, Volatility, and Risk",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/works/kinetic-markets/",
+      "subjects": [
+        "financial-mechanics"
+      ]
+    },
+    {
+      "title": "Adjoint Thinking: How to Think with Machines Without Losing Your Mind",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/works/adjoint-thinking/",
+      "subjects": [
+        "artificial-intelligence",
+        "computational-science"
+      ]
+    }
+  ]
+}

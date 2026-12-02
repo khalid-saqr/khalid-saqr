@@ -1,0 +1,1346 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/blood-flow/#subject",
+      "name": "Blood flow physics",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/blood-flow/",
+      "alternateName": "فيزياء تدفق الدم"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/turbulence/#subject",
+      "name": "Turbulence and energy transfer",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/turbulence/",
+      "alternateName": "الاضطراب وانتقال الطاقة"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/mathematical-modelling/#subject",
+      "name": "Mathematical modelling and nonlinear dynamics",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/mathematical-modelling/",
+      "alternateName": "النمذجة الرياضية والديناميات اللاخطية"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/computational-science/#subject",
+      "name": "Computational science and model validation",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/computational-science/",
+      "alternateName": "الحوسبة العلمية والتحقق من النماذج"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/mechanobiology/#subject",
+      "name": "Mechanobiology and cellular forces",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/mechanobiology/",
+      "alternateName": "الميكانيكا الحيوية والقوى الخلوية"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/artificial-intelligence/#subject",
+      "name": "Artificial intelligence and human reasoning",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/artificial-intelligence/",
+      "alternateName": "الذكاء الاصطناعي والتفكير البشري"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/financial-mechanics/#subject",
+      "name": "Financial mechanics and market liquidity",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/financial-mechanics/",
+      "alternateName": "ميكانيكا الأسواق والسيولة المالية"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/philosophy-of-science/#subject",
+      "name": "Philosophy of science and paradigm change",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/philosophy-of-science/",
+      "alternateName": "فلسفة العلم وتغير النماذج"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/research-intelligence/#subject",
+      "name": "Research intelligence and scientific integrity",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/research-intelligence/",
+      "alternateName": "ذكاء البحث العلمي والنزاهة"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/knowledge-economics/#subject",
+      "name": "Knowledge capital and intellectual property",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/knowledge-economics/",
+      "alternateName": "رأس المال المعرفي والملكية الفكرية"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/energy-engineering/#subject",
+      "name": "Energy engineering and thermodynamics",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/energy-engineering/",
+      "alternateName": "هندسة الطاقة والديناميكا الحرارية"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.amazon.com/dp/B0CMK5QNW5",
+      "name": "Innovation Fast Forward: Mining Human Ingenuity for Knowledge Capital",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+      },
+      "url": "https://www.amazon.com/dp/B0CMK5QNW5",
+      "datePublished": "2023",
+      "isbn": "9798853630239",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ASIN",
+        "value": "B0CMK5QNW5"
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/works/knowledge-sentinels/#book",
+      "name": "Knowledge Sentinels: Intellectual Property Guide for Academics",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+      },
+      "url": "https://books.google.com/books/about/Knowledge_Sentinels.html?id=y8LhEAAAQBAJ",
+      "datePublished": "2023",
+      "publisher": {
+        "@type": "Organization",
+        "name": "KNOWDYN Laboratory"
+      },
+      "isbn": "9798854297295"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/works/turbulent-vortex-flames/#book",
+      "name": "Turbulent Vortex Flames: Aerodynamics and Thermochemistry of Turbulent Confined Vortex Flames",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+      },
+      "url": "https://khalid-saqr.github.io/khalid-saqr/works/turbulent-vortex-flames/",
+      "datePublished": "2011",
+      "publisher": {
+        "@type": "Organization",
+        "name": "LAP LAMBERT Academic Publishing"
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.amazon.com/dp/B0F8NH9ZSS",
+      "name": "Self-debug Your Mind: It Takes Courage and AI",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+      },
+      "url": "https://www.amazon.com/dp/B0F8NH9ZSS",
+      "datePublished": "2025",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Independently published"
+      },
+      "isbn": "9798283802404",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ASIN",
+        "value": "B0F8NH9ZSS"
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.amazon.com/dp/B0FPD6YWYZ",
+      "name": "AllMind Society",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+      },
+      "url": "https://www.amazon.com/dp/B0FPD6YWYZ",
+      "datePublished": "2025",
+      "publisher": {
+        "@type": "Organization",
+        "name": "KNOWDYN"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ASIN",
+        "value": "B0FPD6YWYZ"
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.amazon.com/dp/B0GCVNS4QR",
+      "name": "Kinetic Markets: Financial Mechanics of Liquidity, Volatility, and Risk",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+      },
+      "url": "https://www.amazon.com/dp/B0GCVNS4QR",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Independently published"
+      },
+      "isbn": "9798241480088",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ASIN",
+        "value": "B0GCVNS4QR"
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.amazon.com/dp/B0H3DWP3SP",
+      "name": "Adjoint Thinking: How to Think with Machines Without Losing Your Mind",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+      },
+      "url": "https://www.amazon.com/dp/B0H3DWP3SP",
+      "datePublished": "2026",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Independently published"
+      },
+      "isbn": "9798199140843",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ASIN",
+        "value": "B0H3DWP3SP"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/peak-reynolds-number/#article",
+      "name": "Peak versus mean Reynolds number in pulsatile flow",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/peak-reynolds-number/",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/blood-flow/#subject"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/non-newtonian-viscosity/#article",
+      "name": "Newtonian versus shear-thinning blood models",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/non-newtonian-viscosity/",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/blood-flow/#subject"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/wall-shear-oscillation/#article",
+      "name": "Time-averaged wall shear stress versus oscillatory shear index",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/wall-shear-oscillation/",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/blood-flow/#subject"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/aneurysm-compliance/#article",
+      "name": "Why wall compliance matters in aneurysm flow models",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/aneurysm-compliance/",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/blood-flow/#subject"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/spectral-resolution/#article",
+      "name": "How measurement bandwidth changes a turbulence spectrum",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/spectral-resolution/",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/turbulence/#subject"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/les-filter-width/#article",
+      "name": "Large-eddy simulation: filter width and grid resolution",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/les-filter-width/",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/turbulence/#subject"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/swirl-number/#article",
+      "name": "Swirl number and vortex-flow interpretation",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/swirl-number/",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/turbulence/#subject"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/dimensionless-similarity/#article",
+      "name": "Dynamic similarity: when dimensionless numbers are insufficient",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/dimensionless-similarity/",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/mathematical-modelling/#subject"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/phase-lag-pulsatile-flow/#article",
+      "name": "Phase lag in oscillatory flow: amplitude and timing",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/phase-lag-pulsatile-flow/",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/mathematical-modelling/#subject"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/linear-instability-amplitude/#article",
+      "name": "From linear growth rates to finite-amplitude behaviour",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/linear-instability-amplitude/",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/mathematical-modelling/#subject"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/grid-convergence-error/#article",
+      "name": "How to distinguish grid error from model error in CFD",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/grid-convergence-error/",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/computational-science/#subject"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/cfl-time-step/#article",
+      "name": "Courant number, time step and temporal resolution",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/cfl-time-step/",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/computational-science/#subject"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/gpu-precision-benchmark/#article",
+      "name": "Comparing CPU and GPU simulation speed at equivalent accuracy",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/gpu-precision-benchmark/",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/computational-science/#subject"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/shear-stress-exposure/#article",
+      "name": "Why the duration of mechanical stimulation matters",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/shear-stress-exposure/",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/mechanobiology/#subject"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/fluid-structure-coupling/#article",
+      "name": "One-way versus two-way fluid–structure interaction",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/fluid-structure-coupling/",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/mechanobiology/#subject"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/piv-near-wall/#article",
+      "name": "Measuring near-wall velocity gradients with PIV",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/piv-near-wall/",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/mechanobiology/#subject"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/ai-source-verification/#article",
+      "name": "A practical method for checking AI-generated research citations",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/ai-source-verification/",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/artificial-intelligence/#subject"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/ai-base-rate/#article",
+      "name": "Why high classifier accuracy can mislead on rare events",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/ai-base-rate/",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/artificial-intelligence/#subject"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/ai-delegation-checklist/#article",
+      "name": "Separating AI-assisted work from delegated judgement",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/ai-delegation-checklist/",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/artificial-intelligence/#subject"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/order-book-resilience/#article",
+      "name": "Order-book depth versus liquidity resilience",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/order-book-resilience/",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/financial-mechanics/#subject"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/vwap-slippage/#article",
+      "name": "VWAP and execution slippage: a worked order-book example",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/vwap-slippage/",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/financial-mechanics/#subject"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/feedback-market-instability/#article",
+      "name": "Feedback and amplification in a simplified market model",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/feedback-market-instability/",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/financial-mechanics/#subject"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/anomaly-versus-error/#article",
+      "name": "Scientific anomaly versus measurement error",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/anomaly-versus-error/",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/philosophy-of-science/#subject"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/model-selection-evidence/#article",
+      "name": "What makes one scientific model better than another?",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/model-selection-evidence/",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/philosophy-of-science/#subject"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/paradigm-operational-tests/#article",
+      "name": "Turning a proposed paradigm change into testable predictions",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/paradigm-operational-tests/",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/philosophy-of-science/#subject"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/citation-direction/#article",
+      "name": "Incoming versus outgoing citations in a scholarly graph",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/citation-direction/",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/research-intelligence/#subject"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/citation-coupling-cocitation/#article",
+      "name": "Bibliographic coupling versus co-citation",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/citation-coupling-cocitation/",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/research-intelligence/#subject"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/citation-identity-resolution/#article",
+      "name": "Why citation identity resolution needs more than title similarity",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/citation-identity-resolution/",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/research-intelligence/#subject"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/research-readiness/#article",
+      "name": "Research discovery versus technology readiness",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/research-readiness/",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/knowledge-economics/#subject"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/research-ip-ownership/#article",
+      "name": "Authorship, inventorship and ownership are different questions",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/research-ip-ownership/",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/knowledge-economics/#subject"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/knowledge-capital-evidence/#article",
+      "name": "Evaluating knowledge capital without confusing it with financial value",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/knowledge-capital-evidence/",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/knowledge-economics/#subject"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/exergy-destruction/#article",
+      "name": "Entropy generation and exergy destruction",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/exergy-destruction/",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/energy-engineering/#subject"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/wind-speed-power/#article",
+      "name": "Why average wind speed is not enough to estimate energy yield",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/wind-speed-power/",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/energy-engineering/#subject"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/wave-turbine-reversal/#article",
+      "name": "How an oscillating-water-column turbine handles reversing airflow",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/wave-turbine-reversal/",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/energy-engineering/#subject"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/pcm-storage-capacity/#article",
+      "name": "Phase-change material capacity versus charging rate",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/pcm-storage-capacity/",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/energy-engineering/#subject"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/thermoelectric-heat-recovery/#article",
+      "name": "Thermoelectric waste-heat recovery: temperature difference and losses",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/thermoelectric-heat-recovery/",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/energy-engineering/#subject"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/erosion-particle-transport/#article",
+      "name": "Particle transport and erosion: why concentration is not sufficient",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/erosion-particle-transport/",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/energy-engineering/#subject"
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/blood-flow/#subject",
+      "target": "https://doi.org/10.1002/er.3583",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/blood-flow/#subject",
+      "target": "https://doi.org/10.1177/0271678x19854640",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/blood-flow/#subject",
+      "target": "https://doi.org/10.1038/s41598-020-72309-8",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/blood-flow/#subject",
+      "target": "https://doi.org/10.1016/j.renene.2015.09.045",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/blood-flow/#subject",
+      "target": "https://doi.org/10.1016/j.oceaneng.2017.03.010",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/blood-flow/#subject",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/77956062230/#article",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/blood-flow/#subject",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.003",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/blood-flow/#subject",
+      "target": "https://doi.org/10.1007/s00348-020-02998-4",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/blood-flow/#subject",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/blood-flow-turbulence/",
+      "relation": "hasGuide"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/blood-flow/#subject",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/womersley-flow/",
+      "relation": "hasGuide"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/blood-flow/#subject",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/womersley-flow/",
+      "relation": "hasGuide"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/blood-flow/#subject",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/connections/oscillatory-flow/",
+      "relation": "hasGuide"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/turbulence/#subject",
+      "target": "https://doi.org/10.1002/er.3583",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/turbulence/#subject",
+      "target": "https://doi.org/10.1177/0271678x19854640",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/turbulence/#subject",
+      "target": "https://doi.org/10.1038/s41598-020-72309-8",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/turbulence/#subject",
+      "target": "https://doi.org/10.1177/0037549714528046",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/turbulence/#subject",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.012",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/turbulence/#subject",
+      "target": "https://doi.org/10.1016/j.renene.2015.09.045",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/turbulence/#subject",
+      "target": "https://doi.org/10.1016/j.aej.2016.09.013",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/turbulence/#subject",
+      "target": "https://doi.org/10.1016/j.oceaneng.2017.03.010",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/turbulence/#subject",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/connections/turbulence-across-scales/",
+      "relation": "hasGuide"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/turbulence/#subject",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/blood-flow-turbulence/",
+      "relation": "hasGuide"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/turbulence/#subject",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/wells-turbine-wave-energy/",
+      "relation": "hasGuide"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/mathematical-modelling/#subject",
+      "target": "https://doi.org/10.1002/er.3583",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/mathematical-modelling/#subject",
+      "target": "https://doi.org/10.1002/er.4000",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/mathematical-modelling/#subject",
+      "target": "https://doi.org/10.1177/0271678x19854640",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/mathematical-modelling/#subject",
+      "target": "https://doi.org/10.1038/s41598-020-72309-8",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/mathematical-modelling/#subject",
+      "target": "https://doi.org/10.1177/0037549714528046",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/mathematical-modelling/#subject",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.012",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/mathematical-modelling/#subject",
+      "target": "https://doi.org/10.1016/j.renene.2015.09.045",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/mathematical-modelling/#subject",
+      "target": "https://doi.org/10.1002/er.3580",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/mathematical-modelling/#subject",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/nonlinear-pulsatile-flow/",
+      "relation": "hasGuide"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/mathematical-modelling/#subject",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/womersley-flow/",
+      "relation": "hasGuide"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/mathematical-modelling/#subject",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/womersley-flow/",
+      "relation": "hasGuide"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/computational-science/#subject",
+      "target": "https://doi.org/10.1002/er.3583",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/computational-science/#subject",
+      "target": "https://doi.org/10.1002/er.4000",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/computational-science/#subject",
+      "target": "https://doi.org/10.1177/0271678x19854640",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/computational-science/#subject",
+      "target": "https://doi.org/10.1177/0037549714528046",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/computational-science/#subject",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.012",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/computational-science/#subject",
+      "target": "https://doi.org/10.1016/j.renene.2015.09.045",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/computational-science/#subject",
+      "target": "https://doi.org/10.1002/er.3580",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/computational-science/#subject",
+      "target": "https://doi.org/10.1016/j.aej.2016.09.013",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/computational-science/#subject",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/",
+      "relation": "hasGuide"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/computational-science/#subject",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/",
+      "relation": "hasGuide"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/computational-science/#subject",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/connections/wind-energy-ai/",
+      "relation": "hasGuide"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/mechanobiology/#subject",
+      "target": "https://doi.org/10.1177/0271678x19854640",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/mechanobiology/#subject",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/77956062230/#article",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/mechanobiology/#subject",
+      "target": "https://doi.org/10.1007/s00348-020-02998-4",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/mechanobiology/#subject",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2011.05.017",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/mechanobiology/#subject",
+      "target": "https://doi.org/10.1007/s11517-018-1926-9",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/mechanobiology/#subject",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/85084170689/#article",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/mechanobiology/#subject",
+      "target": "https://doi.org/10.1038/s41598-020-60683-2",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/mechanobiology/#subject",
+      "target": "https://doi.org/10.1002/jcp.29436",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/mechanobiology/#subject",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/connections/mechanobiology/",
+      "relation": "hasGuide"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/mechanobiology/#subject",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/blood-flow-turbulence/",
+      "relation": "hasGuide"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/artificial-intelligence/#subject",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.012",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/artificial-intelligence/#subject",
+      "target": "https://doi.org/10.1016/j.aej.2016.09.013",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/artificial-intelligence/#subject",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2009.06.013",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/artificial-intelligence/#subject",
+      "target": "https://doi.org/10.1016/j.enconman.2014.05.093",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/artificial-intelligence/#subject",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/artificial-intelligence/#subject",
+      "target": "https://doi.org/10.1016/j.egypro.2014.06.099",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/artificial-intelligence/#subject",
+      "target": "https://doi.org/10.1063/5.0012272",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/artificial-intelligence/#subject",
+      "target": "https://doi.org/10.1016/j.applthermaleng.2016.02.014",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/artificial-intelligence/#subject",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/ai-and-critical-thinking/",
+      "relation": "hasGuide"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/artificial-intelligence/#subject",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/",
+      "relation": "hasGuide"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/artificial-intelligence/#subject",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/",
+      "relation": "hasGuide"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/artificial-intelligence/#subject",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/connections/computational-language-evidence/",
+      "relation": "hasGuide"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/financial-mechanics/#subject",
+      "target": "https://doi.org/10.1038/s41598-020-72309-8",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/financial-mechanics/#subject",
+      "target": "https://doi.org/10.1038/s41598-020-60683-2",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/financial-mechanics/#subject",
+      "target": "https://doi.org/10.1016/j.applthermaleng.2016.02.014",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/financial-mechanics/#subject",
+      "target": "https://doi.org/10.11113/jt.v79.11877",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/financial-mechanics/#subject",
+      "target": "https://doi.org/10.1063/5.0076271",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/financial-mechanics/#subject",
+      "target": "https://doi.org/10.1038/s41598-022-16079-5",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/financial-mechanics/#subject",
+      "target": "https://doi.org/10.1016/j.actaastro.2018.07.054",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/financial-mechanics/#subject",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/70349868321/#article",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/financial-mechanics/#subject",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/connections/liquidity-and-fluid-flow/",
+      "relation": "hasGuide"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/philosophy-of-science/#subject",
+      "target": "https://doi.org/10.1177/0271678x19854640",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/philosophy-of-science/#subject",
+      "target": "https://doi.org/10.1038/s41598-020-72309-8",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/philosophy-of-science/#subject",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.012",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/philosophy-of-science/#subject",
+      "target": "https://doi.org/10.1016/j.aej.2016.09.013",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/philosophy-of-science/#subject",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2009.06.013",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/philosophy-of-science/#subject",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.020",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/philosophy-of-science/#subject",
+      "target": "https://doi.org/10.1016/j.enconman.2014.05.093",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/philosophy-of-science/#subject",
+      "target": "https://doi.org/10.1080/19942060.2009.11015291",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/philosophy-of-science/#subject",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/",
+      "relation": "hasGuide"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/philosophy-of-science/#subject",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/",
+      "relation": "hasGuide"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/philosophy-of-science/#subject",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/citation-networks/",
+      "relation": "hasGuide"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/research-intelligence/#subject",
+      "target": "https://doi.org/10.1177/0271678x19854640",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/research-intelligence/#subject",
+      "target": "https://doi.org/10.1038/s41598-020-72309-8",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/research-intelligence/#subject",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.012",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/research-intelligence/#subject",
+      "target": "https://doi.org/10.1016/j.aej.2016.09.013",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/research-intelligence/#subject",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2009.06.013",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/research-intelligence/#subject",
+      "target": "https://doi.org/10.1016/j.enconman.2014.05.093",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/research-intelligence/#subject",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/research-intelligence/#subject",
+      "target": "https://doi.org/10.1016/j.egypro.2014.06.099",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/research-intelligence/#subject",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/citation-networks/",
+      "relation": "hasGuide"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/research-intelligence/#subject",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/connections/computational-language-evidence/",
+      "relation": "hasGuide"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/research-intelligence/#subject",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/",
+      "relation": "hasGuide"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/knowledge-economics/#subject",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/connections/knowledge-capital-ip/",
+      "relation": "hasGuide"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/knowledge-economics/#subject",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/ai-and-critical-thinking/",
+      "relation": "hasGuide"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/energy-engineering/#subject",
+      "target": "https://doi.org/10.1007/s12239-008-0020-y",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/energy-engineering/#subject",
+      "target": "https://doi.org/10.1002/er.3583",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/energy-engineering/#subject",
+      "target": "https://doi.org/10.1002/er.4000",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/energy-engineering/#subject",
+      "target": "https://doi.org/10.1016/j.rser.2014.01.079",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/energy-engineering/#subject",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.012",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/energy-engineering/#subject",
+      "target": "https://doi.org/10.1016/j.rser.2017.05.077",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/energy-engineering/#subject",
+      "target": "https://doi.org/10.1016/j.renene.2015.09.045",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/energy-engineering/#subject",
+      "target": "https://doi.org/10.1002/er.3580",
+      "relation": "selectedTopicalResearch"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/energy-engineering/#subject",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/connections/exergy-energy-efficiency/",
+      "relation": "hasGuide"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/energy-engineering/#subject",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/connections/wind-energy-ai/",
+      "relation": "hasGuide"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/energy-engineering/#subject",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/thermoelectric-waste-heat-recovery/",
+      "relation": "hasGuide"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/energy-engineering/#subject",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/wells-turbine-wave-energy/",
+      "relation": "hasGuide"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/energy-engineering/#subject",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/connections/wind-energy-ai/",
+      "relation": "hasGuide"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/energy-engineering/#subject",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/connections/oscillatory-flow/",
+      "relation": "hasGuide"
+    },
+    {
+      "source": "https://www.amazon.com/dp/B0CMK5QNW5",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/knowledge-economics/#subject",
+      "relation": "companionSubject"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/works/knowledge-sentinels/#book",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/knowledge-economics/#subject",
+      "relation": "companionSubject"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/works/turbulent-vortex-flames/#book",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/turbulence/#subject",
+      "relation": "companionSubject"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/works/turbulent-vortex-flames/#book",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/energy-engineering/#subject",
+      "relation": "companionSubject"
+    },
+    {
+      "source": "https://www.amazon.com/dp/B0F8NH9ZSS",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/artificial-intelligence/#subject",
+      "relation": "companionSubject"
+    },
+    {
+      "source": "https://www.amazon.com/dp/B0FPD6YWYZ",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/artificial-intelligence/#subject",
+      "relation": "companionSubject"
+    },
+    {
+      "source": "https://www.amazon.com/dp/B0FPD6YWYZ",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/knowledge-economics/#subject",
+      "relation": "companionSubject"
+    },
+    {
+      "source": "https://www.amazon.com/dp/B0GCVNS4QR",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/financial-mechanics/#subject",
+      "relation": "companionSubject"
+    },
+    {
+      "source": "https://www.amazon.com/dp/B0H3DWP3SP",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/computational-science/#subject",
+      "relation": "companionSubject"
+    },
+    {
+      "source": "https://www.amazon.com/dp/B0H3DWP3SP",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/artificial-intelligence/#subject",
+      "relation": "companionSubject"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/peak-reynolds-number/#article",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/blood-flow/#subject",
+      "relation": "explainsSubject"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/non-newtonian-viscosity/#article",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/blood-flow/#subject",
+      "relation": "explainsSubject"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/wall-shear-oscillation/#article",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/blood-flow/#subject",
+      "relation": "explainsSubject"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/aneurysm-compliance/#article",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/blood-flow/#subject",
+      "relation": "explainsSubject"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/spectral-resolution/#article",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/turbulence/#subject",
+      "relation": "explainsSubject"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/les-filter-width/#article",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/turbulence/#subject",
+      "relation": "explainsSubject"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/swirl-number/#article",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/turbulence/#subject",
+      "relation": "explainsSubject"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/dimensionless-similarity/#article",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/mathematical-modelling/#subject",
+      "relation": "explainsSubject"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/phase-lag-pulsatile-flow/#article",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/mathematical-modelling/#subject",
+      "relation": "explainsSubject"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/linear-instability-amplitude/#article",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/mathematical-modelling/#subject",
+      "relation": "explainsSubject"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/grid-convergence-error/#article",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/computational-science/#subject",
+      "relation": "explainsSubject"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/cfl-time-step/#article",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/computational-science/#subject",
+      "relation": "explainsSubject"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/gpu-precision-benchmark/#article",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/computational-science/#subject",
+      "relation": "explainsSubject"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/shear-stress-exposure/#article",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/mechanobiology/#subject",
+      "relation": "explainsSubject"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/fluid-structure-coupling/#article",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/mechanobiology/#subject",
+      "relation": "explainsSubject"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/piv-near-wall/#article",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/mechanobiology/#subject",
+      "relation": "explainsSubject"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/ai-source-verification/#article",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/artificial-intelligence/#subject",
+      "relation": "explainsSubject"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/ai-base-rate/#article",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/artificial-intelligence/#subject",
+      "relation": "explainsSubject"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/ai-delegation-checklist/#article",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/artificial-intelligence/#subject",
+      "relation": "explainsSubject"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/order-book-resilience/#article",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/financial-mechanics/#subject",
+      "relation": "explainsSubject"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/vwap-slippage/#article",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/financial-mechanics/#subject",
+      "relation": "explainsSubject"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/feedback-market-instability/#article",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/financial-mechanics/#subject",
+      "relation": "explainsSubject"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/anomaly-versus-error/#article",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/philosophy-of-science/#subject",
+      "relation": "explainsSubject"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/model-selection-evidence/#article",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/philosophy-of-science/#subject",
+      "relation": "explainsSubject"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/paradigm-operational-tests/#article",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/philosophy-of-science/#subject",
+      "relation": "explainsSubject"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/citation-direction/#article",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/research-intelligence/#subject",
+      "relation": "explainsSubject"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/citation-coupling-cocitation/#article",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/research-intelligence/#subject",
+      "relation": "explainsSubject"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/citation-identity-resolution/#article",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/research-intelligence/#subject",
+      "relation": "explainsSubject"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/research-readiness/#article",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/knowledge-economics/#subject",
+      "relation": "explainsSubject"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/research-ip-ownership/#article",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/knowledge-economics/#subject",
+      "relation": "explainsSubject"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/knowledge-capital-evidence/#article",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/knowledge-economics/#subject",
+      "relation": "explainsSubject"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/exergy-destruction/#article",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/energy-engineering/#subject",
+      "relation": "explainsSubject"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/wind-speed-power/#article",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/energy-engineering/#subject",
+      "relation": "explainsSubject"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/wave-turbine-reversal/#article",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/energy-engineering/#subject",
+      "relation": "explainsSubject"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/pcm-storage-capacity/#article",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/energy-engineering/#subject",
+      "relation": "explainsSubject"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/thermoelectric-heat-recovery/#article",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/energy-engineering/#subject",
+      "relation": "explainsSubject"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/knowledge/notes/erosion-particle-transport/#article",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/knowledge/centers/energy-engineering/#subject",
+      "relation": "explainsSubject"
+    }
+  ],
+  "description": "Companion subject and book relationships; canonical graph files are unchanged."
+}

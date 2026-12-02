@@ -1,0 +1,2397 @@
+{
+  "source": "Crossref outgoing deposited references; not complete Scopus bibliographies",
+  "records": [
+    {
+      "id": "84977139296",
+      "doi": "10.1002/er.3580",
+      "referenceCount": 43,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1016/j.rser.2015.11.097",
+          "title": "The evolution of wind energy policies in China (1995-2014): an analysis based on policy instruments",
+          "year": "2016",
+          "author": "Liao",
+          "journal": "Renewable and Sustainable Energy Reviews",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.rser.2014.12.005",
+          "title": "The structure healthy condition monitoring and fault diagnosis methods in wind turbines: a review",
+          "year": "2015",
+          "author": "Liu",
+          "journal": "Renewable and Sustainable Energy Reviews",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1002/we.1649",
+          "title": "Effects of leading edge erosion on wind turbine blade performance",
+          "year": "2014",
+          "author": "Sareen",
+          "journal": "Wind Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.rser.2013.02.034",
+          "title": "Issues concerning roughness on wind turbine blades",
+          "year": "2013",
+          "author": "Sagol",
+          "journal": "Renewable and Sustainable Energy Reviews",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.proeng.2012.01.994",
+          "title": "Numerical simulation of aerodynamic performance for two dimensional wind turbine airfoils",
+          "year": "2012",
+          "author": "Yao",
+          "journal": "Procedia Engineering",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1109/wnwec.2009.5335793",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.4236/jemaa.2009.12016",
+          "title": "Numerical dust effect on the performance of wind turbine airfoils",
+          "year": "2009",
+          "author": "Nianxin Ren",
+          "journal": "Electromagnetic Analysis and Applications",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1109/icrera.2013.6749867",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.desal.2007.04.030",
+          "title": "Effect of dust on the performance of wind turbines",
+          "year": "2007",
+          "author": "Khalfallah",
+          "journal": "Desalination",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.2514/6.2015-0994",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.jppr.2014.05.001",
+          "title": "Effect of surface roughness on the aerodynamic performance of turbine blade cascade",
+          "year": "2014",
+          "author": "Bai",
+          "journal": "Propulsion and Power Research",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.apenergy.2011.04.037",
+          "title": "Numerical modeling of an S809 airfoil under dynamic stall, erosion and high reduced frequencies",
+          "year": "2012",
+          "author": "Kobra Gharali",
+          "journal": "Applied Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1109/iccda.2010.5541146",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.jweia.2010.06.007",
+          "title": "Effect of atmospheric temperature and droplet size variation on ice accretion of wind turbine blades",
+          "year": "2010",
+          "author": "Homola",
+          "journal": "Journal of Wind Engineering and Industrial Aerodynamics",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1002/we.1573",
+          "title": "Wind turbine aerodynamic response under atmospheric icing conditions",
+          "year": "2014",
+          "author": "Etemaddar",
+          "journal": "Wind Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.2514/6.2015-0489",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/1.1860377",
+          "title": "Surface roughness effects on turbine blade aerodynamics",
+          "year": "2005",
+          "author": "Hummel",
+          "journal": "Journal of Turbomachinery",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1002/we.136",
+          "title": "The effect of roughness at high reynolds numbers on the performance of aerofoil DU 97-W-300Mod",
+          "year": "2004",
+          "author": "Timmer",
+          "journal": "Wind Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.2514/6.2007-1081",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.2514/6.2011-352",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.scient.2011.05.024",
+          "title": "Effect of surface contamination on the performance of a section of a wind turbine blade",
+          "year": "2011",
+          "author": "Soltani",
+          "journal": "Scientia Iranica",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.2514/6.2009-268",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.2514/2.2173",
+          "title": "Experimental simulation of runback ice",
+          "year": "1997",
+          "author": "Calay",
+          "journal": "Journal of Aircraft",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1002/we.258",
+          "title": "Wind turbine performance under icing conditions",
+          "year": "2008",
+          "author": "Hochart",
+          "journal": "Wind Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.2514/6.1999-96",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.2514/1.4734",
+          "title": "Effect of airfoil geometry on performance with simulated intercycle Ice accretions",
+          "year": "2005",
+          "author": "Broeren",
+          "journal": "Journal of Aircraft",
+          "assertedBy": "crossref"
+        }
+      ]
+    },
+    {
+      "id": "84991204781",
+      "doi": "10.1016/j.aej.2016.09.013",
+      "referenceCount": 44,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1017/s0022112066000545",
+          "title": "Analytical and numerical studies of the structure of steady separated flows",
+          "year": "1966",
+          "author": "Burggraf",
+          "journal": "J. Fluid Mech.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1002/fld.2013",
+          "title": "A streamfunction–velocity approach for 2D transient incompressible viscous flows",
+          "year": "2010",
+          "author": "Kalita",
+          "journal": "Int. J. Numer. Meth. Fluids",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0021-9991(82)90058-4",
+          "title": "High-Re solutions for incompressible flow using the Navier-Stokes equations and a multigrid method",
+          "year": "1982",
+          "author": "Ghia",
+          "journal": "J. Comput. Phys.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0021-9991(77)90036-5",
+          "title": "Polynomial interpolation methods for viscous flow calculations",
+          "year": "1977",
+          "author": "Rubin",
+          "journal": "J. Comput. Phys.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1002/fld.953",
+          "title": "Numerical solutions of 2-D steady incompressible driven cavity flow at high Reynolds numbers",
+          "year": "2005",
+          "author": "Erturk",
+          "journal": "Int. J. Numer. Meth. Fluids",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0021-9991(83)90129-8",
+          "title": "Driven cavity flows by efficient numerical techniques",
+          "year": "1983",
+          "author": "Schreiber",
+          "journal": "J. Comput. Phys.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.5402/2012/871538",
+          "title": "Numerical implementations for 2D lid-driven cavity flow in stream function formulation",
+          "year": "2012",
+          "author": "Poochinapan",
+          "journal": "ISRN Appl. Math.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0021-9991(86)90008-2",
+          "title": "Block-implicit multigrid solution of Navier-Stokes equations in primitive variables",
+          "year": "1986",
+          "author": "Vanka",
+          "journal": "J. Comput. Phys.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.compfluid.2004.12.004",
+          "title": "The 2D lid-driven cavity problem revisited",
+          "year": "2006",
+          "author": "Bruneau",
+          "journal": "Comput. Fluids",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.jcp.2005.01.002",
+          "title": "A new paradigm for solving Navier-Stokes equations: streamfunction–velocity formulation",
+          "year": "2005",
+          "author": "Gupta",
+          "journal": "J. Comput. Phys.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0045-7930(94)00017-s",
+          "title": "An efficient multigrid approach to solving highly recirculating flows",
+          "year": "1995",
+          "author": "Wright",
+          "journal": "Comput. Fluids",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.jcp.2013.02.042",
+          "title": "Adaptive mesh finite-volume calculation of 2D lid-cavity corner vortices",
+          "year": "2013",
+          "author": "Magalhães",
+          "journal": "J. Comput. Phys.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0045-7930(79)90028-8",
+          "title": "New finite element results for the square cavity",
+          "year": "1979",
+          "author": "Olson",
+          "journal": "Comput. Fluids",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0045-7930(97)00004-2",
+          "title": "Stream function-vorticity driven cavity solution using p finite elements",
+          "year": "1997",
+          "author": "Barragy",
+          "journal": "Comput. Fluids",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1006/jcph.1995.1103",
+          "title": "Simulation of cavity flow by the lattice Boltzmann method",
+          "year": "1995",
+          "author": "Hou",
+          "journal": "J. Comput. Phys.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.compfluid.2010.12.012",
+          "title": "Multi relaxation time lattice Boltzmann simulations of deep lid driven cavity flows at different aspect ratios",
+          "year": "2011",
+          "author": "Lin",
+          "journal": "Comput. Fluids",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1002/(sici)1097-0207(19991110)46:7<1127::aid-nme746>3.0.co;2-g",
+          "title": "A poly-region boundary element method for incompressible viscous fluid flows",
+          "year": "1999",
+          "author": "Grigoriev",
+          "journal": "Int. J. Numer. Meth. Eng.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1002/fld.164",
+          "title": "Boundary element analysis of driven cavity flow for low and moderate Reynolds numbers",
+          "year": "2001",
+          "author": "Aydin",
+          "journal": "Int. J. Numer. Meth. Fluids",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1002/nme.4339",
+          "title": "Analysis of the incompressibility constraint in the smoothed particle hydrodynamics method",
+          "year": "2012",
+          "author": "Szewc",
+          "journal": "Int. J. Numer. Meth. Eng.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1002/fld.3949",
+          "title": "A detailed study of lid-driven cavity flow at moderate Reynolds numbers using Incompressible SPH",
+          "year": "2014",
+          "author": "Khorasanizade",
+          "journal": "Int. J. Numer. Meth. Fluids",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0045-7930(98)00002-4",
+          "title": "Benchmark spectral results on the lid-driven cavity flow",
+          "year": "1998",
+          "author": "Botella",
+          "journal": "Comput. Fluids",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0045-7825(95)00923-x",
+          "title": "High-Reynolds number solutions of Navier-Stokes equations using incremental unknowns",
+          "year": "1996",
+          "author": "Goyon",
+          "journal": "Comput. Methods Appl. Mech. Eng.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1002/nme.1620340215",
+          "title": "Higher-order solutions of square driven cavity flow using a variable-order multi-grid method",
+          "year": "1992",
+          "author": "Nishida",
+          "journal": "Int. J. Numer. Meth. Eng.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0021-9991(85)90148-2",
+          "title": "Application of a fractional-step method to incompressible Navier-Stokes equations",
+          "year": "1985",
+          "author": "Kim",
+          "journal": "J. Comput. Phys.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1002/fld.253",
+          "title": "Numerical solution of incompressible flows by discrete singular convolution",
+          "year": "2002",
+          "author": "Wan",
+          "journal": "Int. J. Numer. Meth. Fluids",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1080/104077901300233604",
+          "title": "A control-volume finite-element method (CVFEM) for unsteady, incompressible, viscous fluid flows",
+          "year": "2001",
+          "author": "Silva",
+          "journal": "Numer. Heat Transfer: B Fundam.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1002/fld.662",
+          "title": "Development of a fully coupled control-volume finite element method for the incompressible Navier-Stokes equations",
+          "year": "2004",
+          "author": "Ammara",
+          "journal": "Int. J. Numer. Meth. Fluids",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1146/annurev.fluid.32.1.93",
+          "title": "Fluid mechanics in the driven cavity",
+          "year": "2000",
+          "author": "Shankar",
+          "journal": "Annu. Rev. Fluid Mech.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0021-9991(90)90149-u",
+          "title": "An efficient scheme for solving steady incompressible Navier-Stokes equations",
+          "year": "1990",
+          "author": "Bruneau",
+          "journal": "J. Comput. Phys.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0021-9991(91)90188-q",
+          "title": "High accuracy solutions of incompressible Navier-Stokes equations",
+          "year": "1991",
+          "author": "Gupta",
+          "journal": "J. Comput. Phys.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1137/0705044",
+          "title": "Iterative solution of implicit approximations of multidimensional partial differential equations",
+          "year": "1968",
+          "author": "Stone",
+          "journal": "SIAM J. Numer. Anal.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1002/cpe.590",
+          "title": "Parallel versions of Stone’s strongly implicit algorithm",
+          "year": "2001",
+          "author": "Reeve",
+          "journal": "Concurr. Comput.: Pract. Exp.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/bf01407876",
+          "title": "Loops skewing: the wavefront method revisited",
+          "year": "1986",
+          "author": "Wolfe",
+          "journal": "Int. J. Parallel Prog.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1109/99.660313",
+          "title": "OpenMP: an industry standard API for shared-memory programming",
+          "year": "1998",
+          "author": "Dagum",
+          "journal": "Comput. Sci. Eng. IEEE",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0045-7930(01)00053-6",
+          "title": "Transition in a 2-D lid-driven cavity flow",
+          "year": "2003",
+          "author": "Peng",
+          "journal": "Comput. Fluids",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1002/fld.2040",
+          "title": "Global flow instability in a lid-driven cavity",
+          "year": "2010",
+          "author": "Boppana",
+          "journal": "Int. J. Numer. Meth. Fluids",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/1.3243136",
+          "title": "The lid-driven cavity flow: a synthesis of qualitative and quantitative observations",
+          "year": "1984",
+          "author": "Koseff",
+          "journal": "J. Fluids Eng.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/1.3243135",
+          "title": "On end wall effects in a lid-driven cavity flow",
+          "year": "1984",
+          "author": "Koseff",
+          "journal": "J. Fluids Eng.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/1.3242393",
+          "title": "Visualization studies of a shear driven three-dimensional recirculating flow",
+          "year": "1984",
+          "author": "Koseff",
+          "journal": "J. Fluids Eng.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1063/1.857491",
+          "title": "Reynolds number and end-wall effects on a lid-driven cavity flow",
+          "year": "1989",
+          "author": "Prasad",
+          "journal": "Phys. Fluids A",
+          "assertedBy": "crossref"
+        }
+      ]
+    },
+    {
+      "id": "85015370407",
+      "doi": "10.1016/j.oceaneng.2017.03.010",
+      "referenceCount": 128,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1007/s10494-013-9483-7",
+          "title": "Study of stall development around an airfoil by means of high fidelity large Eddy simulation",
+          "year": "2013",
+          "author": "Alferez",
+          "journal": "Flow Turbul. Combust.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/978-3-319-14448-1_49",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0017-9310(01)00066-7",
+          "title": "Two dimensional large eddy simulation of turbulent natural convection due to internal heat generation",
+          "year": "2001",
+          "author": "Andrej Horvata",
+          "journal": "Int. J. Heat Mass Transf.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/s10494-009-9218-y",
+          "title": "Large eddy simulation of separated flow over a two-dimensional hump with and without control by means of a synthetic slot-jet",
+          "year": "2009",
+          "author": "Avdis",
+          "journal": "Flow Turbul. Combust.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.rser.2010.06.002",
+          "title": "Effects of meteorological variables on exergetic efficiency of wind turbine power plants",
+          "year": "2010",
+          "author": "Baskut",
+          "journal": "Renew. Sustain. Energy Rev.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.energy.2011.01.047",
+          "title": "Second law analysis of wind turbine power plants: Cesme, Izmir example",
+          "year": "2011",
+          "author": "Baskut",
+          "journal": "Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1063/1.362674",
+          "title": "Entropy generation minimization – the new thermodynamics of finite‐size devices and finite‐time processes",
+          "year": "1996",
+          "author": "Bejan",
+          "journal": "Appl. Phys. Rev.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.oceaneng.2006.04.005",
+          "title": "Comparison between a U-OWC and a conventional OWC",
+          "year": "2007",
+          "author": "Boccotti",
+          "journal": "Ocean Eng.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.oceaneng.2006.04.006",
+          "title": "Caisson breakwaters embodying an OWC with a small opening—part I: theory",
+          "year": "2007",
+          "author": "Boccotti",
+          "journal": "Ocean Eng.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0029-8018(01)00099-3",
+          "title": "Analysis of Wells turbine design parameters by numerical simulation of the OWC performance",
+          "year": "2002",
+          "author": "Brito-Melo",
+          "journal": "Ocean Eng.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/1.1990201",
+          "title": "Index of resolution quality for large eddy simulations",
+          "year": "2005",
+          "author": "Celik",
+          "journal": "J. Fluids Eng.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/1.4030483",
+          "title": "Active control of a stalled airfoil through steady or unsteady actuation jets",
+          "year": "2015",
+          "author": "Chapin",
+          "journal": "J. Fluids Eng.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/978-3-319-05365-3_29",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1080/03091920500264513",
+          "title": "Large eddy simulations of two-dimensional turbulent convection in a density-stratified fluid",
+          "year": "2005",
+          "author": "Chen",
+          "journal": "Geophys. Astrophys. Fluid Dyn.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.ijheatfluidflow.2013.06.007",
+          "title": "Evaluation of subgrid-scale models in large-eddy simulation of flow past a two-dimensional block",
+          "year": "2013",
+          "author": "Cheng",
+          "journal": "Int. J. Heat Fluid Flow",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/s10546-013-9811-4",
+          "title": "On the mechanism of air pollutant removal in two-dimensional idealized street Canyons: a large-Eddy simulation approach",
+          "year": "2013",
+          "author": "Chung",
+          "journal": "Bound.-Layer Meteorol.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.paerosci.2004.06.001",
+          "title": "Issues in active flow control: theory, control, simulation and experiment",
+          "year": "2004",
+          "author": "Collis",
+          "journal": "Prog. Aerosp. Sci.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1061/(asce)0733-9402(1998)124:2(35)",
+          "title": "Performance prediction of contrarotating wells turbines for wave energy converter design",
+          "year": "1998",
+          "author": "Curran",
+          "journal": "J. Energy Eng.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1063/1.858280",
+          "title": "A proposed modification of the Germano subgrid-scale closure method",
+          "year": "1992",
+          "author": "DK",
+          "journal": "Phys. Fluids A",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.icheatmasstransfer.2011.05.017",
+          "title": "Large eddy simulation and preliminary modeling of the flow downstream a variable geometry swirler for gas turbine combustors",
+          "year": "2011",
+          "author": "Eldrainy",
+          "journal": "Int. Commun. Heat Mass Transf.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.oceaneng.2004.03.004",
+          "title": "Stochastic modelling in wave power-equipment optimisation: maximum energy production versus maximum profit",
+          "year": "2004",
+          "author": "Falcao",
+          "journal": "Ocean Eng.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0029-8018(98)00075-4",
+          "title": "OWC wave energy devices with air flow control",
+          "year": "1999",
+          "author": "Falcao",
+          "journal": "Ocean Eng.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.2514/1.b34413",
+          "title": "Separation control on a low-pressure turbine blade using microjets",
+          "year": "2013",
+          "author": "Fernandez",
+          "journal": "J. Propuls. Power",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.oceaneng.2005.08.001",
+          "title": "Comparison of LIMPET contra-rotating wells turbine with theoretical and model test predictions",
+          "year": "2006",
+          "author": "Folley",
+          "journal": "Ocean Eng.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/978-3-319-41217-7_20",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1243/0957650971537051",
+          "title": "The energy conversion performance of several types of wells turbine designs",
+          "year": "1997",
+          "author": "Gato",
+          "journal": "Proc. Inst. Mech. Eng. Part A: J. Power Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.euromechflu.2010.11.001",
+          "title": "Performance of transition model for predicting low re aerofoil flows without/with single and simultaneous blowing and suction",
+          "year": "2011",
+          "author": "Genc",
+          "journal": "Eur. J. Mech. B/Fluids",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.2514/1.j050232",
+          "title": "Large-Eddy simulation: current capabilities, recommended practices, and future research",
+          "year": "2010",
+          "author": "Georgiadis",
+          "journal": "AIAA J.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.energy.2014.05.085",
+          "title": "Exergy analysis of gas turbine with air bottoming cycle",
+          "year": "2014",
+          "author": "Ghazikhani",
+          "journal": "Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.proeng.2013.07.089",
+          "title": "Large Eddy simulations of 2D and open-tip airfoils using voxel meshes",
+          "year": "2013",
+          "author": "Hitiwadi",
+          "journal": "Procedia Eng.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0029-8018(85)90056-3",
+          "title": "V-5 A study on the matching between the air turbine and phase control for the OWC wave power generator",
+          "year": "1985",
+          "author": "Hitoshi Hotta",
+          "journal": "Ocean Eng.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.2514/1.2255",
+          "title": "Numerical study of blowing and suction control mechanism on NACA0012 airfoil",
+          "year": "2004",
+          "author": "Huang",
+          "journal": "J. Aircr.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.3390/e7030172",
+          "title": "Exergy analysis and second law efficiency of a regenerative Brayton cycle with isothermal heat addition",
+          "year": "2005",
+          "author": "Jubeh",
+          "journal": "Entropy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.compfluid.2012.11.005",
+          "title": "Wall-modeled large-eddy simulation of high Reynolds number flow around an airfoil near stall condition",
+          "year": "2013",
+          "author": "Kawai",
+          "journal": "Comput. Fluids",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.3390/en5082745",
+          "title": "Exergy analysis of overspray process in gas turbine systems",
+          "year": "2012",
+          "author": "Kim",
+          "journal": "Energies",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.ast.2008.11.001",
+          "title": "Separation control on NACA23012 using synthetic jet",
+          "year": "2009",
+          "author": "Kim",
+          "journal": "Aerosp. Sci. Technol.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0960-1481(00)00210-x",
+          "title": "Numerical investigation on the effect of blade sweep on the performance of wells turbine",
+          "year": "2002",
+          "author": "Kim",
+          "journal": "Renew. Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/978-3-319-14448-1_46",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/1.1538629",
+          "title": "Mechanism of hysteretic characteristics of wells turbine for wave power conversion",
+          "year": "2003",
+          "author": "Kinoue",
+          "journal": "J. Fluids Eng.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/s11630-003-0038-4",
+          "title": "Comparison of performances of turbines for wave energy conversion",
+          "year": "2003",
+          "author": "Kinoue",
+          "journal": "J. Therm. Sci.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enconman.2003.08.021",
+          "title": "Hysteretic characteristics of monoplane and biplane wells turbine for wave power conversion",
+          "year": "2004",
+          "author": "Kinoue",
+          "journal": "Energy Convers. Manag.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.proeng.2012.01.1089",
+          "title": "Numerical simulation of two-dimensional parallel blade-vortex interactions using large Eddy simulation",
+          "year": "2012",
+          "author": "Liu",
+          "journal": "Procedia Eng.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.oceaneng.2015.11.005",
+          "title": "Numerical study on a modified impulse turbine for OWC wave energy conversion",
+          "year": "2016",
+          "author": "Liu",
+          "journal": "Ocean Eng.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.3390/e17085829",
+          "title": "Parametric analysis of a two-shaft aeroderivate gas turbine of 11.86MW",
+          "year": "2015",
+          "author": "Lugo-Leyte",
+          "journal": "Entropy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.oceaneng.2004.03.002",
+          "title": "Hysteretic flow characteristics of biplane wells turbine",
+          "year": "2004",
+          "author": "Mamun",
+          "journal": "Ocean Eng.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.jfluidstructs.2008.08.002",
+          "title": "Turbulence modeling of the flow past a pitching NACA0012 airfoil at 105 and 106 Reynolds number",
+          "year": "2008",
+          "author": "Martinat",
+          "journal": "J. Fluids Struct.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0029-8018(85)90040-x",
+          "title": "II-2 On the starting and quasi-steady characteristics of wells turbine under oscillating flow condition",
+          "year": "1985",
+          "author": "Masahiro Inoue",
+          "journal": "Ocean Eng.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0029-8018(85)90042-3",
+          "title": "II-4 Fundamental studies on oscillating water column wave power generator with wells turbine",
+          "year": "1985",
+          "author": "Masami Suzuki",
+          "journal": "Ocean Eng.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0017-9310(98)00155-0",
+          "title": "Large-eddy simulation of turbulent ~ow over a two! Dimensional cavity with temperature ~uctuations",
+          "year": "1999",
+          "author": "Matos",
+          "journal": "Int. J. Heat Mass Transf.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/1.4031622",
+          "title": "Impact of Swirl flow on combustor liner heat transfer and cooling: a numerical investigation with hybrid Reynolds-averaged Navier–Stokes large Eddy simulation models",
+          "year": "2016",
+          "author": "Mazzei",
+          "journal": "J. Eng. Gas Turbines Power",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/s10546-010-9556-2",
+          "title": "Large-Eddy simulation for the mechanism of pollutant removal from a two-dimensional street Canyon",
+          "year": "2010",
+          "author": "Michioka",
+          "journal": "Bound.-Layer Meteorol.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.energy.2013.04.035",
+          "title": "Optimization of blade pitch angle of an axial turbine used for wave rnergy conversion",
+          "year": "2013",
+          "author": "Mohamed",
+          "journal": "Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1063/1.858164",
+          "title": "A dynamic subgrid-scale model for compressible turbulence and scalar transport",
+          "year": "1991",
+          "author": "Moin",
+          "journal": "Phys. Fluids A",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.jweia.2014.10.009",
+          "title": "A Pareto optimal multi-objective optimization for a horizontal axis wind turbine blade airfoil sections utilizing exergy analysis and neural networks",
+          "year": "2015",
+          "author": "Mortazavi",
+          "journal": "J. Wind Eng. Ind. Aerodyn.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0167-6105(02)00345-8",
+          "title": "Aerodynamic forces on a square cylinder in oscillating flow with mean velocity",
+          "year": "2003",
+          "author": "Nomura",
+          "journal": "J. Wind Eng. Ind. Aerodyn.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.4236/ojfd.2013.32a006",
+          "title": "Wells turbine for wave energy conversion—improvement of the performance by means of impulse turbine for bi-directional flow",
+          "year": "2013",
+          "author": "Okuhara",
+          "journal": "Open J. Fluid Dyn.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.rser.2006.03.004",
+          "title": "Exergy and reliability analysis of wind turbine systems: a case study",
+          "year": "2007",
+          "author": "Ozgener",
+          "journal": "Renew. Sustain. Energy Rev.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.ocemod.2006.08.006",
+          "title": "Large eddy simulation of stratified mixing in two-dimensional dam-break problem in a rectangular enclosed domain",
+          "year": "2007",
+          "author": "Özgökmen",
+          "journal": "Ocean Model.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.renene.2010.02.013",
+          "title": "Energy and exergy efficiency comparison of horizontal and vertical axis wind turbines",
+          "year": "2010",
+          "author": "Pope",
+          "journal": "Renew. Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1088/1367-2630/6/1/035",
+          "title": "Ten questions concerning the large-eddy simulation of turbulent flows",
+          "year": "2004",
+          "author": "Pope",
+          "journal": "New J. Phys.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0376-0421(95)00001-f",
+          "title": "The wells air turbine for wave energy conversion",
+          "year": "1995",
+          "author": "Raghunathan",
+          "journal": "Prog. Aerosp. Sci.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.energy.2011.05.001",
+          "title": "Thermodynamic performance assessment of wind energy systems: an application",
+          "year": "2011",
+          "author": "Redha",
+          "journal": "Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.ijheatfluidflow.2011.06.011",
+          "title": "Numerical study comparing RANS and LES approaches on a circulation control airfoil",
+          "year": "2011",
+          "author": "Rumsey",
+          "journal": "Int. J. Heat Fluid Flow",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1063/1.4704242",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/978-3-540-71439-2_11",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0960-1481(00)00163-4",
+          "title": "Effect of guide vane shape on the performance of a wells turbine",
+          "year": "2001",
+          "author": "Setoguchi",
+          "journal": "Renew. Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0960-1481(03)00079-x",
+          "title": "Hysteretic characteristics of wells turbine for wave power conversion",
+          "year": "2003",
+          "author": "Setoguchi",
+          "journal": "Renew. Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1155/s1023621x98000025",
+          "title": "Hysteresis on wells turbine characteristics in reciprocating flow",
+          "year": "1998",
+          "author": "Setoguchi",
+          "journal": "Int. J. Rotat. Mach.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enconman.2012.02.006",
+          "title": "Insight analysis of biplane wells turbine performance",
+          "year": "2012",
+          "author": "Shaaban",
+          "journal": "Energy Convers. Manag.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.egypro.2014.06.099",
+          "title": "Entropy generation due to viscous dissipation around a wells turbine blade: a preliminary numerical study",
+          "year": "2014",
+          "author": "Shehata",
+          "journal": "Energy Procedia",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.renene.2015.09.045",
+          "title": "Performance analysis of wells turbine blades using the entropy generation minimization method",
+          "year": "2016",
+          "author": "Shehata",
+          "journal": "Renew. Energy‏",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.energy.2016.11.091",
+          "title": "Comparative analysis of different wave turbine designs based on conditions relevant to northern coast of Egypt",
+          "year": "2017",
+          "author": "Shehata",
+          "journal": "Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1002/er.3583",
+          "title": "Wells turbine for wave energy conversion: a review",
+          "year": "2017",
+          "author": "Shehata",
+          "journal": "Int. J. Energy Res.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.2172/6548367",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1175/1520-0485(2004)034<0094:lsofot>2.0.co;2",
+          "title": "Large-Eddy simulation of flow over two-dimensional obstacles: high drag states and mixing",
+          "year": "2004",
+          "author": "Skyllingstad",
+          "journal": "J. Phys. Oceanogr.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1175/1520-0493(1963)091<0099:gcewtp>2.3.co;2",
+          "title": "General circulation experiments with the primitive equations. I. The basic experiment",
+          "year": "1963",
+          "author": "Smagorinsky",
+          "journal": "Mon. Weak. Rev.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.energy.2015.06.071",
+          "title": "Advanced exergy analysis of an aircraft gas turbine engine: splitting exergy destructions into parts",
+          "year": "2015",
+          "author": "Şöhret",
+          "journal": "Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1177/0957650913503153",
+          "title": "Model-based selection of full-wcale wells turbines for ocean wave energy conversion and prediction of their aerodynamic and acoustic performances",
+          "year": "2013",
+          "author": "Starzmann",
+          "journal": "Proc. Inst. Mech. Eng. Part A: J. Power Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.energy.2004.02.027",
+          "title": "Engineering design and exergy analyses for combustion gas turbine based power generation system",
+          "year": "2004",
+          "author": "Sue",
+          "journal": "Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.oceaneng.2006.10.009",
+          "title": "Wells turbine with end plates for wave energy conversion",
+          "year": "2007",
+          "author": "Takao",
+          "journal": "Ocean Eng.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/bfb0107139",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1155/2007/51598",
+          "title": "Effect of blade profile on the performance of wells turbine under unidirectional sinusoidal and real sea flow conditions",
+          "year": "2007",
+          "author": "Thakker",
+          "journal": "Int. J. Rotat. Mach.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.renene.2008.02.013",
+          "title": "The performance of wells turbine under bi-directional airflow",
+          "year": "2008",
+          "author": "Thakker",
+          "journal": "Renew. Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.oceaneng.2016.08.014",
+          "title": "Study of the turbine power output of an oscillating water column device by using a hydrodynamic – aerodynamic coupled model",
+          "year": "2016",
+          "author": "Torres",
+          "journal": "Ocean Eng.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/1.3155921",
+          "title": "Detailed CFD analysis of the steady flow in a wells turbine under incipient and deep stall conditions",
+          "year": "2009",
+          "author": "Torresi",
+          "journal": "J. Fluids Eng.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/1.4003024",
+          "title": "Separation control on a very high lift low pressure turbine airfoil using pulsed vortex generator jets",
+          "year": "2011",
+          "author": "Volino",
+          "journal": "J. Turbomach.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1243/0957650981537375",
+          "title": "Design synthesis of oscillating water column wave energy converters: performance matching",
+          "year": "1997",
+          "author": "Whittaker",
+          "journal": "Proc. Inst. Mech. Eng. Part A: J. Power Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.ast.2011.03.003",
+          "title": "Drag minimization using active and passive flow control techniques",
+          "year": "2012",
+          "author": "Yagiz",
+          "journal": "Aerosp. Sci. Technol.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/s12206-014-0119-1",
+          "title": "Numerical study of blowing and suction slot geometry optimization on NACA 0012 airfoil",
+          "year": "2014",
+          "author": "Yousefi",
+          "journal": "J. Mech. Sci. Technol.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0029-8018(85)90041-1",
+          "title": "II-3 Full-scale performance tests on tandem wells turbine",
+          "year": "1985",
+          "author": "Yukihisa Washio",
+          "journal": "Ocean Eng.",
+          "assertedBy": "crossref"
+        }
+      ]
+    },
+    {
+      "id": "77953543707",
+      "doi": "10.1016/j.icheatmasstransfer.2010.02.008",
+      "referenceCount": 35,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1016/s0082-0784(81)80017-3",
+          "title": "NOx formation in flat, laminar, opposed jet methane diffusion flames",
+          "year": "1981",
+          "author": "Hahn",
+          "journal": "Symposium (International) on Combustion",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0082-0784(06)80050-0",
+          "title": "Scaling of nitric oxide emissions from buoyancy-dominated hydrocarbon turbulent-jet diffusion flames",
+          "year": "1992",
+          "author": "Räkke",
+          "journal": "Symposium (International) on Combustion",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0082-0784(96)80047-6",
+          "title": "Flamelet and PDF modeling of CO and NOx emissions from a turbulent, methane hydrogen jet nonpremixed flame",
+          "year": "1996",
+          "author": "Chen",
+          "journal": "Symposium (International) on Combustion",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0196-8904(96)00164-1",
+          "title": "Prediction of NOx production rate in the turbulent diffusion flame",
+          "year": "1997",
+          "author": "Yamashita",
+          "journal": "Energy Conversion and Management",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1080/00102209908952107",
+          "title": "IRST model for turbulent premixed non-adiabatic methane flames",
+          "year": "1999",
+          "author": "Kok",
+          "journal": "Combustion Science and Technology",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1299/jsmeb.43.97",
+          "title": "Numerical study on NOx production of transitional fuel jet diffusion flame",
+          "year": "2000",
+          "author": "Yamashita",
+          "journal": "JSME International Journal, Series B",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.2514/6.2007-4729",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1080/00102200601147898",
+          "title": "Computational study on the effects of non-periodic flow perturbations on the emissions of soot and NOx in a confined turbulent methane/air diffusion flame",
+          "year": "2007",
+          "author": "Lopez-Parra",
+          "journal": "Combustion Science and Technology",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/gt2006-90064",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1002/er.1104",
+          "title": "Hydrogen as burner fuel: modelling of hydrogen–hydrocarbon composite fuel combustion and NOx formation in a small burner",
+          "year": "2005",
+          "author": "Ilbas",
+          "journal": "International Journal of Energy Research",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.ijhydene.2004.10.016",
+          "title": "Investigations of hydrogen and hydrogen–hydrocarbon composite fuel combustion and NOx emission characteristics in a model combustor",
+          "year": "2005",
+          "author": "Ilbas",
+          "journal": "International Journal of Hydrogen Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1299/jsmeb.47.221",
+          "title": "Flame stability limit and exhaust emissions of low calorific fuel combustion in turbulent diffusion combustor for a small-scale fuel cell",
+          "year": "2004",
+          "author": "Koseki",
+          "journal": "JSME International Journal, Series B: Fluids and Thermal Engineering",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.combustflame.2004.02.011",
+          "title": "Effect of fuel mixture on moderate and intense low oxygen dilution combustion",
+          "year": "2004",
+          "author": "Dally",
+          "journal": "Combustion and Flame",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/11428862_16",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/11428862_16",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0045-7825(74)90029-2",
+          "title": "The numerical computation of turbulent flows",
+          "year": "1974",
+          "author": "Launder",
+          "journal": "Computer Methods in Applied Mechanics and Engineering",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0082-0784(77)80366-4",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0010-2180(98)00027-3",
+          "title": "Measurements of soot and thermal radiation from confined turbulent jet diffusion flames of methane",
+          "year": "1999",
+          "author": "Brookes",
+          "journal": "Combustion and Flame",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.2514/6.1990-1465",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0082-0784(89)80048-7",
+          "title": "Flowfield modelling of soot formation at elevated pressure",
+          "year": "1989",
+          "author": "Moss",
+          "journal": "Symposium (International) on Combustion",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.2514/3.10242",
+          "title": "Pressure-based calculation procedure for viscous flows at all speeds in arbitrary configurations",
+          "year": "1989",
+          "author": "Karki",
+          "journal": "AIAA Journal",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.2514/3.8284",
+          "title": "Numerical study of the turbulent flow past an airfoil with trailing edge separation",
+          "year": "1983",
+          "author": "Rhie",
+          "journal": "AIAA Journal",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1002/er.1104",
+          "title": "Hydrogen as burner fuel: modelling of hydrogen–hydrocarbon composite fuel combustion and NOx formation in a small burner",
+          "year": "2004",
+          "author": "Ilbas",
+          "journal": "International Journal of Energy Research",
+          "assertedBy": "crossref"
+        }
+      ]
+    },
+    {
+      "id": "70249131753",
+      "doi": "10.1016/j.icheatmasstransfer.2009.06.013",
+      "referenceCount": 30,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1016/0010-2180(74)90057-1",
+          "title": "Combustion in swirling flows: a review",
+          "year": "1974",
+          "author": "Syred",
+          "journal": "Combustion and Flame",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0360-1285(86)90016-x",
+          "title": "Modelling of swirl in turbulent flow system",
+          "year": "1986",
+          "author": "Sloan",
+          "journal": "Prog. Energy Combust. Sci",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s1270-9638(02)01164-1",
+          "title": "An experimental investigation of the effects of turbulence generators attached to an axial swirler nozzle on mixing and combustion",
+          "year": "2002",
+          "author": "Lee",
+          "journal": "Aerospace Science and Technology",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.2514/2.5419",
+          "title": "Annular vane swirler performance",
+          "year": "1999",
+          "author": "Lilley",
+          "journal": "Journal of Propulsion and Power",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/95-gt-331",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.5539/mas.v3n5p21",
+          "title": "Investigation of radial swirler effect on flow pattern inside a gas turbine combustor",
+          "year": "2009",
+          "author": "Eldrainy",
+          "journal": "Modern Applied Science",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0045-7825(74)90029-2",
+          "title": "The numerical computation of turbulent flows",
+          "year": "1974",
+          "author": "Launder",
+          "journal": "Computer Methods in Applied Mechanics and Engineering",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0360-1285(00)00022-8",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        }
+      ]
+    },
+    {
+      "id": "84861578642",
+      "doi": "10.1016/j.icheatmasstransfer.2012.03.020",
+      "referenceCount": 53,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1016/j.ijhydene.2008.04.020",
+          "title": "Effects of hydrogen addition to methane on the flame structure and CO emissions in atmospheric burners",
+          "year": "2008",
+          "author": "Burbano HJ",
+          "journal": "International Journal of Hydrogen Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0010-2180(82)90112-2",
+          "title": "Calculations method for reacting turbulent flows: a review",
+          "year": "1982",
+          "author": "Jones",
+          "journal": "Combustion and Flame",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.ijhydene.2004.10.016",
+          "title": "Investigations of hydrogen and hydrogen–hydrocarbon composite fuel combustion and NO emission characteristics in a model combustor",
+          "year": "2005",
+          "author": "Ilbas",
+          "journal": "International Journal of Hydrogen Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.ijhydene.2010.06.064",
+          "title": "Effect of hydrogen on hydrogen–methane turbulent non-premixed flame under MILD condition",
+          "year": "2010",
+          "author": "Amir Mardani",
+          "journal": "International Journal of Hydrogen Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.applthermaleng.2009.10.001",
+          "title": "Kinetic and fluid dynamic modeling of methan/hydrogen jet flames in diluted coflow",
+          "year": "2010",
+          "author": "Frassoldati",
+          "journal": "Applied Thermal Engineering",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/s003400000436",
+          "title": "Investigation in the TECFLAM swirling diffusion flame: laser Raman measurements and CFD calculations",
+          "year": "2000",
+          "author": "Meier",
+          "journal": "Applied Physics",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/1.1805539",
+          "title": "Local velocity measurements and computational fluid dynamics (CFD) simulations of swirling flow in a cylindrical cyclone separator",
+          "year": "2004",
+          "author": "Erdal",
+          "journal": "Journal of Energy Resources Technology, Transactions of the ASME",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/1.2354530",
+          "title": "Reynolds stress model in the prediction of confined turbulent swirling flows",
+          "year": "2006",
+          "author": "Jawarneh",
+          "journal": "Journal of Fluids Engineering, Transactions of the ASME",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1615/atomizspr.v16.i2.50",
+          "title": "Numerical and experimental study on cylindrical swirl atomizers",
+          "year": "2006",
+          "author": "Halder",
+          "journal": "Atomization and Sprays",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.icheatmasstransfer.2009.06.013",
+          "title": "CFD insight of the flow dynamics in a novel swirler for gas turbine combustors",
+          "year": "2009",
+          "author": "Eldrainy",
+          "journal": "International Communications in Heat and Mass Transfer",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.icheatmasstransfer.2010.12.001",
+          "title": "Computational and experimental investigations of turbulent asymmetric vortex flames",
+          "year": "2011",
+          "author": "Saqr",
+          "journal": "International Communications in Heat and Mass Transfer",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.icheatmasstransfer.2011.05.017",
+          "title": "Large eddy simulation and preliminary modeling of the flow downstream a variable geometry swirler for gas turbine combustors",
+          "year": "2011",
+          "author": "Eldrainy",
+          "journal": "International Communications in Heat and Mass Transfer",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.ijheatfluidflow.2005.08.003",
+          "title": "Numerical simulation of a precessing vortex breakdown",
+          "year": "2006",
+          "author": "Jochmann",
+          "journal": "International Journal of Heat and Fluid Flow",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0017-9310(01)00243-5",
+          "title": "Prediction ofswirling confined diffusion flame with a Monte Carlo and presumed-PDF-model",
+          "year": "2002",
+          "author": "Repp",
+          "journal": "International Journal of Heat and Mass Transfer",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.ces.2004.12.038",
+          "title": "Determination of NOx emissions from strong swirling confined flames with an integrated CFD-based procedure",
+          "year": "2005",
+          "author": "Frassoldatia",
+          "journal": "Chemical Engineering Science",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1088/1364-7830/2/2/006",
+          "title": "Flow and mixing fields of turbulent bluff-body jets and flames",
+          "year": "1998",
+          "author": "Dally",
+          "journal": "Combustion Theory and Modelling",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0010-2180(02)00367-x",
+          "title": "Use of the conditional moment closure model to predict NO formation in a turbulentCH4/H2 flame over a bluff-body",
+          "year": "2002",
+          "author": "Kim",
+          "journal": "Combustion and Flame",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.fuel.2008.09.008",
+          "title": "Prediction of a high swirled natural gas diffusion flame using a PDF model",
+          "year": "2009",
+          "author": "Khelil",
+          "journal": "Fuel",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0045-7930(94)00032-t",
+          "title": "A New k-epsilon Eddy viscosity model for high Reynolds number turbulent flows — model development and validation",
+          "year": "1995",
+          "author": "Shih",
+          "journal": "Computers Fluids",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0360-1285(84)90114-x",
+          "title": "Laminar diffusion flamelet models in non premixed combustion",
+          "year": "1984",
+          "author": "Peters",
+          "journal": "Progress in Energy and Combustion Science",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0010-2180(91)90212-t",
+          "title": "Relative importance of nitrogen oxide formation mechanisms in laminar opposed-flow diffusion flames",
+          "year": "1991",
+          "author": "Blint",
+          "journal": "Combustion and Flame",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enconman.2008.07.010",
+          "title": "Numerical analysis of methane–air combustion considering radiation effect",
+          "year": "2008",
+          "author": "Bidi",
+          "journal": "Energy Conversion and Management",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s1004-9541(07)60002-0",
+          "title": "Study on NO, formation in CHdAir jet combustion",
+          "year": "2006",
+          "author": "Jiang",
+          "journal": "Chinese Journal of Chemical Engineering",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.ijhydene.2008.12.083",
+          "title": "Hydrogen-hydrocarbon turbulent non-premixed flame structure",
+          "year": "2009",
+          "author": "Tabet",
+          "journal": "International Journal of Hydrogen Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.2514/3.2645",
+          "title": "Two-dimensional radiating gas flow by a moment method",
+          "year": "1964",
+          "author": "Cheng",
+          "journal": "AIAA Journal",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.ces.2004.12.038",
+          "title": "Determination of NO emissions from strong swirling confined flames with an integrated CFD-based procedure",
+          "year": "2005",
+          "author": "F.S.",
+          "journal": "Chemical Engineering Science",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0017-9310(01)00243-5",
+          "title": "Prediction of swirling confined diffusion flame with a Monte Carlo and a presumed-PDFmode",
+          "year": "2002",
+          "author": "S.A.",
+          "journal": "International Journal of Heat and Mass Transfer",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.ijhydene.2008.12.083",
+          "title": "Hydrogen–hydrocarbon turbulent non-premixed flame structure",
+          "year": "2009",
+          "author": "Tabet",
+          "journal": "International Journal of Hydrogen Energy",
+          "assertedBy": "crossref"
+        }
+      ]
+    },
+    {
+      "id": "84903123887",
+      "doi": "10.1016/j.enconman.2014.05.093",
+      "referenceCount": 24,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1016/j.ijthermalsci.2012.02.029",
+          "title": "Augmentation of natural convective heat transfer in square cavity by utilizing nanofluids in the presence of magnetic field and uniform heat generation/absorption",
+          "year": "2012",
+          "author": "Teamah",
+          "journal": "Int J Therm Sci",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.ijthermalsci.2011.09.006",
+          "title": "Numerical simulation of double-diffusive natural convective flow in an inclined rectangular enclosure in the presence of magnetic field and heat source",
+          "year": "2012",
+          "author": "Teamah",
+          "journal": "Int J Therm Sci",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.anucene.2012.11.004",
+          "title": "Numerical analysis of natural convection in sodium plenum below the grid plate of a fast reactor during a severe accident",
+          "year": "2013",
+          "author": "Jasmin Sudha",
+          "journal": "Ann Nucl Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0306-4549(99)00126-7",
+          "title": "Reactivity accidents analysis during natural core cooling operation of ETRR-2",
+          "year": "2000",
+          "author": "El-Messiry",
+          "journal": "Ann Nucl Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.2298/tsci0903165s",
+          "title": "Critical review of thermoelectrics in modern power generation applications",
+          "year": "2009",
+          "author": "Saqr",
+          "journal": "Therm Sci",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1063/1.362674",
+          "title": "Entropy generation minimization: the new thermodynamics of finite-size devices and finite-time processes",
+          "year": "1996",
+          "author": "Bejan",
+          "journal": "J Appl Phys",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.icheatmasstransfer.2007.09.009",
+          "title": "Entropy generation for natural convection by heated partitions in a cavity",
+          "year": "2008",
+          "author": "Famouri",
+          "journal": "Int Commun Heat Mass Transfer",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.icheatmasstransfer.2008.02.002",
+          "title": "Effect of aspect ratio on entropy generation in a rectangular cavity with differentially heated vertical walls",
+          "year": "2008",
+          "author": "Ilis",
+          "journal": "Int Commun Heat Mass Transfer",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.3390/e5050496",
+          "title": "An analysis of the entropy generation in a square enclosure",
+          "year": "2003",
+          "author": "Erbay",
+          "journal": "Entropy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.3390/e13051020",
+          "title": "Entropy generation at natural convection in an inclined rectangular cavity",
+          "year": "2011",
+          "author": "Bouabid",
+          "journal": "Entropy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enconman.2009.04.021",
+          "title": "Forced convection and entropy generation from elliptic tubes with longitudinal fins",
+          "year": "2009",
+          "author": "Ibrahim",
+          "journal": "Energy Convers Manage",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enconman.2006.08.022",
+          "title": "Effect of flow geometry parameters on transient entropy generation for turbulent flow in circular tube with baffle inserts",
+          "year": "2007",
+          "author": "Tandiroglu",
+          "journal": "Energy Convers Manage",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.ijheatmasstransfer.2013.06.010",
+          "title": "A review of entropy generation in nanofluid flow",
+          "year": "2013",
+          "author": "Mahian",
+          "journal": "Int J Heat Mass Transf",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.icheatmasstransfer.2011.04.008",
+          "title": "Entropy generation due to natural convection cooling of a nanofluid",
+          "year": "2011",
+          "author": "Shahi",
+          "journal": "Int Commun Heat Mass Transfer",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enconman.2013.09.049",
+          "title": "Entropy generation analysis of turbulent convection flow of Al2O3–water nanofluid in a circular tube subjected to constant wall heat flux",
+          "year": "2014",
+          "author": "Bianco",
+          "journal": "Energy Convers Manage",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0017-9310(87)90170-0",
+          "title": "Natural convection in uniformly heated vertical annuli",
+          "year": "1987",
+          "author": "Al-Arabi",
+          "journal": "Int J Heat Mass Transf",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/83-gt-70",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/1.1845551",
+          "title": "Modeling of entropy production in turbulent flows",
+          "year": "2004",
+          "author": "Adeyinka",
+          "journal": "J Fluids Eng",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.ijthermalsci.2006.09.002",
+          "title": "Numerical simulation of double diffusive laminar mixed convection in a horizontal annulus with hot, solutal and rotating inner cylinder",
+          "year": "2007",
+          "author": "Teamah",
+          "journal": "Int J Therm Sci",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.ijthermalsci.2007.02.003",
+          "title": "Numerical simulation of double diffusive natural convection in rectangular enclosure in the presences of magnetic field and heat source",
+          "year": "2008",
+          "author": "Teamah",
+          "journal": "Int J Therm Sci",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.ijthermalsci.2010.04.023",
+          "title": "Numerical simulation of double-diffusive mixed convective flow in rectangular enclosure with insulated moving lid",
+          "year": "2010",
+          "author": "Teamah",
+          "journal": "Int J Therm Sci",
+          "assertedBy": "crossref"
+        }
+      ]
+    },
+    {
+      "id": "85059959692",
+      "doi": "10.1080/19942060.2009.11015291",
+      "referenceCount": 4,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1016/b978-008043328-8/50064-3",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        }
+      ]
+    },
+    {
+      "id": "79551687597",
+      "doi": "10.1016/j.icheatmasstransfer.2010.12.001",
+      "referenceCount": 48,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1177/0734904109342123",
+          "title": "Experimental investigation on onsetting internal fire whirls in a vertical shaft",
+          "year": "2009",
+          "author": "Chow",
+          "journal": "Journal of Fire Sciences",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.combustflame.2009.06.010",
+          "title": "Modeling a fire whirl generated over a 5-cm-diameter methanol pool fire",
+          "year": "2009",
+          "author": "Chuah",
+          "journal": "Combustion and Flame",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.firesaf.2007.10.006",
+          "title": "Scaling fire whirls",
+          "year": "2008",
+          "author": "Kuwana",
+          "journal": "Fire Safety Journal",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.icheatmasstransfer.2010.06.021",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.icheatmasstransfer.2010.02.008",
+          "title": "Effect of free stream turbulence on NOx and soot formation in turbulent diffusion CH4-air flames",
+          "year": "2010",
+          "author": "Saqr",
+          "journal": "International Communications in Heat and Mass Transfer",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0082-0784(77)80366-4",
+          "title": "On mathematical modeling of turbulent combustion with special emphasis on soot formation and combustion",
+          "year": "1977",
+          "author": "Magnussen",
+          "journal": "Symposium (International) on Combustion",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0082-0784(79)80130-7",
+          "title": "Effects of turbulent structure and local concentrations on soot formation and combustion in C2H2 diffusion flames",
+          "year": "1979",
+          "author": "Magnussen",
+          "journal": "Symposium (International) on Combustion",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0010-2180(00)00146-2",
+          "title": "Possibilities and limitations of the Eddy Break-Up Model",
+          "year": "2000",
+          "author": "Brink",
+          "journal": "Combustion and Flame",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1080/10407790701632477",
+          "title": "Large-eddy simulation of the Sydney swirling NonPremixed flame and validation of several subgrid-scale models",
+          "year": "2008",
+          "author": "Hu",
+          "journal": "Numerical Heat Transfer, Part B: Fundamentals",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1080/00102200600808581",
+          "title": "LES of the Sydney swirl flame series: an initial investigation of the fluid dynamics",
+          "year": "2007",
+          "author": "Stein",
+          "journal": "Combustion Science and Technology",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.icheatmasstransfer.2009.06.013",
+          "title": "CFD insight of the flow dynamics in a novel swirler for gas turbine combustors",
+          "year": "2009",
+          "author": "Eldrainy",
+          "journal": "International Communications in Heat and Mass Transfer",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0010-2180(74)90057-1",
+          "title": "Combustion in swirling flows: a review",
+          "year": "1974",
+          "author": "Syred",
+          "journal": "Combustion and Flame",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1080/19942060.2009.11015291",
+          "title": "CFD analysis of incompressible, turbulent swirling flow through Zanker plate",
+          "year": "2009",
+          "author": "Eldrainy",
+          "journal": "Engineering Applications in Computational Fluid Dynamics",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0010-2180(00)00114-0",
+          "title": "Comparative study of modeling a hydrogen nonpremixed turbulent flame",
+          "year": "2000",
+          "author": "Obieglo",
+          "journal": "Combustion and Flame",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0045-7825(74)90029-2",
+          "title": "The numerical computation of turbulent flows",
+          "year": "1974",
+          "author": "Launder",
+          "journal": "Computer Methods in Applied Mechanics and Engineering",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1080/13647830701213482",
+          "title": "Turbulence-chemistry interactions in non-premixed swirling flames",
+          "year": "2007",
+          "author": "Masri",
+          "journal": "Combustion Theory and Modelling",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0894-1777(02)00280-7",
+          "title": "Recirculation and flowfield regimes of unconfined non-reacting swirling flows",
+          "year": "2003",
+          "author": "Al-Abdeli",
+          "journal": "Experimental Thermal and Fluid Science",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1080/00102200490427883",
+          "title": "Precession and recirculation in turbulent swirling isothermal jets",
+          "year": "2004",
+          "author": "Al-Abdeli",
+          "journal": "Combustion Science and Technology",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1080/00102200600809092",
+          "title": "Turbulent swirling natural gas flames: stability characteristics, unsteady behavior and vortex breakdown",
+          "year": "2007",
+          "author": "Al-Abdeli",
+          "journal": "Combustion Science and Technology",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.combustflame.2006.03.009",
+          "title": "Time-varying behaviour of turbulent swirling nonpremixed flames",
+          "year": "2006",
+          "author": "Al-Abdeli",
+          "journal": "Combustion and Flame",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1615/atomizspr.v16.i2.50",
+          "title": "Numerical and experimental study on cylindrical swirl atomizers",
+          "year": "2006",
+          "author": "Halder",
+          "journal": "Atomization and Sprays",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.applthermaleng.2009.12.011",
+          "title": "Numerical simulation of the flow streams behavior in a self-regenerative crucible furnace",
+          "year": "2010",
+          "author": "Cadavid",
+          "journal": "Applied Thermal Engineering",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1080/10407780903466535",
+          "title": "Numerical study of the swirl effect on a coaxial jet combustor flame including radiative heat transfer",
+          "year": "2009",
+          "author": "Gassoumi",
+          "journal": "Numerical Heat Transfer; Part A: Applications",
+          "assertedBy": "crossref"
+        }
+      ]
+    },
+    {
+      "id": "77953542089",
+      "doi": "10.1016/j.icheatmasstransfer.2010.02.003",
+      "referenceCount": 38,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1016/j.ijheatfluidflow.2006.01.002",
+          "title": "A comparative study of numerical models for Eulerian–Lagrangian simulations of turbulent evaporating sprays",
+          "year": "2006",
+          "author": "Kolaitis",
+          "journal": "International Journal of Heat and Fluid Flow",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.jhazmat.2006.02.037",
+          "title": "Simulation of a spray scrubber performance with Eulerian/Lagrangian approach in the aerosol removing process",
+          "year": "2006",
+          "author": "Bozorgi",
+          "journal": "Journal of Hazardous Materials",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.jcp.2003.08.026",
+          "title": "Eulerian multi-fluid modeling for the numerical simulation of coalescence in polydisperse dense liquid sprays",
+          "year": "2004",
+          "author": "Laurent",
+          "journal": "Journal of Computational Physics",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0016-2361(02)00140-0",
+          "title": "A pure Eulerian model for simulating dilute spray combustion",
+          "year": "2002",
+          "author": "Guo",
+          "journal": "Fuel",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.jcp.2007.10.028",
+          "title": "Numerical simulation of spray coalescence in an Eulerian framework: direct quadrature method of moments and multi-fluid method",
+          "year": "2008",
+          "author": "Fox",
+          "journal": "Journal of Computational Physics",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.apm.2006.02.001",
+          "title": "Lagrangian and Eulerian models for simulating turbulent dispersion and coalescence of droplets within a spray",
+          "year": "2006",
+          "author": "Nijdam",
+          "journal": "Applied Mathematical Modelling",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0017-9310(87)90139-6",
+          "title": "On the modeling of turbulent evaporating sprays: Eulerian versus Lagrangian approach",
+          "year": "1987",
+          "author": "Mostafa",
+          "journal": "International Journal of Heat and Mass Transfer",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0043-1648(01)00838-9",
+          "title": "On numerical modeling of particle–wall impaction in relation to erosion prediction: Eulerian versus Lagrangian method",
+          "year": "2002",
+          "author": "Lee",
+          "journal": "Wear",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0009-2509(64)85047-8",
+          "title": "Some problems in particle technology. A statistical mechanical formulation",
+          "year": "1964",
+          "author": "Hulburt",
+          "journal": "Chemical Engineering Science",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0009-2509(01)00386-4",
+          "title": "Population balance modeling: promise for the future",
+          "year": "2002",
+          "author": "Ramkrishna",
+          "journal": "Chemical Engineering Science",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.compchemeng.2006.06.005",
+          "title": "Considerations on the crystallization modeling: Population balance solution",
+          "year": "2007",
+          "author": "Costa",
+          "journal": "Computers and Chemical Engineering",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.ces.2008.01.013",
+          "title": "CFD simulation of bubble columns incorporating population balance modeling",
+          "year": "2008",
+          "author": "Bhole",
+          "journal": "Chemical Engineering Science",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.ces.2004.09.070",
+          "title": "Numerical simulation of bubble columns flows: effect of different breakup and coalescence closures",
+          "year": "2005",
+          "author": "Chen",
+          "journal": "Chemical Engineering Science",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0021-8502(01)00188-4",
+          "title": "On the solution of population balance equations for multisize aerosol cloud undergoing simultaneous evaporation and coalescence",
+          "year": "2002",
+          "author": "Khosid",
+          "journal": "Journal of Aerosol Science",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0301-9322(01)00046-5",
+          "title": "A review of statistical models for the break-up of an immiscible fluid immersed into a fully developed turbulent flow",
+          "year": "2002",
+          "author": "Lasheras",
+          "journal": "International Journal of Multiphase Flow",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1002/aic.690010303",
+          "title": "Fundamentals of the hydrodynamic mechanism of splitting in dispersion process",
+          "year": "1955",
+          "author": "Hinze",
+          "journal": "AIChE Journal",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1017/s0022112099006680",
+          "title": "On the break-up of an air bubble injected into a fully developed turbulent flow. Part I: break-up frequency",
+          "year": "1999",
+          "author": "Martinez-Bazan",
+          "journal": "Journal of Fluid Mechanics",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0017-9310(94)00183-v",
+          "title": "Foundation of the interfacial area transport equation and its closure relations",
+          "year": "1995",
+          "author": "Kocamustafaogullari",
+          "journal": "International Journal of Heat and Mass Transfer",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1146/annurev.fl.15.010183.001401",
+          "title": "Mathematical modeling of two-phase flow",
+          "year": "1983",
+          "author": "Drew",
+          "journal": "Annual Review of Fluid Mechanics",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.nucengdes.2006.12.007",
+          "title": "Numerical analysis and visualization experiment on behavior of borated water during MSLB with RCP running mode in an advanced reactor",
+          "year": "2007",
+          "author": "Choi",
+          "journal": "Nuclear Engineering and Design",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1002/aic.690420608",
+          "title": "Hydrodynamic modeling of gas/particle flows in riser reactors",
+          "year": "1996",
+          "author": "Nieuwland",
+          "journal": "AIChE Journal",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1002/aic.10571",
+          "title": "Experimental and numerical investigation of particle transport in a horizontal pipe",
+          "year": "2005",
+          "author": "Rundqvist",
+          "journal": "AIChE Journal",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1080/02786829708965471",
+          "title": "Description of aerosol dynamics by the quadrature method of moments",
+          "year": "1997",
+          "author": "McGraw",
+          "journal": "Aerosol Science and Technology",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0021-9797(02)00054-1",
+          "title": "Quadrature method of moments for aggregation-breakage processes",
+          "year": "2003",
+          "author": "Marchisio",
+          "journal": "Journal of Colloid and Interface Science",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.ces.2006.03.028",
+          "title": "Numerical solution of moment-transformed population balance equation with fixed quadrature points",
+          "year": "2006",
+          "author": "Alopaeus",
+          "journal": "Chemical Engineering Science",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0045-7930(94)00032-t",
+          "title": "A new k–ε eddy-viscosity model for high Reynolds number turbulent flows — model development and validation",
+          "year": "1995",
+          "author": "Shih",
+          "journal": "Computers Fluids",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.cep.2005.08.003",
+          "title": "Effect of liquid jet diameter on performance of coaxial two-fluid airblast atomizers",
+          "year": "2006",
+          "author": "Liu",
+          "journal": "Chemical Engineering and Processing",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.ces.2005.04.027",
+          "title": "Theoretical prediction of flow regime transition in bubble columns by the population balance model",
+          "year": "2005",
+          "author": "Wang",
+          "journal": "Chemical Engineering Science",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0301-9322(90)90071-p",
+          "title": "Adiabatic two-phase pipe flow of air–water mixtures under critical flow conditions",
+          "year": "1990",
+          "author": "Deichsel",
+          "journal": "International Journal of Multiphase Flow",
+          "assertedBy": "crossref"
+        }
+      ]
+    }
+  ]
+}

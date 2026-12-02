@@ -275,5 +275,82 @@
       "machines"
     ],
     "description": "Mirror of llms.txt."
+  },
+  {
+    "label": "DOI and citation graph",
+    "path": "graph/citations.json",
+    "url": "https://khalid-saqr.github.io/khalid-saqr/graph/citations.json",
+    "format": "JSON",
+    "audience": [
+      "humans",
+      "machines"
+    ],
+    "description": "Conservative title-year internal citation matches, exact shared-reference associations and publisher-resolved external DOI references."
+  },
+  {
+    "label": "Search-demand mapping",
+    "path": "data/search-demand.json",
+    "url": "https://khalid-saqr.github.io/khalid-saqr/data/search-demand.json",
+    "format": "JSON",
+    "audience": [
+      "humans",
+      "machines"
+    ],
+    "description": "Candidate search intents and preferred canonical pages; no measured demand."
+  },
+  {
+    "label": "Knowledge centers and books",
+    "path": "data/knowledge-centers.json",
+    "url": "https://khalid-saqr.github.io/khalid-saqr/data/knowledge-centers.json",
+    "format": "JSON",
+    "audience": [
+      "humans",
+      "machines"
+    ],
+    "description": "Subject centers and dedicated book pages."
+  },
+  {
+    "label": "Discovery graph",
+    "path": "graph/discovery.json",
+    "url": "https://khalid-saqr.github.io/khalid-saqr/graph/discovery.json",
+    "format": "JSON",
+    "audience": [
+      "humans",
+      "machines"
+    ],
+    "description": "Additional subject and book associations."
+  },
+  {
+    "label": "Publisher-deposited DOI literature graph",
+    "path": "graph/doi-references.json",
+    "url": "https://khalid-saqr.github.io/khalid-saqr/graph/doi-references.json",
+    "format": "JSON",
+    "audience": [
+      "humans",
+      "machines"
+    ],
+    "description": "Crossref-sourced outgoing DOI reference assertions with coverage, provenance and deduplication."
+  },
+  {
+    "label": "Reference notes index",
+    "path": "data/reference-notes.json",
+    "url": "https://khalid-saqr.github.io/khalid-saqr/data/reference-notes.json",
+    "format": "JSON",
+    "audience": [
+      "humans",
+      "machines"
+    ],
+    "description": "Grouped original explanations and worked examples."
+  },
+  {
+    "label": "Discovery search index",
+    "path": "data/discovery-index.json",
+    "url": "https://khalid-saqr.github.io/khalid-saqr/data/discovery-index.json",
+    "format": "JSON",
+    "audience": [
+      "humans",
+      "machines"
+    ],
+    "description": "Searchable subject, book, reference-note and calculator destinations."
   }
 ]

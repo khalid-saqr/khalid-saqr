@@ -1,0 +1,6085 @@
+{
+  "source": "Crossref outgoing deposited references; not complete Scopus bibliographies",
+  "records": [
+    {
+      "id": "41749105498",
+      "doi": "10.1007/s12239-008-0020-y",
+      "referenceCount": 13,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1109/ict.1998.740419",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1109/ict.2001.979922",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        }
+      ]
+    },
+    {
+      "id": "84978901288",
+      "doi": "10.1002/er.3583",
+      "referenceCount": 232,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1016/j.rser.2009.11.003",
+          "title": "Wave energy utilization: a review of the technologies",
+          "year": "2010",
+          "author": "Falcão",
+          "journal": "Renewable and Sustainable Energy Reviews",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1002/0471668826",
+          "title": "Wind Power Systems. Renewable and Efficient Electric Power Systems",
+          "year": "2004",
+          "author": "Masters",
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/1.3231166",
+          "title": "The Queen's university of belfast axisymmetric and multi-resonant wave energy converters",
+          "year": "1985",
+          "author": "Whittaker",
+          "journal": "Journal of Energy Resources Technology",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0376-0421(95)00001-f",
+          "title": "The wells Air turbine for wave energy conversion",
+          "year": "1995",
+          "author": "Raghunathan",
+          "journal": "Progress Aerospace Sciences",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/978-3-540-74895-3_6",
+          "title": "Ocean Wave Energy",
+          "year": "2008",
+          "author": "Curran",
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/b978-0-08-087872-0.00805-2",
+          "title": "Comprehensive Renewable Energy Ocean Energy",
+          "year": "2012",
+          "author": "Falcão",
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enconman.2005.11.013",
+          "title": "Current status of self rectifying air turbines for wave energy conversion",
+          "year": "2006",
+          "author": "Setoguchi",
+          "journal": "Energy Conversion and Management",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0960-1481(00)00175-0",
+          "title": "A review of impulse turbine for wave energy conversion",
+          "year": "2001",
+          "author": "Setoguchi",
+          "journal": "Renewable Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/1.1710868",
+          "title": "Study of an impulse turbine for wave power conversion: effects of reynolds number and hub-to-tip ratio on performance",
+          "year": "2004",
+          "author": "Setoguchi",
+          "journal": "Journal of Offshore Mechanics and Arctic Engineering",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.4236/ojfd.2013.32a006",
+          "title": "Wells turbine for wave energy conversion - improvement of the performance by means of impulse turbine for Bi-directional flow",
+          "year": "2013",
+          "author": "Okuhara",
+          "journal": "Open Journal of Fluid Dynamics",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.2172/6548367",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.2514/3.60084",
+          "title": "Wind tunnel tests on airfoils in tandem cascade",
+          "year": "1981",
+          "author": "Raghunathan",
+          "journal": "AIAA Journal",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.2172/534484",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1080/19942060.2013.11015488",
+          "title": "Analysis of interference factors of air turbine cascades",
+          "year": "2013",
+          "author": "Gareev",
+          "journal": "Engineering Applications of Computational Fluid Mechanics.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1515/9781400885985-004",
+          "title": "Aerodynamics of Turbines and Compressors",
+          "year": "1964",
+          "author": "Weinig",
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/1.3155921",
+          "title": "Detailed CFD analysis of the steady flow in a Wells turbine under incipient and deep stall conditions",
+          "year": "2009",
+          "author": "Torresi",
+          "journal": "Journal of Fluids Engineering",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.renene.2007.04.006",
+          "title": "Accurate numerical simulation of a high solidity Wells turbine",
+          "year": "2008",
+          "author": "Torresi",
+          "journal": "Renewable Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1533/9780857097491.2.175",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.renene.2010.04.009",
+          "title": "Wave energy plants: control strategies for avoiding the stalling behaviour in the Wells turbine",
+          "year": "2010",
+          "author": "Amundarain",
+          "journal": "Renewable Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0029-8018(79)90002-7",
+          "title": "Wave energy conversion Elsevier",
+          "year": "2003",
+          "author": "McCormick",
+          "journal": "Ocean Engineering Series",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s1364-0321(02)00009-6",
+          "title": "Wave energy in Europe: current status and perspectives",
+          "year": "2002",
+          "author": "Alain Cle'ment",
+          "journal": "Renewable and Sustainable Energy Reviews",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0029-8018(98)00075-4",
+          "title": "OWC wave energy devices with air flow control",
+          "year": "1999",
+          "author": "Falcao",
+          "journal": "Ocean Engineering",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0141-1187(02)00021-4",
+          "title": "Control of an oscillating-water-column wave power plant for maximum energy production",
+          "year": "2003",
+          "author": "Falcao",
+          "journal": "Applied Ocean Research",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.oceaneng.2004.03.004",
+          "title": "Stochastic modelling in wave power-equipment optimisation: maximum energy production versus maximum profit",
+          "year": "2004",
+          "author": "Falcao",
+          "journal": "Ocean Engineering",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0141-1187(02)00021-4",
+          "title": "Control of an oscillating-water-column wave power plant for maximum energy production",
+          "year": "2002",
+          "author": "Falcao",
+          "journal": "Applied Ocean Research",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1109/60.537035",
+          "title": "Optimising a Wells-turbine-type wave energy system",
+          "year": "1996",
+          "author": "Tindall",
+          "journal": "IEEE Transactions on Energy Conversion",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.oceaneng.2005.08.001",
+          "title": "Comparison of LIMPET contra-rotating Wells turbine with theoretical and model test predictions",
+          "year": "2006",
+          "author": "Folley",
+          "journal": "Ocean Engineering",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0960-1481(00)00163-4",
+          "title": "Effect of guide vane shape on the performance of a Wells turbine",
+          "year": "2001",
+          "author": "Setoguchi",
+          "journal": "Renewable Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0029-8018(01)00099-3",
+          "title": "Analysis of Wells turbine design parameters by numerical simulation of the OWC performance",
+          "year": "2002",
+          "author": "Brito-Melo",
+          "journal": "Ocean Engineering",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1155/s1023621x98000025",
+          "title": "Hysteresis on Wells turbine characteristics in reciprocating flow",
+          "year": "1998",
+          "author": "Setoguchi",
+          "journal": "International Journal of Rotating Machinery",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0960-1481(03)00079-x",
+          "title": "Hysteretic characteristics of Wells turbine for wave power conversion",
+          "year": "2003",
+          "author": "Setoguchi",
+          "journal": "Renewable Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/s11630-003-0038-4",
+          "title": "Comparison of performances of turbines for wave energy conversion",
+          "year": "2003",
+          "author": "Kinoue",
+          "journal": "Journal of Thermal Science",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/1.1538629",
+          "title": "Mechanism of hysteretic characteristics of Wells turbine for wave power conversion",
+          "year": "2003",
+          "author": "Kinoue",
+          "journal": "Journal of Fluids Engineering",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enconman.2003.08.021",
+          "title": "Hysteretic characteristics of monoplane and biplane Wells turbine for wave power conversion",
+          "year": "2004",
+          "author": "Kinoue",
+          "journal": "Energy Conversion and Management",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.oceaneng.2004.03.002",
+          "title": "Hysteretic flow characteristics of biplane Wells turbine",
+          "year": "2004",
+          "author": "Mamun",
+          "journal": "Ocean Engineering",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0376-0421(87)90001-7",
+          "title": "Fluid dynamics of unsteady separated flow, part II. Lifting surface",
+          "year": "1987",
+          "author": "Ericsson",
+          "journal": "Program Aerospace Science",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.2514/3.9638",
+          "title": "Computation of dynamic stall of a NACA-0012 airfoil",
+          "year": "1987",
+          "author": "Shida",
+          "journal": "AIAA Journal",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.2514/3.45534",
+          "title": "Progress in analysis and prediction of dynamic stall",
+          "year": "1988",
+          "author": "Carr",
+          "journal": "Journal of Aircraft",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1155/2007/51598",
+          "title": "Effect of blade profile on the performance of Wells turbine under unidirectional sinusoidal and real sea flow conditions",
+          "year": "2007",
+          "author": "Thakker",
+          "journal": "International Journal of Rotating Machinery",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.renene.2008.02.013",
+          "title": "The performance of Wells turbine under bi-directional airflow",
+          "year": "2008",
+          "author": "Thakker",
+          "journal": "Renewable Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1243/pime_proc_1996_210_071_02",
+          "title": "Aerodynamic performance of contra-rotating Wells turbine for wave energy conversion",
+          "year": "1996",
+          "author": "Raghunathan",
+          "journal": "ARCHIVE: Proceedings of the Institution of Mechanical Engineers, Part A: Journal of Power and Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1061/(asce)0733-9402(1998)124:2(35)",
+          "title": "Performance prediction of contrarotating Wells turbines for wave energy converter design",
+          "year": "1998",
+          "author": "Curran",
+          "journal": "Journal of Energy Engineering",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/gt2008-50815",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enconman.2012.02.006",
+          "title": "Insight analysis of biplane Wells turbine performance",
+          "year": "2012",
+          "author": "Shaaban",
+          "journal": "Energy Conversion and Management",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.renene.2005.02.005",
+          "title": "Computational analysis of performance and flow investigation on Wells turbine for wave energy conversion",
+          "year": "2005",
+          "author": "Dhanasekaran",
+          "journal": "Renewable Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.2514/3.48047",
+          "title": "Theory and performance of a Wells turbine",
+          "year": "1987",
+          "author": "Raghunathan",
+          "journal": "Journal of Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/1.3239616",
+          "title": "On the theory of the Wells turbine",
+          "year": "1984",
+          "author": "Gato",
+          "journal": "Journal of Engineering for Gas Turbines Power",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.renene.2013.02.016",
+          "title": "Experimental investigation in a Wells turbine under bi-directional flow",
+          "year": "2013",
+          "author": "Paderi",
+          "journal": "Renewable Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.renene.2015.09.045",
+          "title": "Performance analysis of Wells turbine blades using the entropy generation minimization method",
+          "year": "2016",
+          "author": "Shehata",
+          "journal": "Renewable Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.egypro.2014.06.099",
+          "title": "Entropy generation Due to viscous dissipation around a Wells turbine blade: a preliminary numerical study",
+          "year": "2014",
+          "author": "Shehata",
+          "journal": "Energy Procedia",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1243/0957650011538848",
+          "title": "An experimental investigation into the effect of rotor blade sweep on the performance of the variable-pitch Wells turbine",
+          "year": "2001",
+          "author": "Gato",
+          "journal": "Journal of Power and Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0960-1481(00)00210-x",
+          "title": "Numerical investigation on the effect of blade sweep on the performance of Wells turbine",
+          "year": "2002",
+          "author": "Kim",
+          "journal": "Renewable Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/1.4025156",
+          "title": "Effect of blade skew strategies on the operating range and aeroacoustic performance of the Wells turbine",
+          "year": "2013",
+          "author": "Starzmann",
+          "journal": "Journal of Turbomachinery",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1155/s1023621x97000213",
+          "title": "Air-turbine with self-pitch-controlled blades for wave energy conversion (estimation of performances in periodically oscillating flow)",
+          "year": "1997",
+          "author": "Setoguchi",
+          "journal": "International Journal Rotating Machinery",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0960-1481(02)00006-x",
+          "title": "A modified Wells turbine for wave energy conversion",
+          "year": "2003",
+          "author": "Setoguchi",
+          "journal": "Renewable Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1002/er.3064",
+          "title": "Numerical optimization of axial turbine with self-pitch-controlled blades used for wave energy conversion",
+          "year": "2014",
+          "author": "Mohamed",
+          "journal": "International Journal of Energy Research",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.energy.2013.04.035",
+          "title": "Optimization of blade pitch angle of an axial turbine used for wave energy conversion",
+          "year": "2013",
+          "author": "Mohamed",
+          "journal": "Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.oceaneng.2006.10.009",
+          "title": "Wells turbine with end plates for wave energy conversion",
+          "year": "2007",
+          "author": "Takao",
+          "journal": "Ocean Engineering",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1080/14786450600593295",
+          "title": "Effect of blade profile on the performance of a large-scale Wells turbine for wave-energy conversion",
+          "year": "2006",
+          "author": "Takao",
+          "journal": "International Journal of Sustainable Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.energy.2010.10.021",
+          "title": "Multi-objective optimization of the airfoil shape of Wells turbine used for wave energy conversion",
+          "year": "2011",
+          "author": "Mohamed",
+          "journal": "Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.apor.2010.04.002",
+          "title": "A comparison of computational and experimental results of Wells turbine performance for wave energy conversion",
+          "year": "2010",
+          "author": "Taha",
+          "journal": "Applied Ocean Research",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.apor.2011.07.002",
+          "title": "Numerical investigation on the performance of Wells turbine with non-uniform tip clearance for wave energy conversion",
+          "year": "2011",
+          "author": "Taha",
+          "journal": "Applied Ocean Research",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1109/ever.2013.6521546",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0262-1762(99)81366-2",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.oceaneng.2006.04.005",
+          "title": "Comparison between a U-OWC and a conventional OWC",
+          "year": "2007",
+          "author": "Boccotti",
+          "journal": "Ocean Engineering",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enconman.2012.03.023",
+          "title": "Effect of duct geometry on Wells turbine performance",
+          "year": "2012",
+          "author": "Shaaban",
+          "journal": "Energy Conversion and Management",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1109/oceans.1992.607698",
+          "title": "An experimental study of a bidirectional radial turbine for pneumatic energy conversion",
+          "year": "1992",
+          "author": "McCormick",
+          "journal": "Proceedings Of Mastering The Oceans Through Technology.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s1290-0729(01)01257-1",
+          "title": "Performance comparison of turbines for wave power Conversion",
+          "year": "2001",
+          "author": "Kim",
+          "journal": "International Journal of Thermal Science",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.oceaneng.2013.10.019",
+          "title": "Air turbine choice and optimization for floating oscillating-water-column wave energy converter",
+          "year": "2014",
+          "author": "Falcão",
+          "journal": "Ocean Engineering",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.renene.2012.06.050",
+          "title": "A novel radial self-rectifying air turbine for use in wave energy converters",
+          "year": "2013",
+          "author": "Falcão",
+          "journal": "Renewable Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.renene.2012.11.018",
+          "title": "A novel radial self-rectifying air turbine for use in wave energy converters. Part 2. Results from model testing",
+          "year": "2013",
+          "author": "Falcão",
+          "journal": "Renewable Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.2514/3.10246",
+          "title": "Vortical patterns in the wake of an oscillating airfoil",
+          "year": "1989",
+          "author": "Koochesfahani",
+          "journal": "AIAA Journal",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.2514/6.1991-1799",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0020-7403(88)90012-4",
+          "title": "Aerodynamics of the Wells turbine",
+          "year": "1988",
+          "author": "Gato",
+          "journal": "International Journal of Mechanical Sciences",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.renene.2010.12.018",
+          "title": "Modelling and control of a wave energy converter",
+          "year": "2011",
+          "author": "Nunes",
+          "journal": "Renewable Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/s11630-001-0005-x",
+          "title": "Comparative study of turbines for wave energy conversion",
+          "year": "2001",
+          "author": "Maeda",
+          "journal": "Journal of Thermal Science",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1155/2012/717398",
+          "title": "Air turbines for wave energy conversion",
+          "year": "2012",
+          "author": "Takao",
+          "journal": "International Journal of Rotating Machinery",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1017/s0022112075001814",
+          "title": "Progress in the development of a Reynolds-stress turbulence closure",
+          "year": "1975",
+          "author": "Launder",
+          "journal": "Journal of Fluid Mechanics",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.crme.2007.08.004",
+          "title": "About Boussinesq's turbulent viscosity hypothesis: historical remarks and a direct evaluation of its validity",
+          "year": "2007",
+          "author": "Schmitt",
+          "journal": "Comptes Rendus Mecanique",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1017/cbo9781139170666",
+          "title": "Turbulence: The Legacy of A. N",
+          "year": "1995",
+          "author": "Frisch",
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/978-1-4614-6262-0",
+          "title": "The Kolmogorov-Obukhov Theory of Turbulence: A Mathematical Theory of Turbulence",
+          "year": "2013",
+          "author": "Birnir",
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.ijheatmasstransfer.2009.05.031",
+          "title": "Numerical simulation of turbulent flow in a Ranque-Hilsch vortex tube",
+          "year": "2009",
+          "author": "Secchiaroli",
+          "journal": "International Journal of Heat and Mass Transfer",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.icheatmasstransfer.2007.03.021",
+          "title": "Numerical simulation of 3D turbulent isothermal flow in a vortex combustor",
+          "year": "2007",
+          "author": "Ridluan",
+          "journal": "International Communications in Heat and Mass Transfer",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.ijheatmasstransfer.2006.08.018",
+          "title": "Numerical investigation of the thermal separation in a Ranque-Hilsch vortex tube",
+          "year": "2007",
+          "author": "Eiamsa-ard",
+          "journal": "International Journal of Heat and Mass Transfer",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.ijheatfluidflow.2005.08.003",
+          "title": "Numerical simulation of a precessing vortex breakdown",
+          "year": "2006",
+          "author": "Jochmann",
+          "journal": "International Journal of Heat and Fluid Flow",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1615/jflowvisimageproc.v5.i3.20",
+          "title": "A comparison of CFD and LDA studies of internal vortex cooling systems for turbine blades",
+          "year": "1998",
+          "author": "Al-Ajmi",
+          "journal": "Journal of Flow Visualization and Image Processing",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1080/10407789708913913",
+          "title": "Simulation of gaseous combustion and heat transfer in a vortex combustor",
+          "year": "1997",
+          "author": "Zhang",
+          "journal": "Numerical Heat Transfer; Part A: Applications",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.applthermaleng.2014.05.059",
+          "title": "Effects of swirl intensity on heat transfer and entropy generation in turbulent decaying swirl flow",
+          "year": "2014",
+          "author": "Saqr",
+          "journal": "Applied Thermal Engineering",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.apm.2011.11.082",
+          "title": "Computational study of decaying annular vortex flow using the R ε/k-ε turbulence model",
+          "year": "2012",
+          "author": "Saqr",
+          "journal": "Applied Mathematical Modelling",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.icheatmasstransfer.2010.06.021",
+          "title": "Computations of shear driven vortex flow in a cylindrical cavity using a modified k-έ turbulence model",
+          "year": "2010",
+          "author": "Saqr",
+          "journal": "International Communications in Heat and Mass Transfer",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/978-1-4020-6435-7",
+          "title": "Turbulence in Fluids",
+          "year": "2008",
+          "author": "Lesieur",
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/978-90-481-3174-7",
+          "title": "An Informal Conceptual Introduction to Turbulence",
+          "year": "2009",
+          "author": "Tsinober",
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/978-0-387-95871-2",
+          "title": "Fluid Dynamics - Theory, Computations and numerical Simulation",
+          "year": "2009",
+          "author": "Pozrikidis",
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.2514/3.10922",
+          "title": "Critical evaluation of two-equation models for near-wall turbulence",
+          "year": "1992",
+          "author": "Speziale",
+          "journal": "AIAA Journal",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.2514/3.12300",
+          "title": "Computation of oscillating airfoil flows with one- and two-equation turbulence models",
+          "year": "1994",
+          "author": "Ekaterinaris",
+          "journal": "AIAA Journal",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.2514/3.11790",
+          "title": "Comparison of two-equation turbulence models for boundary layers with pressure gradient",
+          "year": "1993",
+          "author": "Wilcox",
+          "journal": "AIAA Journal",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.2514/3.12149",
+          "title": "Two-equation eddy-viscosity turbulence models for engineering applications",
+          "year": "1994",
+          "author": "Menter",
+          "journal": "AIAA Journal",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/omae2008-57235",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.energy.2015.03.131",
+          "title": "High performance ocean energy harvesting turbine design-a new casing treatment scheme",
+          "year": "2015",
+          "author": "Halder",
+          "journal": "Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.proeng.2015.08.269",
+          "title": "Wave energy harvesting turbine: performance enhancement",
+          "year": "2015",
+          "author": "Halder",
+          "journal": "Procedia Engineering",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.aqpro.2015.02.067",
+          "title": "Casing treatment of a wave energy extracting turbine",
+          "year": "2015",
+          "author": "Halder",
+          "journal": "Aquatic Procedia",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.renene.2007.04.006",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.egypro.2014.01.030",
+          "title": "Aerodynamic characterization of a Wells turbine under bi-directional airflow",
+          "year": "2014",
+          "author": "Puddu",
+          "journal": "Energy Procedia",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/s11630-015-0819-6",
+          "title": "Numerical analysis of a Wells turbine at different non-dimensional piston frequencies",
+          "year": "2015",
+          "author": "Ghisu",
+          "journal": "Journal of Thermal Science",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1243/pime_proc_1995_209_009_02",
+          "title": "Performance of the Islay Wells air turbine. The institution of mechanical engineers",
+          "year": "1995",
+          "author": "Raghunathan",
+          "journal": "Proceedings of The Institution of Mechanical Engineers Part A-journal of Power and Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1299/jsme1958.28.1986",
+          "title": "Studies on Wells turbine for wave power generator (part 3; effect of guide vanes)",
+          "year": "1985",
+          "author": "Inoue",
+          "journal": "The Japan Society of Mechanical Engineers",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1049/cp:20010828",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1243/095765002760024917",
+          "title": "A performance study of a radial turbine for wave energy conversion",
+          "year": "2002",
+          "author": "Setoguchi",
+          "journal": "Journal of Power Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0094-4548(74)90150-7",
+          "title": "Application of the energy-dissipation model of turbulence to the calculation of flow near a spinning disc",
+          "year": "1974",
+          "author": "Launder",
+          "journal": "Letters in Heat and Mass Transfer",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1063/1.858424",
+          "title": "Development of turbulence models for shear flows by a double expansion technique",
+          "year": "1992",
+          "author": "Yakhot",
+          "journal": "Physics of Fluids A: Fluid Dynamics",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0045-7930(94)00032-t",
+          "title": "A new k-ϵ eddy viscosity model for high reynolds number turbulent flows",
+          "year": "1995",
+          "author": "Shih",
+          "journal": "Computers & Fluids",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.2514/3.10041",
+          "title": "Reassessment of the scale-determining equation for advanced turbulence models",
+          "year": "1988",
+          "author": "Wilcox",
+          "journal": "AIAA Journal",
+          "assertedBy": "crossref"
+        }
+      ]
+    },
+    {
+      "id": "85041135728",
+      "doi": "10.1002/er.4000",
+      "referenceCount": 141,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1007/s13632-012-0035-7",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/imece2011-63273",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/imece2012-86797",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.3390/en8088630",
+          "title": "Energy efficiency indicators for assessing construction systems storing renewable energy: application to phase change material-bearing façades",
+          "year": "2015",
+          "author": "Tenorio",
+          "journal": "Energies",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.3390/en6126188",
+          "title": "On the efficacy of PCM to shave peak temperature of crystalline photovoltaic panels: an FDM model and field validation",
+          "year": "2013",
+          "author": "Lo Brano",
+          "journal": "Energies",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.3390/en9010030",
+          "title": "Phase change materials-assisted heat flux reduction: experiment and numerical analysis",
+          "year": "2016",
+          "author": "Akeiber",
+          "journal": "Energies",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enbuild.2010.03.004",
+          "title": "Energy efficient PCM-based variable air volume air conditioning system for modern buildings",
+          "year": "2010",
+          "author": "Parameshwaran",
+          "journal": "Energ Buildings",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.rser.2007.10.005",
+          "title": "Review on thermal energy storage with phase change materials and applications",
+          "year": "2009",
+          "author": "Sharma",
+          "journal": "Renew Sustain Energy Rev",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enconman.2003.09.015",
+          "title": "A review on phase change energy storage: materials and applications",
+          "year": "2004",
+          "author": "Farid",
+          "journal": "Energ Conver Manage",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.ijheatmasstransfer.2014.07.087",
+          "title": "Heat transfer analysis of encapsulated phase change materials for thermal energy storage",
+          "year": "2014",
+          "author": "Elmozughi",
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.apenergy.2012.11.035",
+          "title": "Experimental investigation of dynamic melting in a tube-in-tank PCM system",
+          "year": "2013",
+          "author": "Tay",
+          "journal": "Appl Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.pecs.2013.02.001",
+          "title": "Thermal energy storage technologies and systems for concentrating solar power plants",
+          "year": "2013",
+          "author": "Kuravi",
+          "journal": "Progress in Energy and Combustion Science",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.rser.2012.01.020",
+          "title": "Review on storage materials and thermal performance enhancement techniques for high temperature phase change thermal storage systems",
+          "year": "2012",
+          "author": "Liu",
+          "journal": "Renew Sustain Energy Rev",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.rser.2015.09.026",
+          "title": "Review on concentrating solar power plants and new developments in high temperature thermal energy storage technologies",
+          "year": "2016",
+          "author": "Liu",
+          "journal": "Renew Sustain Energy Rev",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.apenergy.2015.11.106",
+          "title": "CFD analysis of melting process in a shell-and-tube latent heat storage for concentrated solar power plants",
+          "year": "2016",
+          "author": "Fornarelli",
+          "journal": "Appl Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.rser.2010.09.006",
+          "title": "Review of solar dryers with latent heat storage systems for agricultural products",
+          "year": "2011",
+          "author": "Bal",
+          "journal": "Renew Sustain Energy Rev",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.rser.2010.04.014",
+          "title": "Solar dryer with thermal energy storage systems for drying agricultural food products: a review",
+          "year": "2010",
+          "author": "Bal",
+          "journal": "Renew Sustain Energy Rev",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.rser.2015.12.060",
+          "title": "Identifying the effective factors on implementing the solar dryers for Yazd province, Iran",
+          "year": "2016",
+          "author": "Zarezade",
+          "journal": "Renew Sustain Energy Rev",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.apenergy.2016.11.070",
+          "title": "Application of material assessment methodology in latent heat thermal energy storage for waste heat recovery",
+          "year": "2017",
+          "author": "Xu",
+          "journal": "Appl Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.apenergy.2015.07.011",
+          "title": "Evaluating the potential of process sites for waste heat recovery",
+          "year": "2016",
+          "author": "Oluleye",
+          "journal": "Appl Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.energy.2016.03.126",
+          "title": "Development of sorption thermal battery for low-grade waste heat recovery and combined cold and heat energy storage",
+          "year": "2016",
+          "author": "Li",
+          "journal": "Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.solener.2011.03.027",
+          "title": "Energy balance model of combined photovoltaic solar-thermal system incorporating phase change material",
+          "year": "2011",
+          "author": "Malvi",
+          "journal": "Solar Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enconman.2016.07.075",
+          "title": "Recent progresses and achievements in photovoltaic-phase change material technology: a review with special treatment on photovoltaic thermal-phase change material systems",
+          "year": "2016",
+          "author": "Islam",
+          "journal": "Energ Conver Manage",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.solmat.2015.12.035",
+          "title": "Performance enhancement of a building-integrated concentrating photovoltaic system using phase change material",
+          "year": "2016",
+          "author": "Sharma",
+          "journal": "Solar Energy Materials and Solar Cells",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.3390/app6090226",
+          "title": "Comparative effectiveness of different phase change materials to improve cooling performance of heat sinks for electronic devices",
+          "year": "2016",
+          "author": "Hasan",
+          "journal": "Applied Sciences",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.jpowsour.2016.11.018",
+          "title": "Preventing thermal runaway propagation in lithium ion battery packs using a phase change composite material: an experimental study",
+          "year": "2017",
+          "author": "Wilke",
+          "journal": "J Power Sources",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.2298/tsci130515033n",
+          "title": "Using multi-shell phase change materials layers for cooling a lithium-ion battery",
+          "year": "2016",
+          "author": "Nasehi",
+          "journal": "THERMAL SCIENCE",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.5151/despro-icdhs2016-03_006",
+          "title": "Exploring phase change materials in gloves to regulate body temperature",
+          "year": "2016",
+          "author": "Lin",
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enbuild.2016.04.006",
+          "title": "Phase change materials (PCM) for cooling applications in buildings: a review",
+          "year": "2016",
+          "author": "Souayfane",
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.rser.2016.03.036",
+          "title": "A review on phase change material (PCM) for sustainable passive cooling in building envelopes",
+          "year": "2016",
+          "author": "Akeiber",
+          "journal": "Renew Sustain Energy Rev",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/978-3-540-68557-9",
+          "title": "Heat and cold storage with PCM",
+          "year": "2008",
+          "author": "Mehling",
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0277-9536(94)e0063-x",
+          "title": "Suntanning and sun protection: a review of the psychological literature",
+          "year": "1995",
+          "author": "Arthey",
+          "journal": "Soc Sci Med",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0306-2619(99)00031-8",
+          "title": "Cooling-energy reduction in air-conditioned offices by using night ventilation",
+          "year": "1999",
+          "author": "Kolokotroni",
+          "journal": "Appl Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0378-7788(98)00056-5",
+          "title": "Experimental evaluation of night ventilation phenomena",
+          "year": "1999",
+          "author": "Geros",
+          "journal": "Energ Buildings",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.pmatsci.2014.03.005",
+          "title": "Phase change materials for thermal energy storage",
+          "year": "2014",
+          "author": "Pielichowska",
+          "journal": "Progress in materials science",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.applthermaleng.2012.06.016",
+          "title": "Heat transfer analysis of encapsulated phase change materials",
+          "year": "2013",
+          "author": "Zhao",
+          "journal": "Appl Therm Eng",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1080/14786451.2014.930464",
+          "title": "A review of research and development work on solar dryers with heat storage",
+          "year": "2016",
+          "author": "Agrawal",
+          "journal": "Int J Sustainable Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.applthermaleng.2016.07.032",
+          "title": "An overview of phase change materials for construction architecture thermal management in hot and dry climate region",
+          "year": "2017",
+          "author": "Wahid",
+          "journal": "Appl Therm Eng",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.applthermaleng.2007.08.009",
+          "title": "Phase change materials for smart textiles―an overview",
+          "year": "2008",
+          "author": "Mondal",
+          "journal": "Appl Therm Eng",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.rser.2009.06.024",
+          "title": "Performance enhancement in latent heat thermal storage system: a review",
+          "year": "2009",
+          "author": "Jegadheeswaran",
+          "journal": "Renew Sustain Energy Rev",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.rser.2009.05.008",
+          "title": "A review on long-term sorption solar energy storage",
+          "year": "2009",
+          "author": "N'Tsoukpoe",
+          "journal": "Renew Sustain Energy Rev",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.rser.2012.10.014",
+          "title": "Curbing global warming with phase change materials for energy storage",
+          "year": "2013",
+          "author": "Anisur",
+          "journal": "Renew Sustain Energy Rev",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.rser.2015.04.041",
+          "title": "Properties evaluation and applications of thermal energy storage materials in buildings",
+          "year": "2015",
+          "author": "Cao",
+          "journal": "Renew Sustain Energy Rev",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.apenergy.2011.08.025",
+          "title": "Review on thermal energy storage with phase change materials (PCM) in building applications",
+          "year": "2012",
+          "author": "Zhou",
+          "journal": "Appl Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.solener.2014.05.001",
+          "title": "Thermophysical properties of some organic phase change materials for latent heat storage. A review",
+          "year": "2014",
+          "author": "Kenisarin",
+          "journal": "Solar Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0927-0248(92)90117-8",
+          "title": "Prevention of supercooling and stabilization of inorganic salt hydrates as latent heat storage materials",
+          "year": "1992",
+          "author": "Ryu",
+          "journal": "Solar energy materials and solar cells",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.rser.2010.11.018",
+          "title": "Materials used as PCM in thermal energy storage in buildings: a review",
+          "year": "2011",
+          "author": "Cabeza",
+          "journal": "Renew Sustain Energy Rev",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.solener.2005.03.006",
+          "title": "An experimental and numerical investigation of heat transfer during technical grade paraffin melting and solidification in a shell-and-tube latent thermal energy storage unit",
+          "year": "2005",
+          "author": "Trp",
+          "journal": "Solar energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0038-092x(83)90186-x",
+          "title": "Low temperature latent heat thermal energy storage: heat storage materials",
+          "year": "1983",
+          "author": "Abhat",
+          "journal": "Solar energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.rser.2013.05.066",
+          "title": "Review of the T-historey method to determine thermophysical properties of phase change materials (PCM)",
+          "year": "2013",
+          "author": "Solé",
+          "journal": "Renew Sustain Energy Rev",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.rser.2012.10.025",
+          "title": "A review of potential materials for thermal energy storage in building applications",
+          "year": "2013",
+          "author": "Tatsidjodoung",
+          "journal": "Renew Sustain Energy Rev",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0196-8904(03)00131-6",
+          "title": "A review on energy conservation in building applications with thermal storage by latent heat using phase change materials",
+          "year": "2004",
+          "author": "Khudhair",
+          "journal": "Energ Conver Manage",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s1359-4311(00)00037-5",
+          "title": "Analysis and modelling of a phase change storage system for air conditioning applications",
+          "year": "2001",
+          "author": "Vakilaltojjar",
+          "journal": "Appl Therm Eng",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1155/2014/391690",
+          "title": "Review of development survey of phase change material models in building applications",
+          "year": "2014",
+          "author": "Akeiber",
+          "journal": "Scientific World Journal",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enbuild.2016.01.042",
+          "title": "Thermal performance assessment of encapsulated PCM based thermal management system to reduce peak energy demand in buildings",
+          "year": "2016",
+          "author": "Tyagi",
+          "journal": "Energ Buildings",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.seta.2016.01.008",
+          "title": "Economic optimization of PCM and insulation layer thickness in residential buildings",
+          "year": "2016",
+          "author": "Baniassadi",
+          "journal": "Sustainable Energy Technologies and Assessments",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.rser.2016.01.115",
+          "title": "Latent heat storage in building elements: a systematic review on properties and contextual performance factors",
+          "year": "2016",
+          "author": "Mavrigiannaki",
+          "journal": "Renew Sustain Energy Rev",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.applthermaleng.2004.11.001",
+          "title": "An approach to the simulation of PCM in building applications using TRNSYS",
+          "year": "2005",
+          "author": "Ibanez",
+          "journal": "Appl Therm Eng",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enbuild.2012.12.042",
+          "title": "Review of passive PCM latent heat thermal energy storage systems towards buildings' energy efficiency",
+          "year": "2013",
+          "author": "Soares",
+          "journal": "Energ Buildings",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enbuild.2016.07.031",
+          "title": "Experimental assessment on a kind of composite wall incorporated with shape-stabilized phase change materials (SSPCM)",
+          "year": "2016",
+          "author": "Wang",
+          "journal": "Energ Buildings",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0360-1323(97)00009-7",
+          "title": "Investigation of the thermal performance of a passive solar test-room with wall latent heat storage",
+          "year": "1997",
+          "author": "Athienitis",
+          "journal": "Build Environ",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.solmat.2005.01.017",
+          "title": "Micro-encapsulated phase-change materials integrated into construction materials",
+          "year": "2005",
+          "author": "Schossig",
+          "journal": "Solar Energy Materials and Solar Cells",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enbuild.2006.03.030",
+          "title": "Use of microencapsulated PCM in concrete walls for energy savings",
+          "year": "2007",
+          "author": "Cabeza",
+          "journal": "Energ Buildings",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enbuild.2005.11.002",
+          "title": "Thermal testing and numerical simulation of a prototype cell using light wallboards coupling vacuum isolation panels and phase change material",
+          "year": "2006",
+          "author": "Ahmad",
+          "journal": "Energ Buildings",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enbuild.2005.02.007",
+          "title": "Impact of phase change wall room on indoor thermal environment in winter",
+          "year": "2006",
+          "author": "Shilei",
+          "journal": "Energ Buildings",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enbuild.2007.07.008",
+          "title": "Temperature reduction due to the application of phase change materials",
+          "year": "2008",
+          "author": "Voelker",
+          "journal": "Energ Buildings",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enbuild.2007.01.022",
+          "title": "Energetic efficiency of room wall containing PCM wallboard: a full-scale experimental investigation",
+          "year": "2008",
+          "author": "Kuznik",
+          "journal": "Energ Buildings",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.apenergy.2009.01.004",
+          "title": "Experimental assessment of a phase change material for wall building use",
+          "year": "2009",
+          "author": "Kuznik",
+          "journal": "Appl Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enbuild.2013.07.056",
+          "title": "Utilization of waste glass powder for latent heat storage application in buildings",
+          "year": "2013",
+          "author": "Memon",
+          "journal": "Energ Buildings",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.apenergy.2008.03.020",
+          "title": "Numerical analysis of effect of shape-stabilized phase change material plates in a building combined with night ventilation",
+          "year": "2009",
+          "author": "Zhou",
+          "journal": "Appl Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enbuild.2011.07.018",
+          "title": "Radiant floors integrated with PCM for indoor temperature control",
+          "year": "2011",
+          "author": "Ansuini",
+          "journal": "Energ Buildings",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.3763/asre.2007.5032",
+          "title": "Removing unwanted heat in lightweight buildings using phase change materials in building components: simulation modelling for PCM plasterboard",
+          "year": "2007",
+          "author": "Kendrick",
+          "journal": "Architectural Science Review",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enbuild.2009.10.022",
+          "title": "Experimental study of using PCM in brick constructive solutions for passive cooling",
+          "year": "2010",
+          "author": "Castell",
+          "journal": "Energ Buildings",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.solener.2011.02.017",
+          "title": "Experimental research on the use of micro-encapsulated phase change materials to store solar energy in concrete floors and to save energy in Dutch houses",
+          "year": "2011",
+          "author": "Entrop",
+          "journal": "Solar Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.buildenv.2012.10.004",
+          "title": "Effectiveness of CFD simulation for the performance prediction of phase change building boards in the thermal environment control of indoor spaces",
+          "year": "2013",
+          "author": "Gowreesunker",
+          "journal": "Build Environ",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enbuild.2013.12.001",
+          "title": "Experimental assessment of position of macro encapsulated phase change material in concrete walls on indoor temperatures and humidity levels",
+          "year": "2014",
+          "author": "Shi",
+          "journal": "Energ Buildings",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enbuild.2014.07.012",
+          "title": "Optimization of PCM embedded in a floor panel developed for thermal management of the lightweight envelope of buildings",
+          "year": "2014",
+          "author": "Royon",
+          "journal": "Energ Buildings",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enbuild.2013.03.042",
+          "title": "Thermal energy storage and release of a new component with PCM for integration in floors for thermal management of buildings",
+          "year": "2013",
+          "author": "Royon",
+          "journal": "Energ Buildings",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enbuild.2014.11.053",
+          "title": "Development of a window shutter with phase change materials: full scale outdoor experimental approach",
+          "year": "2015",
+          "author": "Silva",
+          "journal": "Energ Buildings",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enbuild.2015.03.014",
+          "title": "Development, mechanical properties and numerical simulation of macro encapsulated thermal energy storage concrete",
+          "year": "2015",
+          "author": "Cui",
+          "journal": "Energ Buildings",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.apenergy.2016.05.032",
+          "title": "Energy and economic analysis of building integrated with PCM in different cities of China",
+          "year": "2016",
+          "author": "Mi",
+          "journal": "Appl Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.renene.2015.06.054",
+          "title": "In situ thermal and acoustic performance and environmental impact of the introduction of a shape-stabilized PCM layer for building applications",
+          "year": "2016",
+          "author": "Barreneche",
+          "journal": "Renew Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/s12053-015-9330-x",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enbuild.2014.04.027",
+          "title": "Energy saving potential of phase change materials in major Australian cities",
+          "year": "2014",
+          "author": "Alam",
+          "journal": "Energ Buildings",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enbuild.2013.11.087",
+          "title": "Thermal characteristics of mortar containing hexadecane/xGnP SSPCM and energy storage behaviors of envelopes integrated with enhanced heat storage composites for energy efficient buildings",
+          "year": "2014",
+          "author": "Kim",
+          "journal": "Energ Buildings",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.buildenv.2016.01.023",
+          "title": "Phase change material's (PCM) impacts on the energy performance and thermal comfort of buildings in a mild climate",
+          "year": "2016",
+          "author": "Nghana",
+          "journal": "Build Environ",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enbuild.2016.04.065",
+          "title": "Parametric analysis for performance enhancement of phase change materials in naturally ventilated buildings",
+          "year": "2016",
+          "author": "Ramakrishnan",
+          "journal": "Energ Buildings",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enbuild.2014.04.028",
+          "title": "Evaluation of phase change materials for improving thermal comfort in a super-insulated residential building",
+          "year": "2014",
+          "author": "Sage-Lauck",
+          "journal": "Energ Buildings",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.renene.2016.09.018",
+          "title": "A complex roof incorporating phase change material for improving thermal comfort in a dedicated test cell",
+          "year": "2017",
+          "author": "Guichard",
+          "journal": "Renew Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.buildenv.2017.08.038",
+          "title": "Application of shape-stabilized phase-change material sheets as thermal energy storage to reduce heating load in Japanese climate",
+          "year": "2017",
+          "author": "Kim",
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.apenergy.2016.12.114",
+          "title": "Cool colored coating and phase change materials as complementary cooling strategies for building cooling load reduction in tropics",
+          "year": "2017",
+          "author": "Lei",
+          "journal": "Appl Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.buildenv.2017.06.015",
+          "title": "Effect of PCM Cool Roof System on the Reduction in Urban Heat Island Phenomenon",
+          "year": "2017",
+          "author": "Yang",
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.apenergy.2017.09.032",
+          "title": "Indoor thermal comfort assessment using different constructive solutions incorporating PCM",
+          "year": "2017",
+          "author": "Figueiredo",
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.applthermaleng.2017.05.021",
+          "title": "Modelling for performance prediction of highly insulated buildings with different types of thermal mass",
+          "year": "2017",
+          "author": "Siddiqui",
+          "journal": "Appl Therm Eng",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enbuild.2017.08.007",
+          "title": "Numerical and experimental investigation of an insulation layer with phase change materials (PCM)",
+          "year": "2017",
+          "author": "Fateh",
+          "journal": "Energ Buildings",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enconman.2017.07.043",
+          "title": "Thermal performance and economic evaluation of a newly developed phase change material for effective building encapsulation",
+          "year": "2017",
+          "author": "Akeiber",
+          "journal": "Energ Conver Manage",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.apenergy.2016.04.084",
+          "title": "Thermal performance of buildings integrated with phase change materials to reduce heat stress risks during extreme heatwave events",
+          "year": "2017",
+          "author": "Ramakrishnan",
+          "journal": "Appl Energy",
+          "assertedBy": "crossref"
+        }
+      ]
+    },
+    {
+      "id": "85068191487",
+      "doi": "10.1177/0271678x19854640",
+      "referenceCount": 239,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1227/neu.0b013e3182354d68",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s10143-014-0533-y",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1001/jamaneurol.2018.4165",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1056/nejmra052760",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s0140-6736(03)13860-3",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3174/ajnr.a4385",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3174/ajnr.a4016",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.wneu.2016.09.040",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s1474-4422(11)70109-0",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3171/2016.10.jns161695",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/strokeaha.116.013555",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/01.str.23.10.1416",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.molmed.2017.07.007",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1146/annurev-bioeng-071813-104908",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1152/physrev.00047.2009",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1186/s12938-016-0250-6",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1038/ncb2441",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s12013-007-9002-3",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s10439-012-0695-0",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3174/ajnr.a4951",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1073/pnas.83.7.2114",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1159/000083094",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s12975-013-0313-y",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1093/jnen/nlx075",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s10439-015-1252-4",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/01.str.3.3.255",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3171/jns.1972.37.6.0666",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3171/jns.1970.33.5.0485",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/bf01402392",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3233/bir-1987-24621",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/bf01406368",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1055/s-0038-1650533",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/bf02058429",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/0090-3019(83)90112-x",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/0090-3019(84)90149-6",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/bf01402292",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/bf01409897",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/bf01405279",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.wneu.2016.09.040",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1227/neu.0000000000000096",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1146/annurev.fluid.39.050905.110128",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1146/annurev.fluid.40.111406.102126",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3171/jns.2005.103.4.0662",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.jbiomech.2005.12.009",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1179/016164105x25171",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.yjmcc.2018.08.004",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3174/ajnr.a3558",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1038/s41598-017-05886-w",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s11517-018-1926-9",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.compbiomed.2019.01.012",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1085/jgp.9.6.835",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3171/jns.2004.101.1.0108",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s11517-008-0330-2",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1186/1471-2342-11-17",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jbiomech.2018.09.006",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3171/2009.10.jns09759",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/01.str.26.10.1801",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jns.2006.07.011",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3233/ch-168011",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jbiomech.2004.09.030",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1186/2046-4053-4-1",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/978-1-4419-6363-5",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/978-3-319-46407-7",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1017/cbo9780511526459",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1515/arh-2005-0020",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1122/1.549276",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1227/neu.0b013e3181f9a93b",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s0021-9290(99)00015-9",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1098/rsfs.2012.0094",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1063/1.2772250",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s12206-009-0420-6",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1063/1.3241546",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1227/00006123-199510000-00023",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/01.str.0000144648.89172.0f",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1117/12.653542",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.3174/ajnr.a2419",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1117/12.593974",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1098/rsif.2011.0490",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1159/000339678",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3171/2016.10.jns161695",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/strokeaha.108.521617",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.wneu.2011.09.023",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3174/ajnr.a3710",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3174/ajnr.a2534",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3174/ajnr.a3192",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.cma.2009.02.004",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1146/annurev.bioeng.10.061807.160439",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1227/neu.0000000000001083",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1038/s41598-017-05886-w",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3174/ajnr.a3558",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jbiomech.2015.09.039",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s10439-013-0808-4",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1080/10255842.2016.1149573",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1177/0284185115613653",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1136/neurintsurg-2012-010488",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.medengphy.2012.07.005",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1115/1.4034932",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.wneu.2012.09.023",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s00234-010-0723-4",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s11517-013-1073-2",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1179/016164105x35477",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jocn.2011.10.015",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1002/cnm.2594",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1152/ajpcell.00315.2012",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1152/physrev.00047.2009",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s13239-015-0250-x",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1152/ajpcell.00369.2011",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/01.res.86.9.967",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1096/fj.06-8059com",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s10439-011-0267-8",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/strokeaha.113.002390",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.7887/jcns.23.661",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/circulationaha.113.001444",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1038/s41598-017-05886-w",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.2217/fnl.13.40",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s00348-014-1746-0",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3174/ajnr.a3222",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1002/aic.16091",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/strokeaha.109.570770",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jbiomech.2007.09.032",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s40846-016-0139-7",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s11517-013-1062-5",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.genm.2010.03.003",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1080/10255842.2013.869322",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1117/12.910651",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1136/neurintsurg-2017-012996",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.compfluid.2015.12.011",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jbiomech.2018.03.014",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1115/1.4033477",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1098/rsif.2014.1394",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1098/rsif.2012.1031",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/978-3-319-02913-9_87",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.jbiomech.2013.08.021",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s0045-7825(01)00307-3",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1080/01616412.1997.11740793",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.4208/cicp.2014.m342",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.4208/aamm.2013.m137",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jbiomech.2013.09.033",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s10439-013-0811-9",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3171/jns.2007.106.6.1051",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jbiomech.2013.03.024",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3171/jns.2004.101.4.0676",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/strokeaha.106.481234",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1114/1.1467679",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1115/1.1762900",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1002/fld.1590",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3174/ajnr.a2398",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3174/ajnr.a1180",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/strokeaha.110.592923",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/strokeaha.108.521617",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1002/cnm.1459",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1152/jappl.1970.28.2.172",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/01.str.0000144648.89172.0f",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/strokeaha.107.503698",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1136/jcp.37.10.1147",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jbiomech.2016.12.037",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jbiomech.2014.04.018",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jbiomech.2012.10.042",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1002/cnm.2836",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jnnfm.2012.06.002",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1017/s0022112007008439",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jnnfm.2005.03.008",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1146/annurev.fluid.30.1.539",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1063/1.869966",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1146/annurev.fl.16.010184.000531",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1017/s002211209400131x",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1017/s0022112096003941",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s0142-727x(97)10017-0",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1175/1520-0469(1999)056<0891:ssfadn>2.0.co;2",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1146/annurev.fluid.31.1.567",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1126/science.1203223",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.physa.2018.01.032",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1017/jfm.2018.727",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1063/1.5031884",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1017/s0022112086000848",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1063/1.3673611",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1017/jfm.2018.789",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1063/1.5021472",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1115/1.4007279",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.compfluid.2012.02.020",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1155/2016/7406215",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s11517-010-0727-6",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1177/1591019918754380",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3174/ajnr.a4063",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jbiomech.2014.06.042",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1115/1.2895504",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1017/jfm.2017.620",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s40846-016-0142-z",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1136/neurintsurg-2011-010089",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3233/thc-161132",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jbiomech.2014.09.027",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.wneu.2016.12.047",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1678/rheology.45.243",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1136/neurintsurg-2011-010089",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jbiomech.2013.06.034",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3934/biophy.2016.3.340",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s00397-008-0268-1",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.2514/3.49955",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/01.res.33.2.198",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/0021-9290(77)90006-9",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/01.res.41.3.391",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.2176/nmc.22.219",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1038/325811a0",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1038/331168a0",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1152/physrev.1995.75.3.519",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/01.atv.12.11.1254",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1038/nature03952",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1115/1.2205377",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1615/tsfp8.1650",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1098/rsif.2017.0021",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.2147/vhrm.s2700",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s00234-008-0367-9",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s00234-009-0635-3",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1002/jmri.24110",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3174/ajnr.a4734",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s00330-018-5624-7",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1002/mrm.21861",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        }
+      ]
+    },
+    {
+      "id": "84897727140",
+      "doi": "10.1016/j.rser.2014.01.079",
+      "referenceCount": 66,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1016/j.rser.2013.07.015",
+          "title": "A review on green energy potentials in Iran",
+          "year": "2013",
+          "author": "Hosseini",
+          "journal": "Renew Sustain Energy Rev",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.fuproc.2008.07.012",
+          "title": "Biomass combustion in fluidized bed boilers: Potential problems and remedies",
+          "year": "2009",
+          "author": "Khan",
+          "journal": "Fuel Process Technol",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.rser.2011.02.015",
+          "title": "A review on biomass as a fuel for boilers",
+          "year": "2011",
+          "author": "Saidur",
+          "journal": "Renew Sustain Energy Rev",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.pecs.2005.02.002",
+          "title": "Potential applications of renewable energy sources, biomass combustion problems in boiler power systems and combustion related environmental issues",
+          "year": "2005",
+          "author": "Demirbas",
+          "journal": "Prog Energy Combust Sci",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0961-9534(02)00056-9",
+          "title": "Increment and biomass in 26- to 91-year-old European aspen and some practical implications",
+          "year": "2002",
+          "author": "Johansson",
+          "journal": "Biomass Bioenergy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.4028/www.scientific.net/amr.306-307.143",
+          "title": "Combustion characteristics of biomass and its cellulose",
+          "year": "2011",
+          "author": "Zhang",
+          "journal": "Adv Mater Res",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1021/ef100571n",
+          "title": "Combustion characteristics of biomass residues and biowastes: fate of fuel nitrogen",
+          "year": "2010",
+          "author": "Giuntoli",
+          "journal": "Energy Fuels",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.fuproc.2010.05.026",
+          "title": "Experimental investigation and mathematical modelling of wood combustion in a moving grate boiler",
+          "year": "2010",
+          "author": "Zhang",
+          "journal": "Fuel Process Technol",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.rser.2013.08.045",
+          "title": "The scenario of greenhouse gases reduction in Malaysia",
+          "year": "2013",
+          "author": "Hosseini",
+          "journal": "Renew Sustain Energy Rev",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1080/10962247.2013.873092",
+          "title": "Pollutant in palm oil production process",
+          "year": "2013",
+          "author": "Hosseini",
+          "journal": "J Air Waste Manag Assoc",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.rser.2012.11.008",
+          "title": "Feasibility study of biogas production and utilization as a source of renewable energy in Malaysia",
+          "year": "2013",
+          "author": "Hosseini",
+          "journal": "Renew Sustain Energy Rev",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.rser.2012.05.025",
+          "title": "Necessity of biodiesel utilization as a source of renewable energy in Malaysia",
+          "year": "2012",
+          "author": "Hosseini",
+          "journal": "Renew Sustain Energy Rev",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1080/009083190957694",
+          "title": "Combustion of biomass",
+          "year": "2007",
+          "author": "Demirbas",
+          "journal": "Energy Sources Part A: Recover Util Environ Eff",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0196-8904(01)00200-x",
+          "title": "Combustion characteristics of different biomass materials",
+          "year": "2003",
+          "author": "Haykırı-Açma",
+          "journal": "Energy Convers Manag",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0196-8904(00)00137-0",
+          "title": "Biomass resource facilities and biomass conversion processing for fuels and chemicals",
+          "year": "2001",
+          "author": "Demirbaş",
+          "journal": "Energy Convers Manag",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.4028/www.scientific.net/amm.388.268",
+          "title": "Evaluation of palm oil combustion characteristics by using the Chemical Equilibrium with Application (CEA) software",
+          "year": "2013",
+          "author": "Hosseini",
+          "journal": "Appl Mech Mater",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.4028/www.scientific.net/amm.388.273",
+          "title": "Biogas flameless combustion: a review",
+          "year": "2013",
+          "author": "Hosseini",
+          "journal": "Appl Mech Mater",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0082-0784(98)80176-8",
+          "title": "The science and technology of combustion in highly preheated air",
+          "year": "1998",
+          "author": "Katsuki",
+          "journal": "Symp Combust",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.pecs.2004.02.003",
+          "title": null,
+          "year": "2004",
+          "author": "Cavaliere",
+          "journal": "Mild Combustion. Prog Energy Combust Sci",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0360-1285(97)00006-3",
+          "title": "Flameless oxidation to reduce thermal no-formation",
+          "year": "1997",
+          "author": "Wünning",
+          "journal": "Prog Energy Combust Sci",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/1.2795984",
+          "title": "Effect of air preheat temperature and oxygen concentration on flame structure and emission",
+          "year": "1999",
+          "author": "AK",
+          "journal": "J Energy Resour Technol ASME",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.4028/www.scientific.net/amm.388.292",
+          "title": "Environmental protection and fuel consumption reduction by flameless combustion technology: a review",
+          "year": "2013",
+          "author": "Hosseini",
+          "journal": "Appl Mech Mater",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enconman.2013.06.026",
+          "title": "Biogas utilization: experimental investigation on biogas flameless combustion in lab-scale furnace",
+          "year": "2013",
+          "author": "Hosseini",
+          "journal": "Energy Convers Manag",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0961-9534(98)00045-2",
+          "title": "Clonal variability in biomass production and conversion efficiency of poplar during the establishment year of a short rotation coppice plantation",
+          "year": "1998",
+          "author": "Deraedt",
+          "journal": "Biomass Bioenergy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.biombioe.2004.08.013",
+          "title": "Biomass potentials of miscanthus, willow and poplar: results and policy implications for Eastern Europe, Northern and Central Asia",
+          "year": "2005",
+          "author": "Fischer",
+          "journal": "Biomass Bioenergy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.biombioe.2011.12.025",
+          "title": "Willow trees from heavy metals phytoextraction as energy crops",
+          "year": "2012",
+          "author": "Šyc",
+          "journal": "Biomass Bioenergy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.rser.2011.10.017",
+          "title": "Possibility of efficient utilization of wood waste as a renewable energy resource in Serbia",
+          "year": "2012",
+          "author": "Đerčan",
+          "journal": "Renew Sustain Energy Rev",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.rser.2012.03.044",
+          "title": "Review of technology in small-scale biomass combustion systems in the European market",
+          "year": "2012",
+          "author": "Míguez",
+          "journal": "Renew Sustain Energy Rev",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1021/ef030031q",
+          "title": "Combustion and co-combustion of biomass: fundamentals, technologies, and primary measures for emission reduction",
+          "year": "2003",
+          "author": "Nussbaumer",
+          "journal": "Energy Fuels",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.pecs.2003.10.004",
+          "title": "Combustion characteristics of different biomass fuels",
+          "year": "2004",
+          "author": "Demirbas",
+          "journal": "Prog Energy Combust Sci",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.biortech.2012.04.081",
+          "title": "Pyrolysis and combustion kinetics of date palm biomass using thermogravimetric analysis",
+          "year": "2012",
+          "author": "Sait",
+          "journal": "Bioresour Technol",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1080/00102207308946644",
+          "title": "Burners producing large excess enthalpies",
+          "year": "1973",
+          "author": "Hardesty",
+          "journal": "Combust Sci Technol",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/1.1610009",
+          "title": "Thermal characteristics of gaseous fuel flames using high temperature air",
+          "year": "2004",
+          "author": "Gupta",
+          "journal": "J Eng Gas Turbines Power - Transactions of the ASME",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/1.2795757",
+          "title": "High-temperature air combustion phenomena and its thermodynamics",
+          "year": "2008",
+          "author": "Rafidi",
+          "journal": "J Eng Gas Turbines Power Transactions of the ASME",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/978-3-540-76694-0_202",
+          "title": "Research on an approach to high temperature flameless combustion technology of biomass",
+          "year": "2007",
+          "author": "Ma",
+          "journal": "Challenges of Power Engineering and Environment",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1109/appeec.2009.4918720",
+          "title": "Research on the three different kinds of technologies to achieve flameless combustion and their applications",
+          "year": "2009",
+          "author": "Tang",
+          "journal": "Power Energy APPEEC 2009. Asia-Pacific, 27-31 March",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.4028/www.scientific.net/amm.388.262",
+          "title": "The role of exhaust gas recirculation in flameless combustion",
+          "year": "2013",
+          "author": "Hosseini",
+          "journal": "Appl Mech Mater",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.fuel.2012.06.083",
+          "title": "Volumetric combustion of biomass for CO2 and NOx reduction in coal-fired boilers",
+          "year": "2012",
+          "author": "Li",
+          "journal": "Fuel",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.fuel.2007.01.013",
+          "title": "The application of FLOX/COSTAIR technologies to reduce NOx emissions from coal/biomass fired power plant: a technical assessment based on computational",
+          "year": "2007",
+          "author": "Wang",
+          "journal": "Fuel",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s1540-7489(02)80065-7",
+          "title": "A study of combustion behavior of pulverized coal in high-temperature air",
+          "year": "2002",
+          "author": "Suda",
+          "journal": "Proc Combust Inst",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.4028/www.scientific.net/amm.388.235",
+          "title": "Review of numerical studies on NOx emission in the flameless combustion",
+          "year": "2013",
+          "author": "Abuelnuor",
+          "journal": "Appl Mech Mater",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.proci.2006.07.135",
+          "title": "Development of high temperature air combustion technology in pulverized fossil fuel fired boilers",
+          "year": "2007",
+          "author": "Zhang",
+          "journal": "Proceedings of the Combustion Institute",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1021/ef901583k",
+          "title": "On the burning of sawdust in a MILD combustion furnace",
+          "year": "2010",
+          "author": "Dally",
+          "journal": "Energy Fuels",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.proci.2004.08.101",
+          "title": "On the (MILD) combustion of gaseous, liquid, and solid fuels in high temperature preheated air",
+          "year": "2005",
+          "author": "Weber",
+          "journal": "Proc Combust Inst",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0196-8904(00)00074-1",
+          "title": "Advanced low NOx combustion using highly preheated air",
+          "year": "2001",
+          "author": "Choi",
+          "journal": "Energy Convers Manag",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0196-8904(96)00165-3",
+          "title": "Low-NOx combustion under high preheated air temperature condition in an industrial furnace",
+          "year": "1997",
+          "author": "Nishimura",
+          "journal": "Energy Convers Mgmt",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0016-2361(00)00047-8",
+          "title": "CO2, NOx and SO2 emissions from the combustion of coal with high oxygen concentration gases",
+          "year": "2000",
+          "author": "Hu",
+          "journal": "Fuel",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.applthermaleng.2003.11.022",
+          "title": "Basic thermodynamics of FLOXCOM, the low-NOx gas turbines adiabatic combustor",
+          "year": "2004",
+          "author": "Levy",
+          "journal": "Appl Therm Eng",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1080/00102200302395",
+          "title": "Mass and thermal analysis of burning wood spheres",
+          "year": "2003",
+          "author": "Kuo",
+          "journal": "Combust Sci Technol",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.combustflame.2005.04.002",
+          "title": "Pyrolysis and ignition of single wooden spheres heated in high-temperature streams of air",
+          "year": "2005",
+          "author": "Kuo",
+          "journal": "Combust Flame",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.fuproc.2007.09.002",
+          "title": "Influence of torrefaction on the grindability and reactivity of woody biomass",
+          "year": "2008",
+          "author": "Arias",
+          "journal": "Fuel Process Technol",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/978-3-540-76694-0_162",
+          "title": "Combustion of solid fuels under the conditions of high temperature and various oxygen concentration",
+          "year": "2007",
+          "author": "Anna",
+          "journal": "Challenges Power Eng Environ",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.jaap.2004.07.003",
+          "title": "Effects of temperature and particle size on bio-char yield from pyrolysis of agricultural residues",
+          "year": "2004",
+          "author": "Demirbas",
+          "journal": "J Anal Appl Pyrolysis",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.jaap.2005.12.010",
+          "title": "Kinetic study on pyrolysis and combustion of wood under different oxygen concentrations by using TG-FTIR analysis",
+          "year": "2006",
+          "author": "Fang",
+          "journal": "J Anal Appl Pyrolysis",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1080/00908310390142352",
+          "title": "Biomass and wastes: upgrading alternative fuels",
+          "year": "2003",
+          "author": "Demirbaş",
+          "journal": "Energy Sources",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.pecs.2011.10.001",
+          "title": "Pollutants from the combustion of solid biomass fuels",
+          "year": "2012",
+          "author": "Williams",
+          "journal": "Prog Energy Combus Sci",
+          "assertedBy": "crossref"
+        }
+      ]
+    },
+    {
+      "id": "85091426040",
+      "doi": "10.1038/s41598-020-72309-8",
+      "referenceCount": 95,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1113/jphysiol.1955.sp005336",
+          "title": null,
+          "year": "1955",
+          "author": "JF Hale",
+          "journal": "J. Physiol.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1113/jphysiol.1955.sp005330",
+          "title": null,
+          "year": "1955",
+          "author": "JF Hale",
+          "journal": "J. Physiol.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1113/jphysiol.1955.sp005276",
+          "title": null,
+          "year": "1955",
+          "author": "JR Womersley",
+          "journal": "J. Physiol.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1113/jphysiol.1955.sp005276",
+          "title": null,
+          "year": "1955",
+          "author": "JR Womersley",
+          "journal": "J. Physiol.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1088/0031-9155/2/2/305",
+          "title": null,
+          "year": "1957",
+          "author": "JR Womersley",
+          "journal": "Phys. Med. Biol.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1088/0031-9155/2/4/307",
+          "title": null,
+          "year": "1958",
+          "author": "JR Womersley",
+          "journal": "Phys. Med. Biol.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1152/physrev.00047.2009",
+          "title": null,
+          "year": "2011",
+          "author": "JJ Chiu",
+          "journal": "Physiol. Rev.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1177/0271678x19854640",
+          "title": null,
+          "year": "2019",
+          "author": "KM Saqr",
+          "journal": "J. Cereb. Blood Flow Metab.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1002/jcp.29436",
+          "title": null,
+          "year": "2020",
+          "author": "S Rashad",
+          "journal": "J. Cell. Physiol.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.compbiomed.2019.01.012",
+          "title": null,
+          "year": "2019",
+          "author": "KM Saqr",
+          "journal": "Comput. Biol. Med.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1098/rsif.2012.1031",
+          "title": null,
+          "year": "2013",
+          "author": "T Yagi",
+          "journal": "J. R. Soc. Interface",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jbiomech.2011.08.015",
+          "title": null,
+          "year": "2011",
+          "author": "K Valen-Sendstad",
+          "journal": "J. Biomech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1118/1.4964793",
+          "title": null,
+          "year": "2016",
+          "author": "K Jain",
+          "journal": "Med. Phys.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.compfluid.2015.12.011",
+          "title": null,
+          "year": "2016",
+          "author": "K Jain",
+          "journal": "Comput. Fluids",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/strokeaha.107.510644",
+          "title": null,
+          "year": "2008",
+          "author": "SW Lee",
+          "journal": "Stroke",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.5555/uri:pii:0039606079902204",
+          "title": null,
+          "year": "1979",
+          "author": "WM Blackshear Jr",
+          "journal": "Surgery",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1111/jon199444222",
+          "title": null,
+          "year": "1994",
+          "author": "JF Toole",
+          "journal": "J. Neuroimaging",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1152/ajpheart.00510.2009",
+          "title": null,
+          "year": "2009",
+          "author": "D Nam",
+          "journal": "Am. J. Physiol-Heart C",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1115/1.2354211",
+          "title": null,
+          "year": "2006",
+          "author": "HA Himburg",
+          "journal": "J. Biomech. Eng.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jbiomech.2013.09.007",
+          "title": null,
+          "year": "2014",
+          "author": "S Kefayati",
+          "journal": "J. Biomech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s10439-009-9769-z",
+          "title": null,
+          "year": "2009",
+          "author": "L Grinberg",
+          "journal": "Ann. Biomed. Eng.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.medengphy.2017.06.030",
+          "title": null,
+          "year": "2017",
+          "author": "C Vergara",
+          "journal": "Med. Eng. Phys.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/0167-2789(85)90011-9",
+          "title": null,
+          "year": "1985",
+          "author": "A Wolf",
+          "journal": "Phys. D.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1017/s0022112004008134",
+          "title": null,
+          "year": "2004",
+          "author": "H Faisst",
+          "journal": "J. Fluid Mech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1088/0951-7715/18/6/r01",
+          "title": null,
+          "year": "2005",
+          "author": "RR Kerswell",
+          "journal": "Nonlinearity",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1017/s0022112095001248",
+          "title": null,
+          "year": "1995",
+          "author": "AG Darbyshire",
+          "journal": "J. Fluid Mech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1115/1.2895504",
+          "title": null,
+          "year": "1993",
+          "author": "S Einav",
+          "journal": "J. Biomech. Eng.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s0955-5986(01)00020-6",
+          "title": null,
+          "year": "2001",
+          "author": "M Özdinç Çarpinlioǧlu",
+          "journal": "Flow Meas. Instrum.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1063/1.3673611",
+          "title": null,
+          "year": "2012",
+          "author": "R Trip",
+          "journal": "Phys. Fluids",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1017/jfm.2017.58",
+          "title": null,
+          "year": "2017",
+          "author": "B Pier",
+          "journal": "J. Fluid Mech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1017/jfm.2018.789",
+          "title": null,
+          "year": "2018",
+          "author": "D Xu",
+          "journal": "J. Fluid Mech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/0021-9150(94)90207-0",
+          "title": null,
+          "year": "1994",
+          "author": "JE Moore Jr",
+          "journal": "Atherosclerosis",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1146/annurev.fluid.29.1.399",
+          "title": null,
+          "year": "1997",
+          "author": "DN Ku",
+          "journal": "Annu. Rev. Fluid Mech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/01.res.76.4.536",
+          "title": null,
+          "year": "1995",
+          "author": "M Noris",
+          "journal": "Circ. Res.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/01.res.82.10.1094",
+          "title": null,
+          "year": "1998",
+          "author": "GW De Keulenaer",
+          "journal": "Circ. Res.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/hh0901.090440",
+          "title": null,
+          "year": "2001",
+          "author": "A Tedgui",
+          "journal": "Circ. Res.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/01.res.0000038487.19924.18",
+          "title": null,
+          "year": "2002",
+          "author": "JYJ Shyy",
+          "journal": "Circ. Res.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.yjmcc.2018.08.004",
+          "title": null,
+          "year": "2018",
+          "author": "CJ Donaldson",
+          "journal": "J. Mol. Cell. Cardiol.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1146/annurev.fluid.39.050905.110241",
+          "title": null,
+          "year": "2007",
+          "author": "D Jackson",
+          "journal": "Annu. Rev. Fluid Mech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1098/rstl.1883.0029",
+          "title": null,
+          "year": "1883",
+          "author": "OXXIX Reynolds",
+          "journal": "Philos. Trans. R. Soc. A.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1017/s0022112062000518",
+          "title": null,
+          "year": "2006",
+          "author": "AN Kolmogorov",
+          "journal": "J. Fluid Mech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1017/s0022112062000506",
+          "title": null,
+          "year": "1962",
+          "author": "AM Oboukhov",
+          "journal": "J. Fluid Mech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s00332-012-9164-z",
+          "title": null,
+          "year": "2013",
+          "author": "B Birnir",
+          "journal": "J. Nonlinear Sci.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1098/rspa.1938.0032",
+          "title": null,
+          "year": "1938",
+          "author": "GI Taylor",
+          "journal": "Proc. R. Soc. A.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1117/12.354860",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1117/1.2870113",
+          "title": null,
+          "year": "2008",
+          "author": "I Toselli",
+          "journal": "Opt. Eng.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1002/9781118032534",
+          "title": "Theoretical Fluid Dynamics",
+          "year": "1998",
+          "author": "BK Shivamoggi",
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1103/physrevlett.108.164501",
+          "title": null,
+          "year": "2012",
+          "author": "L Biferale",
+          "journal": "Phys. Rev. Lett.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/978-90-481-3174-7",
+          "title": "An Informal Conceptual Introduction to Turbulence: Second Edition of An Informal Introduction to Turbulence",
+          "year": "2009",
+          "author": "A Tsinober",
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1103/physrevlett.72.336",
+          "title": null,
+          "year": "1994",
+          "author": "Z-S She",
+          "journal": "Phys. Rev. Lett.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1017/s0022112075000298",
+          "title": null,
+          "year": "1975",
+          "author": "A Perry",
+          "journal": "J. Fluid Mech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1002/cnm.2868",
+          "title": null,
+          "year": "2017",
+          "author": "RM Lancellotti",
+          "journal": "Int. J. Numer. Method. Biomed. Eng.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s13239-019-00410-9",
+          "title": null,
+          "year": "2019",
+          "author": "V Mancini",
+          "journal": "Cardiovasc. Eng. Technol.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1152/ajprenal.1991.261.3.f400",
+          "title": null,
+          "year": "1991",
+          "author": "KP Yip",
+          "journal": "Am. J. Physiol. Renal. Physiol.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1111/j.1525-1594.1994.tb03391.x",
+          "title": null,
+          "year": "1994",
+          "author": "T Yambe",
+          "journal": "Artif. Organs",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1080/01616412.1995.11740347",
+          "title": null,
+          "year": "1995",
+          "author": "HF Visee",
+          "journal": "Neurol. Res.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.cmpb.2007.02.004",
+          "title": null,
+          "year": "2007",
+          "author": "A Ozturk",
+          "journal": "Comput. Methods Programs Biomed.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/978-3-662-02330-3",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1017/9781108566834",
+          "title": "Theory and Computation in Hydrodynamic Stability",
+          "year": "2018",
+          "author": "WO Criminale",
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/0020-7225(73)90014-1",
+          "title": null,
+          "year": "1973",
+          "author": "JH Ginsberg",
+          "journal": "Int. J. Eng. Sci.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1063/1.1476673",
+          "title": null,
+          "year": "2002",
+          "author": "AG Straatman",
+          "journal": "Phys. Fluids",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1017/jfm.2017.163",
+          "title": null,
+          "year": "2017",
+          "author": "K Tsigklifis",
+          "journal": "J. Fluid Mech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/bf00284160",
+          "title": null,
+          "year": "1959",
+          "author": "J Serrin",
+          "journal": "Arch. Ration. Mech. Anal.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.tcb.2016.07.005",
+          "title": null,
+          "year": "2016",
+          "author": "A Freikamp",
+          "journal": "Trends Cell Biol.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jbiomech.2016.11.015",
+          "title": null,
+          "year": "2017",
+          "author": "M Epshtein",
+          "journal": "J. Biomech.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1161/strokeaha.116.013555",
+          "title": null,
+          "year": "2016",
+          "author": "S Sugiyama",
+          "journal": "Stroke",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.molmed.2017.07.007",
+          "title": null,
+          "year": "2017",
+          "author": "S Baratchi",
+          "journal": "Trends Mol. Med.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3389/fbioe.2019.00081",
+          "title": null,
+          "year": "2019",
+          "author": "F Tovar-Lopez",
+          "journal": "Front. Bioeng. Biotechnol.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1073/pnas.83.7.2114",
+          "title": null,
+          "year": "1986",
+          "author": "PF Davies",
+          "journal": "Proc. Natl. Acad. Sci. USA",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1073/pnas.83.7.2114",
+          "title": null,
+          "year": "1986",
+          "author": "PF Davies",
+          "journal": "Proc. Natl. Acad. Sci.",
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/978-1-4613-0185-1",
+          "title": "Stability and Transition in Shear Flows",
+          "year": "2001",
+          "author": "PJ Schmid",
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1073/pnas.29.8.243",
+          "title": null,
+          "year": "1943",
+          "author": "T Thomas",
+          "journal": "Proc. Natl. Acad. Sci. USA",
+          "assertedBy": "publisher"
+        }
+      ]
+    },
+    {
+      "id": "84905975862",
+      "doi": "10.1177/0037549714528046",
+      "referenceCount": 147,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1034/j.1398-9995.2002.1r3315.x",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s1352-2310(99)00290-3",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1080/08958370701496012",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1097/mcp.0b013e3282f1987a",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s1352-2310(02)00857-9",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jweia.2005.04.002",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.atmosenv.2006.04.055",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/0004-6981(86)90085-5",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s1352-2310(03)00321-2",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s0167-6105(96)00057-8",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/bf00769111",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1023/a:1006448321977",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/0167-6105(94)90044-2",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.atmosenv.2007.07.057",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.atmosenv.2007.03.039",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s10666-007-9106-6",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.atmosenv.2009.01.038",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.12989/was.2002.5.2_3_4.227",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.buildenv.2009.05.015",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s10666-010-9236-0",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jweia.2010.12.005",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jweia.2010.12.002",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/0378-7788(88)90026-6",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/1352-2310(95)00321-5",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1175/1520-0450(1999)038<1576:ansofa>2.0.co;2",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s1352-2310(01)00569-6",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s10546-008-9313-y",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.atmosenv.2009.02.022",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/0957-1272(92)90049-x",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s10546-006-9095-z",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.solener.2005.07.007",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s1352-2310(99)00138-7",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s1352-2310(01)00438-1",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.atmosenv.2010.03.015",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.atmosenv.2008.07.048",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.atmosenv.2003.08.033",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.atmosenv.2006.11.017",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/0960-1686(91)90225-v",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/0004-6981(88)90436-2",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s0167-6105(01)00215-x",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s1352-2310(03)00533-8",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.buildenv.2005.05.028",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.buildenv.2011.06.028",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1023/a:1000426316328",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s1352-2310(99)00139-9",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s00703-003-0065-4",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.buildenv.2009.03.024",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.atmosenv.2004.02.047",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/0004-6981(73)90019-x",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1080/00022470.1977.10470456",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/0004-6981(88)90437-4",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s1352-2310(99)00187-9",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/0004-6981(86)90307-0",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s10546-007-9238-x",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1002/joc.3370140202",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jweia.2010.09.004",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.buildenv.2009.10.014",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s0167-6105(97)00218-3",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/0048-9697(96)05217-5",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.atmosenv.2009.06.047",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1023/a:1006316713924",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s1352-2310(00)00200-4",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jweia.2006.01.012",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1023/a:1021347704284",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.atmosenv.2004.07.008",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/978-94-009-3027-8",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.2172/4281911",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s1352-2310(99)00410-0",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1127/0941-2948/2004/0013-0381",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jweia.2010.12.009",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s1352-2310(99)00477-x",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s10546-006-9099-8",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1175/1520-0450(1999)038<1249:ansote>2.0.co;2",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s1352-2310(01)00135-2",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.buildenv.2004.07.013",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.atmosenv.2006.05.050",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/bf00769111",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jweia.2006.02.003",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1023/a:1021345131117",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.buildenv.2012.08.029",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jweia.2011.07.003",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/bf02918512",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/bf02915498",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.atmosenv.2007.08.027",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s10546-011-9681-6",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.ufug.2006.01.007",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.landurbplan.2011.07.003",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s0269-7491(98)00016-5",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s0269-7491(96)00119-4",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/0098-8472(81)90009-5",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/0004-6981(82)90175-5",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.ufug.2004.09.001",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s1352-2310(99)00394-5",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s0167-6105(98)00212-8",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1127/0941-2948/2001/0010-0229",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.atmosenv.2008.08.019",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.buildenv.2011.01.032",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.atmosenv.2010.12.058",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jenvman.2011.06.036",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.buildenv.2012.02.015",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1006/jfls.2001.0385",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.envpol.2010.11.041",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1023/a:1006452422885",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/0957-1272(93)90023-y",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s0167-6105(97)00217-1",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/0048-9697(93)90340-c",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1504/ijep.2000.000573",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s0167-6105(01)00074-5",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s0167-6105(02)00250-7",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1175/1520-0450(1979)018<0387:hmpipo>2.0.co;2",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.atmosenv.2008.02.032",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/0048-9697(96)05238-2",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.atmosenv.2005.06.023",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.atmosenv.2004.08.051",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.atmosenv.2007.05.015",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.atmosenv.2006.09.018",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.atmosenv.2008.02.013",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s1001-0742(08)62134-8",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jweia.2012.03.001",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.atmosenv.2011.10.059",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        }
+      ]
+    },
+    {
+      "id": "79551687152",
+      "doi": "10.1016/j.icheatmasstransfer.2010.12.012",
+      "referenceCount": 31,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1016/j.ijheatmasstransfer.2009.03.038",
+          "title": "A tribute to D.B. Spalding and his contributions in science and engineering",
+          "year": "2009",
+          "author": "Artemov",
+          "journal": "International Journal of Heat and Mass Transfer",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0017-9310(75)90207-0",
+          "title": "The calculation of local flow properties in two-dimensional furnaces",
+          "year": "1975",
+          "author": "Khalil",
+          "journal": "International Journal of Heat and Mass Transfer",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0082-0784(71)80067-x",
+          "title": "Mixing and chemical reaction in steady confined turbulent flames",
+          "year": "1971",
+          "author": "Spalding",
+          "journal": "Symposium (International) on Combustion",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0082-0784(77)80444-x",
+          "title": "Development of the eddy-break-up model of turbulent combustion",
+          "year": "1977",
+          "author": "Spalding",
+          "journal": "Symposium (International) on Combustion",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0082-0784(77)80366-4",
+          "title": "On mathematical modeling of turbulent combustion with special emphasis on soot formation and combustion",
+          "year": "1977",
+          "author": "Magnussen",
+          "journal": "Symposium (International) on Combustion",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/s00231-009-0539-0",
+          "title": "Numerical investigation of full scale coal combustion model of tangentially fired boiler with the effect of mill ducting",
+          "year": "2009",
+          "author": "Achim",
+          "journal": "Heat and Mass Transfer/Waerme- und Stoffuebertragung",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1017/s172771910000232x",
+          "title": "Comparison of combustion models in cleanroom fire",
+          "year": "2008",
+          "author": "Huang",
+          "journal": "Journal of Mechanics",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.icheatmasstransfer.2010.02.008",
+          "title": "Effect of free stream turbulence on NOx and Soot formation in turbulent diffusion CH4-air flames",
+          "year": "2010",
+          "author": "Saqr",
+          "journal": "International Communications in Heat and Mass Transfer",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1080/10407780903466535",
+          "title": "Numerical study of the swirl effect on a coaxial jet combustor flame including radiative heat transfer",
+          "year": "2009",
+          "author": "Gassoumi",
+          "journal": "Numerical Heat Transfer; Part A: Applications",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1002/er.745",
+          "title": "Reactor performance with primary/secondary swirl intensity and direction in coal gasification process",
+          "year": "2001",
+          "author": "Cho",
+          "journal": "International Journal of Energy Research",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0307-904x(98)10042-2",
+          "title": "Computation of turbulent reactive flows in industrial burners",
+          "year": "1998",
+          "author": "Ha",
+          "journal": "Applied Mathematical Modelling",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.3327/jnst.40.1041",
+          "title": "Analysis on pipe rupture of steam condensation line at Hamaoka-1, (II): hydrogen combustion and pipe deformation",
+          "year": "2003",
+          "author": "Naitoh",
+          "journal": "Journal of Nuclear Science and Technology",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1063/1.3290172",
+          "title": "Combustion of CNG in charged spark ignition engines",
+          "year": "2009",
+          "author": "Mitianieca",
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1098/rsta.2009.0151",
+          "title": "Predicting mesh density for adaptive modelling of the global atmosphere",
+          "year": "2009",
+          "author": "Weller",
+          "journal": "Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.compchemeng.2008.03.007",
+          "title": "Implementation and analysis of numerical solution of the population balance equation in CFD packages",
+          "year": "2008",
+          "author": "Silva",
+          "journal": "Computers & Chemical Engineering",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0010-2180(98)00027-3",
+          "title": "Measurements of soot and thermal radiation from confined turbulent jet diffusion flames of methane",
+          "year": "1999",
+          "author": "Brookes",
+          "journal": "Combustion and Flame",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1080/19942060.2010.11015322",
+          "title": "A comparative study of eight finite-rate chemistry kinetics for CO/H2 combustion",
+          "year": "2010",
+          "author": "Marzouk",
+          "journal": "Engineering applications of computational fluid mechanics",
+          "assertedBy": "crossref"
+        }
+      ]
+    },
+    {
+      "id": "85019608741",
+      "doi": "10.1016/j.rser.2017.05.077",
+      "referenceCount": 30,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1016/b978-0-08-097089-9.00004-8",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.rser.2005.11.006",
+          "title": "A review and assessment of the energy utilization efficiency in the Turkish industrial sector using energy and exergy analysis method",
+          "year": "2007",
+          "author": "Utlu",
+          "journal": "Renew Sustain Energy Rev",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.energy.2007.06.008",
+          "title": "Exergy-based method for analyzing the composition of the electricity cost generated in gas-fired combined cycle plants",
+          "year": "2008",
+          "author": "Borelli",
+          "journal": "Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1080/00908310050120272",
+          "title": "Thermodynamics, exergy and environmental impact",
+          "year": "2000",
+          "author": "Dincer",
+          "journal": "Energy Sources",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1080/15435070701839462",
+          "title": "Unified approach to exergy efficiency, environmental impact and sustainable development for standard thermodynamic cycles",
+          "year": "2008",
+          "author": "Haseli",
+          "journal": "Int J Green Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1002/er.3167",
+          "title": "Flameless combustion role in the mitigation of NOX emission: a review",
+          "year": "2014",
+          "author": "Abuelnuor",
+          "journal": "Int J Energy Res",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.rser.2010.12.007",
+          "title": "Energy and exergy analyses of thermal power plants: a review",
+          "year": "2011",
+          "author": "Kaushik",
+          "journal": "Renew Sustain Energy Rev",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1002/er.1351",
+          "title": "Exergy analysis of a 420MW combined cycle power plant",
+          "year": "2008",
+          "author": "Ameri",
+          "journal": "Int J Energy Res",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s1164-0235(01)00024-3",
+          "title": "Energy-and exergy-based comparison of coal-fired and nuclear steam power plants",
+          "year": "2001",
+          "author": "Rosen",
+          "journal": "Exergy Int J",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.applthermaleng.2010.01.008",
+          "title": "Exergy analysis of a thermal power plant with measured boiler and turbine losses",
+          "year": "2010",
+          "author": "Regulagadda",
+          "journal": "Appl Therm Eng",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0360-5442(92)90057-7",
+          "title": "Second-law-based thermodynamic analysis of regenerative-reheat Rankine-cycle power plants",
+          "year": "1992",
+          "author": "Habib",
+          "journal": "Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1002/er.717",
+          "title": "Thermodynamic analysis of reheat cycle steam power plants",
+          "year": "2001",
+          "author": "Dincer",
+          "journal": "Int J Energy Res",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1002/er.1224",
+          "title": "Exergy analysis of a coal‐based 210MW thermal power plant",
+          "year": "2007",
+          "author": "Sengupta",
+          "journal": "Int J Energy Res",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s1359-4311(02)00244-2",
+          "title": "Exergoeconomic analysis of power plants operating on various fuels",
+          "year": "2003",
+          "author": "Rosen",
+          "journal": "Appl Therm Eng",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0360-5442(02)00138-x",
+          "title": "Exergetic and thermoeconomic analyses of power plants",
+          "year": "2003",
+          "author": "Kwak",
+          "journal": "Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1080/15567030903097012",
+          "title": "Energy and exergy analysis of a 348.5MW steam power plant",
+          "year": "2010",
+          "author": "Mitrović",
+          "journal": "Energy Sources Part A: Recovery Util Environ Eff",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.applthermaleng.2008.02.029",
+          "title": "Energy and exergy analysis of a steam power plant in Jordan",
+          "year": "2009",
+          "author": "Aljundi",
+          "journal": "Appl Therm Eng",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.applthermaleng.2007.10.011",
+          "title": "Exergoeconomic analysis and optimization of a cogeneration system using evolutionary programming",
+          "year": "2008",
+          "author": "Sahoo",
+          "journal": "Appl Therm Eng",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enconman.2013.10.073",
+          "title": "Exergy analysis and optimization of Dieng single-flash geothermal power plant",
+          "year": "2014",
+          "author": "Pambudi",
+          "journal": "Energy Convers Manag",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1002/er.1133",
+          "title": "Energy–exergy analysis and modernization suggestions for a combined‐cycle power plant",
+          "year": "2006",
+          "author": "Cihan",
+          "journal": "Int J Energy Res",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.energy.2014.05.090",
+          "title": "Diagnosis and redesign of power plants using combined pinch and exergy analysis",
+          "year": "2014",
+          "author": "Arriola-Medellín",
+          "journal": "Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.energy.2014.03.008",
+          "title": "Performance assessment of first generation oxy-coal power plants through an exergy-based process integration methodology",
+          "year": "2014",
+          "author": "Hagi",
+          "journal": "Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enpol.2009.11.087",
+          "title": "Energy, exergy and economic analysis of industrial boilers",
+          "year": "2010",
+          "author": "Saidur",
+          "journal": "Energy Policy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/s10098-011-0447-0",
+          "title": "Exergy analysis of a thermal power plant using a modeling approach",
+          "year": "2012",
+          "author": "Hou",
+          "journal": "Clean Technol Environ Policy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1504/ijex.2005.006431",
+          "title": "Exergetic analysis of gas turbine plants",
+          "year": "2005",
+          "author": "Ebadi",
+          "journal": "Int J Exergy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.energy.2011.08.034",
+          "title": "Exergy, exergoeconomic and environmental analyses and evolutionary algorithm based multi-objective optimization of combined cycle power plants",
+          "year": "2011",
+          "author": "Ahmadi",
+          "journal": "Energy",
+          "assertedBy": "crossref"
+        }
+      ]
+    },
+    {
+      "id": "84942756725",
+      "doi": "10.1016/j.renene.2015.09.045",
+      "referenceCount": 54,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1115/1.3231166",
+          "title": "The Queen's university of belfast axisymmetric and multi-resonant wave energy converters",
+          "year": "1985",
+          "author": "Whittaker",
+          "journal": "Trans. ASME J. Energy Resour. Tech.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.energy.2013.01.036",
+          "title": "Parametric analysis and optimization of entropy generation in unsteady MHD flow over a stretching rotating disk using artificial neural network and particle swarm optimization algorithm",
+          "year": "2013",
+          "author": "Rashidi",
+          "journal": "Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.rser.2010.12.007",
+          "title": "Energy and exergy analyses of thermal power plants: a review",
+          "year": "2011",
+          "author": "Kaushik",
+          "journal": "Renew. Sustain. Energy Rev.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1063/1.362674",
+          "title": "Entropy generation minimization- the new thermodynamics of finite-size devices and finite-time processes",
+          "year": "1996",
+          "author": "Bejan",
+          "journal": "Appl. Phys. Rev.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0960-1481(00)00163-4",
+          "title": "Effect of guide vane shape on the performance of a Wells turbine",
+          "year": "2001",
+          "author": "Setoguchi",
+          "journal": "Renew. Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.oceaneng.2006.10.009",
+          "title": "Wells turbine with end plates for wave energy conversion",
+          "year": "2007",
+          "author": "Takao",
+          "journal": "Ocean. Eng.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.renene.2005.02.005",
+          "title": "Computational analysis of performance and flow investigation on Wells turbine for wave energy conversion",
+          "year": "2005",
+          "author": "Dhanasekaran",
+          "journal": "Renew. Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enconman.2003.08.021",
+          "title": "Hysteretic characteristics of monoplane and biplane Wells turbine for wave power conversion",
+          "year": "2004",
+          "author": "Kinoue",
+          "journal": "Energy Convers. Manag.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.oceaneng.2004.03.002",
+          "title": "Hysteretic flow characteristics of biplane Wells turbine",
+          "year": "2004",
+          "author": "Mamun",
+          "journal": "Ocean. Eng.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0960-1481(03)00079-x",
+          "title": "Hysteretic characteristics of Wells turbine for wave power conversion",
+          "year": "2003",
+          "author": "Setoguchi",
+          "journal": "Renew. Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1155/s1023621x98000025",
+          "title": "Hysteresis on Wells turbine characteristics in reciprocating flow",
+          "year": "1998",
+          "author": "Takao",
+          "journal": "Int. J. Rotating Mach.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/1.1538629",
+          "title": "Mechanism of hysteretic characteristics of Wells turbine for wave power conversion",
+          "year": "2003",
+          "author": "Kinoue",
+          "journal": "J. Fluids Eng.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.enconman.2012.02.006",
+          "title": "Insight analysis of biplane Wells turbine performance",
+          "year": "2012",
+          "author": "Shaaban",
+          "journal": "Energy Convers. Manag.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.oceaneng.2005.08.001",
+          "title": "Comparison of LIMPET contra-rotating Wells turbine with theoretical and model test predictions",
+          "year": "2006",
+          "author": "Folley",
+          "journal": "Ocean. Eng.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/s11630-003-0038-4",
+          "title": "Comparison of performances of turbines for wave energy conversion",
+          "year": "2003",
+          "author": "Kinoue",
+          "journal": "J. Therm. Sci.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1080/14786450600593295",
+          "title": "Effect of blade profile on the performance of a large-scale wells turbine for wave-energy conversion",
+          "year": "2006",
+          "author": "Takao",
+          "journal": "Int. J. Sustain. Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1155/2007/51598",
+          "title": "Effect of blade profile on the performance of Wells turbine under unidirectional sinusoidal and real sea flow conditions",
+          "year": "2007",
+          "author": "Thakker",
+          "journal": "Int. J. Rotating Mach.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.renene.2008.02.013",
+          "title": "The performance of Wells turbine under bi-directional airflow",
+          "year": "2008",
+          "author": "Thakker",
+          "journal": "Renew. Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.renene.2010.02.013",
+          "title": "Energy and exergy efficiency comparison of horizontal and vertical axis wind turbines",
+          "year": "2010",
+          "author": "Pope",
+          "journal": "Renew. Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.rser.2010.06.002",
+          "title": "Effects of meteorological variables on exergetic efficiency of wind turbine power plants",
+          "year": "2010",
+          "author": "Baskut",
+          "journal": "Renew. Sustain. Energy Rev.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.energy.2011.05.001",
+          "title": "Thermodynamic performance assessment of wind energy systems: an application",
+          "year": "2011",
+          "author": "Redha",
+          "journal": "Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.rser.2006.03.004",
+          "title": "Exergy and reliability analysis of wind turbine systems: a case study",
+          "year": "2007",
+          "author": "Ozgener",
+          "journal": "Renew. Sustain. Energy Rev.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.energy.2011.01.047",
+          "title": "Second law analysis of wind turbine power plants: cesme, izmir example",
+          "year": "2011",
+          "author": "Baskut",
+          "journal": "Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/s00707-010-0358-x",
+          "title": "A computational study of viscous dissipation and entropy generation in unsteady pipe flow",
+          "year": "2010",
+          "author": "Wahba",
+          "journal": "Acta Mech.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0045-7825(74)90029-2",
+          "title": "The numerical computation of turbulent flows",
+          "year": "1974",
+          "author": "Launder Be",
+          "journal": "Comput. Methods Appl. Mech. Eng.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.energy.2013.04.035",
+          "title": "Optimization of blade pitch angle of an axial turbine used for wave energy conversion",
+          "year": "2013",
+          "author": "Mohamed",
+          "journal": "Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1115/1.3155921",
+          "title": "Detailed CFD analysis of the steady flow in a wells turbine under incipient and deep stall conditions",
+          "year": "2009",
+          "author": "Torresi",
+          "journal": "J. Fluids Eng.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1002/er.3064",
+          "title": "Numerical optimization of axial turbine with self-pitch-controlled blades used for wave energy conversion",
+          "year": "2014",
+          "author": "Mohamed",
+          "journal": "Int. J. Energy Res.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.energy.2010.10.021",
+          "title": "Multi-objective optimization of the airfoil shape of Wells turbine used for wave energy conversion",
+          "year": "2011",
+          "author": "Mohamed",
+          "journal": "Energy",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0167-6105(02)00345-8",
+          "title": "Aerodynamic forces on a square cylinder in oscillating flow with mean velocity",
+          "year": "2003",
+          "author": "Nomura",
+          "journal": "J. Wind Eng. Ind. Aerodyn.",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.egypro.2014.06.099",
+          "title": "Entropy generation due to viscous dissipation around a wells turbine blade: a preliminary numerical study",
+          "year": "2014",
+          "author": "Shehata",
+          "journal": "Energy Procedia",
+          "assertedBy": "crossref"
+        }
+      ]
+    }
+  ]
+}

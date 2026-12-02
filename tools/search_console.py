@@ -37,6 +37,8 @@ def export(args):
         raise SystemExit("Choose an output outside the public website repository.")
     query={"startDate":args.start,"endDate":args.end,"dimensions":["query","page"],"type":"web","dataState":"final","rowLimit":25000,
            "dimensionFilterGroups":[{"filters":[{"dimension":"page","operator":"contains","expression":BASE}]}]}
+    if args.country:query["dimensionFilterGroups"][0]["filters"].append({"dimension":"country","operator":"equals","expression":args.country.lower()})
+    if args.device:query["dimensionFilterGroups"][0]["filters"].append({"dimension":"device","operator":"equals","expression":args.device.upper()})
     url=API+quote(PROPERTY,safe="")+"/searchAnalytics/query"
     with session() as s, output.open("w",encoding="utf-8",newline="") as f:
         fields=["query","page","clicks","impressions","ctr","position"]
@@ -59,6 +61,8 @@ def main():
     sub=parser.add_subparsers(dest="command",required=True)
     sub.add_parser("submit")
     exp=sub.add_parser("export");exp.add_argument("--start",required=True);exp.add_argument("--end",required=True);exp.add_argument("--output",required=True)
+    exp.add_argument("--country",help="Three-letter country code, e.g. egy")
+    exp.add_argument("--device",choices=["desktop","mobile","tablet"])
     args=parser.parse_args()
     submit() if args.command=="submit" else export(args)
 

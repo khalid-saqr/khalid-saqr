@@ -1,0 +1,4137 @@
+{
+  "source": "Owner-supplied Scopus CSV MyScopusRecordIncludingCitingReferences.csv; 87 records, extracted December 2026",
+  "method": "Outgoing references split at closing-parenthesis semicolons; internal matches require normalized full title (minimum 4 words and 20 characters) and parenthesized publication year. Shared-reference links use at least two distinct exact normalized reference fragments longer than 50 characters ending in a parenthesized year. These are conservative automated matches, not a comprehensive citation index or incoming-citation export. External DOI resolutions are individually matched to publisher metadata.",
+  "coverage": {
+    "publications": 87,
+    "doiIdentified": 71,
+    "referenceFragments": 3760,
+    "worksWithReferences": 85,
+    "uniqueEligibleNormalizedReferences": 3391,
+    "sharedReferenceIdentities": 191,
+    "internalCitationMatches": 126,
+    "coupledPairs": 68,
+    "resolvedExternalDOIs": 2,
+    "resolvedExternalReferenceOccurrences": 12
+  },
+  "publications": [
+    {
+      "id": "84897727140",
+      "entityId": "https://doi.org/10.1016/j.rser.2014.01.079",
+      "url": "/khalid-saqr/research/papers/84897727140/",
+      "title": "Characteristics of biomass in flameless combustion: A review",
+      "year": 2014,
+      "doi": "10.1016/j.rser.2014.01.079",
+      "venue": "Renewable and Sustainable Energy Reviews",
+      "authors": [
+        "Abuelnuor, A.A.A.",
+        "Wahid, Mazlan A.",
+        "Hosseini, Seyed Ehsan",
+        "Saat, A.",
+        "Saqr, Khalid M.",
+        "Sait, Hani H.",
+        "Osman, M."
+      ],
+      "topics": [
+        "combustion-and-emissions"
+      ],
+      "keywords": [
+        "Biomass",
+        "Flameless combustion",
+        "Ignition time",
+        "Mass loss"
+      ],
+      "citations": 107
+    },
+    {
+      "id": "84902357362",
+      "entityId": "https://doi.org/10.1016/j.applthermaleng.2014.05.059",
+      "url": "/khalid-saqr/research/papers/84902357362/",
+      "title": "Effects of swirl intensity on heat transfer and entropy generation in turbulent decaying swirl flow",
+      "year": 2014,
+      "doi": "10.1016/j.applthermaleng.2014.05.059",
+      "venue": "Applied Thermal Engineering",
+      "authors": [
+        "Saqr, Khalid M.",
+        "Wahid, Mazlan A."
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "entropy-and-exergy",
+        "heat-transfer-and-storage",
+        "experimental-observation"
+      ],
+      "keywords": [
+        "CFD",
+        "Entropy generation",
+        "Swirl intensity",
+        "Turbulence modeling"
+      ],
+      "citations": 25
+    },
+    {
+      "id": "79958737074",
+      "entityId": "https://khalid-saqr.github.io/khalid-saqr/research/papers/79958737074/#article",
+      "url": "/khalid-saqr/research/papers/79958737074/",
+      "title": "Large Eddy Simulation of shear-driven vortex flow in a cylindrical cavity",
+      "year": 2010,
+      "doi": null,
+      "venue": "International Conference on Theoretical and Applied Mechanics, International Conference on Fluid Mechanics and Heat and Mass Transfer - Proceedings",
+      "authors": [
+        "Saqr, Khalid M.",
+        "Aly, Hossam S.",
+        "Kassem, Hassan I.",
+        "Sies, Mohsin M.",
+        "Wahid, Mazlan A."
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "vorticity-and-turbulence",
+        "heat-transfer-and-storage",
+        "experimental-observation"
+      ],
+      "keywords": [],
+      "citations": 1
+    },
+    {
+      "id": "85059959692",
+      "entityId": "https://doi.org/10.1080/19942060.2009.11015291",
+      "url": "/khalid-saqr/research/papers/85059959692/",
+      "title": "CFD analysis of incompressible turbulent swirling flow through Zanker plate",
+      "year": 2009,
+      "doi": "10.1080/19942060.2009.11015291",
+      "venue": "Engineering Applications of Computational Fluid Mechanics",
+      "authors": [
+        "Eldrainy, Yehia A.",
+        "Saqr, Khalid M.",
+        "Aly, Hossam S.",
+        "Jaafar, Mohammad Nazri Mohd"
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "experimental-observation"
+      ],
+      "keywords": [
+        "CFD",
+        "Flow conditioning",
+        "Flow straightener",
+        "Turbulence modeling",
+        "Turbulent flow",
+        "Zanker plate"
+      ],
+      "citations": 40
+    },
+    {
+      "id": "85087103579",
+      "entityId": "https://doi.org/10.1007/s00348-020-02998-4",
+      "url": "/khalid-saqr/research/papers/85087103579/",
+      "title": "Effects of wall compliance on multiharmonic pulsatile flow in idealized cerebral aneurysm models: comparative PIV experiments",
+      "year": 2020,
+      "doi": "10.1007/s00348-020-02998-4",
+      "venue": "Experiments in Fluids",
+      "authors": [
+        "Tupin, Simon",
+        "Saqr, Khalid M.",
+        "Ohta, Makoto"
+      ],
+      "topics": [
+        "model-assumptions-and-closure",
+        "oscillatory-and-pulsatile-transport",
+        "geometry-and-boundary-effects",
+        "fluid-structure-interaction",
+        "vascular-haemodynamics",
+        "mechanobiology",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence",
+        "experimental-observation"
+      ],
+      "keywords": [],
+      "citations": 33
+    },
+    {
+      "id": "85114035623",
+      "entityId": "https://doi.org/10.1109/iccta40200.2016.9512940",
+      "url": "/khalid-saqr/research/papers/85114035623/",
+      "title": "Acceleration of Computational Fluid Dynamics Simulations by Parallelization of the Linear Equation Solver Using Wavefront Technique",
+      "year": 2016,
+      "doi": "10.1109/iccta40200.2016.9512940",
+      "venue": "26th International Conference on Computer Theory and Applications, ICCTA 2016 - Proceedings",
+      "authors": [
+        "Abdelmigid, Tamer A.",
+        "Abouelfarag, Ahmed A.",
+        "Saqr, Khalid M.",
+        "Kotb, Mohamed A."
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "high-performance-computing"
+      ],
+      "keywords": [
+        "Acceleration",
+        "CFD",
+        "Finite Volume",
+        "Lid-Driven Cavity flow",
+        "Linear equation solver",
+        "OpenMP",
+        "parallelization"
+      ],
+      "citations": 0
+    },
+    {
+      "id": "84861578642",
+      "entityId": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.020",
+      "url": "/khalid-saqr/research/papers/84861578642/",
+      "title": "Effects of hydrogen addition on the structure and pollutant emissions of a turbulent unconfined swirling flame",
+      "year": 2012,
+      "doi": "10.1016/j.icheatmasstransfer.2012.03.020",
+      "venue": "International Communications in Heat and Mass Transfer",
+      "authors": [
+        "Rohani, Behzad",
+        "Saqr, Khalid M."
+      ],
+      "topics": [
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "combustion-and-emissions"
+      ],
+      "keywords": [
+        "Hydrogen enriched combustion",
+        "Laminar flamelet model",
+        "Numerical simulation",
+        "Swirling flame"
+      ],
+      "citations": 44
+    },
+    {
+      "id": "77649285874",
+      "entityId": "https://doi.org/10.2298/tsci0903165s",
+      "url": "/khalid-saqr/research/papers/77649285874/",
+      "title": "Critical review of thermoelectrics in modern power generation applications",
+      "year": 2009,
+      "doi": "10.2298/tsci0903165s",
+      "venue": "Thermal Science",
+      "authors": [
+        "Saqr, Khalid M.",
+        "Musa, Md. Nor"
+      ],
+      "topics": [
+        "energy-conversion",
+        "heat-transfer-and-storage"
+      ],
+      "keywords": [
+        "Thermoelectric generator",
+        "Thermoelectrics",
+        "Waste heat recovery"
+      ],
+      "citations": 34
+    },
+    {
+      "id": "85068191487",
+      "entityId": "https://doi.org/10.1177/0271678x19854640",
+      "url": "/khalid-saqr/research/papers/85068191487/",
+      "title": "What does computational fluid dynamics tell us about intracranial aneurysms? A meta-analysis and critical review",
+      "year": 2020,
+      "doi": "10.1177/0271678x19854640",
+      "venue": "Journal of Cerebral Blood Flow and Metabolism",
+      "authors": [
+        "Saqr, Khalid M.",
+        "Rashad, Sherif",
+        "Tupin, Simon",
+        "Niizuma, Kuniyasu",
+        "Hassan, Tamer",
+        "Tominaga, Teiji",
+        "Ohta, Makoto"
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vascular-haemodynamics",
+        "mechanobiology",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence",
+        "scientific-change"
+      ],
+      "keywords": [
+        "Cerebral aneurysm",
+        "cerebrovascular blood flow",
+        "CFD",
+        "fluid dynamics",
+        "non-Newtonian fluids"
+      ],
+      "citations": 115
+    },
+    {
+      "id": "85094903598",
+      "entityId": "https://doi.org/10.1063/5.0012272",
+      "url": "/khalid-saqr/research/papers/85094903598/",
+      "title": "Performance of a wind turbine blade in sandstorms using a CFD-BEM based neural network",
+      "year": 2020,
+      "doi": "10.1063/5.0012272",
+      "venue": "Journal of Renewable and Sustainable Energy",
+      "authors": [
+        "Zidane, Iham F.",
+        "Swadener, Greg",
+        "Ma, Xianghong",
+        "Shehadeh, Mohamed F.",
+        "Salem, Mahmoud H.",
+        "Saqr, Khalid M."
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "energy-conversion",
+        "environmental-dispersion",
+        "wind-and-wave-engineering",
+        "particle-transport-and-erosion",
+        "machine-learning-and-language-models"
+      ],
+      "keywords": [],
+      "citations": 23
+    },
+    {
+      "id": "77953542089",
+      "entityId": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.003",
+      "url": "/khalid-saqr/research/papers/77953542089/",
+      "title": "A mathematical model for predicting spray atomization characteristics in an Eulerian-Eulerian framework",
+      "year": 2010,
+      "doi": "10.1016/j.icheatmasstransfer.2010.02.003",
+      "venue": "International Communications in Heat and Mass Transfer",
+      "authors": [
+        "Aly, Hossam S.",
+        "Eldrainy, Yehia A.",
+        "Saqr, Khalid M.",
+        "Lazim, Tholudin M.",
+        "Jaafar, Mohammad Nazri Mohd"
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "oscillatory-and-pulsatile-transport",
+        "vorticity-and-turbulence",
+        "particle-transport-and-erosion",
+        "experimental-observation"
+      ],
+      "keywords": [
+        "Atomization",
+        "CFD",
+        "Droplet break-up",
+        "Population balance",
+        "Turbulence"
+      ],
+      "citations": 36
+    },
+    {
+      "id": "84991204781",
+      "entityId": "https://doi.org/10.1016/j.aej.2016.09.013",
+      "url": "/khalid-saqr/research/papers/84991204781/",
+      "title": "Revisiting the lid-driven cavity flow problem: Review and new steady state benchmarking results using GPU accelerated code",
+      "year": 2017,
+      "doi": "10.1016/j.aej.2016.09.013",
+      "venue": "Alexandria Engineering Journal",
+      "authors": [
+        "Abdelmigid, Tamer A.",
+        "Saqr, Khalid M.",
+        "Kotb, Mohamed A.",
+        "Aboelfarag, Ahmed A."
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "high-performance-computing"
+      ],
+      "keywords": [
+        "CFD",
+        "Finite volume method",
+        "GPU accelerated",
+        "Lid-driven cavity flow",
+        "Numerical method"
+      ],
+      "citations": 59
+    },
+    {
+      "id": "84861571295",
+      "entityId": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.009",
+      "url": "/khalid-saqr/research/papers/84861571295/",
+      "title": "Integrating a simplified P-N radiation model with EdmFoam1.5: Model assessment and validation",
+      "year": 2012,
+      "doi": "10.1016/j.icheatmasstransfer.2012.03.009",
+      "venue": "International Communications in Heat and Mass Transfer",
+      "authors": [
+        "Kassem, Hassan I.",
+        "Saqr, Khalid M.",
+        "Sies, Mohsin M.",
+        "Wahid, Mazlan A."
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "heat-transfer-and-storage",
+        "combustion-and-emissions",
+        "experimental-observation"
+      ],
+      "keywords": [
+        "CFD",
+        "Eddy dissipation model",
+        "OpenFOAM",
+        "Radiation heat transfer",
+        "Turbulent combustion"
+      ],
+      "citations": 7
+    },
+    {
+      "id": "84874423888",
+      "entityId": "https://doi.org/10.1063/1.4704242",
+      "url": "/khalid-saqr/research/papers/84874423888/",
+      "title": "Highly-resolved large eddy simulation of the nonreacting flow in an asymmetric vortex combustor",
+      "year": 2012,
+      "doi": "10.1063/1.4704242",
+      "venue": "AIP Conference Proceedings",
+      "authors": [
+        "Saqr, Khalid M.",
+        "Wahid, Mazlan A.",
+        "Sies, Mohsin M."
+      ],
+      "topics": [
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "combustion-and-emissions"
+      ],
+      "keywords": [
+        "combustion",
+        "flame aerodynamics",
+        "Large eddy simulation",
+        "vortex"
+      ],
+      "citations": 2
+    },
+    {
+      "id": "84874399244",
+      "entityId": "https://doi.org/10.1063/1.4704240",
+      "url": "/khalid-saqr/research/papers/84874399244/",
+      "title": "Comparison of eddy dissipation model and presumed probability density function model for temperature prediction in a non-premixed turbulent methane flame",
+      "year": 2012,
+      "doi": "10.1063/1.4704240",
+      "venue": "AIP Conference Proceedings",
+      "authors": [
+        "Rohani, Behzad",
+        "Wahid, Mazlan A.",
+        "Sies, Mohsin M.",
+        "Saqr, Khalid M."
+      ],
+      "topics": [
+        "computational-modelling",
+        "verification-and-validation",
+        "vorticity-and-turbulence",
+        "combustion-and-emissions",
+        "experimental-observation"
+      ],
+      "keywords": [
+        "Eddy Dissipation Model",
+        "Non-premixed",
+        "Presumed Probability Density Function (PDF) Model",
+        "Turbulent combustion simulation"
+      ],
+      "citations": 14
+    },
+    {
+      "id": "70349876403",
+      "entityId": "https://khalid-saqr.github.io/khalid-saqr/research/papers/70349876403/#article",
+      "url": "/khalid-saqr/research/papers/70349876403/",
+      "title": "Numerical study of the heat transfer augmentation in pipes with internal discontinous longetudinal fins",
+      "year": 2009,
+      "doi": null,
+      "venue": "International Journal of Mechanical and Materials Engineering",
+      "authors": [
+        "Saqr, Khalid M.",
+        "Musa, Md. Nor"
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "geometry-and-boundary-effects",
+        "vorticity-and-turbulence",
+        "heat-transfer-and-storage"
+      ],
+      "keywords": [
+        "CFD",
+        "Enhanced heat transfer",
+        "Internal longitudinal fins",
+        "Turbulent flow"
+      ],
+      "citations": 3
+    },
+    {
+      "id": "85091426040",
+      "entityId": "https://doi.org/10.1038/s41598-020-72309-8",
+      "url": "/khalid-saqr/research/papers/85091426040/",
+      "title": "Physiologic blood flow is turbulent",
+      "year": 2020,
+      "doi": "10.1038/s41598-020-72309-8",
+      "venue": "Scientific Reports",
+      "authors": [
+        "Saqr, Khalid M.",
+        "Tupin, Simon",
+        "Rashad, Sherif",
+        "Endo, Toshiki",
+        "Niizuma, Kuniyasu",
+        "Tominaga, Teiji",
+        "Ohta, Makoto"
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "model-assumptions-and-closure",
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "spectral-and-multiscale-transfer",
+        "vascular-haemodynamics",
+        "vorticity-and-turbulence",
+        "experimental-observation",
+        "scientific-change"
+      ],
+      "keywords": [],
+      "citations": 101
+    },
+    {
+      "id": "84905975862",
+      "entityId": "https://doi.org/10.1177/0037549714528046",
+      "url": "/khalid-saqr/research/papers/84905975862/",
+      "title": "A review on the flow structure and pollutant dispersion in urban street canyons for urban planning strategies",
+      "year": 2014,
+      "doi": "10.1177/0037549714528046",
+      "venue": "SIMULATION",
+      "authors": [
+        "Yazid, Afiq Witri Muhammad",
+        "Sidik, Nor Azwadi Che",
+        "Salim, Salim Mohamed",
+        "Saqr, Khalid M."
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "geometry-and-boundary-effects",
+        "environmental-dispersion",
+        "experimental-observation"
+      ],
+      "keywords": [
+        "air quality",
+        "flow structure",
+        "pollutant dispersion",
+        "Urban street canyon"
+      ],
+      "citations": 80
+    },
+    {
+      "id": "70249131753",
+      "entityId": "https://doi.org/10.1016/j.icheatmasstransfer.2009.06.013",
+      "url": "/khalid-saqr/research/papers/70249131753/",
+      "title": "CFD insight of the flow dynamics in a novel swirler for gas turbine combustors",
+      "year": 2009,
+      "doi": "10.1016/j.icheatmasstransfer.2009.06.013",
+      "venue": "International Communications in Heat and Mass Transfer",
+      "authors": [
+        "Eldrainy, Yehia A.",
+        "Saqr, Khalid M.",
+        "Aly, Hossam S.",
+        "Jaafar, Mohammad Nazri Mohd"
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "geometry-and-boundary-effects",
+        "vorticity-and-turbulence",
+        "energy-conversion",
+        "combustion-and-emissions",
+        "experimental-observation"
+      ],
+      "keywords": [
+        "CFD",
+        "Gas turbine",
+        "Recirculation zone",
+        "Swirl number",
+        "Swirling flow",
+        "Vane swirler"
+      ],
+      "citations": 51
+    },
+    {
+      "id": "79955793055",
+      "entityId": "https://doi.org/10.1007/s00701-010-0886-0",
+      "url": "/khalid-saqr/research/papers/79955793055/",
+      "title": "Comments on: \"Influence of parent vessel dominancy on fluid dynamics of anterior communicating artery aneurysms\" by T. Hassan, A.A. Hassan, and Y.M. Ahmed (2010) Acta Neurochirurgica, doi: 10.1007/s00701-010-0824-1",
+      "year": 2011,
+      "doi": "10.1007/s00701-010-0886-0",
+      "venue": "Acta Neurochirurgica",
+      "authors": [
+        "Saqr, Khalid M."
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "vascular-haemodynamics",
+        "vorticity-and-turbulence"
+      ],
+      "keywords": [],
+      "citations": 0
+    },
+    {
+      "id": "39549096471",
+      "entityId": "https://khalid-saqr.github.io/khalid-saqr/research/papers/39549096471/#article",
+      "url": "/khalid-saqr/research/papers/39549096471/",
+      "title": "Development of a novel control strategy for a multiple-circuit roof-top bus air-conditioning system in hot humid countries",
+      "year": 2007,
+      "doi": null,
+      "venue": "International Journal of Mechanical and Materials Engineering",
+      "authors": [
+        "Khamis Mansour, M.",
+        "Musa, Md. Nor",
+        "Hassan, Mat Nawi Wan",
+        "Abdullah, Hayati",
+        "Saqr, Khalid M."
+      ],
+      "topics": [
+        "energy-conversion",
+        "heat-transfer-and-storage",
+        "experimental-observation"
+      ],
+      "keywords": [
+        "Costing",
+        "Eneryg saving",
+        "Multiple-cicuit system",
+        "Roof-top bus air-conditioning",
+        "Steady-state",
+        "Thermal comfort"
+      ],
+      "citations": 3
+    },
+    {
+      "id": "85123776815",
+      "entityId": "https://doi.org/10.1063/5.0076271",
+      "url": "/khalid-saqr/research/papers/85123776815/",
+      "title": "Non-Kolmogorov turbulence in carotid artery stenosis and the impact of carotid stenting on near-wall turbulence",
+      "year": 2022,
+      "doi": "10.1063/5.0076271",
+      "venue": "AIP Advances",
+      "authors": [
+        "Saqr, Khalid M.",
+        "Kano, Kiyomitsu",
+        "Rashad, Sherif",
+        "Niizuma, Kuniyasu",
+        "Kaku, Yasuhiko",
+        "Iwama, Toru",
+        "Tominaga, Teiji"
+      ],
+      "topics": [
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "spectral-and-multiscale-transfer",
+        "geometry-and-boundary-effects",
+        "vascular-haemodynamics",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence"
+      ],
+      "keywords": [],
+      "citations": 10
+    },
+    {
+      "id": "77953782048",
+      "entityId": "https://doi.org/10.3923/jas.2010.1476.1480",
+      "url": "/khalid-saqr/research/papers/77953782048/",
+      "title": "Theoretical notes on the mathematical modelling of gaseous detonations using boltzmann equation",
+      "year": 2010,
+      "doi": "10.3923/jas.2010.1476.1480",
+      "venue": "Journal of Applied Sciences",
+      "authors": [
+        "Saqr, Khalid M.",
+        "Sidik, Nor Azwadi Che",
+        "Wahid, Mazlan A."
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "combustion-and-emissions"
+      ],
+      "keywords": [
+        "Boltmann equation",
+        "CFD",
+        "Computational methods",
+        "DSMC",
+        "Gaseous detonation",
+        "Knudsen number",
+        "Molecular physics",
+        "Physical chemistry"
+      ],
+      "citations": 1
+    },
+    {
+      "id": "84861882061",
+      "entityId": "https://doi.org/10.1016/j.apm.2011.11.082",
+      "url": "/khalid-saqr/research/papers/84861882061/",
+      "title": "Computational study of decaying annular vortex flow using the R ε/k-ε turbulence model",
+      "year": 2012,
+      "doi": "10.1016/j.apm.2011.11.082",
+      "venue": "Applied Mathematical Modelling",
+      "authors": [
+        "Saqr, Khalid M.",
+        "Kassem, Hassan I.",
+        "Aly, Hossam S.",
+        "Wahid, Mazlan A."
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence"
+      ],
+      "keywords": [
+        "CFD",
+        "Decaying vortex",
+        "OpenFOAM ®",
+        "Turbulence modeling",
+        "Vortex flow"
+      ],
+      "citations": 24
+    },
+    {
+      "id": "84978901288",
+      "entityId": "https://doi.org/10.1002/er.3583",
+      "url": "/khalid-saqr/research/papers/84978901288/",
+      "title": "Wells turbine for wave energy conversion: a review",
+      "year": 2017,
+      "doi": "10.1002/er.3583",
+      "venue": "International Journal of Energy Research",
+      "authors": [
+        "Shehata, Ahmed S.",
+        "Xiao, Qing",
+        "Saqr, Khalid M.",
+        "Alexander, Day"
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "oscillatory-and-pulsatile-transport",
+        "energy-conversion",
+        "wind-and-wave-engineering",
+        "experimental-observation"
+      ],
+      "keywords": [
+        "CFD",
+        "oscillating water column",
+        "wave energy",
+        "Wells turbine"
+      ],
+      "citations": 117
+    },
+    {
+      "id": "78549241268",
+      "entityId": "https://doi.org/10.1063/1.3464941",
+      "url": "/khalid-saqr/research/papers/78549241268/",
+      "title": "Analyzing the effect of free stream turbulence on gaseous non-premixed flames",
+      "year": 2010,
+      "doi": "10.1063/1.3464941",
+      "venue": "AIP Conference Proceedings",
+      "authors": [
+        "Saqr, Khalid M.",
+        "Sies, Mohsin M.",
+        "Wahid, Mazlan A."
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "combustion-and-emissions"
+      ],
+      "keywords": [
+        "CFD",
+        "Combustion",
+        "Eddy dissipation model",
+        "Non-premixed flames",
+        "Turbulence modeling"
+      ],
+      "citations": 1
+    },
+    {
+      "id": "84977139296",
+      "entityId": "https://doi.org/10.1002/er.3580",
+      "url": "/khalid-saqr/research/papers/84977139296/",
+      "title": "On the role of surface roughness in the aerodynamic performance and energy conversion of horizontal wind turbine blades: a review",
+      "year": 2016,
+      "doi": "10.1002/er.3580",
+      "venue": "International Journal of Energy Research",
+      "authors": [
+        "Zidane, Iham F.",
+        "Saqr, Khalid M.",
+        "Swadener, Greg",
+        "Ma, Xianghong",
+        "Shehadeh, Mohamed F."
+      ],
+      "topics": [
+        "computational-modelling",
+        "geometry-and-boundary-effects",
+        "energy-conversion",
+        "combustion-and-emissions",
+        "wind-and-wave-engineering",
+        "particle-transport-and-erosion",
+        "experimental-observation"
+      ],
+      "keywords": [
+        "blade aerodynamics",
+        "blade erosion",
+        "surface roughness",
+        "wind turbine"
+      ],
+      "citations": 66
+    },
+    {
+      "id": "105007886037",
+      "entityId": "https://doi.org/10.1007/s11196-025-10300-0",
+      "url": "/khalid-saqr/research/papers/105007886037/",
+      "title": "Judicial Authority and Rhetorical Strategies in Egyptian Abortion Rulings: A Computational Forensic Analysis",
+      "year": 2025,
+      "doi": "10.1007/s11196-025-10300-0",
+      "venue": "International Journal for the Semiotics of Law",
+      "authors": [
+        "Elyamany, Nashwa",
+        "Abbas, Noorhan",
+        "Saqr, Khalid M."
+      ],
+      "topics": [
+        "computational-modelling",
+        "machine-learning-and-language-models",
+        "legal-discourse"
+      ],
+      "keywords": [
+        "Abortion rulings",
+        "Appraisal Theory",
+        "Egyptian Court of Cassation",
+        "Frame semantics",
+        "Judicial authority",
+        "Natural Language Processing"
+      ],
+      "citations": 3
+    },
+    {
+      "id": "85074774552",
+      "entityId": "https://doi.org/10.1002/ep.13362",
+      "url": "/khalid-saqr/research/papers/85074774552/",
+      "title": "Exergy analysis of large and impounded hydropower plants: Case study El Roseires Dam (280 MW)",
+      "year": 2020,
+      "doi": "10.1002/ep.13362",
+      "venue": "Environmental Progress and Sustainable Energy",
+      "authors": [
+        "Abuelnuor, A.A.A.",
+        "Ahmed, Khadir",
+        "Saqr, Khalid M.",
+        "Nogoud, Yasser A. M.",
+        "Babiker, Mohammed E. A. M."
+      ],
+      "topics": [
+        "vorticity-and-turbulence",
+        "energy-conversion",
+        "entropy-and-exergy",
+        "combustion-and-emissions"
+      ],
+      "keywords": [
+        "electricity",
+        "exergy",
+        "hydropower plant",
+        "renewable energy"
+      ],
+      "citations": 10
+    },
+    {
+      "id": "77956055710",
+      "entityId": "https://doi.org/10.1016/j.icheatmasstransfer.2010.06.021",
+      "url": "/khalid-saqr/research/papers/77956055710/",
+      "title": "Computations of shear driven vortex flow in a cylindrical cavity using a modified k-έ turbulence model",
+      "year": 2010,
+      "doi": "10.1016/j.icheatmasstransfer.2010.06.021",
+      "venue": "International Communications in Heat and Mass Transfer",
+      "authors": [
+        "Saqr, Khalid M.",
+        "Aly, Hossam S.",
+        "Kassem, Hassan I.",
+        "Sies, Mohsin M.",
+        "Wahid, Mazlan A."
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "experimental-observation"
+      ],
+      "keywords": [
+        "Flow in open cylindrical cavities",
+        "Lid-driven cavity",
+        "Shear driven cavity flow",
+        "Turbulence modeling",
+        "Vortex flow"
+      ],
+      "citations": 36
+    },
+    {
+      "id": "105035817120",
+      "entityId": "https://doi.org/10.1038/s41598-026-47474-x",
+      "url": "/khalid-saqr/research/papers/105035817120/",
+      "title": "A transverse picoNewton force revealed in anisotropic Womersley flow",
+      "year": 2026,
+      "doi": "10.1038/s41598-026-47474-x",
+      "venue": "Scientific Reports",
+      "authors": [
+        "Saqr, Khalid M."
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "model-assumptions-and-closure",
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "spectral-and-multiscale-transfer",
+        "geometry-and-boundary-effects",
+        "vascular-haemodynamics",
+        "mechanobiology",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence"
+      ],
+      "keywords": [
+        "Blood anisotropy",
+        "Endothelial cells",
+        "PicoNewton forces",
+        "Womersley flow"
+      ],
+      "citations": 0
+    },
+    {
+      "id": "84879295444",
+      "entityId": "https://khalid-saqr.github.io/khalid-saqr/research/papers/84879295444/#article",
+      "url": "/khalid-saqr/research/papers/84879295444/",
+      "title": "Numerical simulation of entropy generation in hydrogen enriched swirl stabilized combustion",
+      "year": 2013,
+      "doi": null,
+      "venue": "CFD Letters",
+      "authors": [
+        "Saqr, Khalid M.",
+        "Wahid, Mazlan A."
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "entropy-and-exergy",
+        "heat-transfer-and-storage",
+        "combustion-and-emissions",
+        "experimental-observation"
+      ],
+      "keywords": [
+        "Combustion model",
+        "Entropy",
+        "Laminar flamelet model",
+        "Numerical analysis",
+        "PDF",
+        "Turbulence"
+      ],
+      "citations": 1
+    },
+    {
+      "id": "105008214100",
+      "entityId": "https://doi.org/10.1016/j.medengphy.2025.104381",
+      "url": "/khalid-saqr/research/papers/105008214100/",
+      "title": "Effects of wall compliance on pulsatile flow in a full-scale, patient-specific cerebral aneurysm model: Particle image velocimetry experiments",
+      "year": 2025,
+      "doi": "10.1016/j.medengphy.2025.104381",
+      "venue": "Medical Engineering and Physics",
+      "authors": [
+        "Yamaguchi, Ryuhei",
+        "Albadawi, Muhamed",
+        "Shafii, Nadia Shaira",
+        "Saito, Atsushi",
+        "Nakata, Toshiyuki",
+        "Saqr, Khalid M.",
+        "Anzai, Hitomi",
+        "Ohta, Makoto"
+      ],
+      "topics": [
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "geometry-and-boundary-effects",
+        "fluid-structure-interaction",
+        "vascular-haemodynamics",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence",
+        "particle-transport-and-erosion",
+        "experimental-observation"
+      ],
+      "keywords": [
+        "Elastic phantom",
+        "PIV",
+        "Turbulent kinetic energy",
+        "Wall compliance",
+        "Wall shear stress",
+        "Wall shear stress gradient"
+      ],
+      "citations": 2
+    },
+    {
+      "id": "85015370407",
+      "entityId": "https://doi.org/10.1016/j.oceaneng.2017.03.010",
+      "url": "/khalid-saqr/research/papers/85015370407/",
+      "title": "Passive flow control for aerodynamic performance enhancement of airfoil with its application in Wells turbine – Under oscillating flow condition",
+      "year": 2017,
+      "doi": "10.1016/j.oceaneng.2017.03.010",
+      "venue": "Ocean Engineering",
+      "authors": [
+        "Shehata, Ahmed S.",
+        "Xiao, Qing",
+        "Saqr, Khalid M.",
+        "Naguib, Ahmed",
+        "Alexander, Day"
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "oscillatory-and-pulsatile-transport",
+        "geometry-and-boundary-effects",
+        "vorticity-and-turbulence",
+        "energy-conversion",
+        "entropy-and-exergy",
+        "wind-and-wave-engineering"
+      ],
+      "keywords": [
+        "Entropy generation",
+        "Large Eddy simulation",
+        "Passive flow control method",
+        "Sinusoidal flow",
+        "Stall regime",
+        "Wells turbine"
+      ],
+      "citations": 57
+    },
+    {
+      "id": "42749083798",
+      "entityId": "https://doi.org/10.1016/j.enconman.2007.12.032",
+      "url": "/khalid-saqr/research/papers/42749083798/",
+      "title": "Development of novel control strategy for multiple circuit, roof top bus air conditioning system in hot humid countries",
+      "year": 2008,
+      "doi": "10.1016/j.enconman.2007.12.032",
+      "venue": "Energy Conversion and Management",
+      "authors": [
+        "Khamis Mansour, M.",
+        "Musa, Md. Nor",
+        "Wan Hassan, Mat Nawi",
+        "Saqr, Khalid M."
+      ],
+      "topics": [
+        "energy-conversion",
+        "heat-transfer-and-storage",
+        "experimental-observation"
+      ],
+      "keywords": [
+        "Costing",
+        "Energy saving",
+        "Multiple circuit system",
+        "Roof top bus air conditioning",
+        "Steady state",
+        "Thermal comfort"
+      ],
+      "citations": 18
+    },
+    {
+      "id": "79958710577",
+      "entityId": "https://khalid-saqr.github.io/khalid-saqr/research/papers/79958710577/#article",
+      "url": "/khalid-saqr/research/papers/79958710577/",
+      "title": "Single pulse detonation study of natural gas",
+      "year": 2010,
+      "doi": null,
+      "venue": "International Conference on Theoretical and Applied Mechanics, International Conference on Fluid Mechanics and Heat and Mass Transfer - Proceedings",
+      "authors": [
+        "Mat Zin, Ahmad Faiz",
+        "Wahid, Mazlan A.",
+        "Saqr, Khalid M.",
+        "Ujir, Haffis"
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "vorticity-and-turbulence",
+        "heat-transfer-and-storage",
+        "combustion-and-emissions",
+        "experimental-observation"
+      ],
+      "keywords": [
+        "Detonation",
+        "Diluents gas",
+        "Natural gas",
+        "Single pulse combustion"
+      ],
+      "citations": 3
+    },
+    {
+      "id": "85019608741",
+      "entityId": "https://doi.org/10.1016/j.rser.2017.05.077",
+      "url": "/khalid-saqr/research/papers/85019608741/",
+      "title": "Exergy analysis of Garri “2” 180 MW combined cycle power plant",
+      "year": 2017,
+      "doi": "10.1016/j.rser.2017.05.077",
+      "venue": "Renewable and Sustainable Energy Reviews",
+      "authors": [
+        "Abuelnuor, A.A.A.",
+        "Saqr, Khalid M.",
+        "Mohieldein, Siddig Abuelgasim Abbas",
+        "Dafallah, Khalid Ahmed",
+        "Abdullah, Mohammednour M.",
+        "Nogoud, Yasser A. M."
+      ],
+      "topics": [
+        "energy-conversion",
+        "entropy-and-exergy",
+        "heat-transfer-and-storage",
+        "combustion-and-emissions"
+      ],
+      "keywords": [
+        "Combined-cycle power plant",
+        "Efficiency",
+        "Energy",
+        "Energy analysis",
+        "Fuel"
+      ],
+      "citations": 72
+    },
+    {
+      "id": "84960921677",
+      "entityId": "https://doi.org/10.1016/j.applthermaleng.2016.02.014",
+      "url": "/khalid-saqr/research/papers/84960921677/",
+      "title": "CFD modelling of entropy generation in turbulent pipe flow: Effects of temperature difference and swirl intensity",
+      "year": 2016,
+      "doi": "10.1016/j.applthermaleng.2016.02.014",
+      "venue": "Applied Thermal Engineering",
+      "authors": [
+        "Saqr, Khalid M.",
+        "Shehata, Ali I.",
+        "Taha, Ahmed A.",
+        "Abo Elazm, Mohamed M."
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "nonlinear-dynamics-and-instability",
+        "vorticity-and-turbulence",
+        "entropy-and-exergy",
+        "heat-transfer-and-storage",
+        "experimental-observation"
+      ],
+      "keywords": [
+        "Entropy generation",
+        "Heat exchangers",
+        "Matlab",
+        "Nonlinear regression",
+        "Swirl flow"
+      ],
+      "citations": 22
+    },
+    {
+      "id": "79952602810",
+      "entityId": "https://khalid-saqr.github.io/khalid-saqr/research/papers/79952602810/#article",
+      "url": "/khalid-saqr/research/papers/79952602810/",
+      "title": "Transient characteristics of C3H8/O2 turbulent mixing in a hypersonic pulse detonation engine",
+      "year": 2010,
+      "doi": null,
+      "venue": "Proceedings of the 9th WSEAS International Conference on Applications of Computer Engineering, ACE '10",
+      "authors": [
+        "Saqr, Khalid M.",
+        "Mat Zin, Ahmad Faiz",
+        "Kassem, Hassan I.",
+        "Sies, Mohsin M.",
+        "Wahid, Mazlan A."
+      ],
+      "topics": [
+        "computational-modelling",
+        "vorticity-and-turbulence",
+        "combustion-and-emissions"
+      ],
+      "keywords": [
+        "High altitude aircrafts",
+        "Hypersonic propulsion",
+        "Ionospheric flight",
+        "Pulse detonation engine",
+        "Supersonic jet",
+        "Turbulent mixing"
+      ],
+      "citations": 4
+    },
+    {
+      "id": "78549258493",
+      "entityId": "https://doi.org/10.1063/1.3464845",
+      "url": "/khalid-saqr/research/papers/78549258493/",
+      "title": "Whirling flames for fuel economy and low NOx combustion",
+      "year": 2010,
+      "doi": "10.1063/1.3464845",
+      "venue": "AIP Conference Proceedings",
+      "authors": [
+        "Saqr, Khalid M.",
+        "Sies, Mohsin M.",
+        "Ujir, Haffis",
+        "Wahid, Mazlan A."
+      ],
+      "topics": [
+        "computational-modelling",
+        "vorticity-and-turbulence",
+        "combustion-and-emissions",
+        "experimental-observation"
+      ],
+      "keywords": [
+        "flame dynamics",
+        "swirling combustion",
+        "turbulence combustion interaction",
+        "Vortex flames",
+        "whirling flames"
+      ],
+      "citations": 0
+    },
+    {
+      "id": "85130286764",
+      "entityId": "https://doi.org/10.1063/5.0085417",
+      "url": "/khalid-saqr/research/papers/85130286764/",
+      "title": "Characteristic effect of wall elasticity on flow instability and wall shear stress of a full-scale, patient-specific aneurysm model in the middle cerebral artery: An experimental approach",
+      "year": 2022,
+      "doi": "10.1063/5.0085417",
+      "venue": "Journal of Applied Physics",
+      "authors": [
+        "Yamaguchi, Ryuhei",
+        "Tanaka, Gaku",
+        "Shafii, Nadia Shaira",
+        "Osman, Kahar",
+        "Shimizu, Yasutomo",
+        "Saqr, Khalid M.",
+        "Ohta, Makoto"
+      ],
+      "topics": [
+        "computational-modelling",
+        "verification-and-validation",
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "spectral-and-multiscale-transfer",
+        "geometry-and-boundary-effects",
+        "fluid-structure-interaction",
+        "vascular-haemodynamics",
+        "shear-and-viscosity",
+        "particle-transport-and-erosion",
+        "experimental-observation"
+      ],
+      "keywords": [],
+      "citations": 4
+    },
+    {
+      "id": "85084170689",
+      "entityId": "https://khalid-saqr.github.io/khalid-saqr/research/papers/85084170689/#article",
+      "url": "/khalid-saqr/research/papers/85084170689/",
+      "title": "Newtonian and non-newtonian CFD models of intracranial aneurysm: A review",
+      "year": 2020,
+      "doi": null,
+      "venue": "CFD Letters",
+      "authors": [
+        "Mahrous, Samar A.",
+        "Sidik, Nor Azwadi Che",
+        "Saqr, Khalid M."
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vascular-haemodynamics",
+        "shear-and-viscosity"
+      ],
+      "keywords": [
+        "Blood rheology models",
+        "Computational fluid dynamics (CFD)",
+        "Hemodynamics",
+        "Intracranial aneurysms",
+        "Patient-specific models"
+      ],
+      "citations": 24
+    },
+    {
+      "id": "78549254896",
+      "entityId": "https://doi.org/10.1063/1.3464861",
+      "url": "/khalid-saqr/research/papers/78549254896/",
+      "title": "Experiments on combustion kernel growth in gaseous explosions",
+      "year": 2010,
+      "doi": "10.1063/1.3464861",
+      "venue": "AIP Conference Proceedings",
+      "authors": [
+        "Saqr, Khalid M.",
+        "Wahid, Mazlan A.",
+        "Ujir, Haffis",
+        "Sies, Mohsin M."
+      ],
+      "topics": [
+        "combustion-and-emissions",
+        "experimental-observation"
+      ],
+      "keywords": [
+        "Combustion",
+        "Kernel Growth"
+      ],
+      "citations": 0
+    },
+    {
+      "id": "41749105498",
+      "entityId": "https://doi.org/10.1007/s12239-008-0020-y",
+      "url": "/khalid-saqr/research/papers/41749105498/",
+      "title": "Thermal design of automobile exhaust based thermoelectric generators: Objectives and challenges",
+      "year": 2008,
+      "doi": "10.1007/s12239-008-0020-y",
+      "venue": "International Journal of Automotive Technology",
+      "authors": [
+        "Saqr, Khalid M.",
+        "Khamis Mansour, M.",
+        "Musa, Md. Nor"
+      ],
+      "topics": [
+        "energy-conversion",
+        "heat-transfer-and-storage",
+        "combustion-and-emissions"
+      ],
+      "keywords": [
+        "Automotive waste heat recovery",
+        "Energy management",
+        "Thermoelectric power generation"
+      ],
+      "citations": 137
+    },
+    {
+      "id": "84866646545",
+      "entityId": "https://khalid-saqr.github.io/khalid-saqr/research/papers/84866646545/#article",
+      "url": "/khalid-saqr/research/papers/84866646545/",
+      "title": "Effects of buildings aspect ratio, wind speed and wind direction on flow structure and pollutant dispersion in symmetric street canyons: A review",
+      "year": 2012,
+      "doi": null,
+      "venue": "International Journal of Mechanical and Materials Engineering",
+      "authors": [
+        "Yazid, Afiq Witri Muhammad",
+        "Sidik, Nor Azwadi Che",
+        "Saqr, Khalid M."
+      ],
+      "topics": [
+        "geometry-and-boundary-effects",
+        "environmental-dispersion"
+      ],
+      "keywords": [
+        "Pollutant dispersions",
+        "Symmetric",
+        "Urban street canyon",
+        "Wind flow fields"
+      ],
+      "citations": 51
+    },
+    {
+      "id": "85017518630",
+      "entityId": "https://doi.org/10.1177/1475090216632017",
+      "url": "/khalid-saqr/research/papers/85017518630/",
+      "title": "Numerical simulation of the flow around a subsea pipeline with different protection methods",
+      "year": 2017,
+      "doi": "10.1177/1475090216632017",
+      "venue": "Proceedings of the Institution of Mechanical Engineers Part M: Journal of Engineering for the Maritime Environment",
+      "authors": [
+        "Saber, Mohamed",
+        "Saqr, Khalid M.",
+        "Hassan, Amr A.",
+        "Kotb, Mohamed A."
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "geometry-and-boundary-effects",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence",
+        "wind-and-wave-engineering",
+        "experimental-observation"
+      ],
+      "keywords": [
+        "Computational fluid dynamics",
+        "Numerical simulation",
+        "Subsea pipeline",
+        "Turbulence models"
+      ],
+      "citations": 1
+    },
+    {
+      "id": "79551650496",
+      "entityId": "https://doi.org/10.1016/j.ijhydene.2010.11.001",
+      "url": "/khalid-saqr/research/papers/79551650496/",
+      "title": "Comments on: \"cFD analysis on the influence of helical carving in a vortex flow solar reactor\" by N. Ozalp and D. JayaKrishna (Int. J. Hydrogen Energy 2010: 35, 6248-6260)",
+      "year": 2011,
+      "doi": "10.1016/j.ijhydene.2010.11.001",
+      "venue": "International Journal of Hydrogen Energy",
+      "authors": [
+        "Saqr, Khalid M."
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "vorticity-and-turbulence"
+      ],
+      "keywords": [],
+      "citations": 1
+    },
+    {
+      "id": "84978264424",
+      "entityId": "https://doi.org/10.1016/j.solener.2016.07.017",
+      "url": "/khalid-saqr/research/papers/84978264424/",
+      "title": "Optimum operational performance of a new stand-alone agricultural greenhouse with integrated-TPV solar panels",
+      "year": 2016,
+      "doi": "10.1016/j.solener.2016.07.017",
+      "venue": "Solar Energy",
+      "authors": [
+        "Hassan, Gasser E.",
+        "Salah, Alaa H.",
+        "Fath, Hassan",
+        "Elhelw, Mohamed",
+        "Hassan, Amany",
+        "Saqr, Khalid M."
+      ],
+      "topics": [
+        "energy-conversion"
+      ],
+      "keywords": [
+        "Greenhouse",
+        "Humidification-dehumidification",
+        "TPV"
+      ],
+      "citations": 30
+    },
+    {
+      "id": "77956062230",
+      "entityId": "https://khalid-saqr.github.io/khalid-saqr/research/papers/77956062230/#article",
+      "url": "/khalid-saqr/research/papers/77956062230/",
+      "title": "Numerical simulation of confined vortex flow using a modified k-ε turbulence model",
+      "year": 2009,
+      "doi": null,
+      "venue": "CFD Letters",
+      "authors": [
+        "Saqr, Khalid M.",
+        "Aly, Hossam S.",
+        "Wahid, Mazlan A.",
+        "Sies, Mohsin M."
+      ],
+      "topics": [
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence",
+        "experimental-observation"
+      ],
+      "keywords": [
+        "Dissipation rate equation",
+        "Eddy viscosity models",
+        "RNG k-epsilon",
+        "Turbulence modelling",
+        "Vortex flow"
+      ],
+      "citations": 39
+    },
+    {
+      "id": "70449641178",
+      "entityId": "https://doi.org/10.1109/icsps.2009.191",
+      "url": "/khalid-saqr/research/papers/70449641178/",
+      "title": "Uncharacteristic phenomenon in the nonisothermal taylor-couette flow",
+      "year": 2009,
+      "doi": "10.1109/icsps.2009.191",
+      "venue": "2009 International Conference on Signal Processing Systems, ICSPS 2009",
+      "authors": [
+        "Saqr, Khalid M.",
+        "Sidik, Nor Azwadi Che",
+        "Aly, Hossam S.",
+        "Eldrainy, Yehia A."
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "oscillatory-and-pulsatile-transport",
+        "heat-transfer-and-storage",
+        "experimental-observation"
+      ],
+      "keywords": [
+        "CFD",
+        "Computer experiments",
+        "Discontinuity",
+        "Simulation",
+        "Taylor-Couette flow"
+      ],
+      "citations": 1
+    },
+    {
+      "id": "85029513880",
+      "entityId": "https://doi.org/10.1016/j.egypro.2017.07.143",
+      "url": "/khalid-saqr/research/papers/85029513880/",
+      "title": "Numerical Study for a Marine Current Turbine Blade Performance under Varying Angle of Attack",
+      "year": 2017,
+      "doi": "10.1016/j.egypro.2017.07.143",
+      "venue": "Energy Procedia",
+      "authors": [
+        "Dajani, S.",
+        "Shehadeh, Mohamed F.",
+        "Saqr, Khalid M.",
+        "Elbatran, A.H.",
+        "Hart, N.",
+        "Soliman, A.",
+        "Cheshire, D."
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence",
+        "energy-conversion",
+        "wind-and-wave-engineering"
+      ],
+      "keywords": [
+        "Angel of Attack",
+        "Blade performance",
+        "CFD",
+        "marine current turbines",
+        "NACA foil"
+      ],
+      "citations": 8
+    },
+    {
+      "id": "84903123887",
+      "entityId": "https://doi.org/10.1016/j.enconman.2014.05.093",
+      "url": "/khalid-saqr/research/papers/84903123887/",
+      "title": "Numerical simulations of the effect of an isotropic heat field on the entropy generation due to natural convection in a square cavity",
+      "year": 2014,
+      "doi": "10.1016/j.enconman.2014.05.093",
+      "venue": "Energy Conversion and Management",
+      "authors": [
+        "El-Maghlany, Wael M.",
+        "Saqr, Khalid M.",
+        "Teamah, Mohamed A."
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "entropy-and-exergy",
+        "heat-transfer-and-storage"
+      ],
+      "keywords": [
+        "Entropy",
+        "Nuclear reactor",
+        "Rayleigh number",
+        "Second law analysis"
+      ],
+      "citations": 43
+    },
+    {
+      "id": "85087088876",
+      "entityId": "https://doi.org/10.37934/arfmts.69.1.148162",
+      "url": "/khalid-saqr/research/papers/85087088876/",
+      "title": "Investigation of newtonian and power-law blood flow models in a 180° curved pipe at low to medium shear rate",
+      "year": 2020,
+      "doi": "10.37934/arfmts.69.1.148162",
+      "venue": "Journal of Advanced Research in Fluid Mechanics and Thermal Sciences",
+      "authors": [
+        "Mahrous, Samar A.",
+        "Sidik, Nor Azwadi Che",
+        "Saqr, Khalid M."
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "model-assumptions-and-closure",
+        "geometry-and-boundary-effects",
+        "vascular-haemodynamics",
+        "shear-and-viscosity"
+      ],
+      "keywords": [
+        "Average wall shear stress",
+        "CFD",
+        "Non-Newtonian fluid",
+        "Pressure drop",
+        "Shear rate"
+      ],
+      "citations": 5
+    },
+    {
+      "id": "70349868321",
+      "entityId": "https://khalid-saqr.github.io/khalid-saqr/research/papers/70349868321/#article",
+      "url": "/khalid-saqr/research/papers/70349868321/",
+      "title": "Can large eddy simulation (LES) predict laminar to turbulent flow transition?",
+      "year": 2009,
+      "doi": null,
+      "venue": "International Journal of Mechanical and Materials Engineering",
+      "authors": [
+        "Aly, Hossam S.",
+        "Saqr, Khalid M.",
+        "Eldrainy, Yehia A.",
+        "Jaafar, Mohammad Nazri Mohd"
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "vorticity-and-turbulence",
+        "experimental-observation"
+      ],
+      "keywords": [
+        "CFD",
+        "Laminar to turbulent transition",
+        "LES",
+        "Transitional flow",
+        "Turbulence model"
+      ],
+      "citations": 6
+    },
+    {
+      "id": "79955897168",
+      "entityId": "https://doi.org/10.1016/j.enpol.2011.03.034",
+      "url": "/khalid-saqr/research/papers/79955897168/",
+      "title": "A perspective of the Malaysian highway energy consumption and future power supply",
+      "year": 2011,
+      "doi": "10.1016/j.enpol.2011.03.034",
+      "venue": "Energy Policy",
+      "authors": [
+        "Saqr, Khalid M.",
+        "Musa, Md. Nor"
+      ],
+      "topics": [
+        "energy-conversion",
+        "combustion-and-emissions",
+        "wind-and-wave-engineering"
+      ],
+      "keywords": [
+        "Energy management",
+        "Malaysian road transport",
+        "Wind energy"
+      ],
+      "citations": 25
+    },
+    {
+      "id": "85043375294",
+      "entityId": "https://khalid-saqr.github.io/khalid-saqr/research/papers/85043375294/#article",
+      "url": "/khalid-saqr/research/papers/85043375294/",
+      "title": "Aerodynamics of a trapped vortex combustor: A comparative assessment of RANS based CFD models",
+      "year": 2018,
+      "doi": null,
+      "venue": "Journal of Advanced Research in Fluid Mechanics and Thermal Sciences",
+      "authors": [
+        "Khalil, Hesham",
+        "Saqr, Khalid M.",
+        "Eldrainy, Yehia A.",
+        "Abdelghaffar, Walid"
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "combustion-and-emissions",
+        "experimental-observation"
+      ],
+      "keywords": [
+        "Cavity flows",
+        "Cfd",
+        "Drag reduction",
+        "Trapped vortex combustors",
+        "Turbulent modelling"
+      ],
+      "citations": 10
+    },
+    {
+      "id": "84942756725",
+      "entityId": "https://doi.org/10.1016/j.renene.2015.09.045",
+      "url": "/khalid-saqr/research/papers/84942756725/",
+      "title": "Performance analysis of wells turbine blades using the entropy generation minimization method",
+      "year": 2016,
+      "doi": "10.1016/j.renene.2015.09.045",
+      "venue": "Renewable Energy",
+      "authors": [
+        "Shehata, Ahmed S.",
+        "Saqr, Khalid M.",
+        "Xiao, Qing",
+        "Shehadeh, Mohamed F.",
+        "Day, Alexander"
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "oscillatory-and-pulsatile-transport",
+        "geometry-and-boundary-effects",
+        "energy-conversion",
+        "entropy-and-exergy",
+        "wind-and-wave-engineering"
+      ],
+      "keywords": [
+        "CFD",
+        "Entropy generation",
+        "NACA airfoils",
+        "Sinusoidal wave",
+        "Wells turbine"
+      ],
+      "citations": 70
+    },
+    {
+      "id": "84884799215",
+      "entityId": "https://doi.org/10.4028/www.scientific.net/amm.388.280",
+      "url": "/khalid-saqr/research/papers/84884799215/",
+      "title": "Entropy generation in turbulent swirl-stabilized flame: Effect of hydrogen enrichment",
+      "year": 2013,
+      "doi": "10.4028/www.scientific.net/amm.388.280",
+      "venue": "Applied Mechanics and Materials",
+      "authors": [
+        "Saqr, Khalid M.",
+        "Wahid, Mazlan A."
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "entropy-and-exergy",
+        "heat-transfer-and-storage",
+        "combustion-and-emissions"
+      ],
+      "keywords": [
+        "Combustion model",
+        "Entropy",
+        "Laminar flamelet model",
+        "Numerical analysis",
+        "PDF",
+        "Turbulence"
+      ],
+      "citations": 2
+    },
+    {
+      "id": "85100390540",
+      "entityId": "https://doi.org/10.1371/journal.pone.0245775",
+      "url": "/khalid-saqr/research/papers/85100390540/",
+      "title": "Numerical study on the energy cascade of pulsatile Newtonian and power-law flow models in an ICA bifurcation",
+      "year": 2021,
+      "doi": "10.1371/journal.pone.0245775",
+      "venue": "PLoS ONE",
+      "authors": [
+        "Mahrous, Samar A.",
+        "Sidik, Nor Azwadi Che",
+        "Saqr, Khalid M."
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "spectral-and-multiscale-transfer",
+        "vascular-haemodynamics",
+        "mechanobiology",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence"
+      ],
+      "keywords": [],
+      "citations": 6
+    },
+    {
+      "id": "80052161958",
+      "entityId": "https://doi.org/10.1016/j.icheatmasstransfer.2011.05.017",
+      "url": "/khalid-saqr/research/papers/80052161958/",
+      "title": "Large eddy simulation and preliminary modeling of the flow downstream a variable geometry swirler for gas turbine combustors",
+      "year": 2011,
+      "doi": "10.1016/j.icheatmasstransfer.2011.05.017",
+      "venue": "International Communications in Heat and Mass Transfer",
+      "authors": [
+        "Eldrainy, Yehia A.",
+        "Saqr, Khalid M.",
+        "Aly, Hossam S.",
+        "Lazim, Tholudin M.",
+        "Jaafar, Mohammad Nazri Mohd"
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "geometry-and-boundary-effects",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence",
+        "energy-conversion",
+        "combustion-and-emissions"
+      ],
+      "keywords": [
+        "Combustors",
+        "LES",
+        "RANS",
+        "Recirculation zone",
+        "Swirler",
+        "Turbulence",
+        "Vortex"
+      ],
+      "citations": 32
+    },
+    {
+      "id": "85125525290",
+      "entityId": "https://doi.org/10.1177/14644207221080115",
+      "url": "/khalid-saqr/research/papers/85125525290/",
+      "title": "Influence of bone marrow characteristic and trabecular bone morphology on bone remodelling process with FSI approach",
+      "year": 2022,
+      "doi": "10.1177/14644207221080115",
+      "venue": "Proceedings of the Institution of Mechanical Engineers, Part L: Journal of Materials: Design and Applications",
+      "authors": [
+        "Rabiatul, A.A.R.",
+        "Rianti, Devi",
+        "Fatihhi, S.J.",
+        "Md Saad, Amir Putra",
+        "Zakaria, Zulfadzli",
+        "Yuliati, Anita",
+        "Harun, M.N.",
+        "Kadir, M.R.A.",
+        "Öchsner, Andreas",
+        "Kamarul, Tunku",
+        "Saqr, Khalid M.",
+        "Syahrom, Ardiyansyah"
+      ],
+      "topics": [
+        "computational-modelling",
+        "fluid-structure-interaction",
+        "mechanobiology",
+        "shear-and-viscosity"
+      ],
+      "keywords": [
+        "Bone Marrow",
+        "Bone Remodelling",
+        "Fluid Structure Interaction",
+        "Shear Stress",
+        "Stiffness",
+        "Trabecular Bone"
+      ],
+      "citations": 2
+    },
+    {
+      "id": "85058119744",
+      "entityId": "https://doi.org/10.1007/s11517-018-1926-9",
+      "url": "/khalid-saqr/research/papers/85058119744/",
+      "title": "Evidence for non-Newtonian behavior of intracranial blood flow from Doppler ultrasonography measurements",
+      "year": 2019,
+      "doi": "10.1007/s11517-018-1926-9",
+      "venue": "Medical and Biological Engineering and Computing",
+      "authors": [
+        "Saqr, Khalid M.",
+        "Mansour, Ossama",
+        "Tupin, Simon",
+        "Hassan, Tamer",
+        "Ohta, Makoto"
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vascular-haemodynamics",
+        "shear-and-viscosity",
+        "experimental-observation"
+      ],
+      "keywords": [
+        "Blood rheology",
+        "Blood viscosity",
+        "Doppler ultrasound",
+        "Intracranial hemodynamics",
+        "Non-Newtonian flow"
+      ],
+      "citations": 29
+    },
+    {
+      "id": "85080839553",
+      "entityId": "https://doi.org/10.1038/s41598-020-60683-2",
+      "url": "/khalid-saqr/research/papers/85080839553/",
+      "title": "The hemodynamic complexities underlying transient ischemic attacks in early-stage Moyamoya disease: an exploratory CFD study",
+      "year": 2020,
+      "doi": "10.1038/s41598-020-60683-2",
+      "venue": "Scientific Reports",
+      "authors": [
+        "Rashad, Sherif",
+        "Saqr, Khalid M.",
+        "Fujimura, Miki",
+        "Niizuma, Kuniyasu",
+        "Tominaga, Teiji"
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "nonlinear-dynamics-and-instability",
+        "vascular-haemodynamics",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence"
+      ],
+      "keywords": [],
+      "citations": 23
+    },
+    {
+      "id": "84930750675",
+      "entityId": "https://khalid-saqr.github.io/khalid-saqr/research/papers/84930750675/#article",
+      "url": "/khalid-saqr/research/papers/84930750675/",
+      "title": "On rans modeling of unconfined swirl flow",
+      "year": 2014,
+      "doi": null,
+      "venue": "CFD Letters",
+      "authors": [
+        "Radwan, Arabi",
+        "Ibrahim, Kamal A.",
+        "Hanafy, Ahmed",
+        "Saqr, Khalid M."
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "model-assumptions-and-closure",
+        "geometry-and-boundary-effects",
+        "vorticity-and-turbulence",
+        "experimental-observation"
+      ],
+      "keywords": [
+        "CFD",
+        "RANS",
+        "Swirl flow",
+        "Sydney swirl burner",
+        "Turbulence models"
+      ],
+      "citations": 9
+    },
+    {
+      "id": "79958750544",
+      "entityId": "https://khalid-saqr.github.io/khalid-saqr/research/papers/79958750544/#article",
+      "url": "/khalid-saqr/research/papers/79958750544/",
+      "title": "Ideal detonation characteristics of biogashydrogen and -hydrogen peroxide mixtures",
+      "year": 2010,
+      "doi": null,
+      "venue": "International Conference on Theoretical and Applied Mechanics, International Conference on Fluid Mechanics and Heat and Mass Transfer - Proceedings",
+      "authors": [
+        "Saqr, Khalid M.",
+        "Kassem, Hassan I.",
+        "Sies, Mohsin M.",
+        "Wahid, Mazlan A."
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "heat-transfer-and-storage",
+        "combustion-and-emissions"
+      ],
+      "keywords": [
+        "Bio-energy",
+        "Biogas detonation",
+        "Biogas utilization",
+        "Equilibrium thermochemistry",
+        "Hydrogen",
+        "Hydrogen peroxide"
+      ],
+      "citations": 7
+    },
+    {
+      "id": "84921469929",
+      "entityId": "https://doi.org/10.1186/s40712-014-0022-7",
+      "url": "/khalid-saqr/research/papers/84921469929/",
+      "title": "Experimental investigation of erosion-corrosion phenomena in a steel fitting due to plain and slurry seawater flow",
+      "year": 2014,
+      "doi": "10.1186/s40712-014-0022-7",
+      "venue": "International Journal of Mechanical and Materials Engineering",
+      "authors": [
+        "Shehadeh, Mohamed F.",
+        "Anany, Mohammed",
+        "Saqr, Khalid M.",
+        "Hassan, Ibrahim"
+      ],
+      "topics": [
+        "vorticity-and-turbulence",
+        "particle-transport-and-erosion",
+        "experimental-observation"
+      ],
+      "keywords": [
+        "Erosion-corrosion",
+        "Laminar flow",
+        "Slurry seawater",
+        "Turbulent flow"
+      ],
+      "citations": 22
+    },
+    {
+      "id": "85135267892",
+      "entityId": "https://doi.org/10.1038/s41598-022-16079-5",
+      "url": "/khalid-saqr/research/papers/85135267892/",
+      "title": "On non-Kolmogorov turbulence in blood flow and its possible role in mechanobiological stimulation",
+      "year": 2022,
+      "doi": "10.1038/s41598-022-16079-5",
+      "venue": "Scientific Reports",
+      "authors": [
+        "Saqr, Khalid M.",
+        "Zidane, Iham F."
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "vascular-haemodynamics",
+        "mechanobiology",
+        "vorticity-and-turbulence",
+        "experimental-observation"
+      ],
+      "keywords": [],
+      "citations": 10
+    },
+    {
+      "id": "85038637481",
+      "entityId": "https://doi.org/10.2298/tsci150309126a",
+      "url": "/khalid-saqr/research/papers/85038637481/",
+      "title": "Numerical investigation of turbulent flow and heat transfer over partially open cavities effect of opening ratio",
+      "year": 2017,
+      "doi": "10.2298/tsci150309126a",
+      "venue": "Thermal Science",
+      "authors": [
+        "Abo Elazm, Mohamed M.",
+        "Shehata, Ali I.",
+        "Saqr, Khalid M."
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "geometry-and-boundary-effects",
+        "vorticity-and-turbulence",
+        "energy-conversion",
+        "heat-transfer-and-storage",
+        "experimental-observation"
+      ],
+      "keywords": [
+        "Heat transfer",
+        "Opening ratio",
+        "Partially open cavity",
+        "RANS",
+        "Turbulent flow"
+      ],
+      "citations": 1
+    },
+    {
+      "id": "85084996952",
+      "entityId": "https://doi.org/10.1177/0954411920917531",
+      "url": "/khalid-saqr/research/papers/85084996952/",
+      "title": "Computational fluid dynamics simulations of cerebral aneurysm using Newtonian, power-law and quasi-mechanistic blood viscosity models",
+      "year": 2020,
+      "doi": "10.1177/0954411920917531",
+      "venue": "Proceedings of the Institution of Mechanical Engineers, Part H: Journal of Engineering in Medicine",
+      "authors": [
+        "Saqr, Khalid M."
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "model-assumptions-and-closure",
+        "vascular-haemodynamics",
+        "shear-and-viscosity",
+        "particle-transport-and-erosion"
+      ],
+      "keywords": [
+        "Cerebral aneurysm",
+        "computational fluid dynamics",
+        "haemodynamics",
+        "Krieger model",
+        "quasi-mechanistic model"
+      ],
+      "citations": 13
+    },
+    {
+      "id": "85050944141",
+      "entityId": "https://doi.org/10.1016/j.actaastro.2018.07.054",
+      "url": "/khalid-saqr/research/papers/85050944141/",
+      "title": "Evaluation criteria for a flameless combustor based on recirculation and mixing - A CFD approach",
+      "year": 2018,
+      "doi": "10.1016/j.actaastro.2018.07.054",
+      "venue": "Acta Astronautica",
+      "authors": [
+        "Khalil, Hesham",
+        "Eldrainy, Yehia A.",
+        "Saqr, Khalid M.",
+        "Abdelghaffar, Walid"
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "nonlinear-dynamics-and-instability",
+        "geometry-and-boundary-effects",
+        "vorticity-and-turbulence",
+        "energy-conversion",
+        "combustion-and-emissions",
+        "high-performance-computing"
+      ],
+      "keywords": [
+        "Combustor design",
+        "Flameless combustors",
+        "Gas turbine combustors",
+        "Recirculation and mixing"
+      ],
+      "citations": 7
+    },
+    {
+      "id": "77953456318",
+      "entityId": "https://doi.org/10.1115/1.859544.paper79",
+      "url": "/khalid-saqr/research/papers/77953456318/",
+      "title": "Numerical simulation of turbulent dispersion and atomization within sprays",
+      "year": 2010,
+      "doi": "10.1115/1.859544.paper79",
+      "venue": "Proceedings of the 2010 International Conference on Mechanical, Industrial, and Manufacturing Technologies, MIMT 2010",
+      "authors": [
+        "Aly, Hossam S.",
+        "Eldrainy, Yehia A.",
+        "Saqr, Khalid M.",
+        "Jaafar, Mohammad Nazri Mohd"
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "oscillatory-and-pulsatile-transport",
+        "vorticity-and-turbulence",
+        "environmental-dispersion",
+        "particle-transport-and-erosion",
+        "experimental-observation"
+      ],
+      "keywords": [
+        "Atomization",
+        "CFD",
+        "Droplet break up",
+        "Population balance",
+        "Turbulence"
+      ],
+      "citations": 0
+    },
+    {
+      "id": "85041135728",
+      "entityId": "https://doi.org/10.1002/er.4000",
+      "url": "/khalid-saqr/research/papers/85041135728/",
+      "title": "Improving indoor thermal comfort by using phase change materials: A review",
+      "year": 2018,
+      "doi": "10.1002/er.4000",
+      "venue": "International Journal of Energy Research",
+      "authors": [
+        "Abuelnuor, A.A.A.",
+        "Omara, Adil A. M.",
+        "Saqr, Khalid M.",
+        "Elhag, Ibrahim H. I."
+      ],
+      "topics": [
+        "computational-modelling",
+        "heat-transfer-and-storage",
+        "experimental-observation"
+      ],
+      "keywords": [
+        "indoor temperature",
+        "indoor thermal comfort",
+        "PCM",
+        "thermal energy storage"
+      ],
+      "citations": 116
+    },
+    {
+      "id": "85077840479",
+      "entityId": "https://doi.org/10.1002/jcp.29436",
+      "url": "/khalid-saqr/research/papers/85077840479/",
+      "title": "Epigenetic response of endothelial cells to different wall shear stress magnitudes: A report of new mechano-miRNAs",
+      "year": 2020,
+      "doi": "10.1002/jcp.29436",
+      "venue": "Journal of Cellular Physiology",
+      "authors": [
+        "Rashad, Sherif",
+        "Han, Xiaobo",
+        "Saqr, Khalid M.",
+        "Tupin, Simon",
+        "Ohta, Makoto",
+        "Niizuma, Kuniyasu",
+        "Tominaga, Teiji"
+      ],
+      "topics": [
+        "vascular-haemodynamics",
+        "mechanobiology",
+        "shear-and-viscosity"
+      ],
+      "keywords": [
+        "aneurysm rupture",
+        "cerebral aneurysm",
+        "endothelial cells",
+        "mechano-miRNAs",
+        "microRNA",
+        "wall shear stress"
+      ],
+      "citations": 23
+    },
+    {
+      "id": "79551687597",
+      "entityId": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001",
+      "url": "/khalid-saqr/research/papers/79551687597/",
+      "title": "Computational and experimental investigations of turbulent asymmetric vortex flames",
+      "year": 2011,
+      "doi": "10.1016/j.icheatmasstransfer.2010.12.001",
+      "venue": "International Communications in Heat and Mass Transfer",
+      "authors": [
+        "Saqr, Khalid M.",
+        "Aly, Hossam S.",
+        "Sies, Mohsin M.",
+        "Wahid, Mazlan A."
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "vorticity-and-turbulence",
+        "heat-transfer-and-storage",
+        "combustion-and-emissions",
+        "experimental-observation"
+      ],
+      "keywords": [
+        "Asymmetric combustor",
+        "CFD",
+        "Flame dynamics",
+        "Stability",
+        "Turbulent combustion",
+        "Vortex flame"
+      ],
+      "citations": 38
+    },
+    {
+      "id": "85083051249",
+      "entityId": "https://doi.org/10.1038/s41598-020-62862-7",
+      "url": "/khalid-saqr/research/papers/85083051249/",
+      "title": "Author Correction: The hemodynamic complexities underlying transient ischemic attacks in early-stage Moyamoya disease: an exploratory CFD study (Scientific Reports, (2020), 10, 1, (3700), 10.1038/s41598-020-60683-2)",
+      "year": 2020,
+      "doi": "10.1038/s41598-020-62862-7",
+      "venue": "Scientific Reports",
+      "authors": [
+        "Rashad, Sherif",
+        "Saqr, Khalid M.",
+        "Fujimura, Miki",
+        "Niizuma, Kuniyasu",
+        "Tominaga, Teiji"
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "vascular-haemodynamics"
+      ],
+      "keywords": [],
+      "citations": 1
+    },
+    {
+      "id": "78651456577",
+      "entityId": "https://khalid-saqr.github.io/khalid-saqr/research/papers/78651456577/#article",
+      "url": "/khalid-saqr/research/papers/78651456577/",
+      "title": "High-speed schlieren photography of confined gaseous explosions",
+      "year": 2010,
+      "doi": null,
+      "venue": "International Journal of Mechanical and Materials Engineering",
+      "authors": [
+        "Saqr, Khalid M.",
+        "Wahid, Mazlan A.",
+        "Sies, Mohsin M.",
+        "Ujir, M.H."
+      ],
+      "topics": [
+        "model-assumptions-and-closure",
+        "combustion-and-emissions",
+        "experimental-observation"
+      ],
+      "keywords": [
+        "Combustion",
+        "Explosion",
+        "Gas"
+      ],
+      "citations": 1
+    },
+    {
+      "id": "80052182008",
+      "entityId": "https://khalid-saqr.github.io/khalid-saqr/research/papers/80052182008/#article",
+      "url": "/khalid-saqr/research/papers/80052182008/",
+      "title": "Large Eddy Simulation: The demand for a universal measure of resolution",
+      "year": 2010,
+      "doi": null,
+      "venue": "CFD Letters",
+      "authors": [
+        "Saqr, Khalid M."
+      ],
+      "topics": [
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence"
+      ],
+      "keywords": [],
+      "citations": 5
+    },
+    {
+      "id": "105045948722",
+      "entityId": "https://doi.org/10.1088/1873-7005/ae7abc",
+      "url": "/khalid-saqr/research/papers/105045948722/",
+      "title": "The organizing principle for nonlinear pulsatile flow: Ginzburg–Landau universality and the structure of steady streaming in compliant tubes",
+      "year": 2026,
+      "doi": "10.1088/1873-7005/ae7abc",
+      "venue": "Fluid Dynamics Research",
+      "authors": [
+        "Saqr, Khalid M."
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "spectral-and-multiscale-transfer",
+        "fluid-structure-interaction",
+        "vascular-haemodynamics",
+        "shear-and-viscosity",
+        "environmental-dispersion"
+      ],
+      "keywords": [
+        "bifurcation theory",
+        "complex Ginzburg–Landau equation",
+        "fluid-structure interaction",
+        "pattern formation",
+        "steady streaming",
+        "Womersley flow"
+      ],
+      "citations": 0
+    },
+    {
+      "id": "85060343666",
+      "entityId": "https://doi.org/10.1016/j.compbiomed.2019.01.012",
+      "url": "/khalid-saqr/research/papers/85060343666/",
+      "title": "Wall shear stress in the Navier-Stokes equation: A commentary",
+      "year": 2019,
+      "doi": "10.1016/j.compbiomed.2019.01.012",
+      "venue": "Computers in Biology and Medicine",
+      "authors": [
+        "Saqr, Khalid M."
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "vascular-haemodynamics",
+        "shear-and-viscosity"
+      ],
+      "keywords": [],
+      "citations": 9
+    },
+    {
+      "id": "85035111796",
+      "entityId": "https://doi.org/10.11113/jt.v79.11877",
+      "url": "/khalid-saqr/research/papers/85035111796/",
+      "title": "Computational fluid dynamics study of dusty air flow over NACA 63415 airfoil for wind turbine applications",
+      "year": 2017,
+      "doi": "10.11113/jt.v79.11877",
+      "venue": "Jurnal Teknologi",
+      "authors": [
+        "Zidane, Iham F.",
+        "Saqr, Khalid M.",
+        "Swadener, Greg",
+        "Ma, Xianghong",
+        "Shehadeh, Mohamed F."
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "model-assumptions-and-closure",
+        "nonlinear-dynamics-and-instability",
+        "vorticity-and-turbulence",
+        "energy-conversion",
+        "environmental-dispersion",
+        "wind-and-wave-engineering",
+        "particle-transport-and-erosion",
+        "experimental-observation"
+      ],
+      "keywords": [
+        "Blade aerodynamics",
+        "Multiphase flow",
+        "Sandy environment",
+        "Wind energy",
+        "Wind turbine"
+      ],
+      "citations": 15
+    },
+    {
+      "id": "84905693180",
+      "entityId": "https://doi.org/10.1016/j.egypro.2014.06.099",
+      "url": "/khalid-saqr/research/papers/84905693180/",
+      "title": "Entropy generation due to viscous dissipation around a wells turbine blade: A preliminary numerical study",
+      "year": 2014,
+      "doi": "10.1016/j.egypro.2014.06.099",
+      "venue": "Energy Procedia",
+      "authors": [
+        "Shehata, Ahmed S.",
+        "Saqr, Khalid M.",
+        "Shehadeh, Mohamed F.",
+        "Xiao, Qing",
+        "Day, Alexander"
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "energy-conversion",
+        "entropy-and-exergy",
+        "wind-and-wave-engineering",
+        "experimental-observation"
+      ],
+      "keywords": [
+        "CFD",
+        "Entropy generation",
+        "NACA airfoils",
+        "Wells turbine"
+      ],
+      "citations": 31
+    },
+    {
+      "id": "77953543707",
+      "entityId": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.008",
+      "url": "/khalid-saqr/research/papers/77953543707/",
+      "title": "Effect of free stream turbulence on NOx and soot formation in turbulent diffusion CH4-air flames",
+      "year": 2010,
+      "doi": "10.1016/j.icheatmasstransfer.2010.02.008",
+      "venue": "International Communications in Heat and Mass Transfer",
+      "authors": [
+        "Saqr, Khalid M.",
+        "Aly, Hossam S.",
+        "Sies, Mohsin M.",
+        "Wahid, Mazlan A."
+      ],
+      "topics": [
+        "computational-modelling",
+        "vorticity-and-turbulence",
+        "combustion-and-emissions",
+        "environmental-dispersion",
+        "experimental-observation"
+      ],
+      "keywords": [
+        "Co-flowing methane flame",
+        "Eddy dissipation model",
+        "Mixing controlled reactions",
+        "Pollutant formation",
+        "Turbulence",
+        "Turbulent diffusion flames"
+      ],
+      "citations": 55
+    },
+    {
+      "id": "105035588677",
+      "entityId": "https://doi.org/10.1063/5.0319995",
+      "url": "/khalid-saqr/research/papers/105035588677/",
+      "title": "Resonant spectral cascade in Womersley flow triggered by arterial geometry",
+      "year": 2026,
+      "doi": "10.1063/5.0319995",
+      "venue": "Physics of Fluids",
+      "authors": [
+        "Saqr, Khalid M."
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "oscillatory-and-pulsatile-transport",
+        "spectral-and-multiscale-transfer",
+        "geometry-and-boundary-effects",
+        "vascular-haemodynamics",
+        "wind-and-wave-engineering"
+      ],
+      "keywords": [],
+      "citations": 1
+    },
+    {
+      "id": "79551687152",
+      "entityId": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.012",
+      "url": "/khalid-saqr/research/papers/79551687152/",
+      "title": "Implementation of the eddy dissipation model of turbulent non-premixed combustion in OpenFOAM",
+      "year": 2011,
+      "doi": "10.1016/j.icheatmasstransfer.2010.12.012",
+      "venue": "International Communications in Heat and Mass Transfer",
+      "authors": [
+        "Kassem, Hassan I.",
+        "Saqr, Khalid M.",
+        "Aly, Hossam S.",
+        "Sies, Mohsin M.",
+        "Wahid, Mazlan A."
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "vorticity-and-turbulence",
+        "combustion-and-emissions",
+        "experimental-observation"
+      ],
+      "keywords": [
+        "Combustion",
+        "EBU",
+        "EDM",
+        "Fluent",
+        "Jet flame",
+        "OpenFOAM",
+        "Turbulent"
+      ],
+      "citations": 80
+    },
+    {
+      "id": "77953442048",
+      "entityId": "https://doi.org/10.1115/1.859544.paper78",
+      "url": "/khalid-saqr/research/papers/77953442048/",
+      "title": "Augmentation of turbulence and mixing in gas turbine combustors by introducing unsteady effects",
+      "year": 2010,
+      "doi": "10.1115/1.859544.paper78",
+      "venue": "Proceedings of the 2010 International Conference on Mechanical, Industrial, and Manufacturing Technologies, MIMT 2010",
+      "authors": [
+        "Eldrainy, Yehia A.",
+        "Aly, Hossam S.",
+        "Saqr, Khalid M.",
+        "Jaafar, Mohammad Nazri Mohd"
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "oscillatory-and-pulsatile-transport",
+        "geometry-and-boundary-effects",
+        "vorticity-and-turbulence",
+        "energy-conversion",
+        "combustion-and-emissions"
+      ],
+      "keywords": [
+        "CFD",
+        "Combustors",
+        "Swirling flow",
+        "Turbulence",
+        "Unsteady effects"
+      ],
+      "citations": 2
+    },
+    {
+      "id": "84874417842",
+      "entityId": "https://doi.org/10.1063/1.4704344",
+      "url": "/khalid-saqr/research/papers/84874417842/",
+      "title": "Direct thrust force measurement of pulse detonation engine",
+      "year": 2012,
+      "doi": "10.1063/1.4704344",
+      "venue": "AIP Conference Proceedings",
+      "authors": [
+        "Wahid, Mazlan A.",
+        "Mat Zin, Ahmad Faiz",
+        "Saqr, Khalid M."
+      ],
+      "topics": [
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "combustion-and-emissions",
+        "experimental-observation",
+        "high-performance-computing"
+      ],
+      "keywords": [
+        "deflagration to detonation transition",
+        "Pulse detonation engine",
+        "Shchelkin spiral",
+        "thrust force"
+      ],
+      "citations": 1
+    },
+    {
+      "id": "79958759506",
+      "entityId": "https://khalid-saqr.github.io/khalid-saqr/research/papers/79958759506/#article",
+      "url": "/khalid-saqr/research/papers/79958759506/",
+      "title": "Performance of RANS turbulence models in predicting strained flows in a curved duct",
+      "year": 2010,
+      "doi": null,
+      "venue": "International Conference on Theoretical and Applied Mechanics, International Conference on Fluid Mechanics and Heat and Mass Transfer - Proceedings",
+      "authors": [
+        "Kassem, Hassan I.",
+        "Aly, Hossam S.",
+        "Saqr, Khalid M.",
+        "Sies, Mohsin M.",
+        "Wahid, Mazlan A."
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "heat-transfer-and-storage",
+        "experimental-observation"
+      ],
+      "keywords": [
+        "CFD",
+        "Curved duct",
+        "RANS",
+        "Secondary flow",
+        "Turbulence modeling",
+        "V² f model"
+      ],
+      "citations": 1
+    }
+  ],
+  "externalReferences": [
+    {
+      "doi": "10.1016/0045-7825(74)90029-2",
+      "title": "The numerical computation of turbulent flows",
+      "authors": "B. E. Launder and D. B. Spalding",
+      "year": 1974,
+      "venue": "Computer Methods in Applied Mechanics and Engineering",
+      "source": "https://www.sciencedirect.com/science/article/pii/0045782574900292",
+      "ids": [
+        "70249131753",
+        "77953442048",
+        "77953543707",
+        "77956055710",
+        "77956062230",
+        "79551687597",
+        "79958759506"
+      ]
+    },
+    {
+      "doi": "10.1152/physrev.00047.2009",
+      "title": "Effects of disturbed flow on vascular endothelium: pathophysiological basis and clinical perspectives",
+      "authors": "Jeng-Jiann Chiu and Shu Chien",
+      "year": 2011,
+      "venue": "Physiological Reviews",
+      "source": "https://journals.physiology.org/doi/10.1152/physrev.00047.2009",
+      "ids": [
+        "105035817120",
+        "85058119744",
+        "85068191487",
+        "85087103579",
+        "85091426040"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "https://doi.org/10.1016/j.applthermaleng.2014.05.059",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.020",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "84902357362",
+      "targetPublicationId": "84861578642"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.applthermaleng.2014.05.059",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2009.06.013",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "84902357362",
+      "targetPublicationId": "70249131753"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.applthermaleng.2014.05.059",
+      "target": "https://doi.org/10.1016/j.apm.2011.11.082",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "84902357362",
+      "targetPublicationId": "84861882061"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.applthermaleng.2014.05.059",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/84879295444/#article",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "84902357362",
+      "targetPublicationId": "84879295444"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.applthermaleng.2014.05.059",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/77956062230/#article",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "84902357362",
+      "targetPublicationId": "77956062230"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.applthermaleng.2014.05.059",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2011.05.017",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "84902357362",
+      "targetPublicationId": "80052161958"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.applthermaleng.2014.05.059",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "84902357362",
+      "targetPublicationId": "79551687597"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/papers/79958737074/#article",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/70349868321/#article",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "79958737074",
+      "targetPublicationId": "70349868321"
+    },
+    {
+      "source": "https://doi.org/10.1007/s00348-020-02998-4",
+      "target": "https://doi.org/10.1002/jcp.29436",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85087103579",
+      "targetPublicationId": "85077840479"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.020",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2009.06.013",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "84861578642",
+      "targetPublicationId": "70249131753"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.020",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2011.05.017",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "84861578642",
+      "targetPublicationId": "80052161958"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.020",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/79958750544/#article",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "84861578642",
+      "targetPublicationId": "79958750544"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.020",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "84861578642",
+      "targetPublicationId": "79551687597"
+    },
+    {
+      "source": "https://doi.org/10.2298/tsci0903165s",
+      "target": "https://doi.org/10.1007/s12239-008-0020-y",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "77649285874",
+      "targetPublicationId": "41749105498"
+    },
+    {
+      "source": "https://doi.org/10.1177/0271678x19854640",
+      "target": "https://doi.org/10.1016/j.compbiomed.2019.01.012",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85068191487",
+      "targetPublicationId": "85060343666"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0012272",
+      "target": "https://doi.org/10.1002/er.3580",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85094903598",
+      "targetPublicationId": "84977139296"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0012272",
+      "target": "https://doi.org/10.1016/j.renene.2015.09.045",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85094903598",
+      "targetPublicationId": "84942756725"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0012272",
+      "target": "https://doi.org/10.11113/jt.v79.11877",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85094903598",
+      "targetPublicationId": "85035111796"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.009",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.008",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "84861571295",
+      "targetPublicationId": "77953543707"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.009",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.012",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "84861571295",
+      "targetPublicationId": "79551687152"
+    },
+    {
+      "source": "https://doi.org/10.1063/1.4704240",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.008",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "84874399244",
+      "targetPublicationId": "77953543707"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-020-72309-8",
+      "target": "https://doi.org/10.1002/jcp.29436",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85091426040",
+      "targetPublicationId": "85077840479"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-020-72309-8",
+      "target": "https://doi.org/10.1016/j.compbiomed.2019.01.012",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85091426040",
+      "targetPublicationId": "85060343666"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0076271",
+      "target": "https://doi.org/10.1177/0271678x19854640",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85123776815",
+      "targetPublicationId": "85068191487"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0076271",
+      "target": "https://doi.org/10.1038/s41598-020-72309-8",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85123776815",
+      "targetPublicationId": "85091426040"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0076271",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/70349868321/#article",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85123776815",
+      "targetPublicationId": "70349868321"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0076271",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2011.05.017",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85123776815",
+      "targetPublicationId": "80052161958"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0076271",
+      "target": "https://doi.org/10.1007/s11517-018-1926-9",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85123776815",
+      "targetPublicationId": "85058119744"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0076271",
+      "target": "https://doi.org/10.1038/s41598-020-60683-2",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85123776815",
+      "targetPublicationId": "85080839553"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0076271",
+      "target": "https://doi.org/10.1002/jcp.29436",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85123776815",
+      "targetPublicationId": "85077840479"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0076271",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/80052182008/#article",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85123776815",
+      "targetPublicationId": "80052182008"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0076271",
+      "target": "https://doi.org/10.1016/j.compbiomed.2019.01.012",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85123776815",
+      "targetPublicationId": "85060343666"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.apm.2011.11.082",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2009.06.013",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "84861882061",
+      "targetPublicationId": "70249131753"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.apm.2011.11.082",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "84861882061",
+      "targetPublicationId": "79551687597"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.apm.2011.11.082",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/79958759506/#article",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "84861882061",
+      "targetPublicationId": "79958759506"
+    },
+    {
+      "source": "https://doi.org/10.1002/er.3583",
+      "target": "https://doi.org/10.1016/j.applthermaleng.2014.05.059",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "84978901288",
+      "targetPublicationId": "84902357362"
+    },
+    {
+      "source": "https://doi.org/10.1002/er.3583",
+      "target": "https://doi.org/10.1016/j.apm.2011.11.082",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "84978901288",
+      "targetPublicationId": "84861882061"
+    },
+    {
+      "source": "https://doi.org/10.1002/er.3583",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2010.06.021",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "84978901288",
+      "targetPublicationId": "77956055710"
+    },
+    {
+      "source": "https://doi.org/10.1002/er.3583",
+      "target": "https://doi.org/10.1016/j.renene.2015.09.045",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "84978901288",
+      "targetPublicationId": "84942756725"
+    },
+    {
+      "source": "https://doi.org/10.1002/er.3583",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/84930750675/#article",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "84978901288",
+      "targetPublicationId": "84930750675"
+    },
+    {
+      "source": "https://doi.org/10.1002/er.3583",
+      "target": "https://doi.org/10.1016/j.egypro.2014.06.099",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "84978901288",
+      "targetPublicationId": "84905693180"
+    },
+    {
+      "source": "https://doi.org/10.1002/ep.13362",
+      "target": "https://doi.org/10.1016/j.rser.2017.05.077",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85074774552",
+      "targetPublicationId": "85019608741"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.06.021",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2009.06.013",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "77956055710",
+      "targetPublicationId": "70249131753"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.06.021",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/77956062230/#article",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "77956055710",
+      "targetPublicationId": "77956062230"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.06.021",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.008",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "77956055710",
+      "targetPublicationId": "77953543707"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-026-47474-x",
+      "target": "https://doi.org/10.1177/0271678x19854640",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "105035817120",
+      "targetPublicationId": "85068191487"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-026-47474-x",
+      "target": "https://doi.org/10.1038/s41598-020-72309-8",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "105035817120",
+      "targetPublicationId": "85091426040"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-026-47474-x",
+      "target": "https://doi.org/10.1371/journal.pone.0245775",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "105035817120",
+      "targetPublicationId": "85100390540"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-026-47474-x",
+      "target": "https://doi.org/10.1038/s41598-022-16079-5",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "105035817120",
+      "targetPublicationId": "85135267892"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-026-47474-x",
+      "target": "https://doi.org/10.1002/jcp.29436",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "105035817120",
+      "targetPublicationId": "85077840479"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-026-47474-x",
+      "target": "https://doi.org/10.1016/j.compbiomed.2019.01.012",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "105035817120",
+      "targetPublicationId": "85060343666"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/papers/84879295444/#article",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.020",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "84879295444",
+      "targetPublicationId": "84861578642"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/papers/84879295444/#article",
+      "target": "https://doi.org/10.1016/j.apm.2011.11.082",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "84879295444",
+      "targetPublicationId": "84861882061"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/papers/84879295444/#article",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2010.06.021",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "84879295444",
+      "targetPublicationId": "77956055710"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/papers/84879295444/#article",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/77956062230/#article",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "84879295444",
+      "targetPublicationId": "77956062230"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/papers/84879295444/#article",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "84879295444",
+      "targetPublicationId": "79551687597"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.medengphy.2025.104381",
+      "target": "https://doi.org/10.1007/s00348-020-02998-4",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "105008214100",
+      "targetPublicationId": "85087103579"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.medengphy.2025.104381",
+      "target": "https://doi.org/10.1177/0271678x19854640",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "105008214100",
+      "targetPublicationId": "85068191487"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.medengphy.2025.104381",
+      "target": "https://doi.org/10.1038/s41598-020-72309-8",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "105008214100",
+      "targetPublicationId": "85091426040"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.medengphy.2025.104381",
+      "target": "https://doi.org/10.1063/5.0085417",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "105008214100",
+      "targetPublicationId": "85130286764"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.oceaneng.2017.03.010",
+      "target": "https://doi.org/10.1063/1.4704242",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85015370407",
+      "targetPublicationId": "84874423888"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.oceaneng.2017.03.010",
+      "target": "https://doi.org/10.1002/er.3583",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85015370407",
+      "targetPublicationId": "84978901288"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.oceaneng.2017.03.010",
+      "target": "https://doi.org/10.1016/j.renene.2015.09.045",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85015370407",
+      "targetPublicationId": "84942756725"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.oceaneng.2017.03.010",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2011.05.017",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85015370407",
+      "targetPublicationId": "80052161958"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.oceaneng.2017.03.010",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/80052182008/#article",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85015370407",
+      "targetPublicationId": "80052182008"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.oceaneng.2017.03.010",
+      "target": "https://doi.org/10.1016/j.egypro.2014.06.099",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85015370407",
+      "targetPublicationId": "84905693180"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/papers/79958710577/#article",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/79952602810/#article",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "79958710577",
+      "targetPublicationId": "79952602810"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.applthermaleng.2016.02.014",
+      "target": "https://doi.org/10.1016/j.applthermaleng.2014.05.059",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "84960921677",
+      "targetPublicationId": "84902357362"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.applthermaleng.2016.02.014",
+      "target": "https://doi.org/10.1080/19942060.2009.11015291",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "84960921677",
+      "targetPublicationId": "85059959692"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.applthermaleng.2016.02.014",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.020",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "84960921677",
+      "targetPublicationId": "84861578642"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.applthermaleng.2016.02.014",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2009.06.013",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "84960921677",
+      "targetPublicationId": "70249131753"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.applthermaleng.2016.02.014",
+      "target": "https://doi.org/10.1016/j.apm.2011.11.082",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "84960921677",
+      "targetPublicationId": "84861882061"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.applthermaleng.2016.02.014",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2011.05.017",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "84960921677",
+      "targetPublicationId": "80052161958"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0085417",
+      "target": "https://doi.org/10.1177/0271678x19854640",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85130286764",
+      "targetPublicationId": "85068191487"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0085417",
+      "target": "https://doi.org/10.1038/s41598-020-72309-8",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85130286764",
+      "targetPublicationId": "85091426040"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/papers/85084170689/#article",
+      "target": "https://doi.org/10.1007/s11517-018-1926-9",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85084170689",
+      "targetPublicationId": "85058119744"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.ijhydene.2010.11.001",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/77956062230/#article",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "79551650496",
+      "targetPublicationId": "77956062230"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.egypro.2017.07.143",
+      "target": "https://doi.org/10.1002/er.3580",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85029513880",
+      "targetPublicationId": "84977139296"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.egypro.2017.07.143",
+      "target": "https://doi.org/10.1016/j.renene.2015.09.045",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85029513880",
+      "targetPublicationId": "84942756725"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.enconman.2014.05.093",
+      "target": "https://doi.org/10.2298/tsci0903165s",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "84903123887",
+      "targetPublicationId": "77649285874"
+    },
+    {
+      "source": "https://doi.org/10.37934/arfmts.69.1.148162",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/85084170689/#article",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85087088876",
+      "targetPublicationId": "85084170689"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.enpol.2011.03.034",
+      "target": "https://doi.org/10.2298/tsci0903165s",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "79955897168",
+      "targetPublicationId": "77649285874"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.enpol.2011.03.034",
+      "target": "https://doi.org/10.1007/s12239-008-0020-y",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "79955897168",
+      "targetPublicationId": "41749105498"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.renene.2015.09.045",
+      "target": "https://doi.org/10.1016/j.egypro.2014.06.099",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "84942756725",
+      "targetPublicationId": "84905693180"
+    },
+    {
+      "source": "https://doi.org/10.4028/www.scientific.net/amm.388.280",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.020",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "84884799215",
+      "targetPublicationId": "84861578642"
+    },
+    {
+      "source": "https://doi.org/10.4028/www.scientific.net/amm.388.280",
+      "target": "https://doi.org/10.1016/j.apm.2011.11.082",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "84884799215",
+      "targetPublicationId": "84861882061"
+    },
+    {
+      "source": "https://doi.org/10.4028/www.scientific.net/amm.388.280",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2010.06.021",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "84884799215",
+      "targetPublicationId": "77956055710"
+    },
+    {
+      "source": "https://doi.org/10.4028/www.scientific.net/amm.388.280",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/77956062230/#article",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "84884799215",
+      "targetPublicationId": "77956062230"
+    },
+    {
+      "source": "https://doi.org/10.4028/www.scientific.net/amm.388.280",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "84884799215",
+      "targetPublicationId": "79551687597"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2011.05.017",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2009.06.013",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "80052161958",
+      "targetPublicationId": "70249131753"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2011.05.017",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/80052182008/#article",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "80052161958",
+      "targetPublicationId": "80052182008"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-020-60683-2",
+      "target": "https://doi.org/10.1016/j.applthermaleng.2014.05.059",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85080839553",
+      "targetPublicationId": "84902357362"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-020-60683-2",
+      "target": "https://doi.org/10.1016/j.apm.2011.11.082",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85080839553",
+      "targetPublicationId": "84861882061"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-020-60683-2",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/70349868321/#article",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85080839553",
+      "targetPublicationId": "70349868321"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-020-60683-2",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2011.05.017",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85080839553",
+      "targetPublicationId": "80052161958"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-020-60683-2",
+      "target": "https://doi.org/10.1007/s11517-018-1926-9",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85080839553",
+      "targetPublicationId": "85058119744"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-020-60683-2",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/80052182008/#article",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85080839553",
+      "targetPublicationId": "80052182008"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/papers/84930750675/#article",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.008",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "84930750675",
+      "targetPublicationId": "77953543707"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-022-16079-5",
+      "target": "https://doi.org/10.1007/s00348-020-02998-4",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85135267892",
+      "targetPublicationId": "85087103579"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-022-16079-5",
+      "target": "https://doi.org/10.1177/0271678x19854640",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85135267892",
+      "targetPublicationId": "85068191487"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-022-16079-5",
+      "target": "https://doi.org/10.1038/s41598-020-72309-8",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85135267892",
+      "targetPublicationId": "85091426040"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-022-16079-5",
+      "target": "https://doi.org/10.1063/5.0076271",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85135267892",
+      "targetPublicationId": "85123776815"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-022-16079-5",
+      "target": "https://doi.org/10.1038/s41598-020-60683-2",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85135267892",
+      "targetPublicationId": "85080839553"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-022-16079-5",
+      "target": "https://doi.org/10.1177/0954411920917531",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85135267892",
+      "targetPublicationId": "85084996952"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-022-16079-5",
+      "target": "https://doi.org/10.1002/jcp.29436",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85135267892",
+      "targetPublicationId": "85077840479"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-022-16079-5",
+      "target": "https://doi.org/10.1016/j.compbiomed.2019.01.012",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85135267892",
+      "targetPublicationId": "85060343666"
+    },
+    {
+      "source": "https://doi.org/10.1177/0954411920917531",
+      "target": "https://doi.org/10.1007/s11517-018-1926-9",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85084996952",
+      "targetPublicationId": "85058119744"
+    },
+    {
+      "source": "https://doi.org/10.1177/0954411920917531",
+      "target": "https://doi.org/10.1016/j.compbiomed.2019.01.012",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85084996952",
+      "targetPublicationId": "85060343666"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001",
+      "target": "https://doi.org/10.1080/19942060.2009.11015291",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "79551687597",
+      "targetPublicationId": "85059959692"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2009.06.013",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "79551687597",
+      "targetPublicationId": "70249131753"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/77956062230/#article",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "79551687597",
+      "targetPublicationId": "77956062230"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.008",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "79551687597",
+      "targetPublicationId": "77953543707"
+    },
+    {
+      "source": "https://doi.org/10.1088/1873-7005/ae7abc",
+      "target": "https://doi.org/10.1007/s00348-020-02998-4",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "105045948722",
+      "targetPublicationId": "85087103579"
+    },
+    {
+      "source": "https://doi.org/10.1088/1873-7005/ae7abc",
+      "target": "https://doi.org/10.1038/s41598-020-72309-8",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "105045948722",
+      "targetPublicationId": "85091426040"
+    },
+    {
+      "source": "https://doi.org/10.1088/1873-7005/ae7abc",
+      "target": "https://doi.org/10.1063/5.0085417",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "105045948722",
+      "targetPublicationId": "85130286764"
+    },
+    {
+      "source": "https://doi.org/10.1088/1873-7005/ae7abc",
+      "target": "https://doi.org/10.1038/s41598-022-16079-5",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "105045948722",
+      "targetPublicationId": "85135267892"
+    },
+    {
+      "source": "https://doi.org/10.11113/jt.v79.11877",
+      "target": "https://doi.org/10.1002/er.3580",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "85035111796",
+      "targetPublicationId": "84977139296"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0319995",
+      "target": "https://doi.org/10.1007/s00348-020-02998-4",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "105035588677",
+      "targetPublicationId": "85087103579"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0319995",
+      "target": "https://doi.org/10.1038/s41598-020-72309-8",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "105035588677",
+      "targetPublicationId": "85091426040"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0319995",
+      "target": "https://doi.org/10.1063/5.0076271",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "105035588677",
+      "targetPublicationId": "85123776815"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0319995",
+      "target": "https://doi.org/10.1063/5.0085417",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "105035588677",
+      "targetPublicationId": "85130286764"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0319995",
+      "target": "https://doi.org/10.1371/journal.pone.0245775",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "105035588677",
+      "targetPublicationId": "85100390540"
+    },
+    {
+      "source": "https://doi.org/10.1063/5.0319995",
+      "target": "https://doi.org/10.1038/s41598-022-16079-5",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "105035588677",
+      "targetPublicationId": "85135267892"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.012",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.008",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "79551687152",
+      "targetPublicationId": "77953543707"
+    },
+    {
+      "source": "https://doi.org/10.1115/1.859544.paper78",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2009.06.013",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "77953442048",
+      "targetPublicationId": "70249131753"
+    },
+    {
+      "source": "https://doi.org/10.1063/1.4704344",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/79958710577/#article",
+      "relation": "citationTitleYearMatch",
+      "sourcePublicationId": "84874417842",
+      "targetPublicationId": "79958710577"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-026-47474-x",
+      "target": "https://doi.org/10.1177/0271678x19854640",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 2,
+      "sourcePublicationId": "105035817120",
+      "targetPublicationId": "85068191487"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-026-47474-x",
+      "target": "https://doi.org/10.1038/s41598-020-72309-8",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 2,
+      "sourcePublicationId": "105035817120",
+      "targetPublicationId": "85091426040"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-026-47474-x",
+      "target": "https://doi.org/10.1038/s41598-022-16079-5",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 4,
+      "sourcePublicationId": "105035817120",
+      "targetPublicationId": "85135267892"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2009.06.013",
+      "target": "https://doi.org/10.1115/1.859544.paper78",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 12,
+      "sourcePublicationId": "70249131753",
+      "targetPublicationId": "77953442048"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2009.06.013",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.008",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 2,
+      "sourcePublicationId": "70249131753",
+      "targetPublicationId": "77953543707"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2009.06.013",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2010.06.021",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 2,
+      "sourcePublicationId": "70249131753",
+      "targetPublicationId": "77956055710"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2009.06.013",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/77956062230/#article",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 2,
+      "sourcePublicationId": "70249131753",
+      "targetPublicationId": "77956062230"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2009.06.013",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 2,
+      "sourcePublicationId": "70249131753",
+      "targetPublicationId": "79551687597"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2009.06.013",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/79958759506/#article",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 2,
+      "sourcePublicationId": "70249131753",
+      "targetPublicationId": "79958759506"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2009.06.013",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2011.05.017",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 2,
+      "sourcePublicationId": "70249131753",
+      "targetPublicationId": "80052161958"
+    },
+    {
+      "source": "https://doi.org/10.1115/1.859544.paper78",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.008",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 2,
+      "sourcePublicationId": "77953442048",
+      "targetPublicationId": "77953543707"
+    },
+    {
+      "source": "https://doi.org/10.1115/1.859544.paper78",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2010.06.021",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 2,
+      "sourcePublicationId": "77953442048",
+      "targetPublicationId": "77956055710"
+    },
+    {
+      "source": "https://doi.org/10.1115/1.859544.paper78",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/77956062230/#article",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 2,
+      "sourcePublicationId": "77953442048",
+      "targetPublicationId": "77956062230"
+    },
+    {
+      "source": "https://doi.org/10.1115/1.859544.paper78",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 2,
+      "sourcePublicationId": "77953442048",
+      "targetPublicationId": "79551687597"
+    },
+    {
+      "source": "https://doi.org/10.1115/1.859544.paper78",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/79958759506/#article",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 2,
+      "sourcePublicationId": "77953442048",
+      "targetPublicationId": "79958759506"
+    },
+    {
+      "source": "https://doi.org/10.1115/1.859544.paper79",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.003",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 6,
+      "sourcePublicationId": "77953456318",
+      "targetPublicationId": "77953542089"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.008",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2010.06.021",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 2,
+      "sourcePublicationId": "77953543707",
+      "targetPublicationId": "77956055710"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.008",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/77956062230/#article",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 2,
+      "sourcePublicationId": "77953543707",
+      "targetPublicationId": "77956062230"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.008",
+      "target": "https://doi.org/10.1063/1.3464941",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 3,
+      "sourcePublicationId": "77953543707",
+      "targetPublicationId": "78549241268"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.008",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 2,
+      "sourcePublicationId": "77953543707",
+      "targetPublicationId": "79551687597"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.008",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/79958759506/#article",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 2,
+      "sourcePublicationId": "77953543707",
+      "targetPublicationId": "79958759506"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.06.021",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/77956062230/#article",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 14,
+      "sourcePublicationId": "77956055710",
+      "targetPublicationId": "77956062230"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.06.021",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 6,
+      "sourcePublicationId": "77956055710",
+      "targetPublicationId": "79551687597"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.06.021",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/79958737074/#article",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 3,
+      "sourcePublicationId": "77956055710",
+      "targetPublicationId": "79958737074"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.06.021",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/79958759506/#article",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 2,
+      "sourcePublicationId": "77956055710",
+      "targetPublicationId": "79958759506"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.06.021",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2011.05.017",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 3,
+      "sourcePublicationId": "77956055710",
+      "targetPublicationId": "80052161958"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.06.021",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.020",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 6,
+      "sourcePublicationId": "77956055710",
+      "targetPublicationId": "84861578642"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.06.021",
+      "target": "https://doi.org/10.1016/j.apm.2011.11.082",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 4,
+      "sourcePublicationId": "77956055710",
+      "targetPublicationId": "84861882061"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.06.021",
+      "target": "https://doi.org/10.1016/j.applthermaleng.2014.05.059",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 4,
+      "sourcePublicationId": "77956055710",
+      "targetPublicationId": "84902357362"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/papers/77956062230/#article",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 3,
+      "sourcePublicationId": "77956062230",
+      "targetPublicationId": "79551687597"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/papers/77956062230/#article",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/79958759506/#article",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 2,
+      "sourcePublicationId": "77956062230",
+      "targetPublicationId": "79958759506"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/papers/77956062230/#article",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.020",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 2,
+      "sourcePublicationId": "77956062230",
+      "targetPublicationId": "84861578642"
+    },
+    {
+      "source": "https://doi.org/10.1063/1.3464941",
+      "target": "https://doi.org/10.1080/19942060.2009.11015291",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 2,
+      "sourcePublicationId": "78549241268",
+      "targetPublicationId": "85059959692"
+    },
+    {
+      "source": "https://doi.org/10.1063/1.3464861",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/78651456577/#article",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 6,
+      "sourcePublicationId": "78549254896",
+      "targetPublicationId": "78651456577"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.012",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 4,
+      "sourcePublicationId": "79551687152",
+      "targetPublicationId": "79551687597"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.012",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.009",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 17,
+      "sourcePublicationId": "79551687152",
+      "targetPublicationId": "84861571295"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/79958759506/#article",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 2,
+      "sourcePublicationId": "79551687597",
+      "targetPublicationId": "79958759506"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2011.05.017",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 3,
+      "sourcePublicationId": "79551687597",
+      "targetPublicationId": "80052161958"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.009",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 5,
+      "sourcePublicationId": "79551687597",
+      "targetPublicationId": "84861571295"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.020",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 3,
+      "sourcePublicationId": "79551687597",
+      "targetPublicationId": "84861578642"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/84879295444/#article",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 2,
+      "sourcePublicationId": "79551687597",
+      "targetPublicationId": "84879295444"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001",
+      "target": "https://doi.org/10.4028/www.scientific.net/amm.388.280",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 3,
+      "sourcePublicationId": "79551687597",
+      "targetPublicationId": "84884799215"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001",
+      "target": "https://doi.org/10.1016/j.applthermaleng.2014.05.059",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 4,
+      "sourcePublicationId": "79551687597",
+      "targetPublicationId": "84902357362"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2011.05.017",
+      "target": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.020",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 3,
+      "sourcePublicationId": "80052161958",
+      "targetPublicationId": "84861578642"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2011.05.017",
+      "target": "https://doi.org/10.1016/j.applthermaleng.2014.05.059",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 2,
+      "sourcePublicationId": "80052161958",
+      "targetPublicationId": "84902357362"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.009",
+      "target": "https://doi.org/10.1063/1.4704240",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 2,
+      "sourcePublicationId": "84861571295",
+      "targetPublicationId": "84874399244"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.020",
+      "target": "https://doi.org/10.1016/j.applthermaleng.2014.05.059",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 3,
+      "sourcePublicationId": "84861578642",
+      "targetPublicationId": "84902357362"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/papers/84879295444/#article",
+      "target": "https://doi.org/10.4028/www.scientific.net/amm.388.280",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 10,
+      "sourcePublicationId": "84879295444",
+      "targetPublicationId": "84884799215"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.applthermaleng.2014.05.059",
+      "target": "https://doi.org/10.1016/j.applthermaleng.2016.02.014",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 5,
+      "sourcePublicationId": "84902357362",
+      "targetPublicationId": "84960921677"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.applthermaleng.2014.05.059",
+      "target": "https://doi.org/10.1038/s41598-020-60683-2",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 2,
+      "sourcePublicationId": "84902357362",
+      "targetPublicationId": "85080839553"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.egypro.2014.06.099",
+      "target": "https://doi.org/10.1016/j.renene.2015.09.045",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 3,
+      "sourcePublicationId": "84905693180",
+      "targetPublicationId": "84942756725"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.egypro.2014.06.099",
+      "target": "https://doi.org/10.1016/j.oceaneng.2017.03.010",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 2,
+      "sourcePublicationId": "84905693180",
+      "targetPublicationId": "85015370407"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.renene.2015.09.045",
+      "target": "https://doi.org/10.1002/er.3583",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 6,
+      "sourcePublicationId": "84942756725",
+      "targetPublicationId": "84978901288"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.renene.2015.09.045",
+      "target": "https://doi.org/10.1016/j.oceaneng.2017.03.010",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 9,
+      "sourcePublicationId": "84942756725",
+      "targetPublicationId": "85015370407"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.applthermaleng.2016.02.014",
+      "target": "https://doi.org/10.1038/s41598-020-60683-2",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 2,
+      "sourcePublicationId": "84960921677",
+      "targetPublicationId": "85080839553"
+    },
+    {
+      "source": "https://doi.org/10.1002/er.3583",
+      "target": "https://doi.org/10.1016/j.oceaneng.2017.03.010",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 2,
+      "sourcePublicationId": "84978901288",
+      "targetPublicationId": "85015370407"
+    },
+    {
+      "source": "https://doi.org/10.1007/s11517-018-1926-9",
+      "target": "https://doi.org/10.1177/0271678x19854640",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 5,
+      "sourcePublicationId": "85058119744",
+      "targetPublicationId": "85068191487"
+    },
+    {
+      "source": "https://doi.org/10.1007/s11517-018-1926-9",
+      "target": "https://doi.org/10.1177/0954411920917531",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 2,
+      "sourcePublicationId": "85058119744",
+      "targetPublicationId": "85084996952"
+    },
+    {
+      "source": "https://doi.org/10.1007/s11517-018-1926-9",
+      "target": "https://doi.org/10.1007/s00348-020-02998-4",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 3,
+      "sourcePublicationId": "85058119744",
+      "targetPublicationId": "85087103579"
+    },
+    {
+      "source": "https://doi.org/10.1177/0271678x19854640",
+      "target": "https://doi.org/10.1177/0954411920917531",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 9,
+      "sourcePublicationId": "85068191487",
+      "targetPublicationId": "85084996952"
+    },
+    {
+      "source": "https://doi.org/10.1177/0271678x19854640",
+      "target": "https://doi.org/10.1007/s00348-020-02998-4",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 6,
+      "sourcePublicationId": "85068191487",
+      "targetPublicationId": "85087103579"
+    },
+    {
+      "source": "https://doi.org/10.1177/0271678x19854640",
+      "target": "https://doi.org/10.1038/s41598-020-72309-8",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 6,
+      "sourcePublicationId": "85068191487",
+      "targetPublicationId": "85091426040"
+    },
+    {
+      "source": "https://doi.org/10.1177/0271678x19854640",
+      "target": "https://doi.org/10.1038/s41598-022-16079-5",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 2,
+      "sourcePublicationId": "85068191487",
+      "targetPublicationId": "85135267892"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/papers/85084170689/#article",
+      "target": "https://doi.org/10.37934/arfmts.69.1.148162",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 18,
+      "sourcePublicationId": "85084170689",
+      "targetPublicationId": "85087088876"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/papers/85084170689/#article",
+      "target": "https://doi.org/10.1371/journal.pone.0245775",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 5,
+      "sourcePublicationId": "85084170689",
+      "targetPublicationId": "85100390540"
+    },
+    {
+      "source": "https://doi.org/10.1177/0954411920917531",
+      "target": "https://doi.org/10.1038/s41598-020-72309-8",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 2,
+      "sourcePublicationId": "85084996952",
+      "targetPublicationId": "85091426040"
+    },
+    {
+      "source": "https://doi.org/10.1007/s00348-020-02998-4",
+      "target": "https://doi.org/10.1038/s41598-020-72309-8",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 3,
+      "sourcePublicationId": "85087103579",
+      "targetPublicationId": "85091426040"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-020-72309-8",
+      "target": "https://doi.org/10.1038/s41598-022-16079-5",
+      "relation": "bibliographicCoupling",
+      "sharedReferenceStrings": 5,
+      "sourcePublicationId": "85091426040",
+      "targetPublicationId": "85135267892"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2009.06.013",
+      "target": "https://doi.org/10.1016/0045-7825(74)90029-2",
+      "relation": "referencesResolvedDOI",
+      "sourcePublicationId": "70249131753",
+      "verificationSource": "https://www.sciencedirect.com/science/article/pii/0045782574900292"
+    },
+    {
+      "source": "https://doi.org/10.1115/1.859544.paper78",
+      "target": "https://doi.org/10.1016/0045-7825(74)90029-2",
+      "relation": "referencesResolvedDOI",
+      "sourcePublicationId": "77953442048",
+      "verificationSource": "https://www.sciencedirect.com/science/article/pii/0045782574900292"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.008",
+      "target": "https://doi.org/10.1016/0045-7825(74)90029-2",
+      "relation": "referencesResolvedDOI",
+      "sourcePublicationId": "77953543707",
+      "verificationSource": "https://www.sciencedirect.com/science/article/pii/0045782574900292"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.06.021",
+      "target": "https://doi.org/10.1016/0045-7825(74)90029-2",
+      "relation": "referencesResolvedDOI",
+      "sourcePublicationId": "77956055710",
+      "verificationSource": "https://www.sciencedirect.com/science/article/pii/0045782574900292"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/papers/77956062230/#article",
+      "target": "https://doi.org/10.1016/0045-7825(74)90029-2",
+      "relation": "referencesResolvedDOI",
+      "sourcePublicationId": "77956062230",
+      "verificationSource": "https://www.sciencedirect.com/science/article/pii/0045782574900292"
+    },
+    {
+      "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001",
+      "target": "https://doi.org/10.1016/0045-7825(74)90029-2",
+      "relation": "referencesResolvedDOI",
+      "sourcePublicationId": "79551687597",
+      "verificationSource": "https://www.sciencedirect.com/science/article/pii/0045782574900292"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/research/papers/79958759506/#article",
+      "target": "https://doi.org/10.1016/0045-7825(74)90029-2",
+      "relation": "referencesResolvedDOI",
+      "sourcePublicationId": "79958759506",
+      "verificationSource": "https://www.sciencedirect.com/science/article/pii/0045782574900292"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-026-47474-x",
+      "target": "https://doi.org/10.1152/physrev.00047.2009",
+      "relation": "referencesResolvedDOI",
+      "sourcePublicationId": "105035817120",
+      "verificationSource": "https://journals.physiology.org/doi/10.1152/physrev.00047.2009"
+    },
+    {
+      "source": "https://doi.org/10.1007/s11517-018-1926-9",
+      "target": "https://doi.org/10.1152/physrev.00047.2009",
+      "relation": "referencesResolvedDOI",
+      "sourcePublicationId": "85058119744",
+      "verificationSource": "https://journals.physiology.org/doi/10.1152/physrev.00047.2009"
+    },
+    {
+      "source": "https://doi.org/10.1177/0271678x19854640",
+      "target": "https://doi.org/10.1152/physrev.00047.2009",
+      "relation": "referencesResolvedDOI",
+      "sourcePublicationId": "85068191487",
+      "verificationSource": "https://journals.physiology.org/doi/10.1152/physrev.00047.2009"
+    },
+    {
+      "source": "https://doi.org/10.1007/s00348-020-02998-4",
+      "target": "https://doi.org/10.1152/physrev.00047.2009",
+      "relation": "referencesResolvedDOI",
+      "sourcePublicationId": "85087103579",
+      "verificationSource": "https://journals.physiology.org/doi/10.1152/physrev.00047.2009"
+    },
+    {
+      "source": "https://doi.org/10.1038/s41598-020-72309-8",
+      "target": "https://doi.org/10.1152/physrev.00047.2009",
+      "relation": "referencesResolvedDOI",
+      "sourcePublicationId": "85091426040",
+      "verificationSource": "https://journals.physiology.org/doi/10.1152/physrev.00047.2009"
+    }
+  ]
+}

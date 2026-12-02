@@ -1,0 +1,1106 @@
+{
+  "source": "Crossref outgoing deposited references; not complete Scopus bibliographies",
+  "records": [
+    {
+      "id": "84874423888",
+      "doi": "10.1063/1.4704242",
+      "referenceCount": 0,
+      "error": null,
+      "references": []
+    },
+    {
+      "id": "105008214100",
+      "doi": "10.1016/j.medengphy.2025.104381",
+      "referenceCount": 33,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1098/rsif.2012.1031",
+          "title": "Experimental insights into flow impingement in cerebral aneurysm by stereoscopic particle image velocimetry: transition from a laminar regime",
+          "year": "2013",
+          "author": "Yagi",
+          "journal": null,
+          "assertedBy": "crossref"
+        }
+      ]
+    },
+    {
+      "id": "84884799215",
+      "doi": "10.4028/www.scientific.net/amm.388.280",
+      "referenceCount": 15,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1016/j.ijhydene.2006.07.008",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1115/power2006-88079",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.2514/6.2005-167",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.ijhydene.2005.05.013",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.ijhydene.2010.08.048",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s0017-9310(99)00066-6",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.icheatmasstransfer.2012.03.020",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.icheatmasstransfer.2010.12.001",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.apm.2011.11.082",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.icheatmasstransfer.2010.06.021",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1080/00102200600809092",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.combustflame.2006.03.009",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        }
+      ]
+    },
+    {
+      "id": "85125525290",
+      "doi": "10.1177/14644207221080115",
+      "referenceCount": 54,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1016/j.corsci.2017.10.026",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.2217/rme.10.60",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jbiomech.2012.06.020",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1115/1.4028986",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s0021-9290(01)00107-5",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3389/fbioe.2016.00087",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s10439-015-1378-4",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s8756-3282(97)00070-7",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.bone.2011.03.447",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1002/ar.1092190104",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/8756-3282(96)00028-2",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s0021-9290(99)00210-9",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s10439-008-9577-x",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1359/jbmr.1999.14.6.930",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.orthres.2004.04.002",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1089/wound.2012.0420",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1186/s40659-015-0053-4",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s11914-010-0015-2",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1096/fasebj.9.5.7896017",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s00223-010-9448-y",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1152/ajpendo.00501.2002",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1242/jcs.036293",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.bone.2010.09.138",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s0021-9290(01)00040-9",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s10439-015-1305-8",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s0021-9290(03)00125-8",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1002/ar.23796",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1115/1.1763177",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1243/pime_proc_1989_203_013_01",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1002/jcp.1040750206",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1089/tea.2007.0068",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1152/jappl.2001.90.5.1849",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.amepre.2008.09.036",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1089/jwh.2006.15.202",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.2106/00004623-199301000-00008",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.bone.2012.06.030",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.msec.2006.05.003",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s0021-9290(03)00246-x",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s10439-005-8960-0",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1115/1.1503374",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/0021-9290(94)90014-0",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s0142-9612(00)00280-5",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.medengphy.2012.08.011",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1080/01495739708936692",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.bone.2014.11.006",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.4248/br201304005",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1002/jbmr.2144",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/0021-9290(94)90054-x",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1115/1.1338122",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1093/ajcn/71.6.1384",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.jbiomech.2015.07.028",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/s10439-012-0714-1",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        }
+      ]
+    },
+    {
+      "id": "77953442048",
+      "doi": "10.1115/1.859544.paper78",
+      "referenceCount": 0,
+      "error": null,
+      "references": []
+    },
+    {
+      "id": "77953782048",
+      "doi": "10.3923/jas.2010.1476.1480",
+      "referenceCount": 26,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1098/rstl.1869.0017",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3923/jas.2010.203.208",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1142/s0217979206034789",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1142/s0217979207035911",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1142/s0217979208048619",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.3923/jas.2010.331.336",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/bf01329605",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1063/1.1710976",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1098/rsta.1893.0003",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/bf01456676",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.2514/3.10565",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1063/1.1941588",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.2514/6.2006-4411",
+          "title": "The direct simulation of detonations.",
+          "year": "2006",
+          "author": "O'Connor",
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.jcp.2004.03.015",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/978-0-8176-4573-1",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/978-3-642-56215-0_2",
+          "title": "Theory and Applications of Nonviscous Fluid Flows.",
+          "year": "2002",
+          "author": "Zeytounian",
+          "journal": null,
+          "assertedBy": "crossref"
+        }
+      ]
+    },
+    {
+      "id": "78549241268",
+      "doi": "10.1063/1.3464941",
+      "referenceCount": 0,
+      "error": null,
+      "references": []
+    },
+    {
+      "id": "85017518630",
+      "doi": "10.1177/1475090216632017",
+      "referenceCount": 44,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1016/j.apm.2012.10.053",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1061/(asce)0733-950x(2002)128:6(258)",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.oceaneng.2010.02.012",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.oceaneng.2012.06.011",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1115/1.3124127",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.coastaleng.2008.10.001",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.oceaneng.2004.10.025",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.apor.2013.03.005",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.oceaneng.2011.05.010",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.coastaleng.2010.05.008",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.advengsoft.2009.03.019",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.coastaleng.2008.06.005",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.coastaleng.2004.09.002",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/s0029-8018(02)00018-5",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/978-1-4939-0455-6",
+          "title": "Mathematical and numerical foundations of turbulence models and applications",
+          "year": "2014",
+          "author": "Rebollo TC",
+          "journal": null,
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0045-7825(74)90029-2",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/0045-7930(94)00032-t",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.2514/3.12149",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.2514/3.10242",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1017/s002211207800244x",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        }
+      ]
+    },
+    {
+      "id": "79551650496",
+      "doi": "10.1016/j.ijhydene.2010.11.001",
+      "referenceCount": 32,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1016/0920-5632(87)90031-4",
+          "title": "Renormalization group and local order in strong turbulence",
+          "year": "1987",
+          "author": "Yakhot",
+          "journal": "Nuclear Physics B (Proceedings Supplements)",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/bf01061452",
+          "title": "Renormalization group analysis of turbulence. I. Basic theory",
+          "year": "1986",
+          "author": "Yakhot",
+          "journal": "Journal of Scientific Computing",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1103/physrevlett.57.1722",
+          "title": "Renormalization-group analysis of turbulence",
+          "year": "1986",
+          "author": "Yakhot",
+          "journal": "Physical Review Letters",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/0045-7825(74)90029-2",
+          "title": "The numerical computation of turbulent flows",
+          "year": "1974",
+          "author": "Launder",
+          "journal": "Computer Methods in Applied Mechanics and Engineering",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.compfluid.2007.07.003",
+          "title": "Numerical simulation of three-dimensional turbulent separated and reattaching flows using a modified turbulence model",
+          "year": "2008",
+          "author": "Cheng",
+          "journal": "Computers and Fluids",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.icheatmasstransfer.2007.05.017",
+          "title": "CFD investigation of the flow and heat transfer characteristics in a tangential inlet cyclone",
+          "year": "2007",
+          "author": "Karagoz",
+          "journal": "International Communications in Heat and Mass Transfer",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/bf01060210",
+          "title": "The renormalization group, the e{open}-expansion and derivation of turbulence models",
+          "year": "1992",
+          "author": "Yakhot",
+          "journal": "Journal of Scientific Computing",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.icheatmasstransfer.2010.06.021",
+          "title": "Computations of shear driven vortex flow in a cylindrical cavity using a modified k–ɛ turbulence model",
+          "year": "2010",
+          "author": "Saqr",
+          "journal": "International Communications in Heat and Mass Transfer",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.ijheatmasstransfer.2009.05.031",
+          "title": "Numerical simulation of turbulent flow in a Ranque–Hilsch vortex tube",
+          "year": "2009",
+          "author": "Secchiaroli",
+          "journal": "International Journal of Heat and Mass Transfer",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1081/drt-120038737",
+          "title": "Simulation of a spray dryer fitted with a rotary disk atomizer using a three-dimensional computational fluid dynamic model",
+          "year": "2004",
+          "author": "Huang",
+          "journal": "Drying Technology",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.ijheatfluidflow.2006.04.005",
+          "title": "Three-dimensional turbulent swirling flow in a cylinder: experiments and computations",
+          "year": "2007",
+          "author": "Gupta",
+          "journal": "International Journal of Heat and Fluid Flow",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.mineng.2007.10.012",
+          "title": "Strongly swirling flows in a cylindrical separator",
+          "year": "2008",
+          "author": "Jawarneh",
+          "journal": "Minerals Engineering",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/s0169-5983(96)00045-7",
+          "title": "Renormalization group theory for turbulence: assessment of the Yakhot–Orszag–Smith theory",
+          "year": "1997",
+          "author": "Nagano",
+          "journal": "Fluid Dynamics Research",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1063/1.869156",
+          "title": "Renormalization group theory for turbulence: eddy-viscosity type model based on an iterative averaging method",
+          "year": "1997",
+          "author": "Nagano",
+          "journal": "Physics of Fluids",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1063/1.868131",
+          "title": "The renormalization group method in statistical hydrodynamics",
+          "year": "1994",
+          "author": "Eyink",
+          "journal": "Physics of Fluids",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1007/bf02040784",
+          "title": "On the Yakhot–Orszag theory of turbulence",
+          "year": "1995",
+          "author": "Teodorovich",
+          "journal": "Fluid Dynamics",
+          "assertedBy": "crossref"
+        },
+        {
+          "doi": "10.1016/j.fluiddyn.2003.08.001",
+          "title": "Cross-term and ɛ-expansion in RNG theory of turbulence",
+          "year": "2003",
+          "author": "Sukoriansky",
+          "journal": "Fluid Dynamics Research",
+          "assertedBy": "crossref"
+        }
+      ]
+    },
+    {
+      "id": "70449641178",
+      "doi": "10.1109/icsps.2009.191",
+      "referenceCount": 20,
+      "error": null,
+      "references": [
+        {
+          "doi": "10.1080/10407788608913495",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1002/jctb.758",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1002/aic.690450320",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/3-540-13319-4_16",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1098/rsta.1923.0008",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/j.euromechflu.2007.10.005",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1016/0168-9274(91)90103-7",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/978-1-4612-4300-7",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/978-3-642-81485-3_35",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        },
+        {
+          "doi": "10.1007/3-540-15989-4_84",
+          "title": null,
+          "year": null,
+          "author": null,
+          "journal": null,
+          "assertedBy": "publisher"
+        }
+      ]
+    }
+  ]
+}
