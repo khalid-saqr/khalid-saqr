@@ -25,5 +25,14 @@ def main():
     assert "delay=5000" in (ROOT/"assets/js/atlas.js").read_text()
     atlas=load("data/atlas-view.json")
     assert build(atlas)==atlas,"Atlas projection must be regenerated from the canonical graph"
+    citation=load("graph/citations.json")
+    sections=load("data/citation-sections.json")
+    ids={p["id"] for p in citation["publications"]}
+    assert set(sections)==ids=={p["id"] for p in atlas["papers"]}
+    assert all(e["sourcePublicationId"] in ids for e in citation["edges"])
+    assert all(e.get("targetPublicationId",e["sourcePublicationId"]) in ids for e in citation["edges"])
+    for pid,section in sections.items():
+        page=(ROOT/"research"/"papers"/pid/"index.html").read_text(encoding="utf-8")
+        assert section in page, "Missing or stale citation section "+pid
     print(f"Discovery verified: {len(pages)} HTML pages; {len(resources)} research resources; complete guide links.")
 if __name__=="__main__":main()
