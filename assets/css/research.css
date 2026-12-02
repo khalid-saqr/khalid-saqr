@@ -1,0 +1,20 @@
+/* Research catalogue: scoped to the new pages; inherits the biography's palette. */
+.research-catalogue .research-stats {display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin:20px 0}
+.research-catalogue .research-stat {border:1px solid var(--ink);padding:14px;background:var(--paper);min-width:0}
+.research-catalogue .research-stat strong {display:block;font-size:clamp(26px,4vw,40px);line-height:1.15;letter-spacing:-.04em}
+.research-catalogue .research-stat small {display:block;font-size:12px;line-height:1.5}
+.research-catalogue .research-controls {display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;padding:15px;border:1px solid var(--ink);margin:16px 0}
+.research-catalogue label {display:block;font-weight:700;font-size:13px}
+.research-catalogue input,.research-catalogue select {display:block;width:100%;min-width:0;padding:10px;border:1px solid var(--ink);background:var(--paper);color:var(--ink);font:inherit;font-size:14px;margin-top:5px}
+.research-catalogue .research-paper {padding:19px 0;border-top:1px solid #aaa;overflow-wrap:anywhere}
+.research-catalogue .research-paper h3 {margin:0 0 8px;font-size:1.12rem;line-height:1.35}
+.research-catalogue .research-meta {font-size:.83rem;color:var(--muted);margin:0 0 8px}
+.research-catalogue .research-paper details {margin:10px 0}
+.research-catalogue .research-paper summary {cursor:pointer;font-weight:700}
+.research-catalogue .research-paper a,.research-catalogue .research-directory a {text-decoration:underline;text-underline-offset:.15em}
+.research-catalogue .research-directory {display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.research-catalogue .research-directory article {border:1px solid #aaa;padding:12px;overflow-wrap:anywhere}
+.research-catalogue .research-bar {height:6px;background:#e0e0e0;margin-top:8px}
+.research-catalogue .research-bar span {display:block;height:100%;background:#1e405a}
+.research-catalogue [hidden] {display:none!important}
+@media(max-width:640px){.research-catalogue .research-controls {grid-template-columns:1fr}.research-catalogue .research-stats {grid-template-columns:repeat(2,minmax(0,1fr))}}

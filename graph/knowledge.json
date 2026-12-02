@@ -37,28 +37,22 @@
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Tupin, Simon"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57205018639"
         },
         {
-          "@type": "Person",
-          "name": "Rashad, Sherif"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57202963977"
         },
         {
-          "@type": "Person",
-          "name": "Endo, Toshiki"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7403996842"
         },
         {
-          "@type": "Person",
-          "name": "Niizuma, Kuniyasu"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23009137100"
         },
         {
-          "@type": "Person",
-          "name": "Tominaga, Teiji"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7201672189"
         },
         {
-          "@type": "Person",
-          "name": "Ohta, Makoto"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7402945266"
         }
       ],
       "about": [
@@ -73,7 +67,8 @@
       "isPartOf": {
         "@type": "Periodical",
         "name": "Scientific Reports"
-      }
+      },
+      "url": "https://doi.org/10.1038/s41598-020-72309-8"
     },
     {
       "@type": "ScholarlyArticle",
@@ -84,15 +79,20 @@
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Zidane, Iham F."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56337938000"
         }
       ],
       "about": [
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/blood-flow-turbulence/#concept"
         }
-      ]
+      ],
+      "datePublished": "2022",
+      "url": "https://doi.org/10.1038/s41598-022-16079-5",
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Scientific Reports"
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -107,7 +107,13 @@
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/womersley-flow/#concept"
         }
-      ]
+      ],
+      "datePublished": "2026",
+      "url": "https://doi.org/10.1038/s41598-026-47474-x",
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Scientific Reports"
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -130,7 +136,8 @@
       "isPartOf": {
         "@type": "Periodical",
         "name": "Physics of Fluids"
-      }
+      },
+      "url": "https://doi.org/10.1063/5.0319995"
     },
     {
       "@type": "Book",
@@ -646,28 +653,22 @@
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Rashad, Sherif"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57202963977"
         },
         {
-          "@type": "Person",
-          "name": "Tupin, Simon"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57205018639"
         },
         {
-          "@type": "Person",
-          "name": "Niizuma, Kuniyasu"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23009137100"
         },
         {
-          "@type": "Person",
-          "name": "Hassan, Tamer"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7101624644"
         },
         {
-          "@type": "Person",
-          "name": "Tominaga, Teiji"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7201672189"
         },
         {
-          "@type": "Person",
-          "name": "Ohta, Makoto"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7402945266"
         }
       ],
       "isPartOf": {
@@ -678,7 +679,8 @@
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/intracranial-aneurysm-cfd/#concept"
         }
-      ]
+      ],
+      "url": "https://doi.org/10.1177/0271678x19854640"
     },
     {
       "@type": "ScholarlyArticle",
@@ -687,15 +689,13 @@
       "datePublished": "2020",
       "author": [
         {
-          "@type": "Person",
-          "name": "Tupin, Simon"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57205018639"
         },
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Ohta, Makoto"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7402945266"
         }
       ],
       "isPartOf": {
@@ -706,7 +706,8 @@
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/intracranial-aneurysm-cfd/#concept"
         }
-      ]
+      ],
+      "url": "https://doi.org/10.1007/s00348-020-02998-4"
     },
     {
       "@type": "DefinedTerm",
@@ -722,19 +723,16 @@
       "datePublished": "2017",
       "author": [
         {
-          "@type": "Person",
-          "name": "Shehata, Ahmed S."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56315620500"
         },
         {
-          "@type": "Person",
-          "name": "Xiao, Qing"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7102049849"
         },
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Alexander, Day"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57190274917"
         }
       ],
       "isPartOf": {
@@ -745,7 +743,8 @@
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/wells-turbine-wave-energy/#concept"
         }
-      ]
+      ],
+      "url": "https://doi.org/10.1002/er.3583"
     },
     {
       "@type": "ScholarlyArticle",
@@ -754,23 +753,19 @@
       "datePublished": "2016",
       "author": [
         {
-          "@type": "Person",
-          "name": "Shehata, Ahmed S."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56315620500"
         },
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Xiao, Qing"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7102049849"
         },
         {
-          "@type": "Person",
-          "name": "Shehadeh, Mohamed F."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-14040997700"
         },
         {
-          "@type": "Person",
-          "name": "Day, Alexander"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7203004266"
         }
       ],
       "isPartOf": {
@@ -781,7 +776,8 @@
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/wells-turbine-wave-energy/#concept"
         }
-      ]
+      ],
+      "url": "https://doi.org/10.1016/j.renene.2015.09.045"
     },
     {
       "@type": "ScholarlyArticle",
@@ -790,23 +786,19 @@
       "datePublished": "2017",
       "author": [
         {
-          "@type": "Person",
-          "name": "Shehata, Ahmed S."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56315620500"
         },
         {
-          "@type": "Person",
-          "name": "Xiao, Qing"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7102049849"
         },
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Naguib, Ahmed"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-16203427200"
         },
         {
-          "@type": "Person",
-          "name": "Alexander, Day"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57190274917"
         }
       ],
       "isPartOf": {
@@ -817,7 +809,8 @@
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/wells-turbine-wave-energy/#concept"
         }
-      ]
+      ],
+      "url": "https://doi.org/10.1016/j.oceaneng.2017.03.010"
     },
     {
       "@type": "DefinedTerm",
@@ -833,19 +826,16 @@
       "datePublished": "2018",
       "author": [
         {
-          "@type": "Person",
-          "name": "Abuelnuor, Abuelnuor A. A."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55431247500"
         },
         {
-          "@type": "Person",
-          "name": "Omara, Adil A. M."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57193787624"
         },
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Elhag, Ibrahim H. I."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57200387797"
         }
       ],
       "isPartOf": {
@@ -856,7 +846,8 @@
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/phase-change-materials-buildings/#concept"
         }
-      ]
+      ],
+      "url": "https://doi.org/10.1002/er.4000"
     },
     {
       "@type": "DefinedTerm",
@@ -875,12 +866,10 @@
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Mansour, M.K."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23566346000"
         },
         {
-          "@type": "Person",
-          "name": "Musa, M.N."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23051899700"
         }
       ],
       "isPartOf": {
@@ -891,7 +880,8 @@
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/thermoelectric-waste-heat-recovery/#concept"
         }
-      ]
+      ],
+      "url": "https://doi.org/10.1007/s12239-008-0020-y"
     },
     {
       "@type": "DefinedTerm",
@@ -918,7 +908,8 @@
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/nonlinear-pulsatile-flow/#concept"
         }
-      ]
+      ],
+      "url": "https://doi.org/10.1088/1873-7005/ae7abc"
     },
     {
       "@type": "ScholarlyArticle",
@@ -927,41 +918,35 @@
       "datePublished": "2025",
       "author": [
         {
-          "@type": "Person",
-          "name": "Yamaguchi, Ryuhei"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7202776318"
         },
         {
-          "@type": "Person",
-          "name": "Albadawi, Muhamed"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57222074366"
         },
         {
-          "@type": "Person",
-          "name": "Shafii, Nadia Shaira"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56431100600"
         },
         {
-          "@type": "Person",
-          "name": "Saito, Atsushi"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55373086800"
         },
         {
-          "@type": "Person",
-          "name": "Nakata, Toshiyuki"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-37009357700"
         },
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Anzai, Hitomi"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-54386487700"
         },
         {
-          "@type": "Person",
-          "name": "Ohta, Makoto"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7402945266"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "Medical Engineering and Physics"
-      }
+      },
+      "url": "https://doi.org/10.1016/j.medengphy.2025.104381"
     },
     {
       "@type": "ScholarlyArticle",
@@ -970,12 +955,10 @@
       "datePublished": "2025",
       "author": [
         {
-          "@type": "Person",
-          "name": "Elyamany, Nashwa"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57194688719"
         },
         {
-          "@type": "Person",
-          "name": "Abbas, Noorhan"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57198787319"
         },
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
@@ -984,7 +967,8 @@
       "isPartOf": {
         "@type": "Periodical",
         "name": "International Journal for the Semiotics of Law"
-      }
+      },
+      "url": "https://doi.org/10.1007/s11196-025-10300-0"
     },
     {
       "@type": "ScholarlyArticle",
@@ -993,37 +977,32 @@
       "datePublished": "2022",
       "author": [
         {
-          "@type": "Person",
-          "name": "Yamaguchi, Ryuhei"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7202776318"
         },
         {
-          "@type": "Person",
-          "name": "Tanaka, Gaku"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7102704479"
         },
         {
-          "@type": "Person",
-          "name": "Shafii, Nadia Shaira"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56431100600"
         },
         {
-          "@type": "Person",
-          "name": "Osman, Kahar"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-24399279200"
         },
         {
-          "@type": "Person",
-          "name": "Shimizu, Yasutomo"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-59856688800"
         },
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Ohta, Makoto"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7402945266"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "Journal of Applied Physics"
-      }
+      },
+      "url": "https://doi.org/10.1063/5.0085417"
     },
     {
       "@type": "ScholarlyArticle",
@@ -1032,57 +1011,47 @@
       "datePublished": "2022",
       "author": [
         {
-          "@type": "Person",
-          "name": "Rabiatul, A.A.R."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55982313800"
         },
         {
-          "@type": "Person",
-          "name": "Rianti, Devi"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57194101434"
         },
         {
-          "@type": "Person",
-          "name": "Fatihhi, S.J."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55898723100"
         },
         {
-          "@type": "Person",
-          "name": "Md Saad, Amir Putra"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56056464600"
         },
         {
-          "@type": "Person",
-          "name": "Zakaria, Zulfadzli"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57221939590"
         },
         {
-          "@type": "Person",
-          "name": "Yuliati, Anita"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-43462222100"
         },
         {
-          "@type": "Person",
-          "name": "Harun, M.N."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55536552800"
         },
         {
-          "@type": "Person",
-          "name": "Kadir, M.R.A."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23481432500"
         },
         {
-          "@type": "Person",
-          "name": "Öchsner, Andreas"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57226458458"
         },
         {
-          "@type": "Person",
-          "name": "Kamarul, Tunku"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-24172753400"
         },
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Syahrom, Ardiyansyah"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36454234600"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "Proceedings of the Institution of Mechanical Engineers, Part L: Journal of Materials: Design and Applications"
-      }
+      },
+      "url": "https://doi.org/10.1177/14644207221080115"
     },
     {
       "@type": "ScholarlyArticle",
@@ -1094,34 +1063,29 @@
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Kano, Kiyomitsu"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57219539495"
         },
         {
-          "@type": "Person",
-          "name": "Rashad, Sherif"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57202963977"
         },
         {
-          "@type": "Person",
-          "name": "Niizuma, Kuniyasu"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23009137100"
         },
         {
-          "@type": "Person",
-          "name": "Kaku, Yasuhiko"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-58787931800"
         },
         {
-          "@type": "Person",
-          "name": "Iwama, Toru"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55699971900"
         },
         {
-          "@type": "Person",
-          "name": "Tominaga, Teiji"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7201672189"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "AIP Advances"
-      }
+      },
+      "url": "https://doi.org/10.1063/5.0076271"
     },
     {
       "@type": "ScholarlyArticle",
@@ -1130,12 +1094,10 @@
       "datePublished": "2021",
       "author": [
         {
-          "@type": "Person",
-          "name": "Mahrous, Samar A."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56690022600"
         },
         {
-          "@type": "Person",
-          "name": "Che Sidik, Nor Azwadi"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57204852231"
         },
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
@@ -1144,7 +1106,8 @@
       "isPartOf": {
         "@type": "Periodical",
         "name": "PLoS ONE"
-      }
+      },
+      "url": "https://doi.org/10.1371/journal.pone.0245775"
     },
     {
       "@type": "ScholarlyArticle",
@@ -1153,29 +1116,26 @@
       "datePublished": "2020",
       "author": [
         {
-          "@type": "Person",
-          "name": "Rashad, Sherif"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57202963977"
         },
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Fujimura, Miki"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7201574848"
         },
         {
-          "@type": "Person",
-          "name": "Niizuma, Kuniyasu"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23009137100"
         },
         {
-          "@type": "Person",
-          "name": "Tominaga, Teiji"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7201672189"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "Scientific Reports"
-      }
+      },
+      "url": "https://doi.org/10.1038/s41598-020-62862-7"
     },
     {
       "@type": "ScholarlyArticle",
@@ -1190,7 +1150,8 @@
       "isPartOf": {
         "@type": "Periodical",
         "name": "Proceedings of the Institution of Mechanical Engineers, Part H: Journal of Engineering in Medicine"
-      }
+      },
+      "url": "https://doi.org/10.1177/0954411920917531"
     },
     {
       "@type": "ScholarlyArticle",
@@ -1199,37 +1160,32 @@
       "datePublished": "2020",
       "author": [
         {
-          "@type": "Person",
-          "name": "Rashad, Sherif"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57202963977"
         },
         {
-          "@type": "Person",
-          "name": "Han, Xiaobo"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57202499974"
         },
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Tupin, Simon"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57205018639"
         },
         {
-          "@type": "Person",
-          "name": "Ohta, Makoto"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7402945266"
         },
         {
-          "@type": "Person",
-          "name": "Niizuma, Kuniyasu"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23009137100"
         },
         {
-          "@type": "Person",
-          "name": "Tominaga, Teiji"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7201672189"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "Journal of Cellular Physiology"
-      }
+      },
+      "url": "https://doi.org/10.1002/jcp.29436"
     },
     {
       "@type": "ScholarlyArticle",
@@ -1238,30 +1194,26 @@
       "datePublished": "2020",
       "author": [
         {
-          "@type": "Person",
-          "name": "Abuelnuor, Abuelnuor A. A."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55431247500"
         },
         {
-          "@type": "Person",
-          "name": "Ahmed, Khadir"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57217512466"
         },
         {
-          "@type": "Person",
-          "name": "Saqr, Khaled M."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Nogoud, Yasser A. M."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57189094847"
         },
         {
-          "@type": "Person",
-          "name": "Babiker, Mohammed E. A. M."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57211664890"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "Environmental Progress and Sustainable Energy"
-      }
+      },
+      "url": "https://doi.org/10.1002/ep.13362"
     },
     {
       "@type": "ScholarlyArticle",
@@ -1270,12 +1222,10 @@
       "datePublished": "2020",
       "author": [
         {
-          "@type": "Person",
-          "name": "Mahrous, Samar Ahmed"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56690022600"
         },
         {
-          "@type": "Person",
-          "name": "Sidik, Nor Azwadi Che"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57204852231"
         },
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
@@ -1284,7 +1234,8 @@
       "isPartOf": {
         "@type": "Periodical",
         "name": "Journal of Advanced Research in Fluid Mechanics and Thermal Sciences"
-      }
+      },
+      "url": "https://doi.org/10.37934/arfmts.69.1.148162"
     },
     {
       "@type": "ScholarlyArticle",
@@ -1293,24 +1244,19 @@
       "datePublished": "2020",
       "author": [
         {
-          "@type": "Person",
-          "name": "Zidane, Iham F."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56337938000"
         },
         {
-          "@type": "Person",
-          "name": "Swadener, Greg"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57219708524"
         },
         {
-          "@type": "Person",
-          "name": "Ma, Xianghong"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7404549838"
         },
         {
-          "@type": "Person",
-          "name": "Shehadeh, Mohamed F."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-14040997700"
         },
         {
-          "@type": "Person",
-          "name": "Salem, Mahmoud H."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55486842600"
         },
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
@@ -1319,7 +1265,8 @@
       "isPartOf": {
         "@type": "Periodical",
         "name": "Journal of Renewable and Sustainable Energy"
-      }
+      },
+      "url": "https://doi.org/10.1063/5.0012272"
     },
     {
       "@type": "ScholarlyArticle",
@@ -1328,29 +1275,26 @@
       "datePublished": "2020",
       "author": [
         {
-          "@type": "Person",
-          "name": "Rashad, Sherif"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57202963977"
         },
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Fujimura, Miki"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7201574848"
         },
         {
-          "@type": "Person",
-          "name": "Niizuma, Kuniyasu"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23009137100"
         },
         {
-          "@type": "Person",
-          "name": "Tominaga, Teiji"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7201672189"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "Scientific Reports"
-      }
+      },
+      "url": "https://doi.org/10.1038/s41598-020-60683-2"
     },
     {
       "@type": "ScholarlyArticle",
@@ -1362,26 +1306,23 @@
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Mansour, Ossama"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57220957071"
         },
         {
-          "@type": "Person",
-          "name": "Tupin, Simon"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57205018639"
         },
         {
-          "@type": "Person",
-          "name": "Hassan, Tamer"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7101624644"
         },
         {
-          "@type": "Person",
-          "name": "Ohta, Makoto"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7402945266"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "Medical and Biological Engineering and Computing"
-      }
+      },
+      "url": "https://doi.org/10.1007/s11517-018-1926-9"
     },
     {
       "@type": "ScholarlyArticle",
@@ -1396,7 +1337,8 @@
       "isPartOf": {
         "@type": "Periodical",
         "name": "Computers in Biology and Medicine"
-      }
+      },
+      "url": "https://doi.org/10.1016/j.compbiomed.2019.01.012"
     },
     {
       "@type": "ScholarlyArticle",
@@ -1405,25 +1347,23 @@
       "datePublished": "2018",
       "author": [
         {
-          "@type": "Person",
-          "name": "Khalil, Hesham M."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57201086832"
         },
         {
-          "@type": "Person",
-          "name": "Eldrainy, Yehia A."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-33167548800"
         },
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Abdelghaffar, Walid A."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-6507564711"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "Acta Astronautica"
-      }
+      },
+      "url": "https://doi.org/10.1016/j.actaastro.2018.07.054"
     },
     {
       "@type": "ScholarlyArticle",
@@ -1432,29 +1372,26 @@
       "datePublished": "2017",
       "author": [
         {
-          "@type": "Person",
-          "name": "Zidane, Iham F."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56337938000"
         },
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Swadener, Greg"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57219708524"
         },
         {
-          "@type": "Person",
-          "name": "Ma, Xianghong"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7404549838"
         },
         {
-          "@type": "Person",
-          "name": "Shehadeh, Mohamed F."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-14040997700"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "Jurnal Teknologi"
-      }
+      },
+      "url": "https://doi.org/10.11113/jt.v79.11877"
     },
     {
       "@type": "ScholarlyArticle",
@@ -1463,33 +1400,29 @@
       "datePublished": "2017",
       "author": [
         {
-          "@type": "Person",
-          "name": "Abuelnuor, A.A.A."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55431247500"
         },
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Mohieldein, Siddig Abuelgasim Abbas"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57194275934"
         },
         {
-          "@type": "Person",
-          "name": "Dafallah, Khalid Ahmed"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57194287740"
         },
         {
-          "@type": "Person",
-          "name": "Abdullah, Mohammednour M."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57194268194"
         },
         {
-          "@type": "Person",
-          "name": "Nogoud, Yasser Abdullah Mahjoub"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57189094847"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "Renewable and Sustainable Energy Reviews"
-      }
+      },
+      "url": "https://doi.org/10.1016/j.rser.2017.05.077"
     },
     {
       "@type": "ScholarlyArticle",
@@ -1498,12 +1431,10 @@
       "datePublished": "2017",
       "author": [
         {
-          "@type": "Person",
-          "name": "Abo Elazm, Mohamed M."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-60935768000"
         },
         {
-          "@type": "Person",
-          "name": "Shehata, Ali I."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56592154500"
         },
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
@@ -1512,7 +1443,8 @@
       "isPartOf": {
         "@type": "Periodical",
         "name": "Thermal Science"
-      }
+      },
+      "url": "https://doi.org/10.2298/tsci150309126a"
     },
     {
       "@type": "ScholarlyArticle",
@@ -1521,25 +1453,23 @@
       "datePublished": "2017",
       "author": [
         {
-          "@type": "Person",
-          "name": "Saber, Mohamed"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-58256700800"
         },
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Hassan, Amr A."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36518786700"
         },
         {
-          "@type": "Person",
-          "name": "Kotb, Mohamed A."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7102861680"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "Proceedings of the Institution of Mechanical Engineers Part M: Journal of Engineering for the Maritime Environment"
-      }
+      },
+      "url": "https://doi.org/10.1177/1475090216632017"
     },
     {
       "@type": "ScholarlyArticle",
@@ -1548,37 +1478,32 @@
       "datePublished": "2017",
       "author": [
         {
-          "@type": "Person",
-          "name": "Dajani, S."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57195682889"
         },
         {
-          "@type": "Person",
-          "name": "Shehadeh, M."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-14040997700"
         },
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Elbatran, A.H."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56287194000"
         },
         {
-          "@type": "Person",
-          "name": "Hart, N."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57195676446"
         },
         {
-          "@type": "Person",
-          "name": "Soliman, A."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55840466300"
         },
         {
-          "@type": "Person",
-          "name": "Cheshire, D."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57212745094"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "Energy Procedia"
-      }
+      },
+      "url": "https://doi.org/10.1016/j.egypro.2017.07.143"
     },
     {
       "@type": "ScholarlyArticle",
@@ -1587,25 +1512,23 @@
       "datePublished": "2017",
       "author": [
         {
-          "@type": "Person",
-          "name": "AbdelMigid, Tamer A."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57191521259"
         },
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Kotb, Mohamed A."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7102861680"
         },
         {
-          "@type": "Person",
-          "name": "Aboelfarag, Ahmed A."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55647527200"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "Alexandria Engineering Journal"
-      }
+      },
+      "url": "https://doi.org/10.1016/j.aej.2016.09.013"
     },
     {
       "@type": "ScholarlyArticle",
@@ -1614,25 +1537,23 @@
       "datePublished": "2016",
       "author": [
         {
-          "@type": "Person",
-          "name": "Abdelmigid, Tamer A."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57191521259"
         },
         {
-          "@type": "Person",
-          "name": "Abouelfarag, Ahmed A."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-60627050600"
         },
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Kotb, Mohamed A."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7102861680"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "26th International Conference on Computer Theory and Applications, ICCTA 2016 - Proceedings"
-      }
+      },
+      "url": "https://doi.org/10.1109/iccta40200.2016.9512940"
     },
     {
       "@type": "ScholarlyArticle",
@@ -1644,22 +1565,20 @@
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Shehata, Ali I."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56592154500"
         },
         {
-          "@type": "Person",
-          "name": "Taha, Ahmed A."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57169801400"
         },
         {
-          "@type": "Person",
-          "name": "Abo Elazm, Mohamed M."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-60935768000"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "Applied Thermal Engineering"
-      }
+      },
+      "url": "https://doi.org/10.1016/j.applthermaleng.2016.02.014"
     },
     {
       "@type": "ScholarlyArticle",
@@ -1668,29 +1587,26 @@
       "datePublished": "2016",
       "author": [
         {
-          "@type": "Person",
-          "name": "Zidane, Iham F."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56337938000"
         },
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Swadener, Greg"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57219708524"
         },
         {
-          "@type": "Person",
-          "name": "Ma, Xianghong"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7404549838"
         },
         {
-          "@type": "Person",
-          "name": "Shehadeh, Mohamed F."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-14040997700"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "International Journal of Energy Research"
-      }
+      },
+      "url": "https://doi.org/10.1002/er.3580"
     },
     {
       "@type": "ScholarlyArticle",
@@ -1699,24 +1615,19 @@
       "datePublished": "2016",
       "author": [
         {
-          "@type": "Person",
-          "name": "Hassan, Gasser E."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-34871963900"
         },
         {
-          "@type": "Person",
-          "name": "Salah, Alaa H."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57190192996"
         },
         {
-          "@type": "Person",
-          "name": "Fath, Hassan"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7004187101"
         },
         {
-          "@type": "Person",
-          "name": "Elhelw, Mohamed"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56938537400"
         },
         {
-          "@type": "Person",
-          "name": "Hassan, Amany"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36239764200"
         },
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
@@ -1725,7 +1636,8 @@
       "isPartOf": {
         "@type": "Periodical",
         "name": "Solar Energy"
-      }
+      },
+      "url": "https://doi.org/10.1016/j.solener.2016.07.017"
     },
     {
       "@type": "ScholarlyArticle",
@@ -1734,16 +1646,13 @@
       "datePublished": "2014",
       "author": [
         {
-          "@type": "Person",
-          "name": "Yazid, Afiq Witri Muhammad"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56755896900"
         },
         {
-          "@type": "Person",
-          "name": "Sidik, nor Azwadi Che"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57204852231"
         },
         {
-          "@type": "Person",
-          "name": "Salim, Salim Mohamed"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57081892600"
         },
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
@@ -1752,7 +1661,8 @@
       "isPartOf": {
         "@type": "Periodical",
         "name": "SIMULATION"
-      }
+      },
+      "url": "https://doi.org/10.1177/0037549714528046"
     },
     {
       "@type": "ScholarlyArticle",
@@ -1761,37 +1671,32 @@
       "datePublished": "2014",
       "author": [
         {
-          "@type": "Person",
-          "name": "Abuelnuor, A.A.A."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55431247500"
         },
         {
-          "@type": "Person",
-          "name": "Wahid, M.A."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
         },
         {
-          "@type": "Person",
-          "name": "Hosseini, Seyed Ehsan"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55326215600"
         },
         {
-          "@type": "Person",
-          "name": "Saat, A."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36894968400"
         },
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Sait, Hani H."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-24554608200"
         },
         {
-          "@type": "Person",
-          "name": "Osman, M."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-54994140700"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "Renewable and Sustainable Energy Reviews"
-      }
+      },
+      "url": "https://doi.org/10.1016/j.rser.2014.01.079"
     },
     {
       "@type": "ScholarlyArticle",
@@ -1803,14 +1708,14 @@
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Wahid, Mazlan A."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "Applied Thermal Engineering"
-      }
+      },
+      "url": "https://doi.org/10.1016/j.applthermaleng.2014.05.059"
     },
     {
       "@type": "ScholarlyArticle",
@@ -1819,29 +1724,26 @@
       "datePublished": "2014",
       "author": [
         {
-          "@type": "Person",
-          "name": "Shehata, Ahmed S."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56315620500"
         },
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Shehadeh, Mohamed"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-14040997700"
         },
         {
-          "@type": "Person",
-          "name": "Xiao, Q."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7102049849"
         },
         {
-          "@type": "Person",
-          "name": "Day, A.H."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7203004266"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "Energy Procedia"
-      }
+      },
+      "url": "https://doi.org/10.1016/j.egypro.2014.06.099"
     },
     {
       "@type": "ScholarlyArticle",
@@ -1850,25 +1752,23 @@
       "datePublished": "2014",
       "author": [
         {
-          "@type": "Person",
-          "name": "Shehadeh, Mohamed"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-14040997700"
         },
         {
-          "@type": "Person",
-          "name": "Anany, Mohammed"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36695988700"
         },
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Hassan, Ibrahim"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-58581659200"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "International Journal of Mechanical and Materials Engineering"
-      }
+      },
+      "url": "https://doi.org/10.1186/s40712-014-0022-7"
     },
     {
       "@type": "ScholarlyArticle",
@@ -1877,21 +1777,20 @@
       "datePublished": "2014",
       "author": [
         {
-          "@type": "Person",
-          "name": "El-Maghlany, Wael M."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35242558700"
         },
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Teamah, Mohamed A."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-6505937039"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "Energy Conversion and Management"
-      }
+      },
+      "url": "https://doi.org/10.1016/j.enconman.2014.05.093"
     },
     {
       "@type": "ScholarlyArticle",
@@ -1903,14 +1802,14 @@
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Wahid, Mazlan A."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "Applied Mechanics and Materials"
-      }
+      },
+      "url": "https://doi.org/10.4028/www.scientific.net/amm.388.280"
     },
     {
       "@type": "ScholarlyArticle",
@@ -1919,16 +1818,13 @@
       "datePublished": "2012",
       "author": [
         {
-          "@type": "Person",
-          "name": "Rohani, Behzad"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57193117384"
         },
         {
-          "@type": "Person",
-          "name": "Wahid, M.A."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
         },
         {
-          "@type": "Person",
-          "name": "Sies, Mohsin Mohd"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36149613900"
         },
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
@@ -1937,7 +1833,8 @@
       "isPartOf": {
         "@type": "Periodical",
         "name": "AIP Conference Proceedings"
-      }
+      },
+      "url": "https://doi.org/10.1063/1.4704240"
     },
     {
       "@type": "ScholarlyArticle",
@@ -1949,22 +1846,20 @@
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Kassem, Hassan I."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36468402300"
         },
         {
-          "@type": "Person",
-          "name": "Aly, Hossam S."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35070986600"
         },
         {
-          "@type": "Person",
-          "name": "Wahid, Mazlan A."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "Applied Mathematical Modelling"
-      }
+      },
+      "url": "https://doi.org/10.1016/j.apm.2011.11.082"
     },
     {
       "@type": "ScholarlyArticle",
@@ -1973,12 +1868,10 @@
       "datePublished": "2012",
       "author": [
         {
-          "@type": "Person",
-          "name": "Wahid, Mazlan Abdul"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
         },
         {
-          "@type": "Person",
-          "name": "Faiz, M. Z. Ahmad"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57213688390"
         },
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
@@ -1987,7 +1880,8 @@
       "isPartOf": {
         "@type": "Periodical",
         "name": "AIP Conference Proceedings"
-      }
+      },
+      "url": "https://doi.org/10.1063/1.4704344"
     },
     {
       "@type": "ScholarlyArticle",
@@ -1996,8 +1890,7 @@
       "datePublished": "2012",
       "author": [
         {
-          "@type": "Person",
-          "name": "Rohani, Behzad"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57193117384"
         },
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
@@ -2006,7 +1899,8 @@
       "isPartOf": {
         "@type": "Periodical",
         "name": "International Communications in Heat and Mass Transfer"
-      }
+      },
+      "url": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.020"
     },
     {
       "@type": "ScholarlyArticle",
@@ -2018,18 +1912,17 @@
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Wahid, M.A."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
         },
         {
-          "@type": "Person",
-          "name": "Sies, Mohsin M."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36149613900"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "AIP Conference Proceedings"
-      }
+      },
+      "url": "https://doi.org/10.1063/1.4704242"
     },
     {
       "@type": "ScholarlyArticle",
@@ -2038,25 +1931,23 @@
       "datePublished": "2012",
       "author": [
         {
-          "@type": "Person",
-          "name": "Kassem, Hassan I."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36468402300"
         },
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Sies, Mohsin M."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36149613900"
         },
         {
-          "@type": "Person",
-          "name": "Wahid, Mazlan Abdul"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "International Communications in Heat and Mass Transfer"
-      }
+      },
+      "url": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.009"
     },
     {
       "@type": "ScholarlyArticle",
@@ -2068,14 +1959,14 @@
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Musa, Md. Nor"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23051899700"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "Energy Policy"
-      }
+      },
+      "url": "https://doi.org/10.1016/j.enpol.2011.03.034"
     },
     {
       "@type": "ScholarlyArticle",
@@ -2090,7 +1981,8 @@
       "isPartOf": {
         "@type": "Periodical",
         "name": "International Journal of Hydrogen Energy"
-      }
+      },
+      "url": "https://doi.org/10.1016/j.ijhydene.2010.11.001"
     },
     {
       "@type": "ScholarlyArticle",
@@ -2105,7 +1997,8 @@
       "isPartOf": {
         "@type": "Periodical",
         "name": "Acta Neurochirurgica"
-      }
+      },
+      "url": "https://doi.org/10.1007/s00701-010-0886-0"
     },
     {
       "@type": "ScholarlyArticle",
@@ -2117,22 +2010,20 @@
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Aly, Hossam S."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35070986600"
         },
         {
-          "@type": "Person",
-          "name": "Sies, Mohsin M."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36149613900"
         },
         {
-          "@type": "Person",
-          "name": "Wahid, Mazlan A."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "International Communications in Heat and Mass Transfer"
-      }
+      },
+      "url": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001"
     },
     {
       "@type": "ScholarlyArticle",
@@ -2141,29 +2032,26 @@
       "datePublished": "2011",
       "author": [
         {
-          "@type": "Person",
-          "name": "Kassem, Hassan I."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36468402300"
         },
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Aly, Hossam. S."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35070986600"
         },
         {
-          "@type": "Person",
-          "name": "Sies, Mohsin M."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36149613900"
         },
         {
-          "@type": "Person",
-          "name": "Wahid, Mazlan Abdul"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "International Communications in Heat and Mass Transfer"
-      }
+      },
+      "url": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.012"
     },
     {
       "@type": "ScholarlyArticle",
@@ -2172,29 +2060,26 @@
       "datePublished": "2011",
       "author": [
         {
-          "@type": "Person",
-          "name": "Eldrainy, Yehia A."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-33167548800"
         },
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Aly, Hossam S."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35070986600"
         },
         {
-          "@type": "Person",
-          "name": "Lazim, Tholudin Mat"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35174602400"
         },
         {
-          "@type": "Person",
-          "name": "Jaafar, Mohammad Nazri Mohd"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56500762400"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "International Communications in Heat and Mass Transfer"
-      }
+      },
+      "url": "https://doi.org/10.1016/j.icheatmasstransfer.2011.05.017"
     },
     {
       "@type": "ScholarlyArticle",
@@ -2203,29 +2088,26 @@
       "datePublished": "2010",
       "author": [
         {
-          "@type": "Person",
-          "name": "Aly, Hossam S."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35070986600"
         },
         {
-          "@type": "Person",
-          "name": "Eldrainy, Yehia A."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-33167548800"
         },
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Lazim, Tholudin M."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35174602400"
         },
         {
-          "@type": "Person",
-          "name": "Jaafar, Mohammad Nazri Mohd"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56500762400"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "International Communications in Heat and Mass Transfer"
-      }
+      },
+      "url": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.003"
     },
     {
       "@type": "ScholarlyArticle",
@@ -2237,18 +2119,17 @@
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Sies, Mohsin M."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36149613900"
         },
         {
-          "@type": "Person",
-          "name": "Wahid, Mazlan A."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "AIP Conference Proceedings"
-      }
+      },
+      "url": "https://doi.org/10.1063/1.3464941"
     },
     {
       "@type": "ScholarlyArticle",
@@ -2257,25 +2138,23 @@
       "datePublished": "2010",
       "author": [
         {
-          "@type": "Person",
-          "name": "Eldrainy, Yehia A."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-33167548800"
         },
         {
-          "@type": "Person",
-          "name": "Aly, Hossam S."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35070986600"
         },
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Jaafar, Mohammad Nazri Mohd"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56500762400"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "Proceedings of the 2010 International Conference on Mechanical, Industrial, and Manufacturing Technologies, MIMT 2010"
-      }
+      },
+      "url": "https://doi.org/10.1115/1.859544.paper78"
     },
     {
       "@type": "ScholarlyArticle",
@@ -2287,26 +2166,23 @@
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Aly, Hossam S."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35070986600"
         },
         {
-          "@type": "Person",
-          "name": "Kassem, Hassan I."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36468402300"
         },
         {
-          "@type": "Person",
-          "name": "Sies, Mohsin M."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36149613900"
         },
         {
-          "@type": "Person",
-          "name": "Wahid, Mazlan A."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "International Communications in Heat and Mass Transfer"
-      }
+      },
+      "url": "https://doi.org/10.1016/j.icheatmasstransfer.2010.06.021"
     },
     {
       "@type": "ScholarlyArticle",
@@ -2318,22 +2194,20 @@
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Aly, Hossam S."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35070986600"
         },
         {
-          "@type": "Person",
-          "name": "Sies, Mohsin M."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36149613900"
         },
         {
-          "@type": "Person",
-          "name": "Wahid, Mazlan A."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "International Communications in Heat and Mass Transfer"
-      }
+      },
+      "url": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.008"
     },
     {
       "@type": "ScholarlyArticle",
@@ -2345,22 +2219,20 @@
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Wahid, Mazlan Abdul"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
         },
         {
-          "@type": "Person",
-          "name": "Ujir, Haffis"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36633228000"
         },
         {
-          "@type": "Person",
-          "name": "Sies, Mohsin M."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36149613900"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "AIP Conference Proceedings"
-      }
+      },
+      "url": "https://doi.org/10.1063/1.3464861"
     },
     {
       "@type": "ScholarlyArticle",
@@ -2369,25 +2241,23 @@
       "datePublished": "2010",
       "author": [
         {
-          "@type": "Person",
-          "name": "Aly, Hossam S."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35070986600"
         },
         {
-          "@type": "Person",
-          "name": "Eldrainy, Yehia A."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-33167548800"
         },
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Jaafar, Mohammad Nazri Mohd"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56500762400"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "Proceedings of the 2010 International Conference on Mechanical, Industrial, and Manufacturing Technologies, MIMT 2010"
-      }
+      },
+      "url": "https://doi.org/10.1115/1.859544.paper79"
     },
     {
       "@type": "ScholarlyArticle",
@@ -2399,18 +2269,17 @@
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Sidik, N.A.C."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57204852231"
         },
         {
-          "@type": "Person",
-          "name": "Wahid, M.A."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "Journal of Applied Sciences"
-      }
+      },
+      "url": "https://doi.org/10.3923/jas.2010.1476.1480"
     },
     {
       "@type": "ScholarlyArticle",
@@ -2422,22 +2291,20 @@
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Sies, Mohsin M."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36149613900"
         },
         {
-          "@type": "Person",
-          "name": "Ujir, Haffis"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36633228000"
         },
         {
-          "@type": "Person",
-          "name": "Wahid, Mazlan A."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "AIP Conference Proceedings"
-      }
+      },
+      "url": "https://doi.org/10.1063/1.3464845"
     },
     {
       "@type": "ScholarlyArticle",
@@ -2446,25 +2313,23 @@
       "datePublished": "2009",
       "author": [
         {
-          "@type": "Person",
-          "name": "El Drainy, Yehia A."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-33167548800"
         },
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Aly, Hossam S."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35070986600"
         },
         {
-          "@type": "Person",
-          "name": "Jaafar, Mohammad Nazri Mohd"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56500762400"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "Engineering Applications of Computational Fluid Mechanics"
-      }
+      },
+      "url": "https://doi.org/10.1080/19942060.2009.11015291"
     },
     {
       "@type": "ScholarlyArticle",
@@ -2473,25 +2338,23 @@
       "datePublished": "2009",
       "author": [
         {
-          "@type": "Person",
-          "name": "Eldrainy, Yehia A."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-33167548800"
         },
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Aly, Hossam S."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35070986600"
         },
         {
-          "@type": "Person",
-          "name": "Jaafar, Mohammad Nazri Mohd"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56500762400"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "International Communications in Heat and Mass Transfer"
-      }
+      },
+      "url": "https://doi.org/10.1016/j.icheatmasstransfer.2009.06.013"
     },
     {
       "@type": "ScholarlyArticle",
@@ -2503,14 +2366,14 @@
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Musa, Mohd N."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23051899700"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "Thermal Science"
-      }
+      },
+      "url": "https://doi.org/10.2298/tsci0903165s"
     },
     {
       "@type": "ScholarlyArticle",
@@ -2522,22 +2385,20 @@
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         },
         {
-          "@type": "Person",
-          "name": "Sidik, Nor Azwadi C."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57204852231"
         },
         {
-          "@type": "Person",
-          "name": "Aly, Hossam S."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35070986600"
         },
         {
-          "@type": "Person",
-          "name": "ElDrainy, Yehia A."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-33167548800"
         }
       ],
       "isPartOf": {
         "@type": "Periodical",
         "name": "2009 International Conference on Signal Processing Systems, ICSPS 2009"
-      }
+      },
+      "url": "https://doi.org/10.1109/icsps.2009.191"
     },
     {
       "@type": "ScholarlyArticle",
@@ -2546,16 +2407,13 @@
       "datePublished": "2008",
       "author": [
         {
-          "@type": "Person",
-          "name": "Khamis Mansour, M."
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23566346000"
         },
         {
-          "@type": "Person",
-          "name": "Musa, Md Nor"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23051899700"
         },
         {
-          "@type": "Person",
-          "name": "Wan Hassan, Mat Nawi"
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-6506423627"
         },
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
@@ -2564,7 +2422,1609 @@
       "isPartOf": {
         "@type": "Periodical",
         "name": "Energy Conversion and Management"
+      },
+      "url": "https://doi.org/10.1016/j.enconman.2007.12.032"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/research/#p-79958737074",
+      "name": "Large Eddy Simulation of shear-driven vortex flow in a cylindrical cavity",
+      "datePublished": "2010",
+      "url": "https://www.scopus.com/pages/publications/79958737074?origin=resultslist",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35070986600"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36468402300"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36149613900"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Conference on Theoretical and Applied Mechanics, International Conference on Fluid Mechanics and Heat and Mass Transfer - Proceedings"
       }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/research/#p-70349876403",
+      "name": "Numerical study of the heat transfer augmentation in pipes with internal discontinous longetudinal fins",
+      "datePublished": "2009",
+      "url": "https://www.scopus.com/pages/publications/70349876403?origin=resultslist",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23051899700"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Journal of Mechanical and Materials Engineering"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/research/#p-39549096471",
+      "name": "Development of a novel control strategy for a multiple-circuit roof-top bus air-conditioning system in hot humid countries",
+      "datePublished": "2007",
+      "url": "https://www.scopus.com/pages/publications/39549096471?origin=resultslist",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23566346000"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23051899700"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23466693300"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55608181200"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Journal of Mechanical and Materials Engineering"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/research/#p-84879295444",
+      "name": "Numerical simulation of entropy generation in hydrogen enriched swirl stabilized combustion",
+      "datePublished": "2013",
+      "url": "https://www.scopus.com/pages/publications/84879295444?origin=resultslist",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "CFD Letters"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/research/#p-79958710577",
+      "name": "Single pulse detonation study of natural gas",
+      "datePublished": "2010",
+      "url": "https://www.scopus.com/pages/publications/79958710577?origin=resultslist",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57213688390"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36633228000"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Conference on Theoretical and Applied Mechanics, International Conference on Fluid Mechanics and Heat and Mass Transfer - Proceedings"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/research/#p-79952602810",
+      "name": "Transient characteristics of C3H8/O2 turbulent mixing in a hypersonic pulse detonation engine",
+      "datePublished": "2010",
+      "url": "https://www.scopus.com/pages/publications/79952602810?origin=resultslist",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57213688390"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36468402300"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36149613900"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Proceedings of the 9th WSEAS International Conference on Applications of Computer Engineering, ACE '10"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/research/#p-85084170689",
+      "name": "Newtonian and non-newtonian CFD models of intracranial aneurysm: A review",
+      "datePublished": "2020",
+      "url": "https://www.scopus.com/pages/publications/85084170689?origin=resultslist",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56690022600"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57204852231"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "CFD Letters"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/research/#p-84866646545",
+      "name": "Effects of buildings aspect ratio, wind speed and wind direction on flow structure and pollutant dispersion in symmetric street canyons: A review",
+      "datePublished": "2012",
+      "url": "https://www.scopus.com/pages/publications/84866646545?origin=resultslist",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56755896900"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57204852231"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Journal of Mechanical and Materials Engineering"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/research/#p-77956062230",
+      "name": "Numerical simulation of confined vortex flow using a modified k-ε turbulence model",
+      "datePublished": "2009",
+      "url": "https://www.scopus.com/pages/publications/77956062230?origin=resultslist",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35070986600"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36149613900"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "CFD Letters"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/research/#p-70349868321",
+      "name": "Can large eddy simulation (LES) predict laminar to turbulent flow transition?",
+      "datePublished": "2009",
+      "url": "https://www.scopus.com/pages/publications/70349868321?origin=resultslist",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35070986600"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-33167548800"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56500762400"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Journal of Mechanical and Materials Engineering"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/research/#p-85043375294",
+      "name": "Aerodynamics of a trapped vortex combustor: A comparative assessment of RANS based CFD models",
+      "datePublished": "2018",
+      "url": "https://www.scopus.com/pages/publications/85043375294?origin=resultslist",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57201086832"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-33167548800"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-6507564711"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Journal of Advanced Research in Fluid Mechanics and Thermal Sciences"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/research/#p-84930750675",
+      "name": "On rans modeling of unconfined swirl flow",
+      "datePublished": "2014",
+      "url": "https://www.scopus.com/pages/publications/84930750675?origin=resultslist",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56549604700"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7102225687"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36158071700"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "CFD Letters"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/research/#p-79958750544",
+      "name": "Ideal detonation characteristics of biogashydrogen and -hydrogen peroxide mixtures",
+      "datePublished": "2010",
+      "url": "https://www.scopus.com/pages/publications/79958750544?origin=resultslist",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36468402300"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36149613900"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Conference on Theoretical and Applied Mechanics, International Conference on Fluid Mechanics and Heat and Mass Transfer - Proceedings"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/research/#p-78651456577",
+      "name": "High-speed schlieren photography of confined gaseous explosions",
+      "datePublished": "2010",
+      "url": "https://www.scopus.com/pages/publications/78651456577?origin=resultslist",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36149613900"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36633279200"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Journal of Mechanical and Materials Engineering"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/research/#p-80052182008",
+      "name": "Large Eddy Simulation: The demand for a universal measure of resolution",
+      "datePublished": "2010",
+      "url": "https://www.scopus.com/pages/publications/80052182008?origin=resultslist",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "CFD Letters"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/research/#p-79958759506",
+      "name": "Performance of RANS turbulence models in predicting strained flows in a curved duct",
+      "datePublished": "2010",
+      "url": "https://www.scopus.com/pages/publications/79958759506?origin=resultslist",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36468402300"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35070986600"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36149613900"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Conference on Theoretical and Applied Mechanics, International Conference on Fluid Mechanics and Heat and Mass Transfer - Proceedings"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36119480100",
+      "name": "Wahid, Mazlan A.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=36119480100",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "36119480100"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35070986600",
+      "name": "Aly, Hossam S.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=35070986600",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "35070986600"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36149613900",
+      "name": "Sies, Mohsin M.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=36149613900",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "36149613900"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-33167548800",
+      "name": "Eldrainy, Yehia A.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=33167548800",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "33167548800"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36468402300",
+      "name": "Kassem, Hassan I.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=36468402300",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "36468402300"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56500762400",
+      "name": "Jaafar, Mohammad Nazri Mohd",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=56500762400",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "56500762400"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7402945266",
+      "name": "Ohta, Makoto",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=7402945266",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "7402945266"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-14040997700",
+      "name": "Shehadeh, Mohamed F.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=14040997700",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "14040997700"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57204852231",
+      "name": "Sidik, Nor Azwadi Che",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57204852231",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57204852231"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23051899700",
+      "name": "Musa, Md. Nor",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=23051899700",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "23051899700"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23009137100",
+      "name": "Niizuma, Kuniyasu",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=23009137100",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "23009137100"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57202963977",
+      "name": "Rashad, Sherif",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57202963977",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57202963977"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7201672189",
+      "name": "Tominaga, Teiji",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=7201672189",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "7201672189"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57205018639",
+      "name": "Tupin, Simon",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57205018639",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57205018639"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55431247500",
+      "name": "Abuelnuor, A.A.A.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=55431247500",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "55431247500"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56315620500",
+      "name": "Shehata, Ahmed S.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=56315620500",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "56315620500"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7102049849",
+      "name": "Xiao, Qing",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=7102049849",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "7102049849"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56337938000",
+      "name": "Zidane, Iham F.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=56337938000",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "56337938000"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23566346000",
+      "name": "Khamis Mansour, M.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=23566346000",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "23566346000"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7102861680",
+      "name": "Kotb, Mohamed A.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=7102861680",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "7102861680"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7404549838",
+      "name": "Ma, Xianghong",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=7404549838",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "7404549838"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56690022600",
+      "name": "Mahrous, Samar A.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=56690022600",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "56690022600"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57213688390",
+      "name": "Mat Zin, Ahmad Faiz",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57213688390",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57213688390"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57219708524",
+      "name": "Swadener, Greg",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57219708524",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57219708524"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36633228000",
+      "name": "Ujir, Haffis",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=36633228000",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "36633228000"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-6507564711",
+      "name": "Abdelghaffar, Walid",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=6507564711",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "6507564711"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57191521259",
+      "name": "Abdelmigid, Tamer A.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57191521259",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57191521259"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-60935768000",
+      "name": "Abo Elazm, Mohamed M.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=60935768000",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "60935768000"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57190274917",
+      "name": "Alexander, Day",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57190274917",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57190274917"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7203004266",
+      "name": "Day, Alexander",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=7203004266",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "7203004266"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7201574848",
+      "name": "Fujimura, Miki",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=7201574848",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "7201574848"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7101624644",
+      "name": "Hassan, Tamer",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=7101624644",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "7101624644"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57201086832",
+      "name": "Khalil, Hesham",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57201086832",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57201086832"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35174602400",
+      "name": "Lazim, Tholudin M.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=35174602400",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "35174602400"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57189094847",
+      "name": "Nogoud, Yasser A. M.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57189094847",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57189094847"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57193117384",
+      "name": "Rohani, Behzad",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57193117384",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57193117384"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56431100600",
+      "name": "Shafii, Nadia Shaira",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=56431100600",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "56431100600"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56592154500",
+      "name": "Shehata, Ali I.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=56592154500",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "56592154500"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7202776318",
+      "name": "Yamaguchi, Ryuhei",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=7202776318",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "7202776318"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56755896900",
+      "name": "Yazid, Afiq Witri Muhammad",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=56755896900",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "56755896900"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57198787319",
+      "name": "Abbas, Noorhan",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57198787319",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57198787319"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55608181200",
+      "name": "Abdullah, Hayati",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=55608181200",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "55608181200"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57194268194",
+      "name": "Abdullah, Mohammednour M.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57194268194",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57194268194"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55647527200",
+      "name": "Aboelfarag, Ahmed A.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=55647527200",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "55647527200"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-60627050600",
+      "name": "Abouelfarag, Ahmed A.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=60627050600",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "60627050600"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57217512466",
+      "name": "Ahmed, Khadir",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57217512466",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57217512466"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57222074366",
+      "name": "Albadawi, Muhamed",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57222074366",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57222074366"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36695988700",
+      "name": "Anany, Mohammed",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=36695988700",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "36695988700"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-54386487700",
+      "name": "Anzai, Hitomi",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=54386487700",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "54386487700"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57211664890",
+      "name": "Babiker, Mohammed E. A. M.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57211664890",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57211664890"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57212745094",
+      "name": "Cheshire, D.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57212745094",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57212745094"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57194287740",
+      "name": "Dafallah, Khalid Ahmed",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57194287740",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57194287740"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57195682889",
+      "name": "Dajani, S.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57195682889",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57195682889"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-35242558700",
+      "name": "El-Maghlany, Wael M.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=35242558700",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "35242558700"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56287194000",
+      "name": "Elbatran, A.H.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=56287194000",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "56287194000"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57200387797",
+      "name": "Elhag, Ibrahim H. I.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57200387797",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57200387797"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56938537400",
+      "name": "Elhelw, Mohamed",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=56938537400",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "56938537400"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57194688719",
+      "name": "Elyamany, Nashwa",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57194688719",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57194688719"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7403996842",
+      "name": "Endo, Toshiki",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=7403996842",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "7403996842"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7004187101",
+      "name": "Fath, Hassan",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=7004187101",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "7004187101"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55898723100",
+      "name": "Fatihhi, S.J.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=55898723100",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "55898723100"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57202499974",
+      "name": "Han, Xiaobo",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57202499974",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57202499974"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36158071700",
+      "name": "Hanafy, Ahmed",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=36158071700",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "36158071700"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57195676446",
+      "name": "Hart, N.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57195676446",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57195676446"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55536552800",
+      "name": "Harun, M.N.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=55536552800",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "55536552800"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36239764200",
+      "name": "Hassan, Amany",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=36239764200",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "36239764200"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36518786700",
+      "name": "Hassan, Amr A.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=36518786700",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "36518786700"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-34871963900",
+      "name": "Hassan, Gasser E.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=34871963900",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "34871963900"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-58581659200",
+      "name": "Hassan, Ibrahim",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=58581659200",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "58581659200"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23466693300",
+      "name": "Hassan, Mat Nawi Wan",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=23466693300",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "23466693300"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55326215600",
+      "name": "Hosseini, Seyed Ehsan",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=55326215600",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "55326215600"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7102225687",
+      "name": "Ibrahim, Kamal A.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=7102225687",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "7102225687"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55699971900",
+      "name": "Iwama, Toru",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=55699971900",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "55699971900"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-23481432500",
+      "name": "Kadir, M.R.A.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=23481432500",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "23481432500"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-58787931800",
+      "name": "Kaku, Yasuhiko",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=58787931800",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "58787931800"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-24172753400",
+      "name": "Kamarul, Tunku",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=24172753400",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "24172753400"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57219539495",
+      "name": "Kano, Kiyomitsu",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57219539495",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57219539495"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57220957071",
+      "name": "Mansour, Ossama",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57220957071",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57220957071"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56056464600",
+      "name": "Md Saad, Amir Putra",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=56056464600",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "56056464600"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57194275934",
+      "name": "Mohieldein, Siddig Abuelgasim Abbas",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57194275934",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57194275934"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-16203427200",
+      "name": "Naguib, Ahmed",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=16203427200",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "16203427200"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-37009357700",
+      "name": "Nakata, Toshiyuki",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=37009357700",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "37009357700"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57226458458",
+      "name": "Öchsner, Andreas",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57226458458",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57226458458"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57193787624",
+      "name": "Omara, Adil A. M.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57193787624",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57193787624"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-24399279200",
+      "name": "Osman, Kahar",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=24399279200",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "24399279200"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-54994140700",
+      "name": "Osman, M.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=54994140700",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "54994140700"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55982313800",
+      "name": "Rabiatul, A.A.R.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=55982313800",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "55982313800"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-56549604700",
+      "name": "Radwan, Arabi",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=56549604700",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "56549604700"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57194101434",
+      "name": "Rianti, Devi",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57194101434",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57194101434"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36894968400",
+      "name": "Saat, A.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=36894968400",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "36894968400"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-58256700800",
+      "name": "Saber, Mohamed",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=58256700800",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "58256700800"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-24554608200",
+      "name": "Sait, Hani H.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=24554608200",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "24554608200"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55373086800",
+      "name": "Saito, Atsushi",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=55373086800",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "55373086800"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57190192996",
+      "name": "Salah, Alaa H.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57190192996",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57190192996"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55486842600",
+      "name": "Salem, Mahmoud H.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=55486842600",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "55486842600"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57081892600",
+      "name": "Salim, Salim Mohamed",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57081892600",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57081892600"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-59856688800",
+      "name": "Shimizu, Yasutomo",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=59856688800",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "59856688800"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-55840466300",
+      "name": "Soliman, A.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=55840466300",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "55840466300"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36454234600",
+      "name": "Syahrom, Ardiyansyah",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=36454234600",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "36454234600"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57169801400",
+      "name": "Taha, Ahmed A.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57169801400",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57169801400"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-7102704479",
+      "name": "Tanaka, Gaku",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=7102704479",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "7102704479"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-6505937039",
+      "name": "Teamah, Mohamed A.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=6505937039",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "6505937039"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-36633279200",
+      "name": "Ujir, M.H.",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=36633279200",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "36633279200"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-6506423627",
+      "name": "Wan Hassan, Mat Nawi",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=6506423627",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "6506423627"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-43462222100",
+      "name": "Yuliati, Anita",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=43462222100",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "43462222100"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#a-57221939590",
+      "name": "Zakaria, Zulfadzli",
+      "sameAs": "https://www.scopus.com/authid/detail.uri?authorId=57221939590",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Scopus author ID",
+        "value": "57221939590"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#institution-universiti-teknologi-malaysia",
+      "name": "Universiti Teknologi Malaysia"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#institution-arab-academy-for-science-technology-and-maritime-transport",
+      "name": "Arab Academy for Science, Technology and Maritime Transport"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#institution-tohoku-university",
+      "name": "Tohoku University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#institution-university-of-strathclyde",
+      "name": "University of Strathclyde"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#institution-alexandria-university",
+      "name": "Alexandria University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#institution-sudan-university-of-science-and-technology",
+      "name": "Sudan University of Science and Technology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#institution-aston-university",
+      "name": "Aston University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#institution-king-abdulaziz-university",
+      "name": "King Abdulaziz University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#institution-gifu-university",
+      "name": "Gifu University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/collaborations/#institution-universitas-airlangga",
+      "name": "Universitas Airlangga"
     }
   ]
 }
