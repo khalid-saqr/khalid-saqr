@@ -1,0 +1,2492 @@
+{
+  "topics": [
+    {
+      "slug": "fluid-mechanics",
+      "en": "Fluid mechanics",
+      "ar": "ميكانيكا الموائع"
+    },
+    {
+      "slug": "computational-modelling",
+      "en": "Computational modelling",
+      "ar": "النمذجة الحسابية"
+    },
+    {
+      "slug": "verification-and-validation",
+      "en": "Verification and validation",
+      "ar": "التحقق من النماذج وصلاحيتها"
+    },
+    {
+      "slug": "model-assumptions-and-closure",
+      "en": "Model assumptions and closure",
+      "ar": "افتراضات النماذج"
+    },
+    {
+      "slug": "nonlinear-dynamics-and-instability",
+      "en": "Nonlinear dynamics and instability",
+      "ar": "الديناميات اللاخطية وعدم الاستقرار"
+    },
+    {
+      "slug": "oscillatory-and-pulsatile-transport",
+      "en": "Oscillatory and pulsatile transport",
+      "ar": "النقل التذبذبي والنابض"
+    },
+    {
+      "slug": "spectral-and-multiscale-transfer",
+      "en": "Spectral and multiscale transfer",
+      "ar": "انتقال الطاقة عبر المقاييس"
+    },
+    {
+      "slug": "geometry-and-boundary-effects",
+      "en": "Geometry and boundary effects",
+      "ar": "الهندسة والحدود"
+    },
+    {
+      "slug": "fluid-structure-interaction",
+      "en": "Fluid structure interaction",
+      "ar": "تفاعل الموائع والبنى"
+    },
+    {
+      "slug": "vascular-haemodynamics",
+      "en": "Vascular haemodynamics",
+      "ar": "ديناميات تدفق الدم"
+    },
+    {
+      "slug": "mechanobiology",
+      "en": "Mechanobiology",
+      "ar": "الميكانيكا الحيوية"
+    },
+    {
+      "slug": "shear-and-viscosity",
+      "en": "Shear and viscosity",
+      "ar": "القص واللزوجة"
+    },
+    {
+      "slug": "vorticity-and-turbulence",
+      "en": "Vorticity and turbulence",
+      "ar": "الدوامية والاضطراب"
+    },
+    {
+      "slug": "energy-conversion",
+      "en": "Energy conversion",
+      "ar": "تحويل الطاقة"
+    },
+    {
+      "slug": "entropy-and-exergy",
+      "en": "Entropy and exergy",
+      "ar": "الإنتروبيا والإكسرجي"
+    },
+    {
+      "slug": "heat-transfer-and-storage",
+      "en": "Heat transfer and storage",
+      "ar": "انتقال الحرارة وتخزينها"
+    },
+    {
+      "slug": "combustion-and-emissions",
+      "en": "Combustion and emissions",
+      "ar": "الاحتراق والانبعاثات"
+    },
+    {
+      "slug": "environmental-dispersion",
+      "en": "Environmental dispersion",
+      "ar": "الانتشار البيئي"
+    },
+    {
+      "slug": "wind-and-wave-engineering",
+      "en": "Wind and wave engineering",
+      "ar": "هندسة الرياح والأمواج"
+    },
+    {
+      "slug": "particle-transport-and-erosion",
+      "en": "Particle transport and erosion",
+      "ar": "نقل الجسيمات والتآكل"
+    },
+    {
+      "slug": "experimental-observation",
+      "en": "Experimental observation",
+      "ar": "الرصد التجريبي"
+    },
+    {
+      "slug": "high-performance-computing",
+      "en": "High performance computing",
+      "ar": "الحوسبة عالية الأداء"
+    },
+    {
+      "slug": "machine-learning-and-language-models",
+      "en": "Machine learning and language models",
+      "ar": "التعلم الآلي ونماذج اللغة"
+    },
+    {
+      "slug": "legal-discourse",
+      "en": "Legal discourse",
+      "ar": "الخطاب القانوني"
+    },
+    {
+      "slug": "financial-dynamics",
+      "en": "Financial dynamics",
+      "ar": "ديناميات الأسواق المالية"
+    },
+    {
+      "slug": "research-intelligence",
+      "en": "Research intelligence",
+      "ar": "ذكاء البحث العلمي"
+    },
+    {
+      "slug": "knowledge-capital-and-innovation",
+      "en": "Knowledge capital and innovation",
+      "ar": "رأس المال المعرفي والابتكار"
+    },
+    {
+      "slug": "human-agency-and-cognition",
+      "en": "Human agency and cognition",
+      "ar": "الإدراك والاستقلال الفكري"
+    },
+    {
+      "slug": "scientific-change",
+      "en": "Scientific change",
+      "ar": "التغير العلمي"
+    }
+  ],
+  "domains": [
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-engineering-simulation",
+      "en": "Engineering simulation",
+      "ar": "المحاكاة الهندسية"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-medicine",
+      "en": "Medicine",
+      "ar": "الطب"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-ai",
+      "en": "AI",
+      "ar": "الذكاء الاصطناعي"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-human-reasoning",
+      "en": "Human reasoning",
+      "ar": "التفكير البشري"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-research-intelligence",
+      "en": "Research intelligence",
+      "ar": "ذكاء البحث العلمي"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-engineering",
+      "en": "Engineering",
+      "ar": "الهندسة"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-fluid-mechanics",
+      "en": "Fluid mechanics",
+      "ar": "ميكانيكا الموائع"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-financial-markets",
+      "en": "Financial markets",
+      "ar": "الأسواق المالية"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-fluid-physics",
+      "en": "Fluid physics",
+      "ar": "فيزياء الموائع"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-cardiovascular-medicine",
+      "en": "Cardiovascular medicine",
+      "ar": "طب القلب والأوعية"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-network-analysis",
+      "en": "Network analysis",
+      "ar": "تحليل الشبكات"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-scholarly-publishing",
+      "en": "Scholarly publishing",
+      "ar": "النشر العلمي"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-due-diligence",
+      "en": "Due diligence",
+      "ar": "العناية الواجبة"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-philosophy-of-science",
+      "en": "Philosophy of science",
+      "ar": "فلسفة العلم"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-biomedical-modelling",
+      "en": "Biomedical modelling",
+      "ar": "النمذجة الطبية الحيوية"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-gene-expression",
+      "en": "Gene expression",
+      "ar": "التعبير الجيني"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-bone-biomechanics",
+      "en": "Bone biomechanics",
+      "ar": "ميكانيكا العظام"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-research-and-innovation",
+      "en": "Research and innovation",
+      "ar": "البحث والابتكار"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-economics",
+      "en": "Economics",
+      "ar": "الاقتصاد"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-intellectual-property",
+      "en": "Intellectual property",
+      "ar": "الملكية الفكرية"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-signal-processing",
+      "en": "Signal processing",
+      "ar": "معالجة الإشارات"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-biomedical-physics",
+      "en": "Biomedical physics",
+      "ar": "الفيزياء الطبية الحيوية"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-experimental-science",
+      "en": "Experimental science",
+      "ar": "العلم التجريبي"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-thermodynamics",
+      "en": "Thermodynamics",
+      "ar": "الديناميكا الحرارية"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-power-systems",
+      "en": "Power systems",
+      "ar": "أنظمة الطاقة"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-wind-engineering",
+      "en": "Wind engineering",
+      "ar": "هندسة الرياح"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-machine-learning",
+      "en": "Machine learning",
+      "ar": "التعلم الآلي"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-wave-power",
+      "en": "Wave power",
+      "ar": "طاقة الأمواج"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-cardiovascular-flow",
+      "en": "Cardiovascular flow",
+      "ar": "تدفق الدم"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-oceanography",
+      "en": "Oceanography",
+      "ar": "علم المحيطات"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-atmospheric-physics",
+      "en": "Atmospheric physics",
+      "ar": "فيزياء الغلاف الجوي"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-arterial-flow",
+      "en": "Arterial flow",
+      "ar": "تدفق الشرايين"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-applied-mathematics",
+      "en": "Applied mathematics",
+      "ar": "الرياضيات التطبيقية"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-vascular-mechanics",
+      "en": "Vascular mechanics",
+      "ar": "ميكانيكا الأوعية"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-urban-air-quality",
+      "en": "Urban air quality",
+      "ar": "جودة الهواء الحضري"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-combustion",
+      "en": "Combustion",
+      "ar": "الاحتراق"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-flow-conditioning",
+      "en": "Flow conditioning",
+      "ar": "التحكم في التدفق"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-materials",
+      "en": "Materials",
+      "ar": "المواد"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-transport",
+      "en": "Transport",
+      "ar": "النقل"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-buildings",
+      "en": "Buildings",
+      "ar": "المباني"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-multiphase-flows",
+      "en": "Multiphase flows",
+      "ar": "الموائع متعددة الأطوار"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-asset-reliability",
+      "en": "Asset reliability",
+      "ar": "موثوقية الأصول"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-renewable-energy",
+      "en": "Renewable energy",
+      "ar": "الطاقة المتجددة"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-scientific-computing",
+      "en": "Scientific computing",
+      "ar": "الحوسبة العلمية"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-ai-evaluation",
+      "en": "AI evaluation",
+      "ar": "تقييم الذكاء الاصطناعي"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-computational-linguistics",
+      "en": "Computational linguistics",
+      "ar": "اللسانيات الحسابية"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-law",
+      "en": "Law",
+      "ar": "القانون"
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-scientific-classification",
+      "en": "Scientific classification",
+      "ar": "التصنيف العلمي"
+    }
+  ],
+  "questions": [
+    {
+      "key": "assumptions",
+      "en": "Why can an accurate model be wrong?",
+      "ar": "لماذا قد تكون المحاكاة الدقيقة خاطئة؟",
+      "description": "Model validity depends on assumptions and independent tests, not precision.",
+      "arDescription": "تعتمد صلاحية النموذج على افتراضاته واختبارات مستقلة، لا على الدقة العددية وحدها.",
+      "page": "/khalid-saqr/connections/model-validity/",
+      "arPage": "/khalid-saqr/ar/connections/model-validity/",
+      "domains": [
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-engineering-simulation",
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-medicine",
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-ai"
+      ],
+      "topics": [
+        "computational-modelling",
+        "verification-and-validation",
+        "model-assumptions-and-closure",
+        "vascular-haemodynamics",
+        "machine-learning-and-language-models",
+        "research-intelligence"
+      ],
+      "evidence": [
+        {
+          "title": "What does computational fluid dynamics tell us about intracranial aneurysms? A meta-analysis and critical review",
+          "url": "https://doi.org/10.1177/0271678x19854640",
+          "type": "Journal research"
+        },
+        {
+          "title": "Evidence for non-Newtonian behavior of intracranial blood flow from Doppler ultrasonography measurements",
+          "url": "https://doi.org/10.1007/s11517-018-1926-9",
+          "type": "Journal research"
+        },
+        {
+          "title": "Revisiting the lid-driven cavity flow problem: Review and new steady state benchmarking results using GPU accelerated code",
+          "url": "https://doi.org/10.1016/j.aej.2016.09.013",
+          "type": "Journal research"
+        },
+        {
+          "title": "Book · www.researchgate.net",
+          "url": "https://www.researchgate.net/publication/408580943_Adjoint_Thinking_How_to_think_with_machines_without_losing_your_mind",
+          "type": "Book"
+        },
+        {
+          "title": "PeerTrust",
+          "url": "https://peertrust.report/",
+          "type": "Project"
+        }
+      ]
+    },
+    {
+      "key": "cognition",
+      "en": "How do we think with AI?",
+      "ar": "كيف نفكر مع الذكاء الاصطناعي؟",
+      "description": "Separate generation from independent verification and human judgement.",
+      "arDescription": "افصل بين توليد الإجابات والتحقق المستقل والحكم البشري.",
+      "page": "/khalid-saqr/knowledge/ai-and-critical-thinking/",
+      "arPage": "/khalid-saqr/ar/knowledge/ai-and-critical-thinking/",
+      "domains": [
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-human-reasoning",
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-research-intelligence",
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-engineering"
+      ],
+      "topics": [
+        "verification-and-validation",
+        "model-assumptions-and-closure",
+        "machine-learning-and-language-models",
+        "research-intelligence",
+        "human-agency-and-cognition"
+      ],
+      "evidence": [
+        {
+          "title": "Book · www.researchgate.net",
+          "url": "https://www.researchgate.net/publication/408580943_Adjoint_Thinking_How_to_think_with_machines_without_losing_your_mind",
+          "type": "Book"
+        },
+        {
+          "title": "Why AI is Making Us Worse at Thinking (and How to Fix It)",
+          "url": "https://ksaqr.medium.com/why-ai-is-making-us-worse-at-thinking-and-how-to-fix-it-2952d4ee6348",
+          "type": "Essay"
+        },
+        {
+          "title": "Revisiting the lid-driven cavity flow problem: Review and new steady state benchmarking results using GPU accelerated code",
+          "url": "https://doi.org/10.1016/j.aej.2016.09.013",
+          "type": "Journal research"
+        },
+        {
+          "title": "xPeerd Epistemic Benchmark: Re3-Sci2 (v4 parallel results)",
+          "url": "https://doi.org/10.5281/zenodo.21478076",
+          "type": "Research data"
+        }
+      ]
+    },
+    {
+      "key": "market",
+      "en": "Why does market liquidity disappear?",
+      "ar": "لماذا تختفي سيولة السوق؟",
+      "description": "Feedback, finite capacity and instability are a useful cross-domain lens.",
+      "arDescription": "توضح التغذية الراجعة ومحدودية السعة وعدم الاستقرار أوجه التشابه بين أنظمة مختلفة.",
+      "page": "/khalid-saqr/connections/liquidity-and-fluid-flow/",
+      "arPage": "/khalid-saqr/ar/connections/liquidity-and-fluid-flow/",
+      "domains": [
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-fluid-mechanics",
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-financial-markets"
+      ],
+      "topics": [
+        "nonlinear-dynamics-and-instability",
+        "financial-dynamics"
+      ],
+      "evidence": [
+        {
+          "title": "Book · www.researchgate.net",
+          "url": "https://www.researchgate.net/publication/399228710_Kinetic_Markets_Financial_Mechanics_of_Liquidity_Volatility_and_Risk",
+          "type": "Book"
+        },
+        {
+          "title": "Cavitation in Markets: When Liquidity Evaporates",
+          "url": "https://www.linkedin.com/posts/khalidsaqr_marketstructure-liquidity-quantitativefinance-activity-7424313775488507904-CgoC",
+          "type": "Essay"
+        },
+        {
+          "title": "Modeling Market Turbulence with Physics",
+          "url": "https://www.linkedin.com/posts/khalidsaqr_quantitativefinance-marketmicrostructure-activity-7421191385531207681-2VZA",
+          "type": "Essay"
+        },
+        {
+          "title": "Structural Consensus Analysis of EGX30 and EGX100 EWI: Research Data and Reproduction Package (2022–2026)",
+          "url": "https://doi.org/10.5281/zenodo.19697765",
+          "type": "Research data"
+        },
+        {
+          "title": "Physiologic blood flow is turbulent",
+          "url": "https://doi.org/10.1038/s41598-020-72309-8",
+          "type": "Journal research"
+        }
+      ]
+    },
+    {
+      "key": "blood",
+      "en": "Is blood flow laminar or turbulent?",
+      "ar": "هل تدفق الدم صفحي أم مضطرب؟",
+      "description": "Pulsation, rheology and geometry motivate tests beyond steady-flow criteria.",
+      "arDescription": "تؤثر النبضات وخواص الدم وهندسة الأوعية في صلاحية معايير التدفق المستقر.",
+      "page": "/khalid-saqr/knowledge/blood-flow-turbulence/",
+      "arPage": "/khalid-saqr/ar/knowledge/blood-flow-turbulence/",
+      "domains": [
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-fluid-physics",
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-cardiovascular-medicine"
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "model-assumptions-and-closure",
+        "oscillatory-and-pulsatile-transport",
+        "spectral-and-multiscale-transfer",
+        "vascular-haemodynamics",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence"
+      ],
+      "evidence": [
+        {
+          "title": "Physiologic blood flow is turbulent",
+          "url": "https://doi.org/10.1038/s41598-020-72309-8",
+          "type": "Journal research"
+        },
+        {
+          "title": "Replication Data for: Physiologic blood flow is turbulent",
+          "url": "https://doi.org/10.7910/dvn/om1t42",
+          "type": "Research data"
+        },
+        {
+          "title": "Numerical study on the energy cascade of pulsatile Newtonian and power-law flow models in an ICA bifurcation",
+          "url": "https://doi.org/10.1371/journal.pone.0245775",
+          "type": "Journal research"
+        },
+        {
+          "title": "Resonant spectral cascade in Womersley flow triggered by arterial geometry",
+          "url": "https://doi.org/10.1063/5.0319995",
+          "type": "Journal research"
+        }
+      ]
+    },
+    {
+      "key": "fraud",
+      "en": "What can citation networks reveal?",
+      "ar": "ماذا تكشف شبكات الاستشهادات؟",
+      "description": "Network anomalies are screening signals; combine review and provenance.",
+      "arDescription": "تدعو الأنماط غير المعتادة إلى فحص الأبحاث والأدلة.",
+      "page": "/khalid-saqr/knowledge/citation-networks/",
+      "arPage": "/khalid-saqr/ar/knowledge/citation-networks/",
+      "domains": [
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-network-analysis",
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-scholarly-publishing",
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-due-diligence"
+      ],
+      "topics": [
+        "verification-and-validation",
+        "research-intelligence",
+        "scientific-change"
+      ],
+      "evidence": [
+        {
+          "title": "PeerTrust",
+          "url": "https://peertrust.report/",
+          "type": "Project"
+        },
+        {
+          "title": "How xPeerd works",
+          "url": "https://xpeerd.com/how-does-xpeerd-work",
+          "type": "Project"
+        },
+        {
+          "title": "xPeerd Epistemic Benchmark: Re3-Sci2 (v4 parallel results)",
+          "url": "https://doi.org/10.5281/zenodo.21478076",
+          "type": "Research data"
+        },
+        {
+          "title": "Building an Intelligence Infrastructure for Science",
+          "url": "https://scholarlykitchen.sspnet.org/2025/12/03/guest-post-building-an-intelligence-infrastructure-for-science/",
+          "type": "Essay"
+        }
+      ]
+    },
+    {
+      "key": "paradigm",
+      "en": "How does science change its mind?",
+      "ar": "كيف تتغير النماذج العلمية؟",
+      "description": "Use the modelling dispute as a case of anomaly assessment, with K-Ontology as a separate research programme.",
+      "arDescription": "يمكن دراسة الخلاف حول النماذج باعتباره مثالاً على فحص الظواهر المخالفة.",
+      "page": "/khalid-saqr/connections/scientific-paradigm-shifts/",
+      "arPage": "/khalid-saqr/ar/connections/scientific-paradigm-shifts/",
+      "domains": [
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-philosophy-of-science",
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-biomedical-modelling",
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-ai"
+      ],
+      "topics": [
+        "model-assumptions-and-closure",
+        "vascular-haemodynamics",
+        "machine-learning-and-language-models",
+        "research-intelligence",
+        "scientific-change"
+      ],
+      "evidence": [
+        {
+          "title": "What does computational fluid dynamics tell us about intracranial aneurysms? A meta-analysis and critical review",
+          "url": "https://doi.org/10.1177/0271678x19854640",
+          "type": "Journal research"
+        },
+        {
+          "title": "Physiologic blood flow is turbulent",
+          "url": "https://doi.org/10.1038/s41598-020-72309-8",
+          "type": "Journal research"
+        },
+        {
+          "title": "K-Ontology",
+          "url": "https://thomaskuhnfoundation.org/reference/k-ontology",
+          "type": "Research programme"
+        },
+        {
+          "title": "Kuhn and AI",
+          "url": "https://thomaskuhnfoundation.org/reference/kuhn-and-ai",
+          "type": "Research programme"
+        },
+        {
+          "title": "Scientific Revolution Atlas",
+          "url": "https://thomaskuhnfoundation.org/reference/scientific-revolution-atlas",
+          "type": "Research programme"
+        },
+        {
+          "title": "AI for Science and scientific revolutions",
+          "url": "https://thomaskuhnfoundation.org/reference/ai-for-science-and-scientific-revolutions",
+          "type": "Research programme"
+        }
+      ]
+    },
+    {
+      "key": "mechanobio",
+      "en": "How do forces change living cells?",
+      "ar": "كيف تؤثر القوى في الخلايا الحية؟",
+      "description": "Compare shear-responsive cells and coupled fluid-solid systems.",
+      "arDescription": "تتيح المقارنة دراسة استجابة الخلايا لقوى القص واقتران الموائع بالأجسام الصلبة.",
+      "page": "/khalid-saqr/connections/mechanobiology/",
+      "arPage": "/khalid-saqr/ar/connections/mechanobiology/",
+      "domains": [
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-fluid-mechanics",
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-gene-expression",
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-bone-biomechanics"
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "fluid-structure-interaction",
+        "vascular-haemodynamics",
+        "mechanobiology",
+        "shear-and-viscosity"
+      ],
+      "evidence": [
+        {
+          "title": "Epigenetic response of endothelial cells to different wall shear stress magnitudes: A report of new mechano-miRNAs",
+          "url": "https://doi.org/10.1002/jcp.29436",
+          "type": "Journal research"
+        },
+        {
+          "title": "A transverse picoNewton force revealed in anisotropic Womersley flow",
+          "url": "https://doi.org/10.1038/s41598-026-47474-x",
+          "type": "Journal research"
+        },
+        {
+          "title": "Influence of bone marrow characteristic and trabecular bone morphology on bone remodelling process with FSI approach",
+          "url": "https://doi.org/10.1177/14644207221080115",
+          "type": "Journal research"
+        },
+        {
+          "title": "On non-Kolmogorov turbulence in blood flow and its possible role in mechanobiological stimulation",
+          "url": "https://doi.org/10.1038/s41598-022-16079-5",
+          "type": "Journal research"
+        }
+      ]
+    },
+    {
+      "key": "ip",
+      "en": "How do scientific ideas become valuable?",
+      "ar": "كيف تتحول الأفكار إلى قيمة اقتصادية؟",
+      "description": "Connect research evaluation, intellectual property and knowledge capital.",
+      "arDescription": "يرتبط تقييم البحث بالملكية الفكرية ورأس المال المعرفي.",
+      "page": "/khalid-saqr/connections/knowledge-capital-ip/",
+      "arPage": "/khalid-saqr/ar/connections/knowledge-capital-ip/",
+      "domains": [
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-research-and-innovation",
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-economics",
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-intellectual-property"
+      ],
+      "topics": [
+        "research-intelligence",
+        "knowledge-capital-and-innovation"
+      ],
+      "evidence": [
+        {
+          "title": "Innovation Fast Forward: Mining Human Ingenuity for Knowledge Capital",
+          "url": "https://www.amazon.com/dp/B0CMK5QNW5",
+          "type": "Book"
+        },
+        {
+          "title": "Knowledge Sentinels: Intellectual Property Guide for Academics",
+          "url": "https://books.google.com/books/about/Knowledge_Sentinels.html?id=y8LhEAAAQBAJ",
+          "type": "Book"
+        },
+        {
+          "title": "KNOWDYN",
+          "url": "https://knowdyn.com/",
+          "type": "Institution"
+        },
+        {
+          "title": "KNOWDYN for researchers",
+          "url": "https://knowdyn.com/for-researchers",
+          "type": "Institution"
+        },
+        {
+          "title": "PeerTrust",
+          "url": "https://peertrust.report/",
+          "type": "Project"
+        }
+      ]
+    },
+    {
+      "key": "measurement",
+      "en": "What can measurements hide?",
+      "ar": "ما الذي قد تخفيه القياسات؟",
+      "description": "Harmonic observability and pulse aliasing motivate checking what information measurements preserve.",
+      "arDescription": "تحدد طريقة الرصد ما نراه من التغيرات في الإشارة.",
+      "page": "/khalid-saqr/knowledge/womersley-flow/",
+      "arPage": null,
+      "domains": [
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-signal-processing",
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-biomedical-physics",
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-experimental-science"
+      ],
+      "topics": [
+        "oscillatory-and-pulsatile-transport",
+        "spectral-and-multiscale-transfer",
+        "vascular-haemodynamics",
+        "experimental-observation"
+      ],
+      "evidence": [
+        {
+          "title": "Reproducibility package for \"When is a temporal harmonic experimentally observable in repeated-cycle PIV?\"",
+          "url": "https://doi.org/10.5281/zenodo.22933783",
+          "type": "Research data"
+        },
+        {
+          "title": "VascularAge: Executed Evidence From the In-Silico Trial of Cross-Age Pulse Aliasing and Measurement Rescue",
+          "url": "https://doi.org/10.5281/zenodo.22166094",
+          "type": "Research data"
+        },
+        {
+          "title": "Harmonic information required to preserve cyclic arterial pressure–deformation work in a virtual population: dataset and reproducibility archive",
+          "url": "https://doi.org/10.5281/zenodo.22182330",
+          "type": "Research data"
+        },
+        {
+          "title": "Resonant spectral cascade in Womersley flow triggered by arterial geometry",
+          "url": "https://doi.org/10.1063/5.0319995",
+          "type": "Journal research"
+        }
+      ]
+    },
+    {
+      "key": "energy",
+      "en": "Why is conserving energy not enough?",
+      "ar": "لماذا لا يكفي حفظ الطاقة؟",
+      "description": "Exergy identifies useful-work losses in different technologies.",
+      "arDescription": "يحدد الإكسرجي خسائر القدرة على إنتاج شغل مفيد.",
+      "page": "/khalid-saqr/connections/exergy-energy-efficiency/",
+      "arPage": null,
+      "domains": [
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-thermodynamics",
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-power-systems"
+      ],
+      "topics": [
+        "energy-conversion",
+        "entropy-and-exergy"
+      ],
+      "evidence": [
+        {
+          "title": "Exergy analysis of Garri “2” 180 MW combined cycle power plant",
+          "url": "https://doi.org/10.1016/j.rser.2017.05.077",
+          "type": "Journal research"
+        },
+        {
+          "title": "Exergy analysis of large and impounded hydropower plants: Case study El Roseires Dam (280 MW)",
+          "url": "https://doi.org/10.1002/ep.13362",
+          "type": "Journal research"
+        },
+        {
+          "title": "Performance analysis of wells turbine blades using the entropy generation minimization method",
+          "url": "https://doi.org/10.1016/j.renene.2015.09.045",
+          "type": "Journal research"
+        }
+      ]
+    },
+    {
+      "key": "wind",
+      "en": "Why does AI need physics to predict wind power?",
+      "ar": "لماذا يحتاج الذكاء الاصطناعي إلى الفيزياء للتنبؤ بطاقة الرياح؟",
+      "description": "CFD–BEM–neural-network coupling models dusty wind conditions.",
+      "arDescription": "نماذج فيزيائية وحسابية للتنبؤ بأداء الرياح المحملة بالغبار.",
+      "page": "/khalid-saqr/connections/wind-energy-ai/",
+      "arPage": null,
+      "domains": [
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-wind-engineering",
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-machine-learning"
+      ],
+      "topics": [
+        "computational-modelling",
+        "energy-conversion",
+        "wind-and-wave-engineering",
+        "particle-transport-and-erosion",
+        "machine-learning-and-language-models"
+      ],
+      "evidence": [
+        {
+          "title": "Performance of a wind turbine blade in sandstorms using a CFD-BEM based neural network",
+          "url": "https://doi.org/10.1063/5.0012272",
+          "type": "Journal research"
+        },
+        {
+          "title": "Computational fluid dynamics study of dusty air flow over NACA 63415 airfoil for wind turbine applications",
+          "url": "https://doi.org/10.11113/jt.v79.11877",
+          "type": "Journal research"
+        },
+        {
+          "title": "On the role of surface roughness in the aerodynamic performance and energy conversion of horizontal wind turbine blades: a review",
+          "url": "https://doi.org/10.1002/er.3580",
+          "type": "Journal research"
+        }
+      ]
+    },
+    {
+      "key": "oscillation",
+      "en": "What do ocean waves and arterial pulses share?",
+      "ar": "ما الذي يجمع أمواج المحيط بنبض الشرايين؟",
+      "description": "Unsteady forcing changes transport and losses across both systems.",
+      "arDescription": "تؤثر القوى غير المستقرة في النقل والفقد في كلا النظامين.",
+      "page": "/khalid-saqr/connections/oscillatory-flow/",
+      "arPage": null,
+      "domains": [
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-wave-power",
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-cardiovascular-flow"
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "oscillatory-and-pulsatile-transport",
+        "vascular-haemodynamics",
+        "energy-conversion",
+        "wind-and-wave-engineering"
+      ],
+      "evidence": [
+        {
+          "title": "Wells turbine for wave energy conversion: a review",
+          "url": "https://doi.org/10.1002/er.3583",
+          "type": "Journal research"
+        },
+        {
+          "title": "Performance analysis of wells turbine blades using the entropy generation minimization method",
+          "url": "https://doi.org/10.1016/j.renene.2015.09.045",
+          "type": "Journal research"
+        },
+        {
+          "title": "Resonant spectral cascade in Womersley flow triggered by arterial geometry",
+          "url": "https://doi.org/10.1063/5.0319995",
+          "type": "Journal research"
+        }
+      ]
+    },
+    {
+      "key": "scales",
+      "en": "Why does turbulence change across scales?",
+      "ar": "لماذا يتغير الاضطراب باختلاف المقاييس؟",
+      "description": "Compare scale-dependent statistical modelling and energy transfer.",
+      "arDescription": "كيف يتغير انتقال الطاقة والنمذجة الإحصائية عبر المقاييس؟",
+      "page": "/khalid-saqr/connections/turbulence-across-scales/",
+      "arPage": null,
+      "domains": [
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-oceanography",
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-atmospheric-physics",
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-arterial-flow"
+      ],
+      "topics": [
+        "fluid-mechanics",
+        "spectral-and-multiscale-transfer",
+        "vorticity-and-turbulence",
+        "environmental-dispersion"
+      ],
+      "evidence": [
+        {
+          "title": "Dataset and code for \"Scale-Aware Stochastic Closure of Ocean Relative Dispersion\"",
+          "url": "https://doi.org/10.7910/dvn/bvfr7d",
+          "type": "Research data"
+        },
+        {
+          "title": "Supporting data and computational notebooks for \"Atmospheric turbulence intermittency exceeds predictions from local Gaussian state mixtures\"",
+          "url": "https://doi.org/10.5281/zenodo.23460633",
+          "type": "Research data"
+        },
+        {
+          "title": "Numerical study on the energy cascade of pulsatile Newtonian and power-law flow models in an ICA bifurcation",
+          "url": "https://doi.org/10.1371/journal.pone.0245775",
+          "type": "Journal research"
+        },
+        {
+          "title": "Reproducibility package for bidirectional interscale energy transfer in intracranial blood flow",
+          "url": "https://doi.org/10.5281/zenodo.23112597",
+          "type": "Research data"
+        }
+      ]
+    },
+    {
+      "key": "nonlinear",
+      "en": "How do small disturbances reshape flow?",
+      "ar": "كيف تعيد اضطرابات صغيرة تشكيل التدفق؟",
+      "description": "Weakly nonlinear compliant-flow models connect amplitude equations and symmetry breaking.",
+      "arDescription": "نماذج لاخطية تربط تغير السعة بكسر التناظر.",
+      "page": "/khalid-saqr/knowledge/nonlinear-pulsatile-flow/",
+      "arPage": null,
+      "domains": [
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-applied-mathematics",
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-vascular-mechanics"
+      ],
+      "topics": [
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "fluid-structure-interaction",
+        "vascular-haemodynamics"
+      ],
+      "evidence": [
+        {
+          "title": "The organizing principle for nonlinear pulsatile flow: Ginzburg–Landau universality and the structure of steady streaming in compliant tubes",
+          "url": "https://doi.org/10.1088/1873-7005/ae7abc",
+          "type": "Journal research"
+        },
+        {
+          "title": "Reproducibility code and dataset for \"Symmetry breaking in pulsatile flow through compliant tubes\"",
+          "url": "https://doi.org/10.5281/zenodo.21851953",
+          "type": "Research data"
+        },
+        {
+          "title": "The organizing principle for nonlinear pulsatile flow",
+          "url": "https://doi.org/10.5281/zenodo.20087998",
+          "type": "Research data"
+        }
+      ]
+    },
+    {
+      "key": "geometry",
+      "en": "How does geometry change flow?",
+      "ar": "كيف تغير الهندسة حركة الموائع؟",
+      "description": "Shape alters flow structures and transport; different geometries require different models.",
+      "arDescription": "تتغير بنية التدفق والنقل مع تغير شكل الحدود.",
+      "page": "/khalid-saqr/knowledge/womersley-flow/",
+      "arPage": null,
+      "domains": [
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-urban-air-quality",
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-wind-engineering",
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-vascular-mechanics"
+      ],
+      "topics": [
+        "geometry-and-boundary-effects",
+        "vascular-haemodynamics",
+        "environmental-dispersion",
+        "wind-and-wave-engineering"
+      ],
+      "evidence": [
+        {
+          "title": "A review on the flow structure and pollutant dispersion in urban street canyons for urban planning strategies",
+          "url": "https://doi.org/10.1177/0037549714528046",
+          "type": "Journal research"
+        },
+        {
+          "title": "On the role of surface roughness in the aerodynamic performance and energy conversion of horizontal wind turbine blades: a review",
+          "url": "https://doi.org/10.1002/er.3580",
+          "type": "Journal research"
+        },
+        {
+          "title": "Resonant spectral cascade in Womersley flow triggered by arterial geometry",
+          "url": "https://doi.org/10.1063/5.0319995",
+          "type": "Journal research"
+        },
+        {
+          "title": "Solution dataset for \"Spectral signatures of incipient stenotic and fusiform geometry changes in pulsatile arterial flow\"",
+          "url": "https://doi.org/10.5281/zenodo.22145009",
+          "type": "Research data"
+        }
+      ]
+    },
+    {
+      "key": "control",
+      "en": "How does flow control work?",
+      "ar": "كيف يعمل التحكم في التدفق؟",
+      "description": "Flow conditioning and geometry are design levers for performance.",
+      "arDescription": "تعديل بنية التدفق وهندسته لتحسين الأداء.",
+      "page": "/khalid-saqr/knowledge/wells-turbine-wave-energy/",
+      "arPage": null,
+      "domains": [
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-combustion",
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-wave-power",
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-flow-conditioning"
+      ],
+      "topics": [
+        "geometry-and-boundary-effects",
+        "vorticity-and-turbulence",
+        "energy-conversion",
+        "combustion-and-emissions",
+        "wind-and-wave-engineering"
+      ],
+      "evidence": [
+        {
+          "title": "CFD insight of the flow dynamics in a novel swirler for gas turbine combustors",
+          "url": "https://doi.org/10.1016/j.icheatmasstransfer.2009.06.013",
+          "type": "Journal research"
+        },
+        {
+          "title": "CFD analysis of incompressible turbulent swirling flow through Zanker plate",
+          "url": "https://doi.org/10.1080/19942060.2009.11015291",
+          "type": "Journal research"
+        },
+        {
+          "title": "Passive flow control for aerodynamic performance enhancement of airfoil with its application in Wells turbine – Under oscillating flow condition",
+          "url": "https://doi.org/10.1016/j.oceaneng.2017.03.010",
+          "type": "Journal research"
+        }
+      ]
+    },
+    {
+      "key": "thermal",
+      "en": "Can wasted heat become a resource?",
+      "ar": "هل يمكن تحويل الحرارة المهدرة إلى مورد؟",
+      "description": "Convert or store heat using thermoelectric or latent-heat mechanisms.",
+      "arDescription": "تحويل الحرارة أو تخزينها باستخدام آليات حرارية مختلفة.",
+      "page": "/khalid-saqr/knowledge/thermoelectric-waste-heat-recovery/",
+      "arPage": null,
+      "domains": [
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-materials",
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-transport",
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-buildings"
+      ],
+      "topics": [
+        "energy-conversion",
+        "heat-transfer-and-storage"
+      ],
+      "evidence": [
+        {
+          "title": "Thermal design of automobile exhaust based thermoelectric generators: Objectives and challenges",
+          "url": "https://doi.org/10.1007/s12239-008-0020-y",
+          "type": "Journal research"
+        },
+        {
+          "title": "Improving indoor thermal comfort by using phase change materials: A review",
+          "url": "https://doi.org/10.1002/er.4000",
+          "type": "Journal research"
+        },
+        {
+          "title": "Critical review of thermoelectrics in modern power generation applications",
+          "url": "https://doi.org/10.2298/tsci0903165s",
+          "type": "Journal research"
+        }
+      ]
+    },
+    {
+      "key": "erosion",
+      "en": "How do particles change engineering performance?",
+      "ar": "كيف تغير الجسيمات أداء الأنظمة الهندسية؟",
+      "description": "Particle transport and surface degradation affect reliability across settings.",
+      "arDescription": "تؤثر حركة الجسيمات وتآكل الأسطح في موثوقية الأنظمة.",
+      "page": "/khalid-saqr/connections/wind-energy-ai/",
+      "arPage": null,
+      "domains": [
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-multiphase-flows",
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-asset-reliability",
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-renewable-energy"
+      ],
+      "topics": [
+        "wind-and-wave-engineering",
+        "particle-transport-and-erosion"
+      ],
+      "evidence": [
+        {
+          "title": "Experimental investigation of erosion-corrosion phenomena in a steel fitting due to plain and slurry seawater flow",
+          "url": "https://doi.org/10.1186/s40712-014-0022-7",
+          "type": "Journal research"
+        },
+        {
+          "title": "Performance of a wind turbine blade in sandstorms using a CFD-BEM based neural network",
+          "url": "https://doi.org/10.1063/5.0012272",
+          "type": "Journal research"
+        },
+        {
+          "title": "On the role of surface roughness in the aerodynamic performance and energy conversion of horizontal wind turbine blades: a review",
+          "url": "https://doi.org/10.1002/er.3580",
+          "type": "Journal research"
+        },
+        {
+          "title": "A mathematical model for predicting spray atomization characteristics in an Eulerian-Eulerian framework",
+          "url": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.003",
+          "type": "Journal research"
+        }
+      ]
+    },
+    {
+      "key": "compute",
+      "en": "Is faster simulation better evidence?",
+      "ar": "هل تعني المحاكاة الأسرع أدلة أفضل؟",
+      "description": "Separate computational throughput from reference-case validation.",
+      "arDescription": "القدرة الحاسوبية لا تغني عن مقارنة النتائج بأدلة مرجعية.",
+      "page": "/khalid-saqr/connections/model-validity/",
+      "arPage": null,
+      "domains": [
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-scientific-computing",
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-ai-evaluation"
+      ],
+      "topics": [
+        "computational-modelling",
+        "verification-and-validation",
+        "high-performance-computing",
+        "machine-learning-and-language-models"
+      ],
+      "evidence": [
+        {
+          "title": "Revisiting the lid-driven cavity flow problem: Review and new steady state benchmarking results using GPU accelerated code",
+          "url": "https://doi.org/10.1016/j.aej.2016.09.013",
+          "type": "Journal research"
+        },
+        {
+          "title": "Acceleration of Computational Fluid Dynamics Simulations by Parallelization of the Linear Equation Solver Using Wavefront Technique",
+          "url": "https://doi.org/10.1109/iccta40200.2016.9512940",
+          "type": "Journal research"
+        },
+        {
+          "title": "xPeerd Epistemic Benchmark: Re3-Sci2 (v4 parallel results)",
+          "url": "https://doi.org/10.5281/zenodo.21478076",
+          "type": "Research data"
+        },
+        {
+          "title": "How xPeerd works",
+          "url": "https://xpeerd.com/how-does-xpeerd-work",
+          "type": "Project"
+        }
+      ]
+    },
+    {
+      "key": "law",
+      "en": "What can language reveal about institutions?",
+      "ar": "ماذا تكشف اللغة عن المؤسسات؟",
+      "description": "Text classification supports interpretation of judicial and scientific discourse.",
+      "arDescription": "يساعد تصنيف النصوص في فهم الخطاب القضائي والعلمي.",
+      "page": "/khalid-saqr/connections/computational-language-evidence/",
+      "arPage": null,
+      "domains": [
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-computational-linguistics",
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-law",
+        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-scientific-classification"
+      ],
+      "topics": [
+        "machine-learning-and-language-models",
+        "legal-discourse",
+        "research-intelligence"
+      ],
+      "evidence": [
+        {
+          "title": "Judicial Authority and Rhetorical Strategies in Egyptian Abortion Rulings: A Computational Forensic Analysis",
+          "url": "https://doi.org/10.1007/s11196-025-10300-0",
+          "type": "Journal research"
+        },
+        {
+          "title": "K-Ontology",
+          "url": "https://thomaskuhnfoundation.org/reference/k-ontology",
+          "type": "Research programme"
+        },
+        {
+          "title": "How xPeerd works",
+          "url": "https://xpeerd.com/how-does-xpeerd-work",
+          "type": "Project"
+        }
+      ]
+    }
+  ],
+  "papers": [
+    {
+      "id": "84897727140",
+      "title": "Characteristics of biomass in flameless combustion: A review",
+      "year": 2014,
+      "topics": [
+        "combustion-and-emissions"
+      ],
+      "url": "/khalid-saqr/research/papers/84897727140/",
+      "doi": "10.1016/j.rser.2014.01.079"
+    },
+    {
+      "id": "84902357362",
+      "title": "Effects of swirl intensity on heat transfer and entropy generation in turbulent decaying swirl flow",
+      "year": 2014,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "entropy-and-exergy",
+        "heat-transfer-and-storage",
+        "experimental-observation"
+      ],
+      "url": "/khalid-saqr/research/papers/84902357362/",
+      "doi": "10.1016/j.applthermaleng.2014.05.059"
+    },
+    {
+      "id": "79958737074",
+      "title": "Large Eddy Simulation of shear-driven vortex flow in a cylindrical cavity",
+      "year": 2010,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "vorticity-and-turbulence",
+        "heat-transfer-and-storage",
+        "experimental-observation"
+      ],
+      "url": "/khalid-saqr/research/papers/79958737074/",
+      "doi": null
+    },
+    {
+      "id": "85059959692",
+      "title": "CFD analysis of incompressible turbulent swirling flow through Zanker plate",
+      "year": 2009,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "experimental-observation"
+      ],
+      "url": "/khalid-saqr/research/papers/85059959692/",
+      "doi": "10.1080/19942060.2009.11015291"
+    },
+    {
+      "id": "85087103579",
+      "title": "Effects of wall compliance on multiharmonic pulsatile flow in idealized cerebral aneurysm models: comparative PIV experiments",
+      "year": 2020,
+      "topics": [
+        "model-assumptions-and-closure",
+        "oscillatory-and-pulsatile-transport",
+        "geometry-and-boundary-effects",
+        "fluid-structure-interaction",
+        "vascular-haemodynamics",
+        "mechanobiology",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence",
+        "experimental-observation"
+      ],
+      "url": "/khalid-saqr/research/papers/85087103579/",
+      "doi": "10.1007/s00348-020-02998-4"
+    },
+    {
+      "id": "85114035623",
+      "title": "Acceleration of Computational Fluid Dynamics Simulations by Parallelization of the Linear Equation Solver Using Wavefront Technique",
+      "year": 2016,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "high-performance-computing"
+      ],
+      "url": "/khalid-saqr/research/papers/85114035623/",
+      "doi": "10.1109/iccta40200.2016.9512940"
+    },
+    {
+      "id": "84861578642",
+      "title": "Effects of hydrogen addition on the structure and pollutant emissions of a turbulent unconfined swirling flame",
+      "year": 2012,
+      "topics": [
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "combustion-and-emissions"
+      ],
+      "url": "/khalid-saqr/research/papers/84861578642/",
+      "doi": "10.1016/j.icheatmasstransfer.2012.03.020"
+    },
+    {
+      "id": "77649285874",
+      "title": "Critical review of thermoelectrics in modern power generation applications",
+      "year": 2009,
+      "topics": [
+        "energy-conversion",
+        "heat-transfer-and-storage"
+      ],
+      "url": "/khalid-saqr/research/papers/77649285874/",
+      "doi": "10.2298/tsci0903165s"
+    },
+    {
+      "id": "85068191487",
+      "title": "What does computational fluid dynamics tell us about intracranial aneurysms? A meta-analysis and critical review",
+      "year": 2020,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vascular-haemodynamics",
+        "mechanobiology",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence",
+        "scientific-change"
+      ],
+      "url": "/khalid-saqr/research/papers/85068191487/",
+      "doi": "10.1177/0271678x19854640"
+    },
+    {
+      "id": "85094903598",
+      "title": "Performance of a wind turbine blade in sandstorms using a CFD-BEM based neural network",
+      "year": 2020,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "energy-conversion",
+        "environmental-dispersion",
+        "wind-and-wave-engineering",
+        "particle-transport-and-erosion",
+        "machine-learning-and-language-models"
+      ],
+      "url": "/khalid-saqr/research/papers/85094903598/",
+      "doi": "10.1063/5.0012272"
+    },
+    {
+      "id": "77953542089",
+      "title": "A mathematical model for predicting spray atomization characteristics in an Eulerian-Eulerian framework",
+      "year": 2010,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "oscillatory-and-pulsatile-transport",
+        "vorticity-and-turbulence",
+        "particle-transport-and-erosion",
+        "experimental-observation"
+      ],
+      "url": "/khalid-saqr/research/papers/77953542089/",
+      "doi": "10.1016/j.icheatmasstransfer.2010.02.003"
+    },
+    {
+      "id": "84991204781",
+      "title": "Revisiting the lid-driven cavity flow problem: Review and new steady state benchmarking results using GPU accelerated code",
+      "year": 2017,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "high-performance-computing"
+      ],
+      "url": "/khalid-saqr/research/papers/84991204781/",
+      "doi": "10.1016/j.aej.2016.09.013"
+    },
+    {
+      "id": "84861571295",
+      "title": "Integrating a simplified P-N radiation model with EdmFoam1.5: Model assessment and validation",
+      "year": 2012,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "heat-transfer-and-storage",
+        "combustion-and-emissions",
+        "experimental-observation"
+      ],
+      "url": "/khalid-saqr/research/papers/84861571295/",
+      "doi": "10.1016/j.icheatmasstransfer.2012.03.009"
+    },
+    {
+      "id": "84874423888",
+      "title": "Highly-resolved large eddy simulation of the nonreacting flow in an asymmetric vortex combustor",
+      "year": 2012,
+      "topics": [
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "combustion-and-emissions"
+      ],
+      "url": "/khalid-saqr/research/papers/84874423888/",
+      "doi": "10.1063/1.4704242"
+    },
+    {
+      "id": "84874399244",
+      "title": "Comparison of eddy dissipation model and presumed probability density function model for temperature prediction in a non-premixed turbulent methane flame",
+      "year": 2012,
+      "topics": [
+        "computational-modelling",
+        "verification-and-validation",
+        "vorticity-and-turbulence",
+        "combustion-and-emissions",
+        "experimental-observation"
+      ],
+      "url": "/khalid-saqr/research/papers/84874399244/",
+      "doi": "10.1063/1.4704240"
+    },
+    {
+      "id": "70349876403",
+      "title": "Numerical study of the heat transfer augmentation in pipes with internal discontinous longetudinal fins",
+      "year": 2009,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "geometry-and-boundary-effects",
+        "vorticity-and-turbulence",
+        "heat-transfer-and-storage"
+      ],
+      "url": "/khalid-saqr/research/papers/70349876403/",
+      "doi": null
+    },
+    {
+      "id": "85091426040",
+      "title": "Physiologic blood flow is turbulent",
+      "year": 2020,
+      "topics": [
+        "fluid-mechanics",
+        "model-assumptions-and-closure",
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "spectral-and-multiscale-transfer",
+        "vascular-haemodynamics",
+        "vorticity-and-turbulence",
+        "experimental-observation",
+        "scientific-change"
+      ],
+      "url": "/khalid-saqr/research/papers/85091426040/",
+      "doi": "10.1038/s41598-020-72309-8"
+    },
+    {
+      "id": "84905975862",
+      "title": "A review on the flow structure and pollutant dispersion in urban street canyons for urban planning strategies",
+      "year": 2014,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "geometry-and-boundary-effects",
+        "environmental-dispersion",
+        "experimental-observation"
+      ],
+      "url": "/khalid-saqr/research/papers/84905975862/",
+      "doi": "10.1177/0037549714528046"
+    },
+    {
+      "id": "70249131753",
+      "title": "CFD insight of the flow dynamics in a novel swirler for gas turbine combustors",
+      "year": 2009,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "geometry-and-boundary-effects",
+        "vorticity-and-turbulence",
+        "energy-conversion",
+        "combustion-and-emissions",
+        "experimental-observation"
+      ],
+      "url": "/khalid-saqr/research/papers/70249131753/",
+      "doi": "10.1016/j.icheatmasstransfer.2009.06.013"
+    },
+    {
+      "id": "79955793055",
+      "title": "Comments on: \"Influence of parent vessel dominancy on fluid dynamics of anterior communicating artery aneurysms\" by T. Hassan, A.A. Hassan, and Y.M. Ahmed (2010) Acta Neurochirurgica, doi: 10.1007/s00701-010-0824-1",
+      "year": 2011,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "vascular-haemodynamics",
+        "vorticity-and-turbulence"
+      ],
+      "url": "/khalid-saqr/research/papers/79955793055/",
+      "doi": "10.1007/s00701-010-0886-0"
+    },
+    {
+      "id": "39549096471",
+      "title": "Development of a novel control strategy for a multiple-circuit roof-top bus air-conditioning system in hot humid countries",
+      "year": 2007,
+      "topics": [
+        "energy-conversion",
+        "heat-transfer-and-storage",
+        "experimental-observation"
+      ],
+      "url": "/khalid-saqr/research/papers/39549096471/",
+      "doi": null
+    },
+    {
+      "id": "85123776815",
+      "title": "Non-Kolmogorov turbulence in carotid artery stenosis and the impact of carotid stenting on near-wall turbulence",
+      "year": 2022,
+      "topics": [
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "spectral-and-multiscale-transfer",
+        "geometry-and-boundary-effects",
+        "vascular-haemodynamics",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence"
+      ],
+      "url": "/khalid-saqr/research/papers/85123776815/",
+      "doi": "10.1063/5.0076271"
+    },
+    {
+      "id": "77953782048",
+      "title": "Theoretical notes on the mathematical modelling of gaseous detonations using boltzmann equation",
+      "year": 2010,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "combustion-and-emissions"
+      ],
+      "url": "/khalid-saqr/research/papers/77953782048/",
+      "doi": "10.3923/jas.2010.1476.1480"
+    },
+    {
+      "id": "84861882061",
+      "title": "Computational study of decaying annular vortex flow using the R ε/k-ε turbulence model",
+      "year": 2012,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence"
+      ],
+      "url": "/khalid-saqr/research/papers/84861882061/",
+      "doi": "10.1016/j.apm.2011.11.082"
+    },
+    {
+      "id": "84978901288",
+      "title": "Wells turbine for wave energy conversion: a review",
+      "year": 2017,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "oscillatory-and-pulsatile-transport",
+        "energy-conversion",
+        "wind-and-wave-engineering",
+        "experimental-observation"
+      ],
+      "url": "/khalid-saqr/research/papers/84978901288/",
+      "doi": "10.1002/er.3583"
+    },
+    {
+      "id": "78549241268",
+      "title": "Analyzing the effect of free stream turbulence on gaseous non-premixed flames",
+      "year": 2010,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "combustion-and-emissions"
+      ],
+      "url": "/khalid-saqr/research/papers/78549241268/",
+      "doi": "10.1063/1.3464941"
+    },
+    {
+      "id": "84977139296",
+      "title": "On the role of surface roughness in the aerodynamic performance and energy conversion of horizontal wind turbine blades: a review",
+      "year": 2016,
+      "topics": [
+        "computational-modelling",
+        "geometry-and-boundary-effects",
+        "energy-conversion",
+        "combustion-and-emissions",
+        "wind-and-wave-engineering",
+        "particle-transport-and-erosion",
+        "experimental-observation"
+      ],
+      "url": "/khalid-saqr/research/papers/84977139296/",
+      "doi": "10.1002/er.3580"
+    },
+    {
+      "id": "105007886037",
+      "title": "Judicial Authority and Rhetorical Strategies in Egyptian Abortion Rulings: A Computational Forensic Analysis",
+      "year": 2025,
+      "topics": [
+        "computational-modelling",
+        "machine-learning-and-language-models",
+        "legal-discourse"
+      ],
+      "url": "/khalid-saqr/research/papers/105007886037/",
+      "doi": "10.1007/s11196-025-10300-0"
+    },
+    {
+      "id": "85074774552",
+      "title": "Exergy analysis of large and impounded hydropower plants: Case study El Roseires Dam (280 MW)",
+      "year": 2020,
+      "topics": [
+        "vorticity-and-turbulence",
+        "energy-conversion",
+        "entropy-and-exergy",
+        "combustion-and-emissions"
+      ],
+      "url": "/khalid-saqr/research/papers/85074774552/",
+      "doi": "10.1002/ep.13362"
+    },
+    {
+      "id": "77956055710",
+      "title": "Computations of shear driven vortex flow in a cylindrical cavity using a modified k-έ turbulence model",
+      "year": 2010,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "experimental-observation"
+      ],
+      "url": "/khalid-saqr/research/papers/77956055710/",
+      "doi": "10.1016/j.icheatmasstransfer.2010.06.021"
+    },
+    {
+      "id": "105035817120",
+      "title": "A transverse picoNewton force revealed in anisotropic Womersley flow",
+      "year": 2026,
+      "topics": [
+        "fluid-mechanics",
+        "model-assumptions-and-closure",
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "spectral-and-multiscale-transfer",
+        "geometry-and-boundary-effects",
+        "vascular-haemodynamics",
+        "mechanobiology",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence"
+      ],
+      "url": "/khalid-saqr/research/papers/105035817120/",
+      "doi": "10.1038/s41598-026-47474-x"
+    },
+    {
+      "id": "84879295444",
+      "title": "Numerical simulation of entropy generation in hydrogen enriched swirl stabilized combustion",
+      "year": 2013,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "entropy-and-exergy",
+        "heat-transfer-and-storage",
+        "combustion-and-emissions",
+        "experimental-observation"
+      ],
+      "url": "/khalid-saqr/research/papers/84879295444/",
+      "doi": null
+    },
+    {
+      "id": "105008214100",
+      "title": "Effects of wall compliance on pulsatile flow in a full-scale, patient-specific cerebral aneurysm model: Particle image velocimetry experiments",
+      "year": 2025,
+      "topics": [
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "geometry-and-boundary-effects",
+        "fluid-structure-interaction",
+        "vascular-haemodynamics",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence",
+        "particle-transport-and-erosion",
+        "experimental-observation"
+      ],
+      "url": "/khalid-saqr/research/papers/105008214100/",
+      "doi": "10.1016/j.medengphy.2025.104381"
+    },
+    {
+      "id": "85015370407",
+      "title": "Passive flow control for aerodynamic performance enhancement of airfoil with its application in Wells turbine – Under oscillating flow condition",
+      "year": 2017,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "oscillatory-and-pulsatile-transport",
+        "geometry-and-boundary-effects",
+        "vorticity-and-turbulence",
+        "energy-conversion",
+        "entropy-and-exergy",
+        "wind-and-wave-engineering"
+      ],
+      "url": "/khalid-saqr/research/papers/85015370407/",
+      "doi": "10.1016/j.oceaneng.2017.03.010"
+    },
+    {
+      "id": "42749083798",
+      "title": "Development of novel control strategy for multiple circuit, roof top bus air conditioning system in hot humid countries",
+      "year": 2008,
+      "topics": [
+        "energy-conversion",
+        "heat-transfer-and-storage",
+        "experimental-observation"
+      ],
+      "url": "/khalid-saqr/research/papers/42749083798/",
+      "doi": "10.1016/j.enconman.2007.12.032"
+    },
+    {
+      "id": "79958710577",
+      "title": "Single pulse detonation study of natural gas",
+      "year": 2010,
+      "topics": [
+        "fluid-mechanics",
+        "vorticity-and-turbulence",
+        "heat-transfer-and-storage",
+        "combustion-and-emissions",
+        "experimental-observation"
+      ],
+      "url": "/khalid-saqr/research/papers/79958710577/",
+      "doi": null
+    },
+    {
+      "id": "85019608741",
+      "title": "Exergy analysis of Garri “2” 180 MW combined cycle power plant",
+      "year": 2017,
+      "topics": [
+        "energy-conversion",
+        "entropy-and-exergy",
+        "heat-transfer-and-storage",
+        "combustion-and-emissions"
+      ],
+      "url": "/khalid-saqr/research/papers/85019608741/",
+      "doi": "10.1016/j.rser.2017.05.077"
+    },
+    {
+      "id": "84960921677",
+      "title": "CFD modelling of entropy generation in turbulent pipe flow: Effects of temperature difference and swirl intensity",
+      "year": 2016,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "nonlinear-dynamics-and-instability",
+        "vorticity-and-turbulence",
+        "entropy-and-exergy",
+        "heat-transfer-and-storage",
+        "experimental-observation"
+      ],
+      "url": "/khalid-saqr/research/papers/84960921677/",
+      "doi": "10.1016/j.applthermaleng.2016.02.014"
+    },
+    {
+      "id": "79952602810",
+      "title": "Transient characteristics of C3H8/O2 turbulent mixing in a hypersonic pulse detonation engine",
+      "year": 2010,
+      "topics": [
+        "computational-modelling",
+        "vorticity-and-turbulence",
+        "combustion-and-emissions"
+      ],
+      "url": "/khalid-saqr/research/papers/79952602810/",
+      "doi": null
+    },
+    {
+      "id": "78549258493",
+      "title": "Whirling flames for fuel economy and low NOx combustion",
+      "year": 2010,
+      "topics": [
+        "computational-modelling",
+        "vorticity-and-turbulence",
+        "combustion-and-emissions",
+        "experimental-observation"
+      ],
+      "url": "/khalid-saqr/research/papers/78549258493/",
+      "doi": "10.1063/1.3464845"
+    },
+    {
+      "id": "85130286764",
+      "title": "Characteristic effect of wall elasticity on flow instability and wall shear stress of a full-scale, patient-specific aneurysm model in the middle cerebral artery: An experimental approach",
+      "year": 2022,
+      "topics": [
+        "computational-modelling",
+        "verification-and-validation",
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "spectral-and-multiscale-transfer",
+        "geometry-and-boundary-effects",
+        "fluid-structure-interaction",
+        "vascular-haemodynamics",
+        "shear-and-viscosity",
+        "particle-transport-and-erosion",
+        "experimental-observation"
+      ],
+      "url": "/khalid-saqr/research/papers/85130286764/",
+      "doi": "10.1063/5.0085417"
+    },
+    {
+      "id": "85084170689",
+      "title": "Newtonian and non-newtonian CFD models of intracranial aneurysm: A review",
+      "year": 2020,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vascular-haemodynamics",
+        "shear-and-viscosity"
+      ],
+      "url": "/khalid-saqr/research/papers/85084170689/",
+      "doi": null
+    },
+    {
+      "id": "78549254896",
+      "title": "Experiments on combustion kernel growth in gaseous explosions",
+      "year": 2010,
+      "topics": [
+        "combustion-and-emissions",
+        "experimental-observation"
+      ],
+      "url": "/khalid-saqr/research/papers/78549254896/",
+      "doi": "10.1063/1.3464861"
+    },
+    {
+      "id": "41749105498",
+      "title": "Thermal design of automobile exhaust based thermoelectric generators: Objectives and challenges",
+      "year": 2008,
+      "topics": [
+        "energy-conversion",
+        "heat-transfer-and-storage",
+        "combustion-and-emissions"
+      ],
+      "url": "/khalid-saqr/research/papers/41749105498/",
+      "doi": "10.1007/s12239-008-0020-y"
+    },
+    {
+      "id": "84866646545",
+      "title": "Effects of buildings aspect ratio, wind speed and wind direction on flow structure and pollutant dispersion in symmetric street canyons: A review",
+      "year": 2012,
+      "topics": [
+        "geometry-and-boundary-effects",
+        "environmental-dispersion"
+      ],
+      "url": "/khalid-saqr/research/papers/84866646545/",
+      "doi": null
+    },
+    {
+      "id": "85017518630",
+      "title": "Numerical simulation of the flow around a subsea pipeline with different protection methods",
+      "year": 2017,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "geometry-and-boundary-effects",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence",
+        "wind-and-wave-engineering",
+        "experimental-observation"
+      ],
+      "url": "/khalid-saqr/research/papers/85017518630/",
+      "doi": "10.1177/1475090216632017"
+    },
+    {
+      "id": "79551650496",
+      "title": "Comments on: \"cFD analysis on the influence of helical carving in a vortex flow solar reactor\" by N. Ozalp and D. JayaKrishna (Int. J. Hydrogen Energy 2010: 35, 6248-6260)",
+      "year": 2011,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "vorticity-and-turbulence"
+      ],
+      "url": "/khalid-saqr/research/papers/79551650496/",
+      "doi": "10.1016/j.ijhydene.2010.11.001"
+    },
+    {
+      "id": "84978264424",
+      "title": "Optimum operational performance of a new stand-alone agricultural greenhouse with integrated-TPV solar panels",
+      "year": 2016,
+      "topics": [
+        "energy-conversion"
+      ],
+      "url": "/khalid-saqr/research/papers/84978264424/",
+      "doi": "10.1016/j.solener.2016.07.017"
+    },
+    {
+      "id": "77956062230",
+      "title": "Numerical simulation of confined vortex flow using a modified k-ε turbulence model",
+      "year": 2009,
+      "topics": [
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence",
+        "experimental-observation"
+      ],
+      "url": "/khalid-saqr/research/papers/77956062230/",
+      "doi": null
+    },
+    {
+      "id": "70449641178",
+      "title": "Uncharacteristic phenomenon in the nonisothermal taylor-couette flow",
+      "year": 2009,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "oscillatory-and-pulsatile-transport",
+        "heat-transfer-and-storage",
+        "experimental-observation"
+      ],
+      "url": "/khalid-saqr/research/papers/70449641178/",
+      "doi": "10.1109/icsps.2009.191"
+    },
+    {
+      "id": "85029513880",
+      "title": "Numerical Study for a Marine Current Turbine Blade Performance under Varying Angle of Attack",
+      "year": 2017,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence",
+        "energy-conversion",
+        "wind-and-wave-engineering"
+      ],
+      "url": "/khalid-saqr/research/papers/85029513880/",
+      "doi": "10.1016/j.egypro.2017.07.143"
+    },
+    {
+      "id": "84903123887",
+      "title": "Numerical simulations of the effect of an isotropic heat field on the entropy generation due to natural convection in a square cavity",
+      "year": 2014,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "entropy-and-exergy",
+        "heat-transfer-and-storage"
+      ],
+      "url": "/khalid-saqr/research/papers/84903123887/",
+      "doi": "10.1016/j.enconman.2014.05.093"
+    },
+    {
+      "id": "85087088876",
+      "title": "Investigation of newtonian and power-law blood flow models in a 180° curved pipe at low to medium shear rate",
+      "year": 2020,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "model-assumptions-and-closure",
+        "geometry-and-boundary-effects",
+        "vascular-haemodynamics",
+        "shear-and-viscosity"
+      ],
+      "url": "/khalid-saqr/research/papers/85087088876/",
+      "doi": "10.37934/arfmts.69.1.148162"
+    },
+    {
+      "id": "70349868321",
+      "title": "Can large eddy simulation (LES) predict laminar to turbulent flow transition?",
+      "year": 2009,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "vorticity-and-turbulence",
+        "experimental-observation"
+      ],
+      "url": "/khalid-saqr/research/papers/70349868321/",
+      "doi": null
+    },
+    {
+      "id": "79955897168",
+      "title": "A perspective of the Malaysian highway energy consumption and future power supply",
+      "year": 2011,
+      "topics": [
+        "energy-conversion",
+        "combustion-and-emissions",
+        "wind-and-wave-engineering"
+      ],
+      "url": "/khalid-saqr/research/papers/79955897168/",
+      "doi": "10.1016/j.enpol.2011.03.034"
+    },
+    {
+      "id": "85043375294",
+      "title": "Aerodynamics of a trapped vortex combustor: A comparative assessment of RANS based CFD models",
+      "year": 2018,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "combustion-and-emissions",
+        "experimental-observation"
+      ],
+      "url": "/khalid-saqr/research/papers/85043375294/",
+      "doi": null
+    },
+    {
+      "id": "84942756725",
+      "title": "Performance analysis of wells turbine blades using the entropy generation minimization method",
+      "year": 2016,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "oscillatory-and-pulsatile-transport",
+        "geometry-and-boundary-effects",
+        "energy-conversion",
+        "entropy-and-exergy",
+        "wind-and-wave-engineering"
+      ],
+      "url": "/khalid-saqr/research/papers/84942756725/",
+      "doi": "10.1016/j.renene.2015.09.045"
+    },
+    {
+      "id": "84884799215",
+      "title": "Entropy generation in turbulent swirl-stabilized flame: Effect of hydrogen enrichment",
+      "year": 2013,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "entropy-and-exergy",
+        "heat-transfer-and-storage",
+        "combustion-and-emissions"
+      ],
+      "url": "/khalid-saqr/research/papers/84884799215/",
+      "doi": "10.4028/www.scientific.net/amm.388.280"
+    },
+    {
+      "id": "85100390540",
+      "title": "Numerical study on the energy cascade of pulsatile Newtonian and power-law flow models in an ICA bifurcation",
+      "year": 2021,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "spectral-and-multiscale-transfer",
+        "vascular-haemodynamics",
+        "mechanobiology",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence"
+      ],
+      "url": "/khalid-saqr/research/papers/85100390540/",
+      "doi": "10.1371/journal.pone.0245775"
+    },
+    {
+      "id": "80052161958",
+      "title": "Large eddy simulation and preliminary modeling of the flow downstream a variable geometry swirler for gas turbine combustors",
+      "year": 2011,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "geometry-and-boundary-effects",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence",
+        "energy-conversion",
+        "combustion-and-emissions"
+      ],
+      "url": "/khalid-saqr/research/papers/80052161958/",
+      "doi": "10.1016/j.icheatmasstransfer.2011.05.017"
+    },
+    {
+      "id": "85125525290",
+      "title": "Influence of bone marrow characteristic and trabecular bone morphology on bone remodelling process with FSI approach",
+      "year": 2022,
+      "topics": [
+        "computational-modelling",
+        "fluid-structure-interaction",
+        "mechanobiology",
+        "shear-and-viscosity"
+      ],
+      "url": "/khalid-saqr/research/papers/85125525290/",
+      "doi": "10.1177/14644207221080115"
+    },
+    {
+      "id": "85058119744",
+      "title": "Evidence for non-Newtonian behavior of intracranial blood flow from Doppler ultrasonography measurements",
+      "year": 2019,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vascular-haemodynamics",
+        "shear-and-viscosity",
+        "experimental-observation"
+      ],
+      "url": "/khalid-saqr/research/papers/85058119744/",
+      "doi": "10.1007/s11517-018-1926-9"
+    },
+    {
+      "id": "85080839553",
+      "title": "The hemodynamic complexities underlying transient ischemic attacks in early-stage Moyamoya disease: an exploratory CFD study",
+      "year": 2020,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "nonlinear-dynamics-and-instability",
+        "vascular-haemodynamics",
+        "shear-and-viscosity",
+        "vorticity-and-turbulence"
+      ],
+      "url": "/khalid-saqr/research/papers/85080839553/",
+      "doi": "10.1038/s41598-020-60683-2"
+    },
+    {
+      "id": "84930750675",
+      "title": "On rans modeling of unconfined swirl flow",
+      "year": 2014,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "model-assumptions-and-closure",
+        "geometry-and-boundary-effects",
+        "vorticity-and-turbulence",
+        "experimental-observation"
+      ],
+      "url": "/khalid-saqr/research/papers/84930750675/",
+      "doi": null
+    },
+    {
+      "id": "79958750544",
+      "title": "Ideal detonation characteristics of biogashydrogen and -hydrogen peroxide mixtures",
+      "year": 2010,
+      "topics": [
+        "fluid-mechanics",
+        "heat-transfer-and-storage",
+        "combustion-and-emissions"
+      ],
+      "url": "/khalid-saqr/research/papers/79958750544/",
+      "doi": null
+    },
+    {
+      "id": "84921469929",
+      "title": "Experimental investigation of erosion-corrosion phenomena in a steel fitting due to plain and slurry seawater flow",
+      "year": 2014,
+      "topics": [
+        "vorticity-and-turbulence",
+        "particle-transport-and-erosion",
+        "experimental-observation"
+      ],
+      "url": "/khalid-saqr/research/papers/84921469929/",
+      "doi": "10.1186/s40712-014-0022-7"
+    },
+    {
+      "id": "85135267892",
+      "title": "On non-Kolmogorov turbulence in blood flow and its possible role in mechanobiological stimulation",
+      "year": 2022,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "vascular-haemodynamics",
+        "mechanobiology",
+        "vorticity-and-turbulence",
+        "experimental-observation"
+      ],
+      "url": "/khalid-saqr/research/papers/85135267892/",
+      "doi": "10.1038/s41598-022-16079-5"
+    },
+    {
+      "id": "85038637481",
+      "title": "Numerical investigation of turbulent flow and heat transfer over partially open cavities effect of opening ratio",
+      "year": 2017,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "geometry-and-boundary-effects",
+        "vorticity-and-turbulence",
+        "energy-conversion",
+        "heat-transfer-and-storage",
+        "experimental-observation"
+      ],
+      "url": "/khalid-saqr/research/papers/85038637481/",
+      "doi": "10.2298/tsci150309126a"
+    },
+    {
+      "id": "85084996952",
+      "title": "Computational fluid dynamics simulations of cerebral aneurysm using Newtonian, power-law and quasi-mechanistic blood viscosity models",
+      "year": 2020,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "model-assumptions-and-closure",
+        "vascular-haemodynamics",
+        "shear-and-viscosity",
+        "particle-transport-and-erosion"
+      ],
+      "url": "/khalid-saqr/research/papers/85084996952/",
+      "doi": "10.1177/0954411920917531"
+    },
+    {
+      "id": "85050944141",
+      "title": "Evaluation criteria for a flameless combustor based on recirculation and mixing - A CFD approach",
+      "year": 2018,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "nonlinear-dynamics-and-instability",
+        "geometry-and-boundary-effects",
+        "vorticity-and-turbulence",
+        "energy-conversion",
+        "combustion-and-emissions",
+        "high-performance-computing"
+      ],
+      "url": "/khalid-saqr/research/papers/85050944141/",
+      "doi": "10.1016/j.actaastro.2018.07.054"
+    },
+    {
+      "id": "77953456318",
+      "title": "Numerical simulation of turbulent dispersion and atomization within sprays",
+      "year": 2010,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "oscillatory-and-pulsatile-transport",
+        "vorticity-and-turbulence",
+        "environmental-dispersion",
+        "particle-transport-and-erosion",
+        "experimental-observation"
+      ],
+      "url": "/khalid-saqr/research/papers/77953456318/",
+      "doi": "10.1115/1.859544.paper79"
+    },
+    {
+      "id": "85041135728",
+      "title": "Improving indoor thermal comfort by using phase change materials: A review",
+      "year": 2018,
+      "topics": [
+        "computational-modelling",
+        "heat-transfer-and-storage",
+        "experimental-observation"
+      ],
+      "url": "/khalid-saqr/research/papers/85041135728/",
+      "doi": "10.1002/er.4000"
+    },
+    {
+      "id": "85077840479",
+      "title": "Epigenetic response of endothelial cells to different wall shear stress magnitudes: A report of new mechano-miRNAs",
+      "year": 2020,
+      "topics": [
+        "vascular-haemodynamics",
+        "mechanobiology",
+        "shear-and-viscosity"
+      ],
+      "url": "/khalid-saqr/research/papers/85077840479/",
+      "doi": "10.1002/jcp.29436"
+    },
+    {
+      "id": "79551687597",
+      "title": "Computational and experimental investigations of turbulent asymmetric vortex flames",
+      "year": 2011,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "vorticity-and-turbulence",
+        "heat-transfer-and-storage",
+        "combustion-and-emissions",
+        "experimental-observation"
+      ],
+      "url": "/khalid-saqr/research/papers/79551687597/",
+      "doi": "10.1016/j.icheatmasstransfer.2010.12.001"
+    },
+    {
+      "id": "85083051249",
+      "title": "Author Correction: The hemodynamic complexities underlying transient ischemic attacks in early-stage Moyamoya disease: an exploratory CFD study (Scientific Reports, (2020), 10, 1, (3700), 10.1038/s41598-020-60683-2)",
+      "year": 2020,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "vascular-haemodynamics"
+      ],
+      "url": "/khalid-saqr/research/papers/85083051249/",
+      "doi": "10.1038/s41598-020-62862-7"
+    },
+    {
+      "id": "78651456577",
+      "title": "High-speed schlieren photography of confined gaseous explosions",
+      "year": 2010,
+      "topics": [
+        "model-assumptions-and-closure",
+        "combustion-and-emissions",
+        "experimental-observation"
+      ],
+      "url": "/khalid-saqr/research/papers/78651456577/",
+      "doi": null
+    },
+    {
+      "id": "80052182008",
+      "title": "Large Eddy Simulation: The demand for a universal measure of resolution",
+      "year": 2010,
+      "topics": [
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence"
+      ],
+      "url": "/khalid-saqr/research/papers/80052182008/",
+      "doi": null
+    },
+    {
+      "id": "105045948722",
+      "title": "The organizing principle for nonlinear pulsatile flow: Ginzburg–Landau universality and the structure of steady streaming in compliant tubes",
+      "year": 2026,
+      "topics": [
+        "fluid-mechanics",
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "spectral-and-multiscale-transfer",
+        "fluid-structure-interaction",
+        "vascular-haemodynamics",
+        "shear-and-viscosity",
+        "environmental-dispersion"
+      ],
+      "url": "/khalid-saqr/research/papers/105045948722/",
+      "doi": "10.1088/1873-7005/ae7abc"
+    },
+    {
+      "id": "85060343666",
+      "title": "Wall shear stress in the Navier-Stokes equation: A commentary",
+      "year": 2019,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "vascular-haemodynamics",
+        "shear-and-viscosity"
+      ],
+      "url": "/khalid-saqr/research/papers/85060343666/",
+      "doi": "10.1016/j.compbiomed.2019.01.012"
+    },
+    {
+      "id": "85035111796",
+      "title": "Computational fluid dynamics study of dusty air flow over NACA 63415 airfoil for wind turbine applications",
+      "year": 2017,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "model-assumptions-and-closure",
+        "nonlinear-dynamics-and-instability",
+        "vorticity-and-turbulence",
+        "energy-conversion",
+        "environmental-dispersion",
+        "wind-and-wave-engineering",
+        "particle-transport-and-erosion",
+        "experimental-observation"
+      ],
+      "url": "/khalid-saqr/research/papers/85035111796/",
+      "doi": "10.11113/jt.v79.11877"
+    },
+    {
+      "id": "84905693180",
+      "title": "Entropy generation due to viscous dissipation around a wells turbine blade: A preliminary numerical study",
+      "year": 2014,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "energy-conversion",
+        "entropy-and-exergy",
+        "wind-and-wave-engineering",
+        "experimental-observation"
+      ],
+      "url": "/khalid-saqr/research/papers/84905693180/",
+      "doi": "10.1016/j.egypro.2014.06.099"
+    },
+    {
+      "id": "77953543707",
+      "title": "Effect of free stream turbulence on NOx and soot formation in turbulent diffusion CH4-air flames",
+      "year": 2010,
+      "topics": [
+        "computational-modelling",
+        "vorticity-and-turbulence",
+        "combustion-and-emissions",
+        "environmental-dispersion",
+        "experimental-observation"
+      ],
+      "url": "/khalid-saqr/research/papers/77953543707/",
+      "doi": "10.1016/j.icheatmasstransfer.2010.02.008"
+    },
+    {
+      "id": "105035588677",
+      "title": "Resonant spectral cascade in Womersley flow triggered by arterial geometry",
+      "year": 2026,
+      "topics": [
+        "fluid-mechanics",
+        "oscillatory-and-pulsatile-transport",
+        "spectral-and-multiscale-transfer",
+        "geometry-and-boundary-effects",
+        "vascular-haemodynamics",
+        "wind-and-wave-engineering"
+      ],
+      "url": "/khalid-saqr/research/papers/105035588677/",
+      "doi": "10.1063/5.0319995"
+    },
+    {
+      "id": "79551687152",
+      "title": "Implementation of the eddy dissipation model of turbulent non-premixed combustion in OpenFOAM",
+      "year": 2011,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "verification-and-validation",
+        "vorticity-and-turbulence",
+        "combustion-and-emissions",
+        "experimental-observation"
+      ],
+      "url": "/khalid-saqr/research/papers/79551687152/",
+      "doi": "10.1016/j.icheatmasstransfer.2010.12.012"
+    },
+    {
+      "id": "77953442048",
+      "title": "Augmentation of turbulence and mixing in gas turbine combustors by introducing unsteady effects",
+      "year": 2010,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "oscillatory-and-pulsatile-transport",
+        "geometry-and-boundary-effects",
+        "vorticity-and-turbulence",
+        "energy-conversion",
+        "combustion-and-emissions"
+      ],
+      "url": "/khalid-saqr/research/papers/77953442048/",
+      "doi": "10.1115/1.859544.paper78"
+    },
+    {
+      "id": "84874417842",
+      "title": "Direct thrust force measurement of pulse detonation engine",
+      "year": 2012,
+      "topics": [
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "combustion-and-emissions",
+        "experimental-observation",
+        "high-performance-computing"
+      ],
+      "url": "/khalid-saqr/research/papers/84874417842/",
+      "doi": "10.1063/1.4704344"
+    },
+    {
+      "id": "79958759506",
+      "title": "Performance of RANS turbulence models in predicting strained flows in a curved duct",
+      "year": 2010,
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "vorticity-and-turbulence",
+        "heat-transfer-and-storage",
+        "experimental-observation"
+      ],
+      "url": "/khalid-saqr/research/papers/79958759506/",
+      "doi": null
+    }
+  ]
+}
