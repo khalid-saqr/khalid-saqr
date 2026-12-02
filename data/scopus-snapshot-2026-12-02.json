@@ -1,0 +1,158 @@
+{
+  "source": "Owner-supplied Scopus exports, 2026-12-02",
+  "authorId": "23567148300",
+  "documents": 87,
+  "doiLinked": 71,
+  "citations": 2222,
+  "hIndex": 29,
+  "hIndexDocuments": 80,
+  "annualDocuments": {
+    "2007": 1,
+    "2008": 2,
+    "2009": 7,
+    "2010": 16,
+    "2011": 6,
+    "2012": 7,
+    "2013": 2,
+    "2014": 7,
+    "2015": 0,
+    "2016": 5,
+    "2017": 8,
+    "2018": 3,
+    "2019": 2,
+    "2020": 11,
+    "2021": 1,
+    "2022": 4,
+    "2023": 0,
+    "2024": 0,
+    "2025": 2,
+    "2026": 3
+  },
+  "annualCitationHeader": {
+    "2007": 0,
+    "2008": 0,
+    "2009": 3,
+    "2010": 16,
+    "2011": 30,
+    "2012": 39,
+    "2013": 82,
+    "2014": 73,
+    "2015": 71,
+    "2016": 81,
+    "2017": 112,
+    "2018": 116,
+    "2019": 142,
+    "2020": 186,
+    "2021": 205,
+    "2022": 228,
+    "2023": 227,
+    "2024": 213,
+    "2025": 227,
+    "2026": 156
+  },
+  "citationsAfter2026": 15,
+  "citationOverviewSubtotal": 2207,
+  "citationOverviewDocumentRowSum": 2221,
+  "discrepancy": "Citation overview header and main export total agree; document rows sum to 2221, with one citation difference for the 2026 resonant spectral cascade paper. Future-year bucket retained as reported, not interpreted as forecast.",
+  "subjectCounts": [
+    {
+      "name": "Chemical Engineering",
+      "count": 25
+    },
+    {
+      "name": "Engineering",
+      "count": 25
+    },
+    {
+      "name": "Physics and Astronomy",
+      "count": 21
+    },
+    {
+      "name": "Energy",
+      "count": 19
+    },
+    {
+      "name": "Materials Science",
+      "count": 8
+    },
+    {
+      "name": "Mathematics",
+      "count": 8
+    },
+    {
+      "name": "Computer Science",
+      "count": 7
+    },
+    {
+      "name": "Multidisciplinary",
+      "count": 7
+    },
+    {
+      "name": "Environmental Science",
+      "count": 3
+    },
+    {
+      "name": "Medicine",
+      "count": 3
+    },
+    {
+      "name": "Biochemistry, Genetics and Molecular Biology",
+      "count": 2
+    },
+    {
+      "name": "Arts and Humanities",
+      "count": 1
+    },
+    {
+      "name": "Neuroscience",
+      "count": 1
+    },
+    {
+      "name": "Social Sciences",
+      "count": 1
+    }
+  ],
+  "selectedCitedWorks": [
+    {
+      "doi": "10.1007/s12239-008-0020-y",
+      "citations": 137
+    },
+    {
+      "doi": "10.1002/er.3583",
+      "citations": 117
+    },
+    {
+      "doi": "10.1002/er.4000",
+      "citations": 116
+    },
+    {
+      "doi": "10.1177/0271678x19854640",
+      "citations": 115
+    },
+    {
+      "doi": "10.1016/j.rser.2014.01.079",
+      "citations": 107
+    },
+    {
+      "doi": "10.1038/s41598-020-72309-8",
+      "citations": 101
+    },
+    {
+      "doi": "10.1177/0037549714528046",
+      "citations": 80
+    },
+    {
+      "doi": "10.1016/j.icheatmasstransfer.2010.12.012",
+      "citations": 80
+    },
+    {
+      "doi": "10.1016/j.rser.2017.05.077",
+      "citations": 72
+    },
+    {
+      "doi": "10.1016/j.renene.2015.09.045",
+      "citations": 70
+    }
+  ],
+  "note": "Aggregate and selected citation facts only; raw licensed CSVs, abstracts, reference strings, correspondence addresses and funding details are not published. Scopus counts differ from Google Scholar and do not identify incoming citing works."
+}

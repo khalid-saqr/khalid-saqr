@@ -70,7 +70,17 @@
       ],
       "source": "Owner-reported list inclusion"
     },
-    "verificationStatus": "Owner-reported; not independently verified"
+    "verificationStatus": "Owner-reported; not independently verified",
+    "scopus": {
+      "documents": 87,
+      "doiLinked": 71,
+      "citations": 2222,
+      "hIndex": 29,
+      "reportedDate": "2026-12-02",
+      "source": "Owner-supplied Scopus exports",
+      "snapshot": "data/scopus-snapshot-2026-12-02.json",
+      "profileUrl": "https://www.scopus.com/authid/detail.uri?authorId=23567148300"
+    }
   },
   "education": [
     {

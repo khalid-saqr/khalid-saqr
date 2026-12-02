@@ -64,8 +64,16 @@
       "about": [
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/blood-flow-turbulence/#concept"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/intracranial-aneurysm-cfd/#concept"
         }
-      ]
+      ],
+      "datePublished": "2020",
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Scientific Reports"
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -113,8 +121,16 @@
       "about": [
         {
           "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/womersley-flow/#concept"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/nonlinear-pulsatile-flow/#concept"
         }
-      ]
+      ],
+      "datePublished": "2026",
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Physics of Fluids"
+      }
     },
     {
       "@type": "Book",
@@ -612,6 +628,1943 @@
           "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
         }
       ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/intracranial-aneurysm-cfd/#concept",
+      "name": "Intracranial aneurysm computational fluid dynamics",
+      "description": "A research-based explanation of cerebral aneurysm haemodynamics, wall shear stress and blood rheology, including a critical review by Khalid Saqr and colleagues.",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/intracranial-aneurysm-cfd/"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1177/0271678x19854640",
+      "name": "What does computational fluid dynamics tell us about intracranial aneurysms? A meta-analysis and critical review",
+      "datePublished": "2020",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Rashad, Sherif"
+        },
+        {
+          "@type": "Person",
+          "name": "Tupin, Simon"
+        },
+        {
+          "@type": "Person",
+          "name": "Niizuma, Kuniyasu"
+        },
+        {
+          "@type": "Person",
+          "name": "Hassan, Tamer"
+        },
+        {
+          "@type": "Person",
+          "name": "Tominaga, Teiji"
+        },
+        {
+          "@type": "Person",
+          "name": "Ohta, Makoto"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Journal of Cerebral Blood Flow and Metabolism"
+      },
+      "about": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/intracranial-aneurysm-cfd/#concept"
+        }
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1007/s00348-020-02998-4",
+      "name": "Effects of wall compliance on multiharmonic pulsatile flow in idealized cerebral aneurysm models: comparative PIV experiments",
+      "datePublished": "2020",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Tupin, Simon"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Ohta, Makoto"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Experiments in Fluids"
+      },
+      "about": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/intracranial-aneurysm-cfd/#concept"
+        }
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/wells-turbine-wave-energy/#concept",
+      "name": "Wells turbine and oscillating water column",
+      "description": "Wave-energy conversion, Wells turbine aerodynamics and research by Khalid Saqr and collaborators on efficiency and computational modelling.",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/wells-turbine-wave-energy/"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1002/er.3583",
+      "name": "Wells turbine for wave energy conversion: a review",
+      "datePublished": "2017",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Shehata, Ahmed S."
+        },
+        {
+          "@type": "Person",
+          "name": "Xiao, Qing"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Alexander, Day"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Journal of Energy Research"
+      },
+      "about": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/wells-turbine-wave-energy/#concept"
+        }
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.renene.2015.09.045",
+      "name": "Performance analysis of wells turbine blades using the entropy generation minimization method",
+      "datePublished": "2016",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Shehata, Ahmed S."
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Xiao, Qing"
+        },
+        {
+          "@type": "Person",
+          "name": "Shehadeh, Mohamed F."
+        },
+        {
+          "@type": "Person",
+          "name": "Day, Alexander"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Renewable Energy"
+      },
+      "about": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/wells-turbine-wave-energy/#concept"
+        }
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.oceaneng.2017.03.010",
+      "name": "Passive flow control for aerodynamic performance enhancement of airfoil with its application in Wells turbine – Under oscillating flow condition",
+      "datePublished": "2017",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Shehata, Ahmed S."
+        },
+        {
+          "@type": "Person",
+          "name": "Xiao, Qing"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Naguib, Ahmed"
+        },
+        {
+          "@type": "Person",
+          "name": "Alexander, Day"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Ocean Engineering"
+      },
+      "about": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/wells-turbine-wave-energy/#concept"
+        }
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/phase-change-materials-buildings/#concept",
+      "name": "Phase change materials for building thermal energy storage",
+      "description": "Latent heat storage, thermal comfort and building energy research by Khalid Saqr and collaborators.",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/phase-change-materials-buildings/"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1002/er.4000",
+      "name": "Improving indoor thermal comfort by using phase change materials: A review",
+      "datePublished": "2018",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Abuelnuor, Abuelnuor A. A."
+        },
+        {
+          "@type": "Person",
+          "name": "Omara, Adil A. M."
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Elhag, Ibrahim H. I."
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Journal of Energy Research"
+      },
+      "about": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/phase-change-materials-buildings/#concept"
+        }
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/thermoelectric-waste-heat-recovery/#concept",
+      "name": "Automotive exhaust thermoelectric waste heat recovery",
+      "description": "The Seebeck effect, exhaust heat recovery and thermal design challenges studied by Khalid Saqr and colleagues.",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/thermoelectric-waste-heat-recovery/"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1007/s12239-008-0020-y",
+      "name": "Thermal design of automobile exhaust based thermoelectric generators: Objectives and challenges",
+      "datePublished": "2008",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Mansour, M.K."
+        },
+        {
+          "@type": "Person",
+          "name": "Musa, M.N."
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Journal of Automotive Technology"
+      },
+      "about": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/thermoelectric-waste-heat-recovery/#concept"
+        }
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/nonlinear-pulsatile-flow/#concept",
+      "name": "Weakly nonlinear pulsatile flow in compliant tubes",
+      "description": "Khalid Saqr's 2026 research on amplitude equations, arterial streaming and weakly nonlinear fluid–structure interaction.",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/knowledge/nonlinear-pulsatile-flow/"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1088/1873-7005/ae7abc",
+      "name": "The organizing principle for nonlinear pulsatile flow: Ginzburg–Landau universality and the structure of steady streaming in compliant tubes",
+      "datePublished": "2026",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Fluid Dynamics Research"
+      },
+      "about": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/knowledge/nonlinear-pulsatile-flow/#concept"
+        }
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.medengphy.2025.104381",
+      "name": "Effects of wall compliance on pulsatile flow in a full-scale, patient-specific cerebral aneurysm model: Particle image velocimetry experiments",
+      "datePublished": "2025",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Yamaguchi, Ryuhei"
+        },
+        {
+          "@type": "Person",
+          "name": "Albadawi, Muhamed"
+        },
+        {
+          "@type": "Person",
+          "name": "Shafii, Nadia Shaira"
+        },
+        {
+          "@type": "Person",
+          "name": "Saito, Atsushi"
+        },
+        {
+          "@type": "Person",
+          "name": "Nakata, Toshiyuki"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Anzai, Hitomi"
+        },
+        {
+          "@type": "Person",
+          "name": "Ohta, Makoto"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Medical Engineering and Physics"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1007/s11196-025-10300-0",
+      "name": "Judicial Authority and Rhetorical Strategies in Egyptian Abortion Rulings: A Computational Forensic Analysis",
+      "datePublished": "2025",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Elyamany, Nashwa"
+        },
+        {
+          "@type": "Person",
+          "name": "Abbas, Noorhan"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Journal for the Semiotics of Law"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1063/5.0085417",
+      "name": "Characteristic effect of wall elasticity on flow instability and wall shear stress of a full-scale, patient-specific aneurysm model in the middle cerebral artery: An experimental approach",
+      "datePublished": "2022",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Yamaguchi, Ryuhei"
+        },
+        {
+          "@type": "Person",
+          "name": "Tanaka, Gaku"
+        },
+        {
+          "@type": "Person",
+          "name": "Shafii, Nadia Shaira"
+        },
+        {
+          "@type": "Person",
+          "name": "Osman, Kahar"
+        },
+        {
+          "@type": "Person",
+          "name": "Shimizu, Yasutomo"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Ohta, Makoto"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Journal of Applied Physics"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1177/14644207221080115",
+      "name": "Influence of bone marrow characteristic and trabecular bone morphology on bone remodelling process with FSI approach",
+      "datePublished": "2022",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Rabiatul, A.A.R."
+        },
+        {
+          "@type": "Person",
+          "name": "Rianti, Devi"
+        },
+        {
+          "@type": "Person",
+          "name": "Fatihhi, S.J."
+        },
+        {
+          "@type": "Person",
+          "name": "Md Saad, Amir Putra"
+        },
+        {
+          "@type": "Person",
+          "name": "Zakaria, Zulfadzli"
+        },
+        {
+          "@type": "Person",
+          "name": "Yuliati, Anita"
+        },
+        {
+          "@type": "Person",
+          "name": "Harun, M.N."
+        },
+        {
+          "@type": "Person",
+          "name": "Kadir, M.R.A."
+        },
+        {
+          "@type": "Person",
+          "name": "Öchsner, Andreas"
+        },
+        {
+          "@type": "Person",
+          "name": "Kamarul, Tunku"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Syahrom, Ardiyansyah"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Proceedings of the Institution of Mechanical Engineers, Part L: Journal of Materials: Design and Applications"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1063/5.0076271",
+      "name": "Non-Kolmogorov turbulence in carotid artery stenosis and the impact of carotid stenting on near-wall turbulence",
+      "datePublished": "2022",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Kano, Kiyomitsu"
+        },
+        {
+          "@type": "Person",
+          "name": "Rashad, Sherif"
+        },
+        {
+          "@type": "Person",
+          "name": "Niizuma, Kuniyasu"
+        },
+        {
+          "@type": "Person",
+          "name": "Kaku, Yasuhiko"
+        },
+        {
+          "@type": "Person",
+          "name": "Iwama, Toru"
+        },
+        {
+          "@type": "Person",
+          "name": "Tominaga, Teiji"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "AIP Advances"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1371/journal.pone.0245775",
+      "name": "Numerical study on the energy cascade of pulsatile Newtonian and power-law flow models in an ICA bifurcation",
+      "datePublished": "2021",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Mahrous, Samar A."
+        },
+        {
+          "@type": "Person",
+          "name": "Che Sidik, Nor Azwadi"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "PLoS ONE"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1038/s41598-020-62862-7",
+      "name": "Author Correction: The hemodynamic complexities underlying transient ischemic attacks in early-stage Moyamoya disease: an exploratory CFD study (Scientific Reports, (2020), 10, 1, (3700), 10.1038/s41598-020-60683-2)",
+      "datePublished": "2020",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Rashad, Sherif"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Fujimura, Miki"
+        },
+        {
+          "@type": "Person",
+          "name": "Niizuma, Kuniyasu"
+        },
+        {
+          "@type": "Person",
+          "name": "Tominaga, Teiji"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Scientific Reports"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1177/0954411920917531",
+      "name": "Computational fluid dynamics simulations of cerebral aneurysm using Newtonian, power-law and quasi-mechanistic blood viscosity models",
+      "datePublished": "2020",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Proceedings of the Institution of Mechanical Engineers, Part H: Journal of Engineering in Medicine"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1002/jcp.29436",
+      "name": "Epigenetic response of endothelial cells to different wall shear stress magnitudes: A report of new mechano-miRNAs",
+      "datePublished": "2020",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Rashad, Sherif"
+        },
+        {
+          "@type": "Person",
+          "name": "Han, Xiaobo"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Tupin, Simon"
+        },
+        {
+          "@type": "Person",
+          "name": "Ohta, Makoto"
+        },
+        {
+          "@type": "Person",
+          "name": "Niizuma, Kuniyasu"
+        },
+        {
+          "@type": "Person",
+          "name": "Tominaga, Teiji"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Journal of Cellular Physiology"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1002/ep.13362",
+      "name": "Exergy analysis of large and impounded hydropower plants: Case study El Roseires Dam (280 MW)",
+      "datePublished": "2020",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Abuelnuor, Abuelnuor A. A."
+        },
+        {
+          "@type": "Person",
+          "name": "Ahmed, Khadir"
+        },
+        {
+          "@type": "Person",
+          "name": "Saqr, Khaled M."
+        },
+        {
+          "@type": "Person",
+          "name": "Nogoud, Yasser A. M."
+        },
+        {
+          "@type": "Person",
+          "name": "Babiker, Mohammed E. A. M."
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Environmental Progress and Sustainable Energy"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37934/arfmts.69.1.148162",
+      "name": "Investigation of newtonian and power-law blood flow models in a 180° curved pipe at low to medium shear rate",
+      "datePublished": "2020",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Mahrous, Samar Ahmed"
+        },
+        {
+          "@type": "Person",
+          "name": "Sidik, Nor Azwadi Che"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Journal of Advanced Research in Fluid Mechanics and Thermal Sciences"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1063/5.0012272",
+      "name": "Performance of a wind turbine blade in sandstorms using a CFD-BEM based neural network",
+      "datePublished": "2020",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Zidane, Iham F."
+        },
+        {
+          "@type": "Person",
+          "name": "Swadener, Greg"
+        },
+        {
+          "@type": "Person",
+          "name": "Ma, Xianghong"
+        },
+        {
+          "@type": "Person",
+          "name": "Shehadeh, Mohamed F."
+        },
+        {
+          "@type": "Person",
+          "name": "Salem, Mahmoud H."
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Journal of Renewable and Sustainable Energy"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1038/s41598-020-60683-2",
+      "name": "The hemodynamic complexities underlying transient ischemic attacks in early-stage Moyamoya disease: an exploratory CFD study",
+      "datePublished": "2020",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Rashad, Sherif"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Fujimura, Miki"
+        },
+        {
+          "@type": "Person",
+          "name": "Niizuma, Kuniyasu"
+        },
+        {
+          "@type": "Person",
+          "name": "Tominaga, Teiji"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Scientific Reports"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1007/s11517-018-1926-9",
+      "name": "Evidence for non-Newtonian behavior of intracranial blood flow from Doppler ultrasonography measurements",
+      "datePublished": "2019",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Mansour, Ossama"
+        },
+        {
+          "@type": "Person",
+          "name": "Tupin, Simon"
+        },
+        {
+          "@type": "Person",
+          "name": "Hassan, Tamer"
+        },
+        {
+          "@type": "Person",
+          "name": "Ohta, Makoto"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Medical and Biological Engineering and Computing"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.compbiomed.2019.01.012",
+      "name": "Wall shear stress in the Navier-Stokes equation: A commentary",
+      "datePublished": "2019",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Computers in Biology and Medicine"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.actaastro.2018.07.054",
+      "name": "Evaluation criteria for a flameless combustor based on recirculation and mixing - A CFD approach",
+      "datePublished": "2018",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Khalil, Hesham M."
+        },
+        {
+          "@type": "Person",
+          "name": "Eldrainy, Yehia A."
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Abdelghaffar, Walid A."
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Acta Astronautica"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.11113/jt.v79.11877",
+      "name": "Computational fluid dynamics study of dusty air flow over NACA 63415 airfoil for wind turbine applications",
+      "datePublished": "2017",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Zidane, Iham F."
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Swadener, Greg"
+        },
+        {
+          "@type": "Person",
+          "name": "Ma, Xianghong"
+        },
+        {
+          "@type": "Person",
+          "name": "Shehadeh, Mohamed F."
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Jurnal Teknologi"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.rser.2017.05.077",
+      "name": "Exergy analysis of Garri “2” 180 MW combined cycle power plant",
+      "datePublished": "2017",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Abuelnuor, A.A.A."
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Mohieldein, Siddig Abuelgasim Abbas"
+        },
+        {
+          "@type": "Person",
+          "name": "Dafallah, Khalid Ahmed"
+        },
+        {
+          "@type": "Person",
+          "name": "Abdullah, Mohammednour M."
+        },
+        {
+          "@type": "Person",
+          "name": "Nogoud, Yasser Abdullah Mahjoub"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Renewable and Sustainable Energy Reviews"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.2298/tsci150309126a",
+      "name": "Numerical investigation of turbulent flow and heat transfer over partially open cavities effect of opening ratio",
+      "datePublished": "2017",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Abo Elazm, Mohamed M."
+        },
+        {
+          "@type": "Person",
+          "name": "Shehata, Ali I."
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Thermal Science"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1177/1475090216632017",
+      "name": "Numerical simulation of the flow around a subsea pipeline with different protection methods",
+      "datePublished": "2017",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Saber, Mohamed"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Hassan, Amr A."
+        },
+        {
+          "@type": "Person",
+          "name": "Kotb, Mohamed A."
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Proceedings of the Institution of Mechanical Engineers Part M: Journal of Engineering for the Maritime Environment"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.egypro.2017.07.143",
+      "name": "Numerical Study for a Marine Current Turbine Blade Performance under Varying Angle of Attack",
+      "datePublished": "2017",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Dajani, S."
+        },
+        {
+          "@type": "Person",
+          "name": "Shehadeh, M."
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Elbatran, A.H."
+        },
+        {
+          "@type": "Person",
+          "name": "Hart, N."
+        },
+        {
+          "@type": "Person",
+          "name": "Soliman, A."
+        },
+        {
+          "@type": "Person",
+          "name": "Cheshire, D."
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Energy Procedia"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.aej.2016.09.013",
+      "name": "Revisiting the lid-driven cavity flow problem: Review and new steady state benchmarking results using GPU accelerated code",
+      "datePublished": "2017",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "AbdelMigid, Tamer A."
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Kotb, Mohamed A."
+        },
+        {
+          "@type": "Person",
+          "name": "Aboelfarag, Ahmed A."
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Alexandria Engineering Journal"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1109/iccta40200.2016.9512940",
+      "name": "Acceleration of Computational Fluid Dynamics Simulations by Parallelization of the Linear Equation Solver Using Wavefront Technique",
+      "datePublished": "2016",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Abdelmigid, Tamer A."
+        },
+        {
+          "@type": "Person",
+          "name": "Abouelfarag, Ahmed A."
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Kotb, Mohamed A."
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "26th International Conference on Computer Theory and Applications, ICCTA 2016 - Proceedings"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.applthermaleng.2016.02.014",
+      "name": "CFD modelling of entropy generation in turbulent pipe flow: Effects of temperature difference and swirl intensity",
+      "datePublished": "2016",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Shehata, Ali I."
+        },
+        {
+          "@type": "Person",
+          "name": "Taha, Ahmed A."
+        },
+        {
+          "@type": "Person",
+          "name": "Abo Elazm, Mohamed M."
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Applied Thermal Engineering"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1002/er.3580",
+      "name": "On the role of surface roughness in the aerodynamic performance and energy conversion of horizontal wind turbine blades: a review",
+      "datePublished": "2016",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Zidane, Iham F."
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Swadener, Greg"
+        },
+        {
+          "@type": "Person",
+          "name": "Ma, Xianghong"
+        },
+        {
+          "@type": "Person",
+          "name": "Shehadeh, Mohamed F."
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Journal of Energy Research"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.solener.2016.07.017",
+      "name": "Optimum operational performance of a new stand-alone agricultural greenhouse with integrated-TPV solar panels",
+      "datePublished": "2016",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Hassan, Gasser E."
+        },
+        {
+          "@type": "Person",
+          "name": "Salah, Alaa H."
+        },
+        {
+          "@type": "Person",
+          "name": "Fath, Hassan"
+        },
+        {
+          "@type": "Person",
+          "name": "Elhelw, Mohamed"
+        },
+        {
+          "@type": "Person",
+          "name": "Hassan, Amany"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Solar Energy"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1177/0037549714528046",
+      "name": "A review on the flow structure and pollutant dispersion in urban street canyons for urban planning strategies",
+      "datePublished": "2014",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Yazid, Afiq Witri Muhammad"
+        },
+        {
+          "@type": "Person",
+          "name": "Sidik, nor Azwadi Che"
+        },
+        {
+          "@type": "Person",
+          "name": "Salim, Salim Mohamed"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "SIMULATION"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.rser.2014.01.079",
+      "name": "Characteristics of biomass in flameless combustion: A review",
+      "datePublished": "2014",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Abuelnuor, A.A.A."
+        },
+        {
+          "@type": "Person",
+          "name": "Wahid, M.A."
+        },
+        {
+          "@type": "Person",
+          "name": "Hosseini, Seyed Ehsan"
+        },
+        {
+          "@type": "Person",
+          "name": "Saat, A."
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Sait, Hani H."
+        },
+        {
+          "@type": "Person",
+          "name": "Osman, M."
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Renewable and Sustainable Energy Reviews"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.applthermaleng.2014.05.059",
+      "name": "Effects of swirl intensity on heat transfer and entropy generation in turbulent decaying swirl flow",
+      "datePublished": "2014",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Wahid, Mazlan A."
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Applied Thermal Engineering"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.egypro.2014.06.099",
+      "name": "Entropy generation due to viscous dissipation around a wells turbine blade: A preliminary numerical study",
+      "datePublished": "2014",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Shehata, Ahmed S."
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Shehadeh, Mohamed"
+        },
+        {
+          "@type": "Person",
+          "name": "Xiao, Q."
+        },
+        {
+          "@type": "Person",
+          "name": "Day, A.H."
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Energy Procedia"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1186/s40712-014-0022-7",
+      "name": "Experimental investigation of erosion-corrosion phenomena in a steel fitting due to plain and slurry seawater flow",
+      "datePublished": "2014",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Shehadeh, Mohamed"
+        },
+        {
+          "@type": "Person",
+          "name": "Anany, Mohammed"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Hassan, Ibrahim"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Journal of Mechanical and Materials Engineering"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.enconman.2014.05.093",
+      "name": "Numerical simulations of the effect of an isotropic heat field on the entropy generation due to natural convection in a square cavity",
+      "datePublished": "2014",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "El-Maghlany, Wael M."
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Teamah, Mohamed A."
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Energy Conversion and Management"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.4028/www.scientific.net/amm.388.280",
+      "name": "Entropy generation in turbulent swirl-stabilized flame: Effect of hydrogen enrichment",
+      "datePublished": "2013",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Wahid, Mazlan A."
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Applied Mechanics and Materials"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1063/1.4704240",
+      "name": "Comparison of eddy dissipation model and presumed probability density function model for temperature prediction in a non-premixed turbulent methane flame",
+      "datePublished": "2012",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Rohani, Behzad"
+        },
+        {
+          "@type": "Person",
+          "name": "Wahid, M.A."
+        },
+        {
+          "@type": "Person",
+          "name": "Sies, Mohsin Mohd"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "AIP Conference Proceedings"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.apm.2011.11.082",
+      "name": "Computational study of decaying annular vortex flow using the R ε/k-ε turbulence model",
+      "datePublished": "2012",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Kassem, Hassan I."
+        },
+        {
+          "@type": "Person",
+          "name": "Aly, Hossam S."
+        },
+        {
+          "@type": "Person",
+          "name": "Wahid, Mazlan A."
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Applied Mathematical Modelling"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1063/1.4704344",
+      "name": "Direct thrust force measurement of pulse detonation engine",
+      "datePublished": "2012",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Wahid, Mazlan Abdul"
+        },
+        {
+          "@type": "Person",
+          "name": "Faiz, M. Z. Ahmad"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "AIP Conference Proceedings"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.020",
+      "name": "Effects of hydrogen addition on the structure and pollutant emissions of a turbulent unconfined swirling flame",
+      "datePublished": "2012",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Rohani, Behzad"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Communications in Heat and Mass Transfer"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1063/1.4704242",
+      "name": "Highly-resolved large eddy simulation of the nonreacting flow in an asymmetric vortex combustor",
+      "datePublished": "2012",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Wahid, M.A."
+        },
+        {
+          "@type": "Person",
+          "name": "Sies, Mohsin M."
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "AIP Conference Proceedings"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.009",
+      "name": "Integrating a simplified P-N radiation model with EdmFoam1.5: Model assessment and validation",
+      "datePublished": "2012",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Kassem, Hassan I."
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Sies, Mohsin M."
+        },
+        {
+          "@type": "Person",
+          "name": "Wahid, Mazlan Abdul"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Communications in Heat and Mass Transfer"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.enpol.2011.03.034",
+      "name": "A perspective of the Malaysian highway energy consumption and future power supply",
+      "datePublished": "2011",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Musa, Md. Nor"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Energy Policy"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.ijhydene.2010.11.001",
+      "name": "Comments on: \"cFD analysis on the influence of helical carving in a vortex flow solar reactor\" by N. Ozalp and D. JayaKrishna (Int. J. Hydrogen Energy 2010: 35, 6248-6260)",
+      "datePublished": "2011",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Journal of Hydrogen Energy"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1007/s00701-010-0886-0",
+      "name": "Comments on: \"Influence of parent vessel dominancy on fluid dynamics of anterior communicating artery aneurysms\" by T. Hassan, A.A. Hassan, and Y.M. Ahmed (2010) Acta Neurochirurgica, doi: 10.1007/s00701-010-0824-1",
+      "datePublished": "2011",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Acta Neurochirurgica"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001",
+      "name": "Computational and experimental investigations of turbulent asymmetric vortex flames",
+      "datePublished": "2011",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Aly, Hossam S."
+        },
+        {
+          "@type": "Person",
+          "name": "Sies, Mohsin M."
+        },
+        {
+          "@type": "Person",
+          "name": "Wahid, Mazlan A."
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Communications in Heat and Mass Transfer"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.012",
+      "name": "Implementation of the eddy dissipation model of turbulent non-premixed combustion in OpenFOAM",
+      "datePublished": "2011",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Kassem, Hassan I."
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Aly, Hossam. S."
+        },
+        {
+          "@type": "Person",
+          "name": "Sies, Mohsin M."
+        },
+        {
+          "@type": "Person",
+          "name": "Wahid, Mazlan Abdul"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Communications in Heat and Mass Transfer"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.icheatmasstransfer.2011.05.017",
+      "name": "Large eddy simulation and preliminary modeling of the flow downstream a variable geometry swirler for gas turbine combustors",
+      "datePublished": "2011",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Eldrainy, Yehia A."
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Aly, Hossam S."
+        },
+        {
+          "@type": "Person",
+          "name": "Lazim, Tholudin Mat"
+        },
+        {
+          "@type": "Person",
+          "name": "Jaafar, Mohammad Nazri Mohd"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Communications in Heat and Mass Transfer"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.003",
+      "name": "A mathematical model for predicting spray atomization characteristics in an Eulerian-Eulerian framework",
+      "datePublished": "2010",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Aly, Hossam S."
+        },
+        {
+          "@type": "Person",
+          "name": "Eldrainy, Yehia A."
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Lazim, Tholudin M."
+        },
+        {
+          "@type": "Person",
+          "name": "Jaafar, Mohammad Nazri Mohd"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Communications in Heat and Mass Transfer"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1063/1.3464941",
+      "name": "Analyzing the effect of free stream turbulence on gaseous non-premixed flames",
+      "datePublished": "2010",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Sies, Mohsin M."
+        },
+        {
+          "@type": "Person",
+          "name": "Wahid, Mazlan A."
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "AIP Conference Proceedings"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1115/1.859544.paper78",
+      "name": "Augmentation of turbulence and mixing in gas turbine combustors by introducing unsteady effects",
+      "datePublished": "2010",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Eldrainy, Yehia A."
+        },
+        {
+          "@type": "Person",
+          "name": "Aly, Hossam S."
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Jaafar, Mohammad Nazri Mohd"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Proceedings of the 2010 International Conference on Mechanical, Industrial, and Manufacturing Technologies, MIMT 2010"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.icheatmasstransfer.2010.06.021",
+      "name": "Computations of shear driven vortex flow in a cylindrical cavity using a modified k-έ turbulence model",
+      "datePublished": "2010",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Aly, Hossam S."
+        },
+        {
+          "@type": "Person",
+          "name": "Kassem, Hassan I."
+        },
+        {
+          "@type": "Person",
+          "name": "Sies, Mohsin M."
+        },
+        {
+          "@type": "Person",
+          "name": "Wahid, Mazlan A."
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Communications in Heat and Mass Transfer"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.008",
+      "name": "Effect of free stream turbulence on NOx and soot formation in turbulent diffusion CH4-air flames",
+      "datePublished": "2010",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Aly, Hossam S."
+        },
+        {
+          "@type": "Person",
+          "name": "Sies, Mohsin M."
+        },
+        {
+          "@type": "Person",
+          "name": "Wahid, Mazlan A."
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Communications in Heat and Mass Transfer"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1063/1.3464861",
+      "name": "Experiments on combustion kernel growth in gaseous explosions",
+      "datePublished": "2010",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Wahid, Mazlan Abdul"
+        },
+        {
+          "@type": "Person",
+          "name": "Ujir, Haffis"
+        },
+        {
+          "@type": "Person",
+          "name": "Sies, Mohsin M."
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "AIP Conference Proceedings"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1115/1.859544.paper79",
+      "name": "Numerical simulation of turbulent dispersion and atomization within sprays",
+      "datePublished": "2010",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Aly, Hossam S."
+        },
+        {
+          "@type": "Person",
+          "name": "Eldrainy, Yehia A."
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Jaafar, Mohammad Nazri Mohd"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Proceedings of the 2010 International Conference on Mechanical, Industrial, and Manufacturing Technologies, MIMT 2010"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.3923/jas.2010.1476.1480",
+      "name": "Theoretical notes on the mathematical modelling of gaseous detonations using boltzmann equation",
+      "datePublished": "2010",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Sidik, N.A.C."
+        },
+        {
+          "@type": "Person",
+          "name": "Wahid, M.A."
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Journal of Applied Sciences"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1063/1.3464845",
+      "name": "Whirling flames for fuel economy and low NOx combustion",
+      "datePublished": "2010",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Sies, Mohsin M."
+        },
+        {
+          "@type": "Person",
+          "name": "Ujir, Haffis"
+        },
+        {
+          "@type": "Person",
+          "name": "Wahid, Mazlan A."
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "AIP Conference Proceedings"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1080/19942060.2009.11015291",
+      "name": "CFD analysis of incompressible turbulent swirling flow through Zanker plate",
+      "datePublished": "2009",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "El Drainy, Yehia A."
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Aly, Hossam S."
+        },
+        {
+          "@type": "Person",
+          "name": "Jaafar, Mohammad Nazri Mohd"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Engineering Applications of Computational Fluid Mechanics"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.icheatmasstransfer.2009.06.013",
+      "name": "CFD insight of the flow dynamics in a novel swirler for gas turbine combustors",
+      "datePublished": "2009",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Eldrainy, Yehia A."
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Aly, Hossam S."
+        },
+        {
+          "@type": "Person",
+          "name": "Jaafar, Mohammad Nazri Mohd"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Communications in Heat and Mass Transfer"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.2298/tsci0903165s",
+      "name": "Critical review of thermoelectrics in modern power generation applications",
+      "datePublished": "2009",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Musa, Mohd N."
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Thermal Science"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1109/icsps.2009.191",
+      "name": "Uncharacteristic phenomenon in the nonisothermal taylor-couette flow",
+      "datePublished": "2009",
+      "author": [
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        },
+        {
+          "@type": "Person",
+          "name": "Sidik, Nor Azwadi C."
+        },
+        {
+          "@type": "Person",
+          "name": "Aly, Hossam S."
+        },
+        {
+          "@type": "Person",
+          "name": "ElDrainy, Yehia A."
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "2009 International Conference on Signal Processing Systems, ICSPS 2009"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1016/j.enconman.2007.12.032",
+      "name": "Development of novel control strategy for multiple circuit, roof top bus air conditioning system in hot humid countries",
+      "datePublished": "2008",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Khamis Mansour, M."
+        },
+        {
+          "@type": "Person",
+          "name": "Musa, Md Nor"
+        },
+        {
+          "@type": "Person",
+          "name": "Wan Hassan, Mat Nawi"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Energy Conversion and Management"
+      }
     }
   ]
 }

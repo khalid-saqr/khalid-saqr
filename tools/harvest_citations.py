@@ -32,6 +32,10 @@ def short(identifier):
     return identifier.rsplit("/", 1)[-1]
 def run():
     records = json.loads((ROOT / "data/doi-index.json").read_text())
+    supplement = ROOT / "data/publications-supplement.json"
+    if supplement.exists():
+        records.extend(json.loads(supplement.read_text()))
+    records = list({r["doi"].lower(): r for r in records if r.get("doi")}.values())
     works, edges, targets, missing = {}, {}, {}, []
     for record in records:
         doi = record["doi"].lower()
