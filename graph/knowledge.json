@@ -5513,6 +5513,30 @@
         "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
       },
       "dateModified": "2026-12-02"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.60692/09yqz-f7d28",
+      "name": "Numerical study on the energy cascade of pulsatile Newtonian and power-law flow models in an ICA bifurcation",
+      "url": "https://doi.org/10.60692/09yqz-f7d28"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://khalid-saqr.github.io/khalid-saqr/explore/#asset-28",
+      "name": "Turbulent Vortex Flames: Aerodynamics and Thermochemistry of Turbulent Confined Vortex Flames",
+      "url": "https://khalid-saqr.github.io/khalid-saqr/explore/"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://books.google.com/books/about/%D8%A7%D9%84%D8%A2%D9%84%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%AA%D9%83%D9%84%D9%85%D8%A9.html?id=qP4UEQAAQBAJ",
+      "name": "الآلات المتكلمة",
+      "url": "https://books.google.com/books/about/%D8%A7%D9%84%D8%A2%D9%84%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%AA%D9%83%D9%84%D9%85%D8%A9.html?id=qP4UEQAAQBAJ"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://knowdyn.com/worldview",
+      "name": "Project WorldView",
+      "url": "https://knowdyn.com/worldview"
     }
   ]
 }

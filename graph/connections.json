@@ -244,7 +244,7 @@
     {
       "id": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/#concept",
       "type": "ResearchConnection",
-      "name": "When models get the right answer to the wrong question",
+      "name": "Model validation: why accurate simulations and AI answers can still be wrong",
       "page": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/",
       "relation": "methodological connection",
       "limits": "Model tests are domain-specific; no shared validation metric."
@@ -252,7 +252,7 @@
     {
       "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-cognition",
       "type": "ResearchConnection",
-      "name": "How to use AI without losing your ability to think",
+      "name": "AI and critical thinking: how to use AI without losing your ability to think",
       "page": "https://khalid-saqr.github.io/khalid-saqr/knowledge/ai-and-critical-thinking/",
       "relation": "methodological connection",
       "limits": "Personal essays do not establish causal skill loss or clinical outcomes."
@@ -260,7 +260,7 @@
     {
       "id": "https://khalid-saqr.github.io/khalid-saqr/connections/liquidity-and-fluid-flow/#concept",
       "type": "ResearchConnection",
-      "name": "Why liquidity vanishes when markets need it most",
+      "name": "Why does market liquidity disappear? The mechanics of a liquidity crisis",
       "page": "https://khalid-saqr.github.io/khalid-saqr/connections/liquidity-and-fluid-flow/",
       "relation": "bounded analogy",
       "limits": "No physical equivalence or predictive investment claim."
@@ -268,7 +268,7 @@
     {
       "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-blood",
       "type": "ResearchConnection",
-      "name": "Is blood flow really turbulent?",
+      "name": "Is blood flow laminar or turbulent?",
       "page": "https://khalid-saqr.github.io/khalid-saqr/knowledge/blood-flow-turbulence/",
       "relation": "physical mechanism",
       "limits": "Disturbed, transitional and fully developed turbulence are distinct; no clinical claims."
@@ -276,7 +276,7 @@
     {
       "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-fraud",
       "type": "ResearchConnection",
-      "name": "Can citation networks reveal unreliable science?",
+      "name": "Citation manipulation and research integrity: what can citation networks reveal?",
       "page": "https://khalid-saqr.github.io/khalid-saqr/knowledge/citation-networks/",
       "relation": "methodological connection",
       "limits": "Network metrics alone do not establish misconduct."
@@ -284,7 +284,7 @@
     {
       "id": "https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/#concept",
       "type": "ResearchConnection",
-      "name": "How scientific models break and change",
+      "name": "What is a scientific paradigm shift? Thomas Kuhn, anomalies and evidence",
       "page": "https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/",
       "relation": "conceptual and methodological connection",
       "limits": "No claim of a completed Kuhnian revolution or validated prediction."
@@ -292,7 +292,7 @@
     {
       "id": "https://khalid-saqr.github.io/khalid-saqr/connections/mechanobiology/#concept",
       "type": "ResearchConnection",
-      "name": "How mechanical forces become biological signals",
+      "name": "What is mechanotransduction? How mechanical forces change living cells",
       "page": "https://khalid-saqr.github.io/khalid-saqr/connections/mechanobiology/",
       "relation": "physical mechanism",
       "limits": "Do not attribute measured gene changes to theoretical forces without experiment."
@@ -300,7 +300,7 @@
     {
       "id": "https://khalid-saqr.github.io/khalid-saqr/connections/knowledge-capital-ip/#concept",
       "type": "ResearchConnection",
-      "name": "How scientific ideas become economic value",
+      "name": "Research commercialisation: how scientific ideas become economic value",
       "page": "https://khalid-saqr.github.io/khalid-saqr/connections/knowledge-capital-ip/",
       "relation": "institutional connection",
       "limits": "Economic value, scientific validity and legal ownership are distinct."

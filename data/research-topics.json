@@ -6,203 +6,232 @@
       "slug": "fluid-mechanics",
       "name": "Fluid mechanics",
       "publicationCount": 56,
-      "connectionCount": 4
+      "connectionCount": 4,
+      "otherAssetCount": 1
     },
     {
       "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
       "slug": "computational-modelling",
       "name": "Computational modelling",
       "publicationCount": 64,
-      "connectionCount": 3
+      "connectionCount": 3,
+      "otherAssetCount": 6
     },
     {
       "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-verification-and-validation",
       "slug": "verification-and-validation",
       "name": "Verification and validation",
       "publicationCount": 19,
-      "connectionCount": 4
+      "connectionCount": 4,
+      "otherAssetCount": 4
     },
     {
       "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-model-assumptions-and-closure",
       "slug": "model-assumptions-and-closure",
       "name": "Model assumptions and closure",
       "publicationCount": 33,
-      "connectionCount": 4
+      "connectionCount": 4,
+      "otherAssetCount": 3
     },
     {
       "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-nonlinear-dynamics-and-instability",
       "slug": "nonlinear-dynamics-and-instability",
       "name": "Nonlinear dynamics and instability",
       "publicationCount": 14,
-      "connectionCount": 2
+      "connectionCount": 2,
+      "otherAssetCount": 5
     },
     {
       "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-oscillatory-and-pulsatile-transport",
       "slug": "oscillatory-and-pulsatile-transport",
       "name": "Oscillatory and pulsatile transport",
       "publicationCount": 19,
-      "connectionCount": 4
+      "connectionCount": 4,
+      "otherAssetCount": 7
     },
     {
       "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-spectral-and-multiscale-transfer",
       "slug": "spectral-and-multiscale-transfer",
       "name": "Spectral and multiscale transfer",
       "publicationCount": 7,
-      "connectionCount": 3
+      "connectionCount": 3,
+      "otherAssetCount": 4
     },
     {
       "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-geometry-and-boundary-effects",
       "slug": "geometry-and-boundary-effects",
       "name": "Geometry and boundary effects",
       "publicationCount": 20,
-      "connectionCount": 2
+      "connectionCount": 2,
+      "otherAssetCount": 2
     },
     {
       "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-structure-interaction",
       "slug": "fluid-structure-interaction",
       "name": "Fluid structure interaction",
       "publicationCount": 5,
-      "connectionCount": 2
+      "connectionCount": 2,
+      "otherAssetCount": 3
     },
     {
       "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vascular-haemodynamics",
       "slug": "vascular-haemodynamics",
       "name": "Vascular haemodynamics",
       "publicationCount": 20,
-      "connectionCount": 8
+      "connectionCount": 8,
+      "otherAssetCount": 8
     },
     {
       "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-mechanobiology",
       "slug": "mechanobiology",
       "name": "Mechanobiology",
       "publicationCount": 7,
-      "connectionCount": 1
+      "connectionCount": 1,
+      "otherAssetCount": 2
     },
     {
       "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-shear-and-viscosity",
       "slug": "shear-and-viscosity",
       "name": "Shear and viscosity",
       "publicationCount": 20,
-      "connectionCount": 2
+      "connectionCount": 2,
+      "otherAssetCount": 1
     },
     {
       "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
       "slug": "vorticity-and-turbulence",
       "name": "Vorticity and turbulence",
       "publicationCount": 50,
-      "connectionCount": 3
+      "connectionCount": 3,
+      "otherAssetCount": 7
     },
     {
       "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-energy-conversion",
       "slug": "energy-conversion",
       "name": "Energy conversion",
       "publicationCount": 21,
-      "connectionCount": 5
+      "connectionCount": 5,
+      "otherAssetCount": 0
     },
     {
       "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-entropy-and-exergy",
       "slug": "entropy-and-exergy",
       "name": "Entropy and exergy",
       "publicationCount": 10,
-      "connectionCount": 1
+      "connectionCount": 1,
+      "otherAssetCount": 0
     },
     {
       "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-heat-transfer-and-storage",
       "slug": "heat-transfer-and-storage",
       "name": "Heat transfer and storage",
       "publicationCount": 20,
-      "connectionCount": 1
+      "connectionCount": 1,
+      "otherAssetCount": 0
     },
     {
       "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-combustion-and-emissions",
       "slug": "combustion-and-emissions",
       "name": "Combustion and emissions",
       "publicationCount": 29,
-      "connectionCount": 1
+      "connectionCount": 1,
+      "otherAssetCount": 1
     },
     {
       "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-environmental-dispersion",
       "slug": "environmental-dispersion",
       "name": "Environmental dispersion",
       "publicationCount": 7,
-      "connectionCount": 2
+      "connectionCount": 2,
+      "otherAssetCount": 2
     },
     {
       "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-wind-and-wave-engineering",
       "slug": "wind-and-wave-engineering",
       "name": "Wind and wave engineering",
       "publicationCount": 11,
-      "connectionCount": 5
+      "connectionCount": 5,
+      "otherAssetCount": 0
     },
     {
       "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-particle-transport-and-erosion",
       "slug": "particle-transport-and-erosion",
       "name": "Particle transport and erosion",
       "publicationCount": 9,
-      "connectionCount": 2
+      "connectionCount": 2,
+      "otherAssetCount": 0
     },
     {
       "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
       "slug": "experimental-observation",
       "name": "Experimental observation",
       "publicationCount": 42,
-      "connectionCount": 1
+      "connectionCount": 1,
+      "otherAssetCount": 4
     },
     {
       "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-high-performance-computing",
       "slug": "high-performance-computing",
       "name": "High performance computing",
       "publicationCount": 4,
-      "connectionCount": 1
+      "connectionCount": 1,
+      "otherAssetCount": 0
     },
     {
       "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-machine-learning-and-language-models",
       "slug": "machine-learning-and-language-models",
       "name": "Machine learning and language models",
       "publicationCount": 2,
-      "connectionCount": 6
+      "connectionCount": 6,
+      "otherAssetCount": 5
     },
     {
       "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-legal-discourse",
       "slug": "legal-discourse",
       "name": "Legal discourse",
       "publicationCount": 1,
-      "connectionCount": 1
+      "connectionCount": 1,
+      "otherAssetCount": 0
     },
     {
       "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-financial-dynamics",
       "slug": "financial-dynamics",
       "name": "Financial dynamics",
       "publicationCount": 0,
-      "connectionCount": 1
+      "connectionCount": 1,
+      "otherAssetCount": 6
     },
     {
       "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-research-intelligence",
       "slug": "research-intelligence",
       "name": "Research intelligence",
       "publicationCount": 0,
-      "connectionCount": 6
+      "connectionCount": 6,
+      "otherAssetCount": 7
     },
     {
       "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-knowledge-capital-and-innovation",
       "slug": "knowledge-capital-and-innovation",
       "name": "Knowledge capital and innovation",
       "publicationCount": 0,
-      "connectionCount": 1
+      "connectionCount": 1,
+      "otherAssetCount": 7
     },
     {
       "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-human-agency-and-cognition",
       "slug": "human-agency-and-cognition",
       "name": "Human agency and cognition",
       "publicationCount": 0,
-      "connectionCount": 1
+      "connectionCount": 1,
+      "otherAssetCount": 6
     },
     {
       "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-scientific-change",
       "slug": "scientific-change",
       "name": "Scientific change",
       "publicationCount": 2,
-      "connectionCount": 2
+      "connectionCount": 2,
+      "otherAssetCount": 5
     }
   ],
   "publications": [
@@ -4741,6 +4770,1037 @@
       "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-research-intelligence",
       "relation": "relatedTopic",
       "basis": "Editorial research connection"
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.23486783",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-oscillatory-and-pulsatile-transport",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.23486783",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vascular-haemodynamics",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.23486783",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-mechanobiology",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.23811636",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vascular-haemodynamics",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.23811636",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-mechanobiology",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.23604523",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-verification-and-validation",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.23604523",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-spectral-and-multiscale-transfer",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.23604523",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vascular-haemodynamics",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.23604523",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.7910/dvn/bvfr7d",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-model-assumptions-and-closure",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.7910/dvn/bvfr7d",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-environmental-dispersion",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.23484907",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.23484907",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-structure-interaction",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.23484907",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.23460633",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.23460633",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-environmental-dispersion",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.23125159",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-model-assumptions-and-closure",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.23125159",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-nonlinear-dynamics-and-instability",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.23112597",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-spectral-and-multiscale-transfer",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.23112597",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vascular-haemodynamics",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.22933783",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-oscillatory-and-pulsatile-transport",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.22933783",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.22182330",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-oscillatory-and-pulsatile-transport",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.22182330",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-structure-interaction",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.22182330",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vascular-haemodynamics",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.22166094",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-experimental-observation",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.22145009",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-oscillatory-and-pulsatile-transport",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.22145009",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-spectral-and-multiscale-transfer",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.22145009",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-geometry-and-boundary-effects",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.22145009",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vascular-haemodynamics",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.21851953",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-nonlinear-dynamics-and-instability",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.21851953",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-oscillatory-and-pulsatile-transport",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.21851953",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-structure-interaction",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.21736085",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.21478076",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-verification-and-validation",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.21478076",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-research-intelligence",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.20087998",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-nonlinear-dynamics-and-instability",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.20087998",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-oscillatory-and-pulsatile-transport",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.19697765",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-financial-dynamics",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.19143555",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-nonlinear-dynamics-and-instability",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.19143555",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-geometry-and-boundary-effects",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.19143555",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.7910/dvn/ko0ibu",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.7910/dvn/ko0ibu",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-human-agency-and-cognition",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.60692/09yqz-f7d28",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.60692/09yqz-f7d28",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-model-assumptions-and-closure",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.60692/09yqz-f7d28",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-nonlinear-dynamics-and-instability",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.60692/09yqz-f7d28",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-oscillatory-and-pulsatile-transport",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.60692/09yqz-f7d28",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-spectral-and-multiscale-transfer",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.6084/m9.figshare.21801199",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.6084/m9.figshare.21801199",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vascular-haemodynamics",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.6084/m9.figshare.21801199",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.7910/dvn/om1t42",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vascular-haemodynamics",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.7910/dvn/om1t42",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.7910/dvn/d84izm",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-fluid-mechanics",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://doi.org/10.7910/dvn/d84izm",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://www.amazon.com/dp/B0CMK5QNW5",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-knowledge-capital-and-innovation",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://books.google.com/books/about/Knowledge_Sentinels.html?id=y8LhEAAAQBAJ",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-knowledge-capital-and-innovation",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/explore/#asset-28",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://khalid-saqr.github.io/khalid-saqr/explore/#asset-28",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-combustion-and-emissions",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://www.amazon.com/dp/B0F8NH9ZSS",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-human-agency-and-cognition",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://www.amazon.com/dp/B0FPD6YWYZ",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-human-agency-and-cognition",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://www.amazon.com/dp/B0GCVNS4QR",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-financial-dynamics",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://www.amazon.com/dp/B0H3DWP3SP",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-verification-and-validation",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://www.amazon.com/dp/B0H3DWP3SP",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-machine-learning-and-language-models",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://www.amazon.com/dp/B0H3DWP3SP",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-human-agency-and-cognition",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://www.amazon.com/gp/product/B0HKGJBHQ7",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-financial-dynamics",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://books.google.com/books/about/%D8%A7%D9%84%D8%A2%D9%84%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%AA%D9%83%D9%84%D9%85%D8%A9.html?id=qP4UEQAAQBAJ",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-machine-learning-and-language-models",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://peertrust.report/",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-research-intelligence",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://ksaqr.medium.com/why-ai-is-making-us-worse-at-thinking-and-how-to-fix-it-2952d4ee6348",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-human-agency-and-cognition",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://www.linkedin.com/posts/khalidsaqr_marketstructure-liquidity-quantitativefinance-activity-7424313775488507904-CgoC",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-financial-dynamics",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://www.linkedin.com/posts/khalidsaqr_quantitativefinance-marketmicrostructure-activity-7421191385531207681-2VZA",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-vorticity-and-turbulence",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://www.linkedin.com/posts/khalidsaqr_quantitativefinance-marketmicrostructure-activity-7421191385531207681-2VZA",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-financial-dynamics",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://xpeerd.com/how-does-xpeerd-work",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-computational-modelling",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://xpeerd.com/how-does-xpeerd-work",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-verification-and-validation",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://xpeerd.com/how-does-xpeerd-work",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-research-intelligence",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://scholarlykitchen.sspnet.org/2025/12/03/guest-post-building-an-intelligence-infrastructure-for-science/",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-research-intelligence",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://thomaskuhnfoundation.org/reference/k-ontology",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-research-intelligence",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://thomaskuhnfoundation.org/reference/k-ontology",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-scientific-change",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://thomaskuhnfoundation.org/reference/kuhn-and-ai",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-research-intelligence",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://thomaskuhnfoundation.org/reference/kuhn-and-ai",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-scientific-change",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://thomaskuhnfoundation.org/reference/scientific-revolution-atlas",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-human-agency-and-cognition",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://thomaskuhnfoundation.org/reference/scientific-revolution-atlas",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-scientific-change",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://thomaskuhnfoundation.org/reference/ai-for-science-and-scientific-revolutions",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-knowledge-capital-and-innovation",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://thomaskuhnfoundation.org/reference/ai-for-science-and-scientific-revolutions",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-scientific-change",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://knowdyn.com/",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-knowledge-capital-and-innovation",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://knowdyn.com/for-researchers",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-machine-learning-and-language-models",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://knowdyn.com/for-researchers",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-knowledge-capital-and-innovation",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://knowdyn.com/strategic-framework-for-deep-technology-rd",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-knowledge-capital-and-innovation",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://thomaskuhnfoundation.org/",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-scientific-change",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://knowdyn.com/worldview",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-machine-learning-and-language-models",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://ksaqr.medium.com/ai-will-never-save-science-from-fraud-75daee5115a7",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-research-intelligence",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://ksaqr.medium.com/responsible-ai-can-egypt-walk-the-talk-0a728bc55ae7",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-machine-learning-and-language-models",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://ksaqr.medium.com/trl-5-and-other-dangerous-places-157a7e588b2e",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-knowledge-capital-and-innovation",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://www.linkedin.com/posts/khalidsaqr_quantitativefinance-marketmicrostructure-activity-7438809721899253760-Sv_y",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-shear-and-viscosity",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    },
+    {
+      "source": "https://www.linkedin.com/posts/khalidsaqr_quantitativefinance-marketmicrostructure-activity-7438809721899253760-Sv_y",
+      "target": "https://khalid-saqr.github.io/khalid-saqr/explore/#topic-financial-dynamics",
+      "relation": "indexedTopic",
+      "basis": "Subject matter in accessible research-object or publication description"
+    }
+  ],
+  "otherAssets": [
+    {
+      "id": "https://doi.org/10.5281/zenodo.23486783",
+      "type": "Research data",
+      "title": "Reproducibility dataset for &quot;Lamb-Vector Similarity and Endothelial-Scale Forcing in Pulsatile Arterial Flow&quot;",
+      "topics": [
+        "oscillatory-and-pulsatile-transport",
+        "vascular-haemodynamics",
+        "mechanobiology"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.5281/zenodo.23811636",
+      "type": "Research data",
+      "title": "Cardioacoustic mechanical input to the arterial endothelium: a VascuQuest virtual-population dataset",
+      "topics": [
+        "vascular-haemodynamics",
+        "mechanobiology"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.5281/zenodo.23604523",
+      "type": "Research data",
+      "title": "Reproducibility dataset for: Experimental validation of spectral redistribution signatures in intracranial aneurysm and aortic valve flow",
+      "topics": [
+        "verification-and-validation",
+        "spectral-and-multiscale-transfer",
+        "vascular-haemodynamics",
+        "experimental-observation"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.7910/dvn/bvfr7d",
+      "type": "Research data",
+      "title": "Dataset and code for &quot;Scale-Aware Stochastic Closure of Ocean Relative Dispersion&quot;",
+      "topics": [
+        "model-assumptions-and-closure",
+        "environmental-dispersion"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.5281/zenodo.23484907",
+      "type": "Research data",
+      "title": "OFVD: Objective finite-volume deformation analysis and tomographic-PIV reproducibility package",
+      "topics": [
+        "computational-modelling",
+        "fluid-structure-interaction",
+        "experimental-observation"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.5281/zenodo.23460633",
+      "type": "Research data",
+      "title": "Supporting data and computational notebooks for &quot;Atmospheric turbulence intermittency exceeds predictions from local Gaussian state mixtures&quot;",
+      "topics": [
+        "vorticity-and-turbulence",
+        "environmental-dispersion"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.5281/zenodo.23125159",
+      "type": "Research data",
+      "title": "Supporting Data and Analysis for &quot;Fundamental-mode closure reveals distinct nonlinear transport states downstream of aortic valves&quot;",
+      "topics": [
+        "model-assumptions-and-closure",
+        "nonlinear-dynamics-and-instability"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.5281/zenodo.23112597",
+      "type": "Research data",
+      "title": "Reproducibility package for bidirectional interscale energy transfer in intracranial blood flow",
+      "topics": [
+        "spectral-and-multiscale-transfer",
+        "vascular-haemodynamics"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.5281/zenodo.22933783",
+      "type": "Research data",
+      "title": "Reproducibility package for &quot;When is a temporal harmonic experimentally observable in repeated-cycle PIV?&quot;",
+      "topics": [
+        "oscillatory-and-pulsatile-transport",
+        "experimental-observation"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.5281/zenodo.22182330",
+      "type": "Research data",
+      "title": "Harmonic information required to preserve cyclic arterial pressure–deformation work in a virtual population: dataset and reproducibility archive",
+      "topics": [
+        "oscillatory-and-pulsatile-transport",
+        "fluid-structure-interaction",
+        "vascular-haemodynamics"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.5281/zenodo.22166094",
+      "type": "Research data",
+      "title": "VascularAge: Executed Evidence From the In-Silico Trial of Cross-Age Pulse Aliasing and Measurement Rescue",
+      "topics": [
+        "experimental-observation"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.5281/zenodo.22145009",
+      "type": "Research data",
+      "title": "Solution dataset for &quot;Spectral signatures of incipient stenotic and fusiform geometry changes in pulsatile arterial flow&quot;",
+      "topics": [
+        "oscillatory-and-pulsatile-transport",
+        "spectral-and-multiscale-transfer",
+        "geometry-and-boundary-effects",
+        "vascular-haemodynamics"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.5281/zenodo.21851953",
+      "type": "Research data",
+      "title": "Reproducibility code and dataset for &quot;Symmetry breaking in pulsatile flow through compliant tubes&quot;",
+      "topics": [
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "fluid-structure-interaction"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.5281/zenodo.21736085",
+      "type": "Research data",
+      "title": "Code and derived data for &quot;Pressure-Hessian Organisation and Temporal Precedence in Turbulent Vortex-Stretching Dynamics&quot;",
+      "topics": [
+        "vorticity-and-turbulence"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.5281/zenodo.21478076",
+      "type": "Research data",
+      "title": "xPeerd Epistemic Benchmark: Re3-Sci2 (v4 parallel results)",
+      "topics": [
+        "verification-and-validation",
+        "research-intelligence"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.5281/zenodo.20087998",
+      "type": "Research data",
+      "title": "The organizing principle for nonlinear pulsatile flow",
+      "topics": [
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.5281/zenodo.19697765",
+      "type": "Research data",
+      "title": "Structural Consensus Analysis of EGX30 and EGX100 EWI: Research Data and Reproduction Package (2022–2026)",
+      "topics": [
+        "financial-dynamics"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.5281/zenodo.19143555",
+      "type": "Research data",
+      "title": "Code and data for &quot;Pressure-driven geometric precedence in turbulent topological transitions&quot;",
+      "topics": [
+        "nonlinear-dynamics-and-instability",
+        "geometry-and-boundary-effects",
+        "vorticity-and-turbulence"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.7910/dvn/ko0ibu",
+      "type": "Research data",
+      "title": "Simulation of Non-Ordinary Consciousness",
+      "topics": [
+        "computational-modelling",
+        "human-agency-and-cognition"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.60692/09yqz-f7d28",
+      "type": "Research data",
+      "title": "Numerical study on the energy cascade of pulsatile Newtonian and power-law flow models in an ICA bifurcation",
+      "topics": [
+        "computational-modelling",
+        "model-assumptions-and-closure",
+        "nonlinear-dynamics-and-instability",
+        "oscillatory-and-pulsatile-transport",
+        "spectral-and-multiscale-transfer"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.6084/m9.figshare.21801199",
+      "type": "Research data",
+      "title": "Large eddy simulation of blood flow in a realistic model of the Circle of Willis",
+      "topics": [
+        "computational-modelling",
+        "vascular-haemodynamics",
+        "vorticity-and-turbulence"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.7910/dvn/om1t42",
+      "type": "Research data",
+      "title": "Replication Data for: Physiologic blood flow is turbulent",
+      "topics": [
+        "vascular-haemodynamics",
+        "vorticity-and-turbulence"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.7910/dvn/d84izm",
+      "type": "Research data",
+      "title": "Practical Introduction to Computational Fluid Dynamics",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling"
+      ]
+    },
+    {
+      "id": "https://www.amazon.com/dp/B0CMK5QNW5",
+      "type": "Book",
+      "title": "Innovation Fast Forward: Mining Human Ingenuity for Knowledge Capital",
+      "topics": [
+        "knowledge-capital-and-innovation"
+      ]
+    },
+    {
+      "id": "https://books.google.com/books/about/Knowledge_Sentinels.html?id=y8LhEAAAQBAJ",
+      "type": "Book",
+      "title": "Knowledge Sentinels: Intellectual Property Guide for Academics",
+      "topics": [
+        "knowledge-capital-and-innovation"
+      ]
+    },
+    {
+      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#asset-28",
+      "type": "Book",
+      "title": "Turbulent Vortex Flames: Aerodynamics and Thermochemistry of Turbulent Confined Vortex Flames",
+      "topics": [
+        "vorticity-and-turbulence",
+        "combustion-and-emissions"
+      ]
+    },
+    {
+      "id": "https://www.amazon.com/dp/B0F8NH9ZSS",
+      "type": "Book",
+      "title": "Self-debug Your Mind: It Takes Courage and AI",
+      "topics": [
+        "human-agency-and-cognition"
+      ]
+    },
+    {
+      "id": "https://www.amazon.com/dp/B0FPD6YWYZ",
+      "type": "Book",
+      "title": "AllMind Society",
+      "topics": [
+        "human-agency-and-cognition"
+      ]
+    },
+    {
+      "id": "https://www.amazon.com/dp/B0GCVNS4QR",
+      "type": "Book",
+      "title": "Kinetic Markets: Financial Mechanics of Liquidity, Volatility, and Risk",
+      "topics": [
+        "financial-dynamics"
+      ]
+    },
+    {
+      "id": "https://www.amazon.com/dp/B0H3DWP3SP",
+      "type": "Book",
+      "title": "Adjoint Thinking: How to Think with Machines Without Losing Your Mind",
+      "topics": [
+        "verification-and-validation",
+        "machine-learning-and-language-models",
+        "human-agency-and-cognition"
+      ]
+    },
+    {
+      "id": "https://www.amazon.com/gp/product/B0HKGJBHQ7",
+      "type": "Book",
+      "title": "Kinetic Markets: Why Prices Move, Liquidity Vanishes, and Crashes Spread",
+      "topics": [
+        "financial-dynamics"
+      ]
+    },
+    {
+      "id": "https://books.google.com/books/about/%D8%A7%D9%84%D8%A2%D9%84%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%AA%D9%83%D9%84%D9%85%D8%A9.html?id=qP4UEQAAQBAJ",
+      "type": "Book",
+      "title": "الآلات المتكلمة",
+      "topics": [
+        "machine-learning-and-language-models"
+      ]
+    },
+    {
+      "id": "https://peertrust.report/",
+      "type": "Project",
+      "title": "PeerTrust",
+      "topics": [
+        "research-intelligence"
+      ]
+    },
+    {
+      "id": "https://ksaqr.medium.com/why-ai-is-making-us-worse-at-thinking-and-how-to-fix-it-2952d4ee6348",
+      "type": "Essay",
+      "title": "Why AI is Making Us Worse at Thinking (and How to Fix It)",
+      "topics": [
+        "human-agency-and-cognition"
+      ]
+    },
+    {
+      "id": "https://www.linkedin.com/posts/khalidsaqr_marketstructure-liquidity-quantitativefinance-activity-7424313775488507904-CgoC",
+      "type": "Essay",
+      "title": "Cavitation in Markets: When Liquidity Evaporates",
+      "topics": [
+        "financial-dynamics"
+      ]
+    },
+    {
+      "id": "https://www.linkedin.com/posts/khalidsaqr_quantitativefinance-marketmicrostructure-activity-7421191385531207681-2VZA",
+      "type": "Essay",
+      "title": "Modeling Market Turbulence with Physics",
+      "topics": [
+        "vorticity-and-turbulence",
+        "financial-dynamics"
+      ]
+    },
+    {
+      "id": "https://xpeerd.com/how-does-xpeerd-work",
+      "type": "Project",
+      "title": "How xPeerd works",
+      "topics": [
+        "computational-modelling",
+        "verification-and-validation",
+        "research-intelligence"
+      ]
+    },
+    {
+      "id": "https://scholarlykitchen.sspnet.org/2025/12/03/guest-post-building-an-intelligence-infrastructure-for-science/",
+      "type": "Essay",
+      "title": "Building an Intelligence Infrastructure for Science",
+      "topics": [
+        "research-intelligence"
+      ]
+    },
+    {
+      "id": "https://thomaskuhnfoundation.org/reference/k-ontology",
+      "type": "Project",
+      "title": "K-Ontology",
+      "topics": [
+        "research-intelligence",
+        "scientific-change"
+      ]
+    },
+    {
+      "id": "https://thomaskuhnfoundation.org/reference/kuhn-and-ai",
+      "type": "Project",
+      "title": "Kuhn and AI",
+      "topics": [
+        "research-intelligence",
+        "scientific-change"
+      ]
+    },
+    {
+      "id": "https://thomaskuhnfoundation.org/reference/scientific-revolution-atlas",
+      "type": "Project",
+      "title": "Scientific Revolution Atlas",
+      "topics": [
+        "human-agency-and-cognition",
+        "scientific-change"
+      ]
+    },
+    {
+      "id": "https://thomaskuhnfoundation.org/reference/ai-for-science-and-scientific-revolutions",
+      "type": "Project",
+      "title": "AI for Science and scientific revolutions",
+      "topics": [
+        "knowledge-capital-and-innovation",
+        "scientific-change"
+      ]
+    },
+    {
+      "id": "https://knowdyn.com/",
+      "type": "Project",
+      "title": "KNOWDYN",
+      "topics": [
+        "knowledge-capital-and-innovation"
+      ]
+    },
+    {
+      "id": "https://knowdyn.com/for-researchers",
+      "type": "Project",
+      "title": "KNOWDYN for researchers",
+      "topics": [
+        "machine-learning-and-language-models",
+        "knowledge-capital-and-innovation"
+      ]
+    },
+    {
+      "id": "https://knowdyn.com/strategic-framework-for-deep-technology-rd",
+      "type": "Project",
+      "title": "Strategic Framework for Deep Technology R&amp;D",
+      "topics": [
+        "knowledge-capital-and-innovation"
+      ]
+    },
+    {
+      "id": "https://thomaskuhnfoundation.org/",
+      "type": "Project",
+      "title": "Thomas Kuhn Foundation",
+      "topics": [
+        "scientific-change"
+      ]
+    },
+    {
+      "id": "https://knowdyn.com/worldview",
+      "type": "Project",
+      "title": "Project WorldView",
+      "topics": [
+        "machine-learning-and-language-models"
+      ]
+    },
+    {
+      "id": "https://ksaqr.medium.com/ai-will-never-save-science-from-fraud-75daee5115a7",
+      "type": "Essay",
+      "title": "AI Will Never Save Science From Fraud",
+      "topics": [
+        "research-intelligence"
+      ]
+    },
+    {
+      "id": "https://ksaqr.medium.com/responsible-ai-can-egypt-walk-the-talk-0a728bc55ae7",
+      "type": "Essay",
+      "title": "Responsible AI — Can Egypt Walk the Talk?",
+      "topics": [
+        "machine-learning-and-language-models"
+      ]
+    },
+    {
+      "id": "https://ksaqr.medium.com/trl-5-and-other-dangerous-places-157a7e588b2e",
+      "type": "Essay",
+      "title": "TRL-5 and Other Dangerous Places",
+      "topics": [
+        "knowledge-capital-and-innovation"
+      ]
+    },
+    {
+      "id": "https://www.linkedin.com/posts/khalidsaqr_quantitativefinance-marketmicrostructure-activity-7438809721899253760-Sv_y",
+      "type": "Essay",
+      "title": "Kinetic Markets: Measuring Market Viscosity and Endogenous Feedback",
+      "topics": [
+        "shear-and-viscosity",
+        "financial-dynamics"
+      ]
     }
   ]
 }
