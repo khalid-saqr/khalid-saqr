@@ -20,3 +20,30 @@ jobs:
           ref: main
       - name: Notify participating engines of public page URLs
         run: python tools/notify_indexnow.py
+  websub:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Announce the research feed
+        run: python tools/notify_websub.py
+  search-console:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    env:
+      GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
+      GSC_SITE_URL: ${{ vars.GSC_SITE_URL }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Submit sitemaps to authorized Search Console property
+        if: env.GSC_SERVICE_ACCOUNT_JSON != ''
+        run: |
+          python -m pip install google-auth requests
+          python tools/search_console.py submit
+      - name: Search Console setup notice
+        if: env.GSC_SERVICE_ACCOUNT_JSON == ''
+        run: echo "Search Console submission not configured; other discovery channels remain active."

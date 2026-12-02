@@ -1,0 +1,36 @@
+name: Maintain discovery files
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**/index.html'
+      - 'index.html'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+concurrency:
+  group: discovery-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Regenerate sitemap and update feed
+        run: python tools/refresh_discovery.py
+      - name: Propose generated discovery changes if necessary
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- sitemap.xml feed.xml; then exit 0; fi
+          branch="discovery-refresh-${GITHUB_RUN_ID}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add sitemap.xml feed.xml
+          git commit -m "Refresh sitemap and research feed"
+          git push origin "$branch"
+          gh pr create --base main --head "$branch" --title "Refresh sitemap and research feed" --body "Generated from published canonical HTML. Merge to publish updated discovery files."
