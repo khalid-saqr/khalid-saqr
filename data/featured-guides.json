@@ -3,7 +3,7 @@
     {
       "id": "cognition",
       "path": "knowledge/ai-and-critical-thinking/",
-      "title": "How to use AI without losing your ability to think",
+      "title": "AI and critical thinking: how to use AI without losing your ability to think",
       "description": "Separate fluent answers from reliable reasoning. A practical guide to checking claims, exposing assumptions and retaining human judgement.",
       "theme": "Intelligence",
       "related": [
@@ -32,13 +32,18 @@
           "title": "xPeerd Epistemic Benchmark: Re3-Sci2 (v4 parallel results)",
           "url": "https://doi.org/10.5281/zenodo.21478076",
           "year": 2026
+        },
+        {
+          "title": "Lee et al. — The Impact of Generative AI on Critical Thinking (CHI 2025)",
+          "url": "https://doi.org/10.1145/3706598.3713778",
+          "type": "Independent research"
         }
       ]
     },
     {
       "id": "blood",
       "path": "knowledge/blood-flow-turbulence/",
-      "title": "Is blood flow really turbulent?",
+      "title": "Is blood flow laminar or turbulent?",
       "description": "Why pulsation, blood rheology and arterial geometry complicate the familiar distinction between laminar and turbulent flow.",
       "theme": "Living systems",
       "related": [
@@ -69,13 +74,18 @@
           "title": "Resonant spectral cascade in Womersley flow triggered by arterial geometry",
           "url": "https://doi.org/10.1063/5.0319995",
           "year": 2026
+        },
+        {
+          "title": "ISTH SSC Subcommittee on Biorheology — Recommendations for defining disturbed flow (2025)",
+          "url": "https://doi.org/10.1016/j.jtha.2024.09.026",
+          "type": "Independent guidance"
         }
       ]
     },
     {
       "id": "market",
       "path": "connections/liquidity-and-fluid-flow/",
-      "title": "Why liquidity vanishes when markets need it most",
+      "title": "Why does market liquidity disappear? The mechanics of a liquidity crisis",
       "description": "How finite trading capacity, changing orders and feedback can amplify price movement; what physics can and cannot explain.",
       "theme": "Markets",
       "related": [
@@ -109,13 +119,18 @@
           "title": "Physiologic blood flow is turbulent",
           "url": "https://doi.org/10.1038/s41598-020-72309-8",
           "year": 2020
+        },
+        {
+          "title": "Brunnermeier and Pedersen — Market Liquidity and Funding Liquidity (2009)",
+          "url": "https://doi.org/10.1093/rfs/hhn098",
+          "type": "Independent research"
         }
       ]
     },
     {
       "id": "assumptions",
       "path": "connections/model-validity/",
-      "title": "When models get the right answer to the wrong question",
+      "title": "Model validation: why accurate simulations and AI answers can still be wrong",
       "description": "How verification, validation and decision adequacy differ in engineering, vascular research and artificial intelligence.",
       "theme": "Evidence",
       "related": [
@@ -152,13 +167,18 @@
           "type": "reference",
           "title": "NASA: verification assessment",
           "url": "https://www.grc.nasa.gov/www/wind/valid/tutorial/verassess.html"
+        },
+        {
+          "title": "NASA — Validation assessment",
+          "url": "https://www.grc.nasa.gov/www/wind/valid/tutorial/valassess",
+          "type": "Independent guidance"
         }
       ]
     },
     {
       "id": "fraud",
       "path": "knowledge/citation-networks/",
-      "title": "Can citation networks reveal unreliable science?",
+      "title": "Citation manipulation and research integrity: what can citation networks reveal?",
       "description": "What citation anomalies can reveal about research integrity, and why network signals are not evidence of misconduct by themselves.",
       "theme": "Evidence",
       "related": [
@@ -187,13 +207,28 @@
           "type": "essay",
           "title": "Building an Intelligence Infrastructure for Science",
           "url": "https://scholarlykitchen.sspnet.org/2025/12/03/guest-post-building-an-intelligence-infrastructure-for-science/"
+        },
+        {
+          "title": "Wiley — Identifying citation manipulation",
+          "url": "https://www.wiley.com/publishing/article/editors-and-reviewers/resources/identifying-citation-manipulation",
+          "type": "Independent guidance"
+        },
+        {
+          "title": "ScienceWerx — PeerTrust brings citation forensics to scientific due diligence",
+          "url": "https://sciencewerx.org/news/peertrust-brings-citation-forensics-to-scientific-due-diligence",
+          "type": "Institutional announcement"
+        },
+        {
+          "title": "Ali et al. — PeerTrust Finds Elevated Citation-Forensic Profiles in Recent Highly Cited Research",
+          "url": "https://xsci.com/preprint/doi/10.66977/xsci.2610.000r",
+          "type": "Preprint"
         }
       ]
     },
     {
       "id": "paradigm",
       "path": "connections/scientific-paradigm-shifts/",
-      "title": "How scientific models break and change",
+      "title": "What is a scientific paradigm shift? Thomas Kuhn, anomalies and evidence",
       "description": "Thomas Kuhn, anomalies in scientific models and the challenge of studying scientific change with computational methods.",
       "theme": "Science",
       "related": [
@@ -239,7 +274,7 @@
     {
       "id": "mechanobio",
       "path": "connections/mechanobiology/",
-      "title": "How mechanical forces become biological signals",
+      "title": "What is mechanotransduction? How mechanical forces change living cells",
       "description": "From arterial flow and gene expression to bone biomechanics: the science of mechanotransduction.",
       "theme": "Living systems",
       "related": [
@@ -270,13 +305,18 @@
           "title": "Influence of bone marrow characteristic and trabecular bone morphology on bone remodelling process with FSI approach",
           "url": "https://doi.org/10.1177/14644207221080115",
           "year": 2022
+        },
+        {
+          "title": "Integration of substrate- and flow-derived stresses in endothelial cell mechanobiology (2021)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34155305/",
+          "type": "Independent review"
         }
       ]
     },
     {
       "id": "capital",
       "path": "connections/knowledge-capital-ip/",
-      "title": "How scientific ideas become economic value",
+      "title": "Research commercialisation: how scientific ideas become economic value",
       "description": "How research, intellectual property, evidence and technology transfer connect scientific work to usable capabilities.",
       "theme": "Innovation",
       "related": [
@@ -309,6 +349,11 @@
           "type": "reference",
           "title": "WIPO: Technology Transfer",
           "url": "https://www.wipo.int/technology-transfer/en/"
+        },
+        {
+          "title": "WIPO — Knowledge and Technology Transfer",
+          "url": "https://www.wipo.int/en/web/technology-transfer/",
+          "type": "Independent guidance"
         }
       ]
     }
