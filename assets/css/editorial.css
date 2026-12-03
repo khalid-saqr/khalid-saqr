@@ -125,12 +125,14 @@ html body.edition .front-section{padding-block:clamp(26px,4vw,52px)}
 /* PASS 02 — Editorial authority design system. Shared, local, theme-aware.
    Existing adaptive variables are the compatibility interface for all page types. */
 :root{
- --brand-midnight:#101d2c;--brand-champagne:#e8cf9e;
- --brand-paper:#f8f6f0;--brand-surface:#fff;--brand-ink:#182b38;
- --brand-muted:#52616d;--brand-link:#18566b;--brand-line:#d6d9d6;
- --brand-soft:#e8f0f1;--brand-night-paper:#151e29;--brand-night-surface:#202e3c;
- --brand-night-ink:#edf1f4;--brand-night-muted:#b9c7d4;--brand-night-link:#b5dbe8;
- --brand-night-line:#546575;--brand-night-soft:#2a414e;
+ --brand-midnight:#0b0926;--brand-champagne:#65f4d5;
+ --brand-aurora:#65f4d5;--brand-ion:#91e9f5;--brand-violet:#a98aff;--brand-orchid:#f3a8e7;
+ --brand-spectrum:linear-gradient(105deg,var(--brand-aurora),var(--brand-ion) 36%,var(--brand-violet) 72%,var(--brand-orchid));
+ --brand-paper:#f7f7fd;--brand-surface:#fff;--brand-ink:#211b42;
+ --brand-muted:#57536e;--brand-link:#5331ad;--brand-line:#d9d5e8;
+ --brand-soft:#eee9fc;--brand-night-paper:#100e26;--brand-night-surface:#1d1939;
+ --brand-night-ink:#f3efff;--brand-night-muted:#c4bddf;--brand-night-link:#91e9f5;
+ --brand-night-line:#625b83;--brand-night-soft:#30264f;
  --space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:24px;
  --space-6:32px;--space-7:48px;--space-8:64px;
  --brand-radius:4px;--brand-measure:72ch;--brand-touch:44px;
@@ -171,3 +173,10 @@ html body.edition .site-footer a:focus-visible{outline-color:var(--brand-champag
 html[lang=ar] body.edition :is(.site-header .wordmark,.article-head h1,.prose h2,.portfolio-heading h2){letter-spacing:0;line-height:1.45}
 @media(max-width:480px){html body.edition .site-header .nav-inner{gap:var(--space-2)}html body.edition .site-header nav a{min-height:var(--brand-touch)}}
 @media print{html body.edition{--adaptive-paper:#fff;--adaptive-surface:#fff;--adaptive-ink:#111;--adaptive-muted:#333;--adaptive-link:#111;--adaptive-line:#aaa;--adaptive-soft:#eee;color-scheme:light}}
+
+/* Spectral identity: decorative color is separated from scientific data encodings. */
+@media screen{
+html body.edition .site-header{border-bottom:2px solid transparent;border-image:var(--brand-spectrum) 1}
+html body.edition .site-footer{background:linear-gradient(125deg,#0b0926,#21143f 65%,#102d40)}
+html body.edition .portfolio-entry{border-top-color:var(--teal)}
+}
