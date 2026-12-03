@@ -1,10 +1,293 @@
-<?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>Khalid Saqr — Research and ideas</title><id>https://khalid-saqr.github.io/khalid-saqr/feed.xml</id><link rel="self" href="https://khalid-saqr.github.io/khalid-saqr/feed.xml"/><link rel="hub" href="https://pubsubhubbub.appspot.com/"/><link rel="alternate" href="https://khalid-saqr.github.io/khalid-saqr/"/><updated>2026-12-02T00:00:00Z</updated><author><name>Khalid Saqr research website</name><uri>https://khalid-saqr.github.io/khalid-saqr/</uri></author><entry><title>Arterial flow physics: pulsation, turbulence and vascular mechanobiology</title><id>https://khalid-saqr.github.io/khalid-saqr/knowledge/arterial-flow-physics/</id><link href="https://khalid-saqr.github.io/khalid-saqr/knowledge/arterial-flow-physics/"/><updated>2026-12-02T00:00:00Z</updated><summary>A scientific guide to Womersley flow, spectral energy transfer, blood rheology and the mechanics of vascular walls.</summary></entry>
-<entry><title>Scientific model validation: from numerical accuracy to trustworthy evidence</title><id>https://khalid-saqr.github.io/khalid-saqr/knowledge/scientific-model-evidence/</id><link href="https://khalid-saqr.github.io/khalid-saqr/knowledge/scientific-model-evidence/"/><updated>2026-12-02T00:00:00Z</updated><summary>A cross-disciplinary guide to verification, validation, uncertainty and the limits of computational inference.</summary></entry>
-<entry><title>Energy systems: exergy, transport and the physics of useful work</title><id>https://khalid-saqr.github.io/khalid-saqr/knowledge/energy-exergy-transport/</id><link href="https://khalid-saqr.github.io/khalid-saqr/knowledge/energy-exergy-transport/"/><updated>2026-12-02T00:00:00Z</updated><summary>How thermodynamics, heat transfer, combustion and renewable-energy flow modelling connect through the distinction between energy and useful work.</summary></entry>
-<entry><title>Market liquidity and feedback: a framework for understanding instability</title><id>https://khalid-saqr.github.io/khalid-saqr/knowledge/liquidity-feedback-risk/</id><link href="https://khalid-saqr.github.io/khalid-saqr/knowledge/liquidity-feedback-risk/"/><updated>2026-12-02T00:00:00Z</updated><summary>A conceptual synthesis of liquidity, capacity, feedback and volatility, with explicit limits to physical analogies.</summary></entry>
-<entry><title>Resonant spectral cascade in Womersley flow triggered by arterial geometry</title><id>https://khalid-saqr.github.io/khalid-saqr/research/papers/105035588677/</id><link href="https://khalid-saqr.github.io/khalid-saqr/research/papers/105035588677/"/><updated>2026-12-02T00:00:00Z</updated><summary>Publication record: Physics of Fluids (2026); DOI 10.1063/5.0319995.</summary></entry>
-<entry><title>A transverse picoNewton force revealed in anisotropic Womersley flow</title><id>https://khalid-saqr.github.io/khalid-saqr/research/papers/105035817120/</id><link href="https://khalid-saqr.github.io/khalid-saqr/research/papers/105035817120/"/><updated>2026-12-02T00:00:00Z</updated><summary>Publication record: Scientific Reports (2026); DOI 10.1038/s41598-026-47474-x.</summary></entry>
-<entry><title>The organizing principle for nonlinear pulsatile flow: Ginzburg–Landau universality and the structure of steady streaming in compliant tubes</title><id>https://khalid-saqr.github.io/khalid-saqr/research/papers/105045948722/</id><link href="https://khalid-saqr.github.io/khalid-saqr/research/papers/105045948722/"/><updated>2026-12-02T00:00:00Z</updated><summary>Publication record: Fluid Dynamics Research (2026); DOI 10.1088/1873-7005/ae7abc.</summary></entry>
-<entry><title>Judicial Authority and Rhetorical Strategies in Egyptian Abortion Rulings: A Computational Forensic Analysis</title><id>https://khalid-saqr.github.io/khalid-saqr/research/papers/105007886037/</id><link href="https://khalid-saqr.github.io/khalid-saqr/research/papers/105007886037/"/><updated>2026-12-02T00:00:00Z</updated><summary>Publication record: International Journal for the Semiotics of Law (2025); DOI 10.1007/s11196-025-10300-0.</summary></entry>
-<entry><title>Effects of wall compliance on pulsatile flow in a full-scale, patient-specific cerebral aneurysm model: Particle image velocimetry experiments</title><id>https://khalid-saqr.github.io/khalid-saqr/research/papers/105008214100/</id><link href="https://khalid-saqr.github.io/khalid-saqr/research/papers/105008214100/"/><updated>2026-12-02T00:00:00Z</updated><summary>Publication record: Medical Engineering and Physics (2025); DOI 10.1016/j.medengphy.2025.104381.</summary></entry></feed>
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Khalid Saqr — Research and ideas</title>
+  <id>https://khalid-saqr.github.io/khalid-saqr/feed.xml</id>
+  <link rel="self" href="https://khalid-saqr.github.io/khalid-saqr/feed.xml" />
+  <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
+  <link rel="alternate" href="https://khalid-saqr.github.io/khalid-saqr/" />
+  <updated>2026-12-03T00:00:00Z</updated>
+  <author>
+    <name>Khalid Saqr research website</name>
+    <uri>https://khalid-saqr.github.io/khalid-saqr/</uri>
+  </author>
+  <entry>
+    <title>Books, essays and public commentary | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/khalid-saqr/works/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>Published books and selected public writing by Khalid Saqr on artificial intelligence, knowledge capital, financial markets and scientific research.</summary>
+    <link href="https://khalid-saqr.github.io/khalid-saqr/works/" />
+  </entry>
+  <entry>
+    <title>Scientific literature and citation connections | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/khalid-saqr/research/citations/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>Explore how Khalid Saqr's scientific publications connect through their documented references, DOI identifiers, shared literature and related research questions.</summary>
+    <link href="https://khalid-saqr.github.io/khalid-saqr/research/citations/" />
+  </entry>
+  <entry>
+    <title>Scientific publications and research catalogue | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/khalid-saqr/research/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>Scientific papers by Khalid Saqr and collaborators.</summary>
+    <link href="https://khalid-saqr.github.io/khalid-saqr/research/" />
+  </entry>
+  <entry>
+    <title>What is Womersley flow? | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/khalid-saqr/knowledge/womersley-flow/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>Pulsatile flow physics, the Womersley number and Khalid Saqr’s research on anisotropy and arterial spectral redistribution.</summary>
+    <link href="https://khalid-saqr.github.io/khalid-saqr/knowledge/womersley-flow/" />
+  </entry>
+  <entry>
+    <title>How does a Wells turbine generate power from ocean waves? | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/khalid-saqr/knowledge/wells-turbine-wave-energy/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>Wave-energy conversion, Wells turbine aerodynamics and research by Khalid Saqr and collaborators on efficiency and computational modelling.</summary>
+    <link href="https://khalid-saqr.github.io/khalid-saqr/knowledge/wells-turbine-wave-energy/" />
+  </entry>
+  <entry>
+    <title>Can thermoelectric generators recover energy from car exhaust? | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/khalid-saqr/knowledge/thermoelectric-waste-heat-recovery/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>The Seebeck effect, exhaust heat recovery and thermal design challenges studied by Khalid Saqr and colleagues.</summary>
+    <link href="https://khalid-saqr.github.io/khalid-saqr/knowledge/thermoelectric-waste-heat-recovery/" />
+  </entry>
+  <entry>
+    <title>Scientific model validation: from numerical accuracy to trustworthy evidence | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/khalid-saqr/knowledge/scientific-model-evidence/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>A cross-disciplinary guide to verification, validation, uncertainty and the limits of computational inference.</summary>
+    <link href="https://khalid-saqr.github.io/khalid-saqr/knowledge/scientific-model-evidence/" />
+  </entry>
+  <entry>
+    <title>How do phase change materials improve indoor thermal comfort? | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/khalid-saqr/knowledge/phase-change-materials-buildings/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>Latent heat storage, thermal comfort and building energy research by Khalid Saqr and collaborators.</summary>
+    <link href="https://khalid-saqr.github.io/khalid-saqr/knowledge/phase-change-materials-buildings/" />
+  </entry>
+  <entry>
+    <title>Nonlinear pulsatile flow and the Ginzburg–Landau equation | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/khalid-saqr/knowledge/nonlinear-pulsatile-flow/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>Khalid Saqr's 2026 research on amplitude equations, arterial streaming and weakly nonlinear fluid–structure interaction.</summary>
+    <link href="https://khalid-saqr.github.io/khalid-saqr/knowledge/nonlinear-pulsatile-flow/" />
+  </entry>
+  <entry>
+    <title>Market liquidity and feedback: a framework for understanding instability | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/khalid-saqr/knowledge/liquidity-feedback-risk/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>A conceptual synthesis of liquidity, capacity, feedback and volatility, with explicit limits to physical analogies.</summary>
+    <link href="https://khalid-saqr.github.io/khalid-saqr/knowledge/liquidity-feedback-risk/" />
+  </entry>
+  <entry>
+    <title>What can CFD tell us about brain aneurysms? | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/khalid-saqr/knowledge/intracranial-aneurysm-cfd/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>A research-based explanation of cerebral aneurysm haemodynamics, wall shear stress and blood rheology, including a critical review by Khalid Saqr and colleagues.</summary>
+    <link href="https://khalid-saqr.github.io/khalid-saqr/knowledge/intracranial-aneurysm-cfd/" />
+  </entry>
+  <entry>
+    <title>Energy systems: exergy, transport and the physics of useful work | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/khalid-saqr/knowledge/energy-exergy-transport/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>How thermodynamics, heat transfer, combustion and renewable-energy flow modelling connect through the distinction between energy and useful work.</summary>
+    <link href="https://khalid-saqr.github.io/khalid-saqr/knowledge/energy-exergy-transport/" />
+  </entry>
+  <entry>
+    <title>Citation manipulation and research integrity: what can citation networks reveal? | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/khalid-saqr/knowledge/citation-networks/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>What citation anomalies can reveal about research integrity, and why network signals are not evidence of misconduct by themselves.</summary>
+    <link href="https://khalid-saqr.github.io/khalid-saqr/knowledge/citation-networks/" />
+  </entry>
+  <entry>
+    <title>Is blood flow laminar or turbulent? | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/khalid-saqr/knowledge/blood-flow-turbulence/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>Why pulsation, blood rheology and arterial geometry complicate the familiar distinction between laminar and turbulent flow.</summary>
+    <link href="https://khalid-saqr.github.io/khalid-saqr/knowledge/blood-flow-turbulence/" />
+  </entry>
+  <entry>
+    <title>Arterial flow physics: pulsation, turbulence and vascular mechanobiology | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/khalid-saqr/knowledge/arterial-flow-physics/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>A scientific guide to Womersley flow, spectral energy transfer, blood rheology and the mechanics of vascular walls.</summary>
+    <link href="https://khalid-saqr.github.io/khalid-saqr/knowledge/arterial-flow-physics/" />
+  </entry>
+  <entry>
+    <title>AI and critical thinking: how to use AI without losing your ability to think | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/khalid-saqr/knowledge/ai-and-critical-thinking/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>Separate fluent answers from reliable reasoning. A practical guide to checking claims, exposing assumptions and retaining human judgement.</summary>
+    <link href="https://khalid-saqr.github.io/khalid-saqr/knowledge/ai-and-critical-thinking/" />
+  </entry>
+  <entry>
+    <title>Research knowledge | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/khalid-saqr/knowledge/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>Research guides on blood flow, turbulence, energy engineering and scientific intelligence, connected to Khalid Saqr’s publications.</summary>
+    <link href="https://khalid-saqr.github.io/khalid-saqr/knowledge/" />
+  </entry>
+  <entry>
+    <title>Explore research, publications and scientific connections | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/khalid-saqr/explore/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>Search interdisciplinary connections, publications, datasets, books and research initiatives by Khalid Saqr and collaborators.</summary>
+    <link href="https://khalid-saqr.github.io/khalid-saqr/explore/" />
+  </entry>
+  <entry>
+    <title>How can AI and fluid dynamics improve wind turbine performance? | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/khalid-saqr/connections/wind-energy-ai/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>How wind turbine simulations, blade element momentum theory and neural networks connect energy engineering with artificial intelligence.</summary>
+    <link href="https://khalid-saqr.github.io/khalid-saqr/connections/wind-energy-ai/" />
+  </entry>
+  <entry>
+    <title>Does turbulence behave the same way in blood, oceans and the atmosphere? | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/khalid-saqr/connections/turbulence-across-scales/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>Explore how multiscale turbulence links arterial flows, atmospheric intermittency and ocean dispersion, while retaining the differences between systems.</summary>
+    <link href="https://khalid-saqr.github.io/khalid-saqr/connections/turbulence-across-scales/" />
+  </entry>
+  <entry>
+    <title>What is a scientific paradigm shift? Thomas Kuhn, anomalies and evidence | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>Thomas Kuhn, anomalies in scientific models and the challenge of studying scientific change with computational methods.</summary>
+    <link href="https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/" />
+  </entry>
+  <entry>
+    <title>What connects a heartbeat to ocean wave power? | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/khalid-saqr/connections/oscillatory-flow/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>Explore the common physics of oscillatory fluid motion in arteries and Wells turbines through research by Khalid Saqr and collaborators.</summary>
+    <link href="https://khalid-saqr.github.io/khalid-saqr/connections/oscillatory-flow/" />
+  </entry>
+  <entry>
+    <title>Model validation: why accurate simulations and AI answers can still be wrong | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>How verification, validation and decision adequacy differ in engineering, vascular research and artificial intelligence.</summary>
+    <link href="https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/" />
+  </entry>
+  <entry>
+    <title>What is mechanotransduction? How mechanical forces change living cells | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/khalid-saqr/connections/mechanobiology/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>From arterial flow and gene expression to bone biomechanics: the science of mechanotransduction.</summary>
+    <link href="https://khalid-saqr.github.io/khalid-saqr/connections/mechanobiology/" />
+  </entry>
+  <entry>
+    <title>Why does market liquidity disappear? The mechanics of a liquidity crisis | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/khalid-saqr/connections/liquidity-and-fluid-flow/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>How finite trading capacity, changing orders and feedback can amplify price movement; what physics can and cannot explain.</summary>
+    <link href="https://khalid-saqr.github.io/khalid-saqr/connections/liquidity-and-fluid-flow/" />
+  </entry>
+  <entry>
+    <title>Research commercialisation: how scientific ideas become economic value | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/khalid-saqr/connections/knowledge-capital-ip/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>How research, intellectual property, evidence and technology transfer connect scientific work to usable capabilities.</summary>
+    <link href="https://khalid-saqr.github.io/khalid-saqr/connections/knowledge-capital-ip/" />
+  </entry>
+  <entry>
+    <title>Why is energy efficiency not enough? Understanding exergy | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/khalid-saqr/connections/exergy-energy-efficiency/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>Exergy and entropy generation explain where useful energy is lost in power plants, hydropower and wave-energy turbines.</summary>
+    <link href="https://khalid-saqr.github.io/khalid-saqr/connections/exergy-energy-efficiency/" />
+  </entry>
+  <entry>
+    <title>How can computational analysis reveal patterns in legal and scientific texts? | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/khalid-saqr/connections/computational-language-evidence/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>How computational forensic linguistics and research intelligence use structured representations of text, without replacing expert judgement.</summary>
+    <link href="https://khalid-saqr.github.io/khalid-saqr/connections/computational-language-evidence/" />
+  </entry>
+  <entry>
+    <title>Research guides: science, intelligence and markets | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/khalid-saqr/connections/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>Eight research-led explanations connecting living systems, AI, financial markets, scientific evidence and innovation.</summary>
+    <link href="https://khalid-saqr.github.io/khalid-saqr/connections/" />
+  </entry>
+  <entry>
+    <title>Khalid Saqr — Biography, research and publications</title>
+    <id>https://khalid-saqr.github.io/khalid-saqr/biography/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>The research biography of Khalid Saqr, covering fluid dynamics, cardiovascular science, research intelligence, books and innovation.</summary>
+    <link href="https://khalid-saqr.github.io/khalid-saqr/biography/" />
+  </entry>
+  <entry>
+    <title>ما هو تدفق وومرسلي؟ | خالد صقر</title>
+    <id>https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/womersley-flow/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>فيزياء التدفق النابض وعدد وومرسلي وأبحاث خالد صقر حول تباين الخواص وإعادة توزيع الطاقة الطيفية في الشرايين.</summary>
+    <link href="https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/womersley-flow/" />
+  </entry>
+  <entry>
+    <title>التلاعب بالاستشهادات وسلامة البحث العلمي: ماذا تكشف الشبكات؟ | خالد صقر</title>
+    <id>https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/citation-networks/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>دور أنماط الاستشهاد غير المعتادة في فحص سلامة الأبحاث وحدود الاستدلال منها.</summary>
+    <link href="https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/citation-networks/" />
+  </entry>
+  <entry>
+    <title>هل تدفق الدم صفحي أم مضطرب؟ | خالد صقر</title>
+    <id>https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/blood-flow-turbulence/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>كيف تجعل النبضات وخواص الدم وهندسة الشرايين التمييز بين التدفق الصفحي والمضطرب أكثر تعقيداً.</summary>
+    <link href="https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/blood-flow-turbulence/" />
+  </entry>
+  <entry>
+    <title>الذكاء الاصطناعي والتفكير النقدي: كيف تستخدم الآلة دون أن تفقد قدرتك على التفكير؟ | خالد صقر</title>
+    <id>https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/ai-and-critical-thinking/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>التمييز بين الإجابات السلسة والاستدلال الموثوق، والتحقق من الادعاءات والاحتفاظ بالحكم البشري.</summary>
+    <link href="https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/ai-and-critical-thinking/" />
+  </entry>
+  <entry>
+    <title>المعرفة العلمية | خالد صقر</title>
+    <id>https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>أدلة علمية مبنية على أبحاث خالد صقر في فيزياء تدفق الدم والاضطراب وتدفق وومرسلي.</summary>
+    <link href="https://khalid-saqr.github.io/khalid-saqr/ar/knowledge/" />
+  </entry>
+  <entry>
+    <title>كيف يحسن الذكاء الاصطناعي وديناميكا الموائع أداء توربينات الرياح؟ | خالد صقر</title>
+    <id>https://khalid-saqr.github.io/khalid-saqr/ar/connections/wind-energy-ai/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>دمج المحاكاة الفيزيائية ونظرية عنصر الريشة والزخم والشبكات العصبية لدراسة أداء توربينات الرياح في العواصف الرملية.</summary>
+    <link href="https://khalid-saqr.github.io/khalid-saqr/ar/connections/wind-energy-ai/" />
+  </entry>
+  <entry>
+    <title>ما التحول في النموذج العلمي؟ توماس كون والظواهر المخالفة والأدلة | خالد صقر</title>
+    <id>https://khalid-saqr.github.io/khalid-saqr/ar/connections/scientific-paradigm-shifts/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>توماس كون والظواهر المخالفة للنماذج العلمية ودور الأساليب الحسابية في دراسة التغير العلمي.</summary>
+    <link href="https://khalid-saqr.github.io/khalid-saqr/ar/connections/scientific-paradigm-shifts/" />
+  </entry>
+  <entry>
+    <title>التحقق من صلاحية النماذج: لماذا قد تخطئ المحاكاة والذكاء الاصطناعي رغم الدقة؟ | خالد صقر</title>
+    <id>https://khalid-saqr.github.io/khalid-saqr/ar/connections/model-validity/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>الفروق بين التحقق الحسابي والصدق التجريبي وكفاية النموذج لاتخاذ القرار.</summary>
+    <link href="https://khalid-saqr.github.io/khalid-saqr/ar/connections/model-validity/" />
+  </entry>
+  <entry>
+    <title>ما التحويل الميكانيكي للإشارات؟ كيف تؤثر القوى في الخلايا الحية؟ | خالد صقر</title>
+    <id>https://khalid-saqr.github.io/khalid-saqr/ar/connections/mechanobiology/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>من تدفق الدم والتعبير الجيني إلى ميكانيكا العظام: علم التحويل الميكانيكي للإشارات.</summary>
+    <link href="https://khalid-saqr.github.io/khalid-saqr/ar/connections/mechanobiology/" />
+  </entry>
+  <entry>
+    <title>لماذا تختفي سيولة السوق؟ ميكانيكا أزمة السيولة | خالد صقر</title>
+    <id>https://khalid-saqr.github.io/khalid-saqr/ar/connections/liquidity-and-fluid-flow/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>كيف تؤدي محدودية عمق السوق وتغير الأوامر والتغذية الراجعة إلى تضخيم حركة الأسعار؟</summary>
+    <link href="https://khalid-saqr.github.io/khalid-saqr/ar/connections/liquidity-and-fluid-flow/" />
+  </entry>
+</feed>
