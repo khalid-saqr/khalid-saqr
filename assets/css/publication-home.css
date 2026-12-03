@@ -111,3 +111,12 @@ html[lang=ar] .authority-kicker{letter-spacing:0;text-transform:none}
 @media(max-width:800px){html body.edition.publication-home .publication-hero{grid-template-columns:minmax(0,1fr);padding-block:36px;gap:30px}.authority-feature{border-inline-start:0;border-top:1px solid #53616b;padding:24px 0 0}.authority-feature img{max-height:170px;object-position:center}.authority-actions{gap:6px 14px}html body.edition.publication-home .atlas-identity{font-size:clamp(3rem,10vw,5rem)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{html body.edition.publication-home .publication-hero-band{background:#fff}.authority-feature,.authority-actions{display:none}.authority-kicker,.authority-summary{color:#000}}
+
+/* Pass 02: connect homepage accents to the shared design system. */
+html body.edition.publication-home .publication-hero-band{background-color:var(--brand-midnight)}
+html body.edition.publication-home .authority-kicker,html body.edition.publication-home .authority-journal{color:var(--brand-champagne)}
+html body.edition.publication-home .authority-actions a:first-child{background:var(--brand-champagne);color:var(--brand-midnight)!important}
+html body.edition.publication-home .publication-hero-copy .atlas-search{width:100%}
+html body.edition.publication-home .atlas-search button{background:var(--brand-link);color:#fff!important}
+html body.edition.publication-home .atlas-workspace{border-radius:var(--brand-radius)}
+html body.edition.publication-home .authority-feature img{border-radius:var(--brand-radius)}
