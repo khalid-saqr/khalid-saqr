@@ -30,3 +30,18 @@ html body.edition.scientific-home.publication-home .publication-hero-band :focus
 @media print{html body.edition.scientific-home.publication-home .publication-hero-band :is(h1.atlas-identity,p.atlas-intro,.publication-search-note){color:#000!important;-webkit-text-fill-color:#000}}
 
 html body.publication-home .publication-directory{display:flex;flex-wrap:wrap;gap:8px 22px;padding-block:18px;border-bottom:1px solid var(--line);align-items:center}html body.publication-home .publication-directory a{font:600 .86rem/1.4 var(--sans);padding-block:6px;text-decoration:underline;text-underline-offset:4px}html body.publication-home .atlas-library .portfolio-section{border-bottom:1px solid var(--line)}html body.publication-home .atlas-library .portfolio-heading h2{margin:0 0 8px}html body.publication-home .atlas-library .portfolio-entry p{color:var(--ink)}html body.publication-home .atlas-library .portfolio-entry .portfolio-role{color:var(--muted)}html body.publication-home .atlas-library .portfolio-grid{margin-bottom:18px}html body.publication-home .atlas-library .portfolio-section>p{margin:0}html body.publication-home .atlas-library .atlas-subject-entry{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 22px}html body.publication-home .atlas-library .atlas-subject-entry a{padding:12px 0;border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent;font-size:.88rem;text-decoration:underline;text-underline-offset:3px}html body.publication-home .atlas-library .reading-number{display:none}@media(max-width:700px){html body.publication-home .atlas-library .atlas-subject-entry{grid-template-columns:1fr}html body.publication-home .publication-directory{gap:6px 16px}}
+/* Quiet, text-first homepage. Scientific figures remain available in their research guides. */
+html body.publication-home .publication-hero{display:block;padding-block:clamp(34px,5vw,64px);min-height:0}
+html body.publication-home .publication-hero-copy{max-width:820px}
+html body.publication-home .atlas-identity{font-size:clamp(3rem,6vw,5.8rem);margin-bottom:16px}
+html body.publication-home .atlas-intro{max-width:42ch;margin-bottom:22px;font-size:clamp(1.4rem,2.3vw,2.15rem)}
+html body.publication-home .publication-hero-art,html body.publication-home .publication-figure,html body.publication-home .atlas-orbit,html body.publication-home .atlas-progress{display:none!important}
+html body.publication-home .publication-disciplines{background:var(--white)}
+html body.publication-home .publication-disciplines a{min-height:50px;font-weight:500}
+html body.publication-home .atlas-stage{display:flex;flex-direction:column;align-items:stretch;min-height:0;background:var(--white)}
+html body.publication-home .atlas-question{padding:28px 28px 12px}
+html body.publication-home .atlas-question h2{max-width:30ch}
+html body.publication-home .atlas-domains,html body.publication-home .atlas-controls:not([hidden]){padding-inline:28px}
+html body.publication-home .atlas-controls:not([hidden]){padding-bottom:20px}
+html body.publication-home .publication-discovery-heading{padding-block:28px 16px}
+@media(max-width:700px){html body.publication-home .publication-hero{padding-block:28px}html body.publication-home .atlas-identity{font-size:clamp(2.8rem,11vw,4.2rem)}html body.publication-home .atlas-intro{font-size:1.4rem}html body.publication-home .atlas-question{padding:22px 20px 10px}html body.publication-home .atlas-domains,html body.publication-home .atlas-controls:not([hidden]){padding-inline:20px}}

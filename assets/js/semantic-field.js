@@ -58,9 +58,9 @@ function render(){const t=byTopic.get(topic.value),mode=scale.value,kind=mode===
  function setView(){const w=640/zoom,h=410/zoom,x=Math.max(0,Math.min(640-w,center.x-w/2)),y=Math.max(0,Math.min(410-h,center.y-h/2));s.setAttribute("viewBox",[x,y,w,h].join(" "))}
  setView();map.replaceChildren(s,buttons,tools);list.replaceChildren();items.forEach(x=>{const li=el("li");li.append(link(kind==="paper"?x.title:label(x),kind==="paper"?x.url:kind==="question"?(ar&&x.arPage?x.arPage:x.page):base+"explore/?topic="+encodeURIComponent(x.slug)));list.append(li)});
  show(t,"topic");const previous=marks.find(m=>(kind==="topic"?m.x.slug:kind==="question"?m.x.key:m.x.id)===focusKey);if(previous)activate(previous.x,previous.g,previous.b);
- if(!items.length)map.append(el("p",L("No records in this view.","لا توجد سجلات في هذا العرض.")));
- const method=host.querySelector(".semantic-method");method.textContent=L("Contours show smoothed density of assigned research records across the topic map. Topic positions approximate Jaccard distance; connecting lines indicate shared assignments, not causation. Select a marker to inspect its sources.","توضح خطوط الكثافة توزيع السجلات البحثية المصنفة. وتقارب المواضع مسافة جاكارد؛ وتعبر الخطوط عن التصنيفات المشتركة لا السببية. اختر علامة لفحص مصادرها.");
- const share=el("a",L("Link to this subject and view","رابط الموضوع والعرض"));const url=new URL(location.href);url.searchParams.set("topic",t.slug);url.searchParams.set("view",mode);share.href=url.pathname+url.search;tools.append(share);
+ if(!items.length)map.append(el("p",L("No results for this view.","لا توجد سجلات في هذا العرض.")));
+ const method=host.querySelector(".semantic-method");method.textContent=L("Contours show the concentration of research. Nearby subjects share publications or guides; links do not imply causation. Select a point to see its sources.","توضح الخطوط كثافة الأبحاث. وتتقارب الموضوعات ذات المنشورات أو الأدلة المشتركة، ولا تعني الروابط علاقة سببية. اختر نقطة لعرض مصادرها.");
+ const share=el("a",L("Share this view","رابط الموضوع والعرض"));const url=new URL(location.href);url.searchParams.set("topic",t.slug);url.searchParams.set("view",mode);share.href=url.pathname+url.search;tools.append(share);
 }
 topic.onchange=()=>{zoom=1;focusKey=null;render()};scale.onchange=()=>{focusKey=null;render()};render();controls.hidden=false;host.querySelector("[data-field-fallback]").hidden=true}
 }).catch(()=>{});
