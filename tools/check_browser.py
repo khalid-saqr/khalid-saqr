@@ -143,6 +143,16 @@ def main():
                 reduced_page.locator("#rotation-next").click()
                 assert reduced_page.locator("#inquiry-title").inner_text()!=first_ar
                 reduced_page.close()
+                appearance_page=browser.new_page(viewport={"width":390,"height":844},color_scheme="dark")
+                appearance_page.goto(base)
+                appearance_page.locator("#site-appearance").wait_for()
+                assert appearance_page.evaluate("document.documentElement.dataset.appearance")=="system"
+                appearance_page.locator("#site-appearance").select_option("light")
+                appearance_page.goto(base+"ar/")
+                assert appearance_page.locator("#site-appearance").input_value()=="light"
+                appearance_page.locator("#site-appearance").select_option("dark")
+                assert appearance_page.evaluate("document.documentElement.dataset.appearance")=="dark"
+                appearance_page.close()
                 browser.close()
             assert not errors,errors
             print(json.dumps({"responsive_checks":results,"functional_checks":"passed","javascript_errors":errors},ensure_ascii=False,indent=2))
