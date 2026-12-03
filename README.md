@@ -1,6 +1,6 @@
 # Khalid Saqr — Ideas across disciplines
 
-[Visit the website](https://khalid-saqr.github.io/khalid-saqr/) · [Biography](https://khalid-saqr.github.io/khalid-saqr/biography/) · [Research explorer](https://khalid-saqr.github.io/khalid-saqr/explore/) · [Arabic](https://khalid-saqr.github.io/khalid-saqr/ar/)
+[Visit the website](https://khalid-saqr.github.io/) · [Biography](https://khalid-saqr.github.io/khalid-saqr/biography/) · [Research explorer](https://khalid-saqr.github.io/khalid-saqr/explore/) · [Arabic](https://khalid-saqr.github.io/khalid-saqr/ar/)
 
 Research and writing across fluid dynamics, living systems, scientific evidence, artificial intelligence, financial markets and innovation.
 
