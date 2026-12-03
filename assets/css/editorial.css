@@ -104,3 +104,20 @@ html body.edition :is(.research-paper,.explorer-record,.semantic-index-entry){bo
 /* Remove ornamental repeated identity glyphs and non-sequential reading numbers. */
 html body.edition .site-footer .footer-name::before{display:none}
 html body.edition .reading-list .reading-number{display:none}
+
+/* Shared page geometry and overflow protection. */
+html body.edition .frame{width:min(1240px,calc(100% - 64px));margin-inline:auto}
+html body.edition .site-header .nav-inner{min-height:64px;align-items:center}
+html body.edition .site-header nav{align-items:center}
+html body.edition .site-header nav a{min-height:40px;display:inline-flex;align-items:center}
+html body.edition .site-header .wordmark :is(.monogram,.scientific-mark){display:none!important}
+html body.edition :is(.read-grid,.atlas-reading-layout,.atlas-explore-layout,.portfolio-grid,.explorer-controls,.research-controls,.human-about,.human-reading,.human-book)>*{min-width:0}
+html body.edition :is(.content-panel,.prose,.atlas-reading-content,.atlas-explore-results,.reference-list,.research-paper,.explorer-record){min-width:0;overflow-wrap:anywhere}
+html body.edition :is(.content-panel,.prose,.atlas-reading-content,.atlas-explore-results) img{max-width:100%;height:auto}
+html body.edition :is(.content-panel,.prose,.atlas-reading-content,.atlas-explore-results) pre{max-width:100%;overflow:auto}
+html body.edition :is(.content-panel,.prose,.atlas-reading-content,.atlas-explore-results) select{max-width:100%;min-width:0}
+html body.edition .article-head h1{overflow-wrap:anywhere;text-wrap:balance}
+html body.edition .article-head{margin-bottom:24px}
+html body.edition .front-section{padding-block:clamp(26px,4vw,52px)}
+@media(max-width:800px){html body.edition .frame{width:calc(100% - 40px)}html body.edition :is(.read-grid,.atlas-reading-layout,.atlas-explore-layout){grid-template-columns:minmax(0,1fr);gap:24px}}
+@media(max-width:480px){html body.edition .frame{width:calc(100% - 28px)}html body.edition .site-header .nav-inner{min-height:0}html body.edition .site-header nav{gap:4px 13px}html body.edition .site-header nav a{min-height:40px}}
