@@ -53,7 +53,7 @@ def main():
                     assert page.locator("#inquiry-title").inner_text()=="Why does market liquidity disappear?"
                     assert page.locator("#inquiry-rotation button").count()==3
                     page.locator("#question-index summary").click()
-                    page.locator('[data-inquiry="market"]').click()
+                    page.locator('#inquiry-choices [data-inquiry="market"]').click()
                     assert page.locator("#inquiry-title").inner_text()=="Why does market liquidity disappear?"
                     assert page.locator("#inquiry-guide").get_attribute("href").endswith("liquidity-and-fluid-flow/")
                     assert page.locator(".impact-source").first.inner_text().startswith("Google Scholar")

@@ -1,6 +1,6 @@
 # Khalid Saqr
 
-Computational scientist, systems engineer, author and founder. His work connects fluid mechanics, living systems, scientific evidence, artificial intelligence, financial markets and innovation.
+Computer Simulation Engineer, systems engineer, author and founder. His work connects fluid mechanics, living systems, scientific evidence, artificial intelligence, financial markets and innovation.
 
 - [Home](https://khalid-saqr.github.io/khalid-saqr/)
 - [Biography](https://khalid-saqr.github.io/khalid-saqr/biography/)
@@ -265,3 +265,37 @@ Updated 2 December 2026.
 
 - [Reference note index](https://khalid-saqr.github.io/khalid-saqr/data/reference-notes.json)
 - [Discovery search index](https://khalid-saqr.github.io/khalid-saqr/data/discovery-index.json)
+
+## Evidence-linked interdisciplinary FAQ
+
+- [English research FAQ](https://khalid-saqr.github.io/khalid-saqr/connections/#research-connections)
+- [Arabic research FAQ](https://khalid-saqr.github.io/khalid-saqr/ar/connections/#research-connections)
+
+The answers distinguish published results, theoretical models and cross-domain analogies. Use the original source links on each question card; do not treat a model result as clinical validation or an analogy as a prediction.
+
+- [Is blood flow laminar or turbulent?](https://khalid-saqr.github.io/khalid-saqr/connections/#question-blood)
+- [How do forces change living cells?](https://khalid-saqr.github.io/khalid-saqr/connections/#question-mechanobio)
+- [How do small disturbances reshape flow?](https://khalid-saqr.github.io/khalid-saqr/connections/#question-nonlinear)
+- [What can measurements hide?](https://khalid-saqr.github.io/khalid-saqr/connections/#question-measurement)
+- [Why does turbulence change across scales?](https://khalid-saqr.github.io/khalid-saqr/connections/#question-scales)
+- [How does geometry change flow?](https://khalid-saqr.github.io/khalid-saqr/connections/#question-geometry)
+- [Why can an accurate model be wrong?](https://khalid-saqr.github.io/khalid-saqr/connections/#question-assumptions)
+- [How do we think with AI?](https://khalid-saqr.github.io/khalid-saqr/connections/#question-cognition)
+- [Is faster simulation better evidence?](https://khalid-saqr.github.io/khalid-saqr/connections/#question-compute)
+- [What can citation networks reveal?](https://khalid-saqr.github.io/khalid-saqr/connections/#question-fraud)
+- [How does science change its mind?](https://khalid-saqr.github.io/khalid-saqr/connections/#question-paradigm)
+- [What can language reveal about institutions?](https://khalid-saqr.github.io/khalid-saqr/connections/#question-law)
+- [Why does market liquidity disappear?](https://khalid-saqr.github.io/khalid-saqr/connections/#question-market)
+- [How do scientific ideas become valuable?](https://khalid-saqr.github.io/khalid-saqr/connections/#question-ip)
+- [Why is conserving energy not enough?](https://khalid-saqr.github.io/khalid-saqr/connections/#question-energy)
+- [Why does AI need physics to predict wind power?](https://khalid-saqr.github.io/khalid-saqr/connections/#question-wind)
+- [What do ocean waves and arterial pulses share?](https://khalid-saqr.github.io/khalid-saqr/connections/#question-oscillation)
+- [How does flow control work?](https://khalid-saqr.github.io/khalid-saqr/connections/#question-control)
+- [Can wasted heat become a resource?](https://khalid-saqr.github.io/khalid-saqr/connections/#question-thermal)
+- [How do particles change engineering performance?](https://khalid-saqr.github.io/khalid-saqr/connections/#question-erosion)
+- [Can arterial geometry amplify short-wavelength flow disturbances while total wave energy decays?](https://khalid-saqr.github.io/khalid-saqr/connections/#question-spectral-resonance)
+- [How can anisotropic viscosity create picoNewton-scale transverse forces in pulsatile blood flow?](https://khalid-saqr.github.io/khalid-saqr/connections/#question-lamb-vector)
+- [Does arterial wall compliance change aneurysm flow measurements?](https://khalid-saqr.github.io/khalid-saqr/connections/#question-wall-compliance)
+- [How does shear-thinning viscosity affect the energy cascade in carotid blood flow?](https://khalid-saqr.github.io/khalid-saqr/connections/#question-shear-thinning)
+- [Why can swirl improve mixing while increasing thermodynamic losses?](https://khalid-saqr.github.io/khalid-saqr/connections/#question-swirl-entropy)
+- [How much wind-turbine power can sandstorms reduce in a CFD–BEM neural-network model?](https://khalid-saqr.github.io/khalid-saqr/connections/#question-wind-loss)
