@@ -1,3 +1,4 @@
+# Project-level discovery reference; crawler policy is read from the host root /robots.txt.
 User-agent: *
 Allow: /khalid-saqr/
 
