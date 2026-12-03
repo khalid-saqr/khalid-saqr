@@ -217,3 +217,27 @@ html[lang=ar] body.edition:not(.publication-home) .article-head :is(h1,.eyebrow)
 @media(max-width:800px){html body.edition :is(.reading-side,.atlas-reading-rail,.atlas-explore-rail){border-inline-start:0}}
 @media(max-width:480px){html body.edition:not(.publication-home) .article-head{padding-block:24px;margin-bottom:24px}html body.edition:not(.publication-home) .article-head h1{font-size:clamp(2rem,8vw,2.7rem)}}
 @media print{html body.edition:not(.publication-home) .article-head::after{display:none}}
+
+/* PASS 05 — Evidence-led intellectual territories; static editorial links to existing graph resources. */
+html body.edition .brand-connections{padding-block:clamp(32px,5vw,64px);border-bottom:1px solid var(--line);color:var(--ink)}
+html body.edition .brand-section-head{max-width:78ch;margin-bottom:var(--space-6)}
+html body.edition .brand-section-head h2{font:400 clamp(2rem,4vw,3.4rem)/1.15 var(--serif);margin:8px 0 14px}
+html body.edition .brand-section-head p{color:var(--muted)}
+html body.edition .brand-eyebrow{font:650 .75rem/1.5 var(--sans);color:var(--teal);letter-spacing:.09em;text-transform:uppercase}
+html body.edition .brand-clusters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-5)}
+html body.edition .brand-cluster{min-width:0;border-top:3px solid var(--teal);padding:var(--space-4);background:var(--white);border-radius:var(--brand-radius)}
+html body.edition .brand-cluster:nth-child(2){border-top-color:var(--brand-violet)}
+html body.edition .brand-cluster:nth-child(3){border-top-color:var(--brand-orchid)}
+html body.edition .brand-cluster:nth-child(4){border-top-color:var(--brand-ion)}
+html body.edition .brand-cluster h3{font:500 clamp(1.35rem,2vw,1.8rem)/1.25 var(--serif);margin-bottom:var(--space-3)}
+html body.edition .brand-question{padding-block:var(--space-4);border-top:1px solid var(--line);overflow-wrap:anywhere}
+html body.edition .brand-domain{font-size:.75rem;color:var(--muted);margin:0 0 6px}
+html body.edition .brand-question h4{font:600 1.08rem/1.4 var(--sans);margin:0 0 8px}
+html body.edition .brand-question h4 a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+html body.edition .brand-question h4 a:hover{color:var(--teal)}
+html body.edition .brand-question p:not(.brand-domain){font-size:.9rem;line-height:1.55;margin:0 0 8px;color:var(--muted)}
+html body.edition .brand-question .brand-evidence{font-size:.78rem}
+html body.edition .brand-limit{color:var(--muted);font-size:.85rem;border-inline-start:3px solid var(--teal);padding-inline-start:12px;margin-top:24px}
+html[lang=ar] body.edition .brand-connections :is(h2,h3,h4,.brand-eyebrow){letter-spacing:0;line-height:1.45}
+@media(max-width:760px){html body.edition .brand-clusters{grid-template-columns:1fr}}
+@media print{html body.edition .brand-cluster{break-inside:avoid}}
