@@ -25,11 +25,25 @@ def main():
                     for path in ["","connections/","explore/","research/","biography/","works/","ar/","ar/connections/","knowledge/ai-and-critical-thinking/","knowledge/blood-flow-turbulence/","connections/liquidity-and-fluid-flow/","knowledge/citation-networks/"]:
                         page.goto(base+path)
                         assert page.locator("h1").count()==1,path
+                        if path in ("","ar/"):
+                            assert page.locator("h1").inner_text()==("خالد صقر" if path=="ar/" else "Khalid Saqr")
+                            assert page.locator("h2#inquiry-title").count()==1
                         size=page.evaluate("({w:document.documentElement.scrollWidth,client:document.documentElement.clientWidth})")
                         assert size["w"]<=size["client"]+2,(path,width,size)
                         results.append({"page":path,"width":width,"overflow":False})
                     page.goto(base)
                     page.locator("#inquiry-rotation").wait_for(state="visible")
+                    page.locator(".semantic-interactive").wait_for(state="visible")
+                    assert page.locator("[data-density-contour]").count()==6
+                    assert page.locator("[data-atlas-scale=topics] [data-node-key]").count()==29
+                    page.locator("[data-field-topic]").select_option("vascular-haemodynamics")
+                    page.locator("[data-field-scale]").select_option("questions")
+                    page.locator("[data-field-map] button").first.click()
+                    assert page.locator("[data-field-inspector] a").count()>0
+                    page.locator("[data-field-scale]").select_option("papers")
+                    page.locator("[data-atlas-scale=papers] [data-node-key]").first.focus()
+                    page.keyboard.press("Enter")
+                    assert page.locator("[data-field-inspector] a").count()>0
                     assert page.locator("#inquiry-choices a").count()==20
                     assert page.locator("#inquiry-title").inner_text()=="Why does market liquidity disappear?"
                     assert page.locator("#atlas-domains a").count()==2
@@ -84,6 +98,11 @@ def main():
                 rotation_page.goto(base)
                 rotation_page.locator("#inquiry-rotation").wait_for(state="visible")
                 initial=rotation_page.locator("#inquiry-title").inner_text()
+                assert rotation_page.locator("#inquiry-rotation").get_attribute("data-state")=="paused"
+                rotation_page.clock.fast_forward(10000)
+                assert rotation_page.locator("#inquiry-title").inner_text()==initial,"question changed without consent"
+                rotation_page.locator("#rotation-toggle").click()
+                rotation_page.mouse.move(0,0)
                 rotation_page.wait_for_function("document.querySelector('#inquiry-rotation').dataset.state==='running'")
                 rotation_page.clock.fast_forward(5001)
                 second=rotation_page.locator("#inquiry-title").inner_text()
@@ -124,6 +143,16 @@ def main():
                 reduced_page.locator("#rotation-next").click()
                 assert reduced_page.locator("#inquiry-title").inner_text()!=first_ar
                 reduced_page.close()
+                appearance_page=browser.new_page(viewport={"width":390,"height":844},color_scheme="dark")
+                appearance_page.goto(base)
+                appearance_page.locator("#site-appearance").wait_for()
+                assert appearance_page.evaluate("document.documentElement.dataset.appearance")=="system"
+                appearance_page.locator("#site-appearance").select_option("light")
+                appearance_page.goto(base+"ar/")
+                assert appearance_page.locator("#site-appearance").input_value()=="light"
+                appearance_page.locator("#site-appearance").select_option("dark")
+                assert appearance_page.evaluate("document.documentElement.dataset.appearance")=="dark"
+                appearance_page.close()
                 browser.close()
             assert not errors,errors
             print(json.dumps({"responsive_checks":results,"functional_checks":"passed","javascript_errors":errors},ensure_ascii=False,indent=2))

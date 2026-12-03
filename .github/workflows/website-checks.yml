@@ -22,6 +22,12 @@ jobs:
           node --check assets/js/explorer.js
           node --check assets/js/research-catalogue.js
           node --check assets/js/inquiry.js
+          node --check assets/js/atlas.js
+          node --check assets/js/semantic-field.js
+          node --check assets/js/semantic-search.js
+          node --check assets/js/computational-lab.js
+          node --check assets/js/research-intelligence.js
+          node tools/check_v9_models.cjs
   browser:
     runs-on: ubuntu-24.04
     steps:
