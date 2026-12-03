@@ -120,3 +120,26 @@ html body.edition.publication-home .publication-hero-copy .atlas-search{width:10
 html body.edition.publication-home .atlas-search button{background:var(--brand-link);color:#fff!important}
 html body.edition.publication-home .atlas-workspace{border-radius:var(--brand-radius)}
 html body.edition.publication-home .authority-feature img{border-radius:var(--brand-radius)}
+
+/* Pass 02 refinement — spectral aurora. Static CSS, no external assets or scripts. */
+@media screen{
+html body.edition.publication-home .publication-hero-band{
+ background-color:var(--brand-midnight);
+ background-image:radial-gradient(ellipse at 90% 10%,#492478 0,transparent 52%),radial-gradient(ellipse at 75% 100%,#103e54 0,transparent 50%),linear-gradient(120deg,#0b0926 20%,#161038 70%,#231544);
+ border-bottom:3px solid transparent;border-image:var(--brand-spectrum) 1;
+}
+html body.edition.scientific-home.publication-home .publication-hero-band h1.atlas-identity{color:#fff!important;-webkit-text-fill-color:#fff}
+html body.edition.scientific-home.publication-home .publication-hero-band p.atlas-intro{color:#e1d6ff!important;-webkit-text-fill-color:#e1d6ff}
+html body.edition.publication-home .authority-kicker{color:var(--brand-aurora)}
+html body.edition.publication-home .authority-journal{color:var(--brand-ion)}
+html body.edition.publication-home .authority-actions a:first-child{background:linear-gradient(115deg,#65f4d5,#91e9f5);color:#0b0926!important}
+html body.edition.publication-home .authority-actions a:first-child:hover{background:#b1ffed}
+html body.edition.publication-home .authority-feature{border-color:#8978ad}
+html body.edition.publication-home .authority-feature img{background:#eef0ff;box-shadow:0 12px 40px #08051b55}
+html body.edition.publication-home .publication-disciplines a[aria-current=true]::after{background:var(--brand-spectrum)}
+html body.edition.publication-home .atlas-search.search-entry{border-color:#a98aff}
+html body.edition.publication-home .atlas-search button{background:#5331ad;color:#fff!important}
+html body.edition.publication-home .publication-hero-band :focus-visible{outline-color:var(--brand-aurora)}
+html body.edition.publication-home .atlas-library .portfolio-entry{border-top-color:var(--teal)}
+}
+@media(forced-colors:active){html body.edition.publication-home .publication-hero-band{border-image:none;border-bottom:2px solid CanvasText}html body.edition .site-header{border-image:none;border-bottom:2px solid CanvasText}}
