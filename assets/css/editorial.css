@@ -121,3 +121,53 @@ html body.edition .article-head{margin-bottom:24px}
 html body.edition .front-section{padding-block:clamp(26px,4vw,52px)}
 @media(max-width:800px){html body.edition .frame{width:calc(100% - 40px)}html body.edition :is(.read-grid,.atlas-reading-layout,.atlas-explore-layout){grid-template-columns:minmax(0,1fr);gap:24px}}
 @media(max-width:480px){html body.edition .frame{width:calc(100% - 28px)}html body.edition .site-header .nav-inner{min-height:0}html body.edition .site-header nav{gap:4px 13px}html body.edition .site-header nav a{min-height:40px}}
+
+/* PASS 02 — Editorial authority design system. Shared, local, theme-aware.
+   Existing adaptive variables are the compatibility interface for all page types. */
+:root{
+ --brand-midnight:#101d2c;--brand-champagne:#e8cf9e;
+ --brand-paper:#f8f6f0;--brand-surface:#fff;--brand-ink:#182b38;
+ --brand-muted:#52616d;--brand-link:#18566b;--brand-line:#d6d9d6;
+ --brand-soft:#e8f0f1;--brand-night-paper:#151e29;--brand-night-surface:#202e3c;
+ --brand-night-ink:#edf1f4;--brand-night-muted:#b9c7d4;--brand-night-link:#b5dbe8;
+ --brand-night-line:#546575;--brand-night-soft:#2a414e;
+ --space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:24px;
+ --space-6:32px;--space-7:48px;--space-8:64px;
+ --brand-radius:4px;--brand-measure:72ch;--brand-touch:44px;
+ --adaptive-paper:var(--brand-paper);--adaptive-surface:var(--brand-surface);
+ --adaptive-ink:var(--brand-ink);--adaptive-muted:var(--brand-muted);
+ --adaptive-link:var(--brand-link);--adaptive-line:var(--brand-line);
+ --adaptive-soft:var(--brand-soft);--adaptive-button:var(--brand-link);--adaptive-button-text:#fff;
+}
+:root[data-appearance=dark]{
+ --adaptive-paper:var(--brand-night-paper);--adaptive-surface:var(--brand-night-surface);
+ --adaptive-ink:var(--brand-night-ink);--adaptive-muted:var(--brand-night-muted);
+ --adaptive-link:var(--brand-night-link);--adaptive-line:var(--brand-night-line);
+ --adaptive-soft:var(--brand-night-soft);--adaptive-button:var(--brand-night-link);--adaptive-button-text:var(--brand-midnight);
+}
+@media(prefers-color-scheme:dark){
+ :root:not([data-appearance]),:root[data-appearance=system]{
+ --adaptive-paper:var(--brand-night-paper);--adaptive-surface:var(--brand-night-surface);
+ --adaptive-ink:var(--brand-night-ink);--adaptive-muted:var(--brand-night-muted);
+ --adaptive-link:var(--brand-night-link);--adaptive-line:var(--brand-night-line);
+ --adaptive-soft:var(--brand-night-soft);--adaptive-button:var(--brand-night-link);--adaptive-button-text:var(--brand-midnight);
+ }}
+html body.edition{--radius:var(--brand-radius);--dark:var(--brand-midnight);--warm:var(--brand-champagne);font-size:16px;line-height:1.65}
+html body.edition .site-header .wordmark{font:600 1.38rem/1.2 var(--serif);letter-spacing:-.025em}
+html body.edition .site-header .nav-inner{gap:var(--space-3) var(--space-5)}
+html body.edition .site-header nav a{min-height:var(--brand-touch);font-weight:550}
+html body.edition .site-header nav a[aria-current=page]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px}
+html body.edition .article-head h1{font-weight:400;line-height:1.1;letter-spacing:-.035em}
+html body.edition .prose{max-width:var(--brand-measure)}
+html body.edition .prose h2,html body.edition .portfolio-heading h2{font:400 clamp(1.65rem,2.8vw,2.5rem)/1.2 var(--serif)}
+html body.edition :is(.content-panel,.biography-panel,.research-paper,.explorer-record,.research-controls,.explorer-controls,.story-card,.connection-profile){border-radius:var(--brand-radius)}
+html body.edition :is(.research-paper,.explorer-record) h3{font-weight:600;line-height:1.45}
+html body.edition :is(.button,.appearance-control select){border-radius:var(--brand-radius)}
+html body.edition .button{min-height:var(--brand-touch)}
+html body.edition .site-footer{background:var(--brand-midnight)}
+html body.edition .site-footer .footer-name{font-family:var(--serif);font-weight:600}
+html body.edition .site-footer :is(a,p){color:var(--brand-night-ink)}
+html body.edition .site-footer a:focus-visible{outline-color:var(--brand-champagne)}
+html[lang=ar] body.edition :is(.site-header .wordmark,.article-head h1,.prose h2,.portfolio-heading h2){letter-spacing:0;line-height:1.45}
+@media(max-width:480px){html body.edition .site-header .nav-inner{gap:var(--space-2)}html body.edition .site-header nav a{min-height:var(--brand-touch)}}
+@media print{html body.edition{--adaptive-paper:#fff;--adaptive-surface:#fff;--adaptive-ink:#111;--adaptive-muted:#333;--adaptive-link:#111;--adaptive-line:#aaa;--adaptive-soft:#eee;color-scheme:light}}
