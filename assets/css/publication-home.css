@@ -143,3 +143,40 @@ html body.edition.publication-home .publication-hero-band :focus-visible{outline
 html body.edition.publication-home .atlas-library .portfolio-entry{border-top-color:var(--teal)}
 }
 @media(forced-colors:active){html body.edition.publication-home .publication-hero-band{border-image:none;border-bottom:2px solid CanvasText}html body.edition .site-header{border-image:none;border-bottom:2px solid CanvasText}}
+
+/* PASS 03 — Flagship editorial composition. No graph or application dependencies. */
+html body.edition.publication-home .publication-hero{padding-block:clamp(32px,4.6vw,64px);grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr);gap:clamp(24px,5vw,72px)}
+html body.edition.publication-home .publication-hero-copy>div:first-child{margin-bottom:24px}
+html body.edition.publication-home .atlas-identity{font-size:clamp(3.2rem,7vw,6.7rem)}
+html body.edition.publication-home .authority-feature{padding:clamp(18px,2.5vw,32px);border:1px solid #8978ad;border-radius:var(--brand-radius);background:#100d2b99}
+html body.edition.publication-home .authority-feature img{max-height:clamp(105px,12vw,165px);margin-block:12px 6px}
+html body.edition.publication-home .authority-feature h2{font-size:clamp(1.35rem,2vw,2rem);margin:12px 0 8px}
+.flagship-second-paper{border-top:1px solid #8978ad;margin-top:16px;padding-top:14px}
+.flagship-second-paper h3{font:400 clamp(1.08rem,1.45vw,1.35rem)/1.35 var(--serif);margin-top:6px}
+.flagship-second-paper h3 a{color:#f3efff!important;text-decoration:underline;text-underline-offset:4px}
+.flagship-eyebrow{font:650 .72rem/1.5 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin-bottom:7px}
+html body.edition.publication-home .atlas-library .flagship-eyebrow{color:var(--teal)}
+html body.edition.publication-home .atlas-library .human-about{padding-block:clamp(32px,5vw,64px);gap:clamp(24px,5vw,64px)}
+html body.edition.publication-home .atlas-library .impact-ledger{border-top:3px solid var(--teal);border-radius:var(--brand-radius);padding:clamp(16px,2.4vw,28px)}
+html body.edition.publication-home .atlas-library .impact-row strong{color:var(--ink);font-variant-numeric:tabular-nums;font-size:clamp(1rem,1.6vw,1.35rem)}
+.flagship-routes{padding-block:clamp(32px,5vw,64px);border-bottom:1px solid var(--line)}
+.flagship-section-head{margin-bottom:24px}
+.flagship-route-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-4)}
+.flagship-route{min-width:0;position:relative;display:flex;flex-direction:column;gap:12px;padding:clamp(18px,2.4vw,30px);border:1px solid var(--line);border-top:3px solid var(--teal);border-radius:var(--brand-radius);background:var(--white)}
+.flagship-route:nth-child(2){border-top-color:var(--brand-violet)}
+.flagship-route:nth-child(3){border-top-color:var(--brand-orchid)}
+.flagship-route-index{font:500 .77rem/1.3 var(--sans);color:var(--muted);font-variant-numeric:tabular-nums}
+.flagship-route h3{font:400 clamp(1.4rem,2.2vw,2rem)/1.2 var(--serif)}
+.flagship-route h3 a{color:var(--ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.flagship-route h3 a:hover{color:var(--teal)}
+.flagship-route p{font-size:.92rem;line-height:1.6}
+html body.edition.publication-home .atlas-library .human-reading .reading-list{gap:var(--space-5)}
+html body.edition.publication-home .atlas-library .reading-list article{border-top:2px solid var(--teal);padding-top:18px}
+html body.edition.publication-home .atlas-library .reading-list h3 a{color:var(--ink)}
+html body.edition.publication-home .atlas-library .human-book{grid-template-columns:minmax(90px,160px) minmax(0,1fr);gap:clamp(20px,4vw,54px)}
+html body.edition.publication-home .human-book-cover img{border-radius:var(--brand-radius)}
+html body.edition.publication-home .publication-discovery-heading{align-items:end}
+html[lang=ar] .flagship-eyebrow{letter-spacing:0;text-transform:none}
+html[lang=ar] .flagship-route h3{letter-spacing:0;line-height:1.45}
+@media(max-width:800px){html body.edition.publication-home .publication-hero{grid-template-columns:minmax(0,1fr);gap:24px;padding-block:30px}.flagship-route-grid{grid-template-columns:1fr}html body.edition.publication-home .atlas-library .human-book{grid-template-columns:90px minmax(0,1fr)}}
+@media print{html body.edition.publication-home .authority-feature{display:none}.flagship-route{break-inside:avoid}}
