@@ -1,0 +1,19 @@
+{
+  "source": "data/atlas-view.json",
+  "algorithm": "assets/js/semantic-field.js terrainLayout and densityContours",
+  "topics": 29,
+  "levels": [
+    0.12,
+    0.22,
+    0.34,
+    0.48,
+    0.64,
+    0.8
+  ],
+  "faviconLevels": [
+    0.12,
+    0.34,
+    0.64
+  ],
+  "description": "Frozen identity mark derived from weighted Gaussian density of the deterministic topic embedding. This is a visual signature, not a quantitative chart."
+}
