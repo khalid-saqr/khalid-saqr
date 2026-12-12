@@ -11,7 +11,7 @@ function build(atlas,citations,bridges){
 }
 const api={build};if(typeof module!=="undefined")module.exports=api;if(typeof document==="undefined")return;
 const host=document.getElementById("research-intelligence");if(!host)return;
-const base="/khalid-saqr/",get=p=>fetch(base+p).then(r=>{if(!r.ok)throw Error(p);return r.json()}),el=(tag,text,cl)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cl)n.className=cl;return n},link=(title,url)=>{const a=el("a",title);a.href=url;return a},ns="http://www.w3.org/2000/svg",svg=(tag,attrs)=>{const n=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,v);return n};
+const base="/",get=p=>fetch(base+p).then(r=>{if(!r.ok)throw Error(p);return r.json()}),el=(tag,text,cl)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cl)n.className=cl;return n},link=(title,url)=>{const a=el("a",title);a.href=url;return a},ns="http://www.w3.org/2000/svg",svg=(tag,attrs)=>{const n=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,v);return n};
 Promise.all([get("data/atlas-view.json"),get("graph/citations.json"),get("data/semantic-bridges.json")]).then(([atlas,citations,bridges])=>{
  const model=build(atlas,citations,bridges),$=s=>host.querySelector(s),topic=$("[data-intelligence-topic]"),from=$("[data-path-from]"),to=$("[data-path-to]"),paper=$("[data-citation-paper]"),relation=$("[data-citation-type]"),timePlot=$("[data-timeline-chart]"),timeList=$("[data-timeline-list]"),citeList=$("[data-citation-list]"),pathList=$("[data-path-list]"),labels=new Map(model.topics.map(t=>[t.slug,t.en]));
  const option=(select,value,title)=>{const o=el("option",title);o.value=value;select.append(o)};

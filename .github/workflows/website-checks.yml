@@ -2,6 +2,9 @@ name: Website checks
 on:
   pull_request:
     branches: [main]
+  push:
+    branches: [main]
+    paths-ignore: ['README.md', 'sitemap.xml', 'feed.xml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -37,9 +40,12 @@ jobs:
           python-version: '3.12'
       - run: pip install playwright==1.51.0
       - run: python -m playwright install --with-deps chromium
-      - run: python tools/check_browser.py
       - run: npm install --no-save --package-lock=false axe-core@4.10.3
-      - run: python tools/check_release.py
+      - name: Functional browser checks
+        run: python tools/check_browser.py
+      - name: Independent release accessibility audit
+        if: ${{ !cancelled() }}
+        run: python tools/check_release.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:

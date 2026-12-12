@@ -2,7 +2,7 @@
 import urllib.parse
 import urllib.request
 
-FEED="https://khalid-saqr.github.io/khalid-saqr/feed.xml"
+FEED="https://khalid-saqr.github.io/feed.xml"
 HUB="https://pubsubhubbub.appspot.com/"
 
 def main():

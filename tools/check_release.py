@@ -9,10 +9,10 @@ ROOT=Path(__file__).resolve().parents[1]
 PAGES=sorted(p.relative_to(ROOT).as_posix().removesuffix("index.html") for p in ROOT.rglob("index.html") if "node_modules" not in p.parts and ".git" not in p.parts)
 def main():
     with tempfile.TemporaryDirectory() as tmp:
-        Path(tmp,"khalid-saqr").symlink_to(ROOT,target_is_directory=True)
-        server=ThreadingHTTPServer(("127.0.0.1",0),partial(SimpleHTTPRequestHandler,directory=tmp))
+        
+        server=ThreadingHTTPServer(("127.0.0.1",0),partial(SimpleHTTPRequestHandler,directory=str(ROOT)))
         threading.Thread(target=server.serve_forever,daemon=True).start()
-        base=f"http://127.0.0.1:{server.server_port}/khalid-saqr/"
+        base=f"http://127.0.0.1:{server.server_port}/"
         problems=[];issues=[];errors=[];total=0
         out=ROOT/"release-previews";out.mkdir(exist_ok=True)
         try:

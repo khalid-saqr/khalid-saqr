@@ -11,7 +11,7 @@ from pathlib import Path
 import xml.etree.ElementTree as ET
 
 ROOT=Path(__file__).resolve().parents[1]
-BASE="https://khalid-saqr.github.io/khalid-saqr/"
+BASE="https://khalid-saqr.github.io/"
 SM="http://www.sitemaps.org/schemas/sitemap/0.9"
 ATOM="http://www.w3.org/2005/Atom"
 

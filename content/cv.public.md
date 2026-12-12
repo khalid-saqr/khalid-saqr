@@ -1,6 +1,6 @@
 # Khalid Saqr — Public CV Extract
 
-Canonical public record: https://khalid-saqr.github.io/khalid-saqr/
+Canonical public record: https://khalid-saqr.github.io/
 
 This public CV extract is redacted for direct contact details and private personal fields.
 

@@ -1,6 +1,6 @@
 (()=>{"use strict";
 const hosts=[...document.querySelectorAll("[data-semantic-field]")];if(!hosts.length)return;
-const base="/khalid-saqr/",ns="http://www.w3.org/2000/svg",ar=document.documentElement.lang==="ar",L=(en,a)=>ar?a:en;
+const base="/",ns="http://www.w3.org/2000/svg",ar=document.documentElement.lang==="ar",L=(en,a)=>ar?a:en;
 const el=(tag,text)=>{const x=document.createElement(tag);if(text!==undefined)x.textContent=text;return x;};
 const svg=(tag,attrs)=>{const x=document.createElementNS(ns,tag);Object.entries(attrs).forEach(([k,v])=>x.setAttribute(k,String(v)));return x;};
 const link=(label,url)=>{const a=el("a",label);a.href=url;return a;};

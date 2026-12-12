@@ -6,7 +6,7 @@
       "short": "When models fail",
       "description": "Model validity depends on assumptions and independent tests, not precision.",
       "limit": "Model tests are domain-specific; no shared validation metric.",
-      "page": "/khalid-saqr/connections/model-validity/",
+      "page": "/connections/model-validity/",
       "domains": [
         "Engineering simulation",
         "Medicine",
@@ -51,7 +51,7 @@
         "title": "لماذا قد تكون المحاكاة الدقيقة خاطئة؟",
         "description": "تعتمد صلاحية النموذج على افتراضاته واختبارات مستقلة، لا على الدقة العددية وحدها.",
         "limit": "تختلف اختبارات الصلاحية بين التخصصات.",
-        "page": "/khalid-saqr/ar/connections/model-validity/",
+        "page": "/ar/connections/model-validity/",
         "mechanisms": [
           "التحقق الحسابي يختبر حل المعادلات المقصودة.",
           "التحقق التجريبي يقارن التنبؤات بأدلة مستقلة.",
@@ -70,7 +70,7 @@
       "short": "Thinking with machines",
       "description": "Separate generation from independent verification and human judgement.",
       "limit": "Personal essays do not establish causal skill loss or clinical outcomes.",
-      "page": "/khalid-saqr/knowledge/ai-and-critical-thinking/",
+      "page": "/knowledge/ai-and-critical-thinking/",
       "domains": [
         "Human reasoning",
         "Research intelligence",
@@ -109,7 +109,7 @@
         "title": "كيف نفكر مع الذكاء الاصطناعي؟",
         "description": "افصل بين توليد الإجابات والتحقق المستقل والحكم البشري.",
         "limit": "لا تثبت المقالات الشخصية وجود علاقة سببية بفقدان المهارات.",
-        "page": "/khalid-saqr/ar/knowledge/ai-and-critical-thinking/",
+        "page": "/ar/knowledge/ai-and-critical-thinking/",
         "mechanisms": [
           "افصل توليد الإجابة عن اختبار ادعاءاتها.",
           "اكتب تفسيرك الأولي قبل الاعتماد على الآلة.",
@@ -128,7 +128,7 @@
       "short": "Vanishing liquidity",
       "description": "Feedback, finite capacity and instability are a useful cross-domain lens.",
       "limit": "No physical equivalence or predictive investment claim.",
-      "page": "/khalid-saqr/connections/liquidity-and-fluid-flow/",
+      "page": "/connections/liquidity-and-fluid-flow/",
       "domains": [
         "Fluid mechanics",
         "Financial markets"
@@ -168,7 +168,7 @@
         "title": "لماذا تختفي سيولة السوق؟",
         "description": "توضح التغذية الراجعة ومحدودية السعة وعدم الاستقرار أوجه التشابه بين أنظمة مختلفة.",
         "limit": "لا تعني المقارنة تكافؤاً فيزيائياً أو قدرة على التنبؤ بالاستثمار.",
-        "page": "/khalid-saqr/ar/connections/liquidity-and-fluid-flow/",
+        "page": "/ar/connections/liquidity-and-fluid-flow/",
         "mechanisms": [
           "يحدد عدد الأوامر المتاحة عمق السوق عند كل سعر.",
           "قد تتحرك الأسعار بشدة حين يتجاوز الطلب العاجل العمق المتاح.",
@@ -187,7 +187,7 @@
       "short": "Blood in motion",
       "description": "Pulsation, rheology and geometry motivate tests beyond steady-flow criteria.",
       "limit": "Disturbed, transitional and fully developed turbulence are distinct; no clinical claims.",
-      "page": "/khalid-saqr/knowledge/blood-flow-turbulence/",
+      "page": "/knowledge/blood-flow-turbulence/",
       "domains": [
         "Fluid physics",
         "Cardiovascular medicine"
@@ -227,7 +227,7 @@
         "title": "هل تدفق الدم صفحي أم مضطرب؟",
         "description": "تؤثر النبضات وخواص الدم وهندسة الأوعية في صلاحية معايير التدفق المستقر.",
         "limit": "التدفق غير المنتظم والانتقالي والمضطرب ظواهر مختلفة؛ ولا يمكن استنتاج تشخيص طبي.",
-        "page": "/khalid-saqr/ar/knowledge/blood-flow-turbulence/",
+        "page": "/ar/knowledge/blood-flow-turbulence/",
         "mechanisms": [
           "تغير النبضات السرعة والضغط خلال دورة القلب.",
           "تؤثر خواص الدم وهندسة الأوعية في طبيعة التدفق.",
@@ -246,7 +246,7 @@
       "short": "Patterns in citations",
       "description": "Network anomalies are screening signals; combine review and provenance.",
       "limit": "Network metrics alone do not establish misconduct.",
-      "page": "/khalid-saqr/knowledge/citation-networks/",
+      "page": "/knowledge/citation-networks/",
       "domains": [
         "Network analysis",
         "Scholarly publishing",
@@ -283,7 +283,7 @@
         "title": "ماذا تكشف شبكات الاستشهادات؟",
         "description": "تدعو الأنماط غير المعتادة إلى فحص الأبحاث والأدلة.",
         "limit": "لا تثبت مؤشرات الشبكة وحدها وقوع سوء سلوك.",
-        "page": "/khalid-saqr/ar/knowledge/citation-networks/",
+        "page": "/ar/knowledge/citation-networks/",
         "mechanisms": [
           "قد تشير كثافة الاستشهادات غير المعتادة إلى موضوع للفحص.",
           "راجع الدراسات وسياق الاستشهادات.",
@@ -302,7 +302,7 @@
       "short": "Scientific change",
       "description": "Use the modelling dispute as a case of anomaly assessment, with K-Ontology as a separate research programme.",
       "limit": "No claim of a completed Kuhnian revolution or validated prediction.",
-      "page": "/khalid-saqr/connections/scientific-paradigm-shifts/",
+      "page": "/connections/scientific-paradigm-shifts/",
       "domains": [
         "Philosophy of science",
         "Biomedical modelling",
@@ -351,7 +351,7 @@
         "title": "كيف تتغير النماذج العلمية؟",
         "description": "يمكن دراسة الخلاف حول النماذج باعتباره مثالاً على فحص الظواهر المخالفة.",
         "limit": "لا يثبت ذلك وقوع ثورة علمية مكتملة.",
-        "page": "/khalid-saqr/ar/connections/scientific-paradigm-shifts/",
+        "page": "/ar/connections/scientific-paradigm-shifts/",
         "mechanisms": [
           "قارن المشاهدات بتنبؤات النموذج السائد.",
           "افحص مدى ثبات الظواهر المخالفة ودور الافتراضات.",
@@ -370,7 +370,7 @@
       "short": "Forces in living cells",
       "description": "Compare shear-responsive cells and coupled fluid-solid systems.",
       "limit": "Do not attribute measured gene changes to theoretical forces without experiment.",
-      "page": "/khalid-saqr/connections/mechanobiology/",
+      "page": "/connections/mechanobiology/",
       "domains": [
         "Fluid mechanics",
         "Gene expression",
@@ -409,7 +409,7 @@
         "title": "كيف تؤثر القوى في الخلايا الحية؟",
         "description": "تتيح المقارنة دراسة استجابة الخلايا لقوى القص واقتران الموائع بالأجسام الصلبة.",
         "limit": "لا يمكن إسناد تغيرات التعبير الجيني إلى قوى نظرية دون تجارب.",
-        "page": "/khalid-saqr/ar/connections/mechanobiology/",
+        "page": "/ar/connections/mechanobiology/",
         "mechanisms": [
           "تولد حركة الموائع قوى ميكانيكية على الأنسجة.",
           "يمكن للخلايا الاستجابة للمؤثرات الميكانيكية عبر الإشارات.",
@@ -428,7 +428,7 @@
       "short": "Value of ideas",
       "description": "Connect research evaluation, intellectual property and knowledge capital.",
       "limit": "Economic value, scientific validity and legal ownership are distinct.",
-      "page": "/khalid-saqr/connections/knowledge-capital-ip/",
+      "page": "/connections/knowledge-capital-ip/",
       "domains": [
         "Research and innovation",
         "Economics",
@@ -469,7 +469,7 @@
         "title": "كيف تتحول الأفكار إلى قيمة اقتصادية؟",
         "description": "يرتبط تقييم البحث بالملكية الفكرية ورأس المال المعرفي.",
         "limit": "القيمة الاقتصادية والصلاحية العلمية والملكية القانونية أمور مختلفة.",
-        "page": "/khalid-saqr/ar/connections/knowledge-capital-ip/",
+        "page": "/ar/connections/knowledge-capital-ip/",
         "mechanisms": [
           "يتناول تقييم البحث الأدلة العلمية.",
           "تتناول الملكية الفكرية الحقوق القانونية.",
@@ -488,7 +488,7 @@
       "short": "What measurements miss",
       "description": "Harmonic observability and pulse aliasing motivate checking what information measurements preserve.",
       "limit": "Registered archive titles do not establish quantitative outcomes.",
-      "page": "/khalid-saqr/knowledge/womersley-flow/",
+      "page": "/knowledge/womersley-flow/",
       "domains": [
         "Signal processing",
         "Biomedical physics",
@@ -535,7 +535,7 @@
       "short": "Useful energy",
       "description": "Exergy identifies useful-work losses in different technologies.",
       "limit": "Plant results depend on system boundaries and reference conditions.",
-      "page": "/khalid-saqr/connections/exergy-energy-efficiency/",
+      "page": "/connections/exergy-energy-efficiency/",
       "domains": [
         "Thermodynamics",
         "Power systems"
@@ -574,7 +574,7 @@
       "short": "Wind and prediction",
       "description": "CFD–BEM–neural-network coupling models dusty wind conditions.",
       "limit": "Do not extrapolate beyond the investigated regime.",
-      "page": "/khalid-saqr/connections/wind-energy-ai/",
+      "page": "/connections/wind-energy-ai/",
       "domains": [
         "Wind engineering",
         "Machine learning"
@@ -616,7 +616,7 @@
       "short": "Waves and pulses",
       "description": "Unsteady forcing changes transport and losses across both systems.",
       "limit": "Different geometry, rheology, boundary conditions and observables.",
-      "page": "/khalid-saqr/connections/oscillatory-flow/",
+      "page": "/connections/oscillatory-flow/",
       "domains": [
         "Wave power",
         "Cardiovascular flow"
@@ -658,7 +658,7 @@
       "short": "Turbulence across scales",
       "description": "Compare scale-dependent statistical modelling and energy transfer.",
       "limit": "No unified spectral law or validation claim follows from dataset registration.",
-      "page": "/khalid-saqr/connections/turbulence-across-scales/",
+      "page": "/connections/turbulence-across-scales/",
       "domains": [
         "Oceanography",
         "Atmospheric physics",
@@ -705,7 +705,7 @@
       "short": "Small disturbances",
       "description": "Weakly nonlinear compliant-flow models connect amplitude equations and symmetry breaking.",
       "limit": "Scope and asymptotic assumptions determine applicability.",
-      "page": "/khalid-saqr/knowledge/nonlinear-pulsatile-flow/",
+      "page": "/knowledge/nonlinear-pulsatile-flow/",
       "domains": [
         "Applied mathematics",
         "Vascular mechanics"
@@ -746,7 +746,7 @@
       "short": "Shape and motion",
       "description": "Shape alters flow structures and transport; different geometries require different models.",
       "limit": "Urban and arterial flows are not equivalent.",
-      "page": "/khalid-saqr/knowledge/womersley-flow/",
+      "page": "/knowledge/womersley-flow/",
       "domains": [
         "Urban air quality",
         "Wind engineering",
@@ -793,7 +793,7 @@
       "short": "Controlling flow",
       "description": "Flow conditioning and geometry are design levers for performance.",
       "limit": "Engineering objectives differ; no universal optimal configuration.",
-      "page": "/khalid-saqr/knowledge/wells-turbine-wave-energy/",
+      "page": "/knowledge/wells-turbine-wave-energy/",
       "domains": [
         "Combustion",
         "Wave power",
@@ -836,7 +836,7 @@
       "short": "Recovering heat",
       "description": "Convert or store heat using thermoelectric or latent-heat mechanisms.",
       "limit": "Conversion and storage efficiencies are distinct.",
-      "page": "/khalid-saqr/knowledge/thermoelectric-waste-heat-recovery/",
+      "page": "/knowledge/thermoelectric-waste-heat-recovery/",
       "domains": [
         "Materials",
         "Transport",
@@ -876,7 +876,7 @@
       "short": "Particles and surfaces",
       "description": "Particle transport and surface degradation affect reliability across settings.",
       "limit": "Erosion mechanisms differ; do not generalise loss figures.",
-      "page": "/khalid-saqr/connections/wind-energy-ai/",
+      "page": "/connections/wind-energy-ai/",
       "domains": [
         "Multiphase flows",
         "Asset reliability",
@@ -921,7 +921,7 @@
       "short": "Speed and evidence",
       "description": "Separate computational throughput from reference-case validation.",
       "limit": "CFD and AI peer-review benchmarks are not mathematically equivalent.",
-      "page": "/khalid-saqr/connections/model-validity/",
+      "page": "/connections/model-validity/",
       "domains": [
         "Scientific computing",
         "AI evaluation"
@@ -967,7 +967,7 @@
       "short": "Language as evidence",
       "description": "Text classification supports interpretation of judicial and scientific discourse.",
       "limit": "Classification does not establish motive; validation requirements differ.",
-      "page": "/khalid-saqr/connections/computational-language-evidence/",
+      "page": "/connections/computational-language-evidence/",
       "domains": [
         "Computational linguistics",
         "Law",

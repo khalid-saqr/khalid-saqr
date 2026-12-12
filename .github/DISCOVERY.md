@@ -8,12 +8,12 @@ After adding or editing a canonical HTML page, run `python tools/refresh_discove
 
 ## Search Console
 
-The existing Google account/property owner must enable the Search Console API for a Google Cloud project, create a service account and authorize it on the verified URL-prefix property. Set the repository Actions secret `GSC_SERVICE_ACCOUNT_JSON` to the service account credential and the optional repository variable `GSC_SITE_URL` to the exact authorized property (defaults to https://khalid-saqr.github.io/khalid-saqr/). Do not place credentials or analytics exports in the repository. The post-deployment workflow submits the two sitemaps and the feed only when the secret exists.
+The existing Google account/property owner must enable the Search Console API for a Google Cloud project, create a service account and authorize it on the verified URL-prefix property. Set the repository Actions secret `GSC_SERVICE_ACCOUNT_JSON` to the service account credential and the optional repository variable `GSC_SITE_URL` to the exact authorized property (defaults to https://khalid-saqr.github.io/). Do not place credentials or analytics exports in the repository. The post-deployment workflow submits the two sitemaps and the feed only when the secret exists.
 
 Alternatively, submit these URLs directly in the verified Search Console property's Sitemaps screen:
-- https://khalid-saqr.github.io/khalid-saqr/sitemap.xml
-- https://khalid-saqr.github.io/khalid-saqr/sitemap-resources.xml
-- https://khalid-saqr.github.io/khalid-saqr/feed.xml
+- https://khalid-saqr.github.io/sitemap.xml
+- https://khalid-saqr.github.io/sitemap-resources.xml
+- https://khalid-saqr.github.io/feed.xml
 
 The project's robots.txt is below the host root. A host-root robots.txt requires control of khalid-saqr.github.io itself; do not assume the project path governs root crawler policy. External authoritative links require access to the actual institutional or profile pages.
 

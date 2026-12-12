@@ -1,7 +1,8 @@
 User-agent: *
-Allow: /khalid-saqr/
+Allow: /
 
-Sitemap: https://khalid-saqr.github.io/khalid-saqr/sitemap.xml
+Sitemap: https://khalid-saqr.github.io/sitemap.xml
 
-Sitemap: https://khalid-saqr.github.io/khalid-saqr/sitemap-resources.xml
-Sitemap: https://khalid-saqr.github.io/khalid-saqr/feed.xml
+Sitemap: https://khalid-saqr.github.io/sitemap-resources.xml
+Sitemap: https://khalid-saqr.github.io/feed.xml
+Sitemap: https://khalid-saqr.github.io/cerebro/sitemap.xml

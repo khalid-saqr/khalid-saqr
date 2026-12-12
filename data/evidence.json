@@ -3,7 +3,7 @@
     "id": "source-cv-redacted",
     "kind": "source_substrate",
     "label": "Public CV extract (self-reported; not independent verification)",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/content/cv.public.md",
+    "url": "https://khalid-saqr.github.io/content/cv.public.md",
     "evidence_level": "redacted-source",
     "supports_claim_ids": [
       "claim-bio-cfd-knowdyn",
@@ -14,7 +14,7 @@
     "id": "profile-canonical_site",
     "kind": "external_profile",
     "label": "Canonical Site",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/",
+    "url": "https://khalid-saqr.github.io/",
     "evidence_level": "external-url",
     "supports_claim_ids": [
       "claim-public-identity-graph"
@@ -119,7 +119,7 @@
     "id": "machine-llms-txt",
     "kind": "machine_readable_resource",
     "label": "llms.txt",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/llms.txt",
+    "url": "https://khalid-saqr.github.io/llms.txt",
     "evidence_level": "canonical-site-file",
     "supports_claim_ids": [
       "claim-machine-readable-public-record"
@@ -129,7 +129,7 @@
     "id": "machine-data-facts-json",
     "kind": "machine_readable_resource",
     "label": "data/facts.json",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/data/facts.json",
+    "url": "https://khalid-saqr.github.io/data/facts.json",
     "evidence_level": "canonical-site-file",
     "supports_claim_ids": [
       "claim-machine-readable-public-record",
@@ -140,7 +140,7 @@
     "id": "machine-data-person-schema-json",
     "kind": "machine_readable_resource",
     "label": "data/person.schema.json",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/data/person.schema.json",
+    "url": "https://khalid-saqr.github.io/data/person.schema.json",
     "evidence_level": "canonical-site-file",
     "supports_claim_ids": [
       "claim-machine-readable-public-record"
@@ -150,7 +150,7 @@
     "id": "machine-data-publications-json",
     "kind": "machine_readable_resource",
     "label": "data/publications.json",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/data/publications.json",
+    "url": "https://khalid-saqr.github.io/data/publications.json",
     "evidence_level": "canonical-site-file",
     "supports_claim_ids": [
       "claim-machine-readable-public-record"
@@ -160,7 +160,7 @@
     "id": "machine-data-doi-index-json",
     "kind": "machine_readable_resource",
     "label": "data/doi-index.json",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/data/doi-index.json",
+    "url": "https://khalid-saqr.github.io/data/doi-index.json",
     "evidence_level": "canonical-site-file",
     "supports_claim_ids": [
       "claim-machine-readable-public-record"
@@ -170,7 +170,7 @@
     "id": "machine-data-claims-json",
     "kind": "machine_readable_resource",
     "label": "data/claims.json",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/data/claims.json",
+    "url": "https://khalid-saqr.github.io/data/claims.json",
     "evidence_level": "canonical-site-file",
     "supports_claim_ids": [
       "claim-machine-readable-public-record"
@@ -180,7 +180,7 @@
     "id": "machine-data-evidence-json",
     "kind": "machine_readable_resource",
     "label": "data/evidence.json",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/data/evidence.json",
+    "url": "https://khalid-saqr.github.io/data/evidence.json",
     "evidence_level": "canonical-site-file",
     "supports_claim_ids": [
       "claim-machine-readable-public-record"
@@ -190,7 +190,7 @@
     "id": "machine-data-identity-graph-json",
     "kind": "machine_readable_resource",
     "label": "data/identity-graph.json",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/data/identity-graph.json",
+    "url": "https://khalid-saqr.github.io/data/identity-graph.json",
     "evidence_level": "canonical-site-file",
     "supports_claim_ids": [
       "claim-machine-readable-public-record"
@@ -1903,6 +1903,22 @@
     "label": "Knowledge Sentinels — Google Books",
     "url": "https://books.google.com/books/about/Knowledge_Sentinels.html?id=y8LhEAAAQBAJ",
     "evidence_level": "bibliographic listing",
+    "supports_claim_ids": []
+  },
+  {
+    "id": "software-vascuquest-release",
+    "kind": "software_release",
+    "label": "VascuQuest 1.0.0 official release",
+    "url": "https://github.com/KNOWDYN/VascuQuest/releases/tag/v1.0.0",
+    "evidence_level": "primary-software-record",
+    "supports_claim_ids": []
+  },
+  {
+    "id": "software-vascuquest-citation",
+    "kind": "software_citation",
+    "label": "VascuQuest repository citation record",
+    "url": "https://github.com/KNOWDYN/VascuQuest/blob/main/CITATION.cff",
+    "evidence_level": "primary-software-record",
     "supports_claim_ids": []
   }
 ]

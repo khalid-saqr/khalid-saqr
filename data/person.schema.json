@@ -1,10 +1,10 @@
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "@id": "https://khalid-saqr.github.io/khalid-saqr/#profile",
-  "url": "https://khalid-saqr.github.io/khalid-saqr/",
+  "@id": "https://khalid-saqr.github.io/#profile",
+  "url": "https://khalid-saqr.github.io/",
   "name": "Khalid Saqr — Ideas across disciplines",
-  "dateModified": "2026-12-02",
+  "dateModified": "2026-12-08",
   "mentions": [
     {
       "@type": "ScholarlyArticle",
@@ -13,7 +13,7 @@
       "url": "https://doi.org/10.1038/s41598-026-47474-x",
       "datePublished": "2026",
       "author": {
-        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        "@id": "https://khalid-saqr.github.io/#khalid-saqr"
       },
       "identifier": {
         "@type": "PropertyValue",
@@ -32,7 +32,7 @@
       "url": "https://doi.org/10.1063/5.0319995",
       "datePublished": "2026",
       "author": {
-        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        "@id": "https://khalid-saqr.github.io/#khalid-saqr"
       },
       "identifier": {
         "@type": "PropertyValue",
@@ -51,7 +51,7 @@
       "url": "https://www.amazon.com/dp/B0CMK5QNW5",
       "datePublished": "2023",
       "author": {
-        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        "@id": "https://khalid-saqr.github.io/#khalid-saqr"
       },
       "isbn": "9798853630239"
     },
@@ -62,7 +62,7 @@
       "url": "https://www.amazon.com/dp/B0F8NH9ZSS",
       "datePublished": "2025",
       "author": {
-        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        "@id": "https://khalid-saqr.github.io/#khalid-saqr"
       },
       "isbn": "9798283802404"
     },
@@ -73,7 +73,7 @@
       "url": "https://www.amazon.com/dp/B0FPD6YWYZ",
       "datePublished": "2025",
       "author": {
-        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        "@id": "https://khalid-saqr.github.io/#khalid-saqr"
       }
     },
     {
@@ -83,7 +83,7 @@
       "url": "https://www.amazon.com/dp/B0GCVNS4QR",
       "datePublished": "2025",
       "author": {
-        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        "@id": "https://khalid-saqr.github.io/#khalid-saqr"
       },
       "isbn": "9798241480088"
     },
@@ -91,17 +91,76 @@
       "@type": "Book",
       "@id": "https://www.amazon.com/dp/B0H3DWP3SP",
       "name": "Adjoint Thinking: How to Think with Machines Without Losing Your Mind",
-      "url": "https://www.amazon.com/dp/B0H3DWP3SP",
+      "url": "https://adjointthinking.com/book/",
       "datePublished": "2026",
       "author": {
-        "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr"
+        "@id": "https://khalid-saqr.github.io/#khalid-saqr"
       },
-      "isbn": "9798199140843"
+      "isbn": "9798199140843",
+      "sameAs": [
+        "https://www.amazon.com/dp/B0H3DWP3SP"
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://knowdyn.com/",
+        "name": "KNOWDYN LTD",
+        "url": "https://knowdyn.com/"
+      },
+      "subjectOf": [
+        {
+          "@id": "https://adjointthinking.com/book/#webpage"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/works/adjoint-thinking/#page"
+        }
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://knowdyn.github.io/VascuQuest/#software",
+      "name": "VascuQuest",
+      "url": "https://knowdyn.github.io/VascuQuest/",
+      "description": "Open-source Python software for in silico vascular research: virtual cardiovascular populations, mechanistic disease models, haemodynamics and reproducible scientific analysis.",
+      "softwareVersion": "1.0.0",
+      "applicationCategory": "Scientific research software",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/#khalid-saqr"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://knowdyn.github.io/VascuQuest/#organization",
+        "name": "KNOWDYN",
+        "url": "https://knowdyn.com/"
+      },
+      "license": "https://www.apache.org/licenses/LICENSE-2.0",
+      "releaseNotes": "https://github.com/KNOWDYN/VascuQuest/releases/tag/v1.0.0"
+    },
+    {
+      "@type": "Brand",
+      "@id": "https://adjointthinking.com/#brand",
+      "name": "Adjoint Thinking",
+      "url": "https://adjointthinking.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://adjointthinking.com/#website",
+      "name": "Adjoint Thinking",
+      "url": "https://adjointthinking.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://khalid-saqr.github.io/cerebro/#website",
+      "name": "Cerebro — Thinking in public",
+      "url": "https://khalid-saqr.github.io/cerebro/",
+      "description": "Independent intellectual publication by Khalid Saqr.",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/#khalid-saqr"
+      }
     }
   ],
   "about": {
     "@type": "Person",
-    "@id": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr",
+    "@id": "https://khalid-saqr.github.io/#khalid-saqr",
     "name": "Khalid Saqr",
     "alternateName": [
       "Khalid M. Saqr",
@@ -111,7 +170,7 @@
       "خالد صقر"
     ],
     "description": "Khalid Saqr is a computational scientist, systems engineer, author and founder. His research spans fluid dynamics, turbulence, neurovascular haemodynamics, mechanobiology and scientific knowledge systems.",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/biography/",
+    "url": "https://khalid-saqr.github.io/biography/",
     "sameAs": [
       "https://github.com/khalid-saqr",
       "https://orcid.org/0000-0002-3058-2705",
@@ -219,8 +278,8 @@
   },
   "isPartOf": {
     "@type": "WebSite",
-    "@id": "https://khalid-saqr.github.io/khalid-saqr/#website",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/",
+    "@id": "https://khalid-saqr.github.io/#website",
+    "url": "https://khalid-saqr.github.io/",
     "name": "Khalid Saqr"
   }
 }

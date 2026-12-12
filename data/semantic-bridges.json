@@ -1,11 +1,11 @@
 {
-  "identity": "https://khalid-saqr.github.io/khalid-saqr/#khalid-saqr",
+  "identity": "https://khalid-saqr.github.io/#khalid-saqr",
   "description": "Documented relationships between scientific domains, with sources and scope of interpretation.",
   "bridges": [
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/#concept",
-      "page": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/",
-      "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-assumptions",
+      "id": "https://khalid-saqr.github.io/connections/model-validity/#concept",
+      "page": "https://khalid-saqr.github.io/connections/model-validity/",
+      "explorerUrl": "https://khalid-saqr.github.io/explore/#connection-assumptions",
       "title": "Model validation: why accurate simulations and AI answers can still be wrong",
       "domains": [
         "Engineering simulation",
@@ -39,9 +39,9 @@
       ]
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-cognition",
-      "page": "https://khalid-saqr.github.io/khalid-saqr/knowledge/ai-and-critical-thinking/",
-      "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-cognition",
+      "id": "https://khalid-saqr.github.io/explore/#connection-cognition",
+      "page": "https://khalid-saqr.github.io/knowledge/ai-and-critical-thinking/",
+      "explorerUrl": "https://khalid-saqr.github.io/explore/#connection-cognition",
       "title": "AI and critical thinking: how to use AI without losing your ability to think",
       "domains": [
         "Human reasoning",
@@ -71,9 +71,9 @@
       ]
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/connections/liquidity-and-fluid-flow/#concept",
-      "page": "https://khalid-saqr.github.io/khalid-saqr/connections/liquidity-and-fluid-flow/",
-      "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-market",
+      "id": "https://khalid-saqr.github.io/connections/liquidity-and-fluid-flow/#concept",
+      "page": "https://khalid-saqr.github.io/connections/liquidity-and-fluid-flow/",
+      "explorerUrl": "https://khalid-saqr.github.io/explore/#connection-market",
       "title": "Why does market liquidity disappear? The mechanics of a liquidity crisis",
       "domains": [
         "Fluid mechanics",
@@ -106,9 +106,9 @@
       ]
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-blood",
-      "page": "https://khalid-saqr.github.io/khalid-saqr/knowledge/blood-flow-turbulence/",
-      "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-blood",
+      "id": "https://khalid-saqr.github.io/explore/#connection-blood",
+      "page": "https://khalid-saqr.github.io/knowledge/blood-flow-turbulence/",
+      "explorerUrl": "https://khalid-saqr.github.io/explore/#connection-blood",
       "title": "Is blood flow laminar or turbulent?",
       "domains": [
         "Fluid physics",
@@ -137,9 +137,9 @@
       ]
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-fraud",
-      "page": "https://khalid-saqr.github.io/khalid-saqr/knowledge/citation-networks/",
-      "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-fraud",
+      "id": "https://khalid-saqr.github.io/explore/#connection-fraud",
+      "page": "https://khalid-saqr.github.io/knowledge/citation-networks/",
+      "explorerUrl": "https://khalid-saqr.github.io/explore/#connection-fraud",
       "title": "Citation manipulation and research integrity: what can citation networks reveal?",
       "domains": [
         "Network analysis",
@@ -169,9 +169,9 @@
       ]
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/#concept",
-      "page": "https://khalid-saqr.github.io/khalid-saqr/connections/scientific-paradigm-shifts/",
-      "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-paradigm",
+      "id": "https://khalid-saqr.github.io/connections/scientific-paradigm-shifts/#concept",
+      "page": "https://khalid-saqr.github.io/connections/scientific-paradigm-shifts/",
+      "explorerUrl": "https://khalid-saqr.github.io/explore/#connection-paradigm",
       "title": "What is a scientific paradigm shift? Thomas Kuhn, anomalies and evidence",
       "domains": [
         "Philosophy of science",
@@ -209,9 +209,9 @@
       ]
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/connections/mechanobiology/#concept",
-      "page": "https://khalid-saqr.github.io/khalid-saqr/connections/mechanobiology/",
-      "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-mechanobio",
+      "id": "https://khalid-saqr.github.io/connections/mechanobiology/#concept",
+      "page": "https://khalid-saqr.github.io/connections/mechanobiology/",
+      "explorerUrl": "https://khalid-saqr.github.io/explore/#connection-mechanobio",
       "title": "What is mechanotransduction? How mechanical forces change living cells",
       "domains": [
         "Fluid mechanics",
@@ -241,9 +241,9 @@
       ]
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/connections/knowledge-capital-ip/#concept",
-      "page": "https://khalid-saqr.github.io/khalid-saqr/connections/knowledge-capital-ip/",
-      "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-ip",
+      "id": "https://khalid-saqr.github.io/connections/knowledge-capital-ip/#concept",
+      "page": "https://khalid-saqr.github.io/connections/knowledge-capital-ip/",
+      "explorerUrl": "https://khalid-saqr.github.io/explore/#connection-ip",
       "title": "Research commercialisation: how scientific ideas become economic value",
       "domains": [
         "Research and innovation",
@@ -277,9 +277,9 @@
       ]
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-measurement",
-      "page": "https://khalid-saqr.github.io/khalid-saqr/knowledge/womersley-flow/",
-      "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-measurement",
+      "id": "https://khalid-saqr.github.io/explore/#connection-measurement",
+      "page": "https://khalid-saqr.github.io/knowledge/womersley-flow/",
+      "explorerUrl": "https://khalid-saqr.github.io/explore/#connection-measurement",
       "title": "When a measurement hides the dynamics",
       "domains": [
         "Signal processing",
@@ -309,9 +309,9 @@
       ]
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/connections/exergy-energy-efficiency/#concept",
-      "page": "https://khalid-saqr.github.io/khalid-saqr/connections/exergy-energy-efficiency/",
-      "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-energy",
+      "id": "https://khalid-saqr.github.io/connections/exergy-energy-efficiency/#concept",
+      "page": "https://khalid-saqr.github.io/connections/exergy-energy-efficiency/",
+      "explorerUrl": "https://khalid-saqr.github.io/explore/#connection-energy",
       "title": "Why conserving energy is not enough",
       "domains": [
         "Thermodynamics",
@@ -336,9 +336,9 @@
       ]
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/connections/wind-energy-ai/#concept",
-      "page": "https://khalid-saqr.github.io/khalid-saqr/connections/wind-energy-ai/",
-      "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-wind",
+      "id": "https://khalid-saqr.github.io/connections/wind-energy-ai/#concept",
+      "page": "https://khalid-saqr.github.io/connections/wind-energy-ai/",
+      "explorerUrl": "https://khalid-saqr.github.io/explore/#connection-wind",
       "title": "Why AI needs physics to predict wind power",
       "domains": [
         "Wind engineering",
@@ -363,9 +363,9 @@
       ]
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/connections/oscillatory-flow/#concept",
-      "page": "https://khalid-saqr.github.io/khalid-saqr/connections/oscillatory-flow/",
-      "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-oscillation",
+      "id": "https://khalid-saqr.github.io/connections/oscillatory-flow/#concept",
+      "page": "https://khalid-saqr.github.io/connections/oscillatory-flow/",
+      "explorerUrl": "https://khalid-saqr.github.io/explore/#connection-oscillation",
       "title": "What ocean waves and arterial pulses share",
       "domains": [
         "Wave power",
@@ -390,9 +390,9 @@
       ]
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/connections/turbulence-across-scales/#concept",
-      "page": "https://khalid-saqr.github.io/khalid-saqr/connections/turbulence-across-scales/",
-      "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-scales",
+      "id": "https://khalid-saqr.github.io/connections/turbulence-across-scales/#concept",
+      "page": "https://khalid-saqr.github.io/connections/turbulence-across-scales/",
+      "explorerUrl": "https://khalid-saqr.github.io/explore/#connection-scales",
       "title": "Why turbulence changes across scales",
       "domains": [
         "Oceanography",
@@ -422,9 +422,9 @@
       ]
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-nonlinear",
-      "page": "https://khalid-saqr.github.io/khalid-saqr/knowledge/nonlinear-pulsatile-flow/",
-      "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-nonlinear",
+      "id": "https://khalid-saqr.github.io/explore/#connection-nonlinear",
+      "page": "https://khalid-saqr.github.io/knowledge/nonlinear-pulsatile-flow/",
+      "explorerUrl": "https://khalid-saqr.github.io/explore/#connection-nonlinear",
       "title": "How small disturbances create new flow patterns",
       "domains": [
         "Applied mathematics",
@@ -449,9 +449,9 @@
       ]
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-geometry",
-      "page": "https://khalid-saqr.github.io/khalid-saqr/knowledge/womersley-flow/",
-      "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-geometry",
+      "id": "https://khalid-saqr.github.io/explore/#connection-geometry",
+      "page": "https://khalid-saqr.github.io/knowledge/womersley-flow/",
+      "explorerUrl": "https://khalid-saqr.github.io/explore/#connection-geometry",
       "title": "Geometry as an active driver of flow",
       "domains": [
         "Urban air quality",
@@ -481,9 +481,9 @@
       ]
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-control",
-      "page": "https://khalid-saqr.github.io/khalid-saqr/knowledge/wells-turbine-wave-energy/",
-      "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-control",
+      "id": "https://khalid-saqr.github.io/explore/#connection-control",
+      "page": "https://khalid-saqr.github.io/knowledge/wells-turbine-wave-energy/",
+      "explorerUrl": "https://khalid-saqr.github.io/explore/#connection-control",
       "title": "Why flow control works by changing structure",
       "domains": [
         "Combustion",
@@ -509,9 +509,9 @@
       ]
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-thermal",
-      "page": "https://khalid-saqr.github.io/khalid-saqr/knowledge/thermoelectric-waste-heat-recovery/",
-      "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-thermal",
+      "id": "https://khalid-saqr.github.io/explore/#connection-thermal",
+      "page": "https://khalid-saqr.github.io/knowledge/thermoelectric-waste-heat-recovery/",
+      "explorerUrl": "https://khalid-saqr.github.io/explore/#connection-thermal",
       "title": "How heat becomes a resource instead of a loss",
       "domains": [
         "Materials",
@@ -537,9 +537,9 @@
       ]
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-erosion",
-      "page": "https://khalid-saqr.github.io/khalid-saqr/connections/wind-energy-ai/",
-      "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-erosion",
+      "id": "https://khalid-saqr.github.io/explore/#connection-erosion",
+      "page": "https://khalid-saqr.github.io/connections/wind-energy-ai/",
+      "explorerUrl": "https://khalid-saqr.github.io/explore/#connection-erosion",
       "title": "How particles reshape engineering performance",
       "domains": [
         "Multiphase flows",
@@ -569,9 +569,9 @@
       ]
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-compute",
-      "page": "https://khalid-saqr.github.io/khalid-saqr/connections/model-validity/",
-      "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-compute",
+      "id": "https://khalid-saqr.github.io/explore/#connection-compute",
+      "page": "https://khalid-saqr.github.io/connections/model-validity/",
+      "explorerUrl": "https://khalid-saqr.github.io/explore/#connection-compute",
       "title": "Faster simulation is not the same as better evidence",
       "domains": [
         "Scientific computing",
@@ -600,9 +600,9 @@
       ]
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/connections/computational-language-evidence/#concept",
-      "page": "https://khalid-saqr.github.io/khalid-saqr/connections/computational-language-evidence/",
-      "explorerUrl": "https://khalid-saqr.github.io/khalid-saqr/explore/#connection-law",
+      "id": "https://khalid-saqr.github.io/connections/computational-language-evidence/#concept",
+      "page": "https://khalid-saqr.github.io/connections/computational-language-evidence/",
+      "explorerUrl": "https://khalid-saqr.github.io/explore/#connection-law",
       "title": "How language analysis reveals hidden patterns in institutions",
       "domains": [
         "Computational linguistics",

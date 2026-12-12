@@ -10,7 +10,7 @@ from urllib.parse import quote
 from google.oauth2 import service_account
 from google.auth.transport.requests import AuthorizedSession
 
-BASE="https://khalid-saqr.github.io/khalid-saqr/"
+BASE="https://khalid-saqr.github.io/"
 API="https://www.googleapis.com/webmasters/v3/sites/"
 PROPERTY=os.environ.get("GSC_SITE_URL") or BASE
 

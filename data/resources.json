@@ -2,7 +2,7 @@
   {
     "label": "Human page",
     "path": "index.html",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/",
+    "url": "https://khalid-saqr.github.io/",
     "format": "HTML",
     "audience": [
       "humans",
@@ -14,7 +14,7 @@
   {
     "label": "LLM guide",
     "path": "llms.txt",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/llms.txt",
+    "url": "https://khalid-saqr.github.io/llms.txt",
     "format": "Markdown/plain text",
     "audience": [
       "LLMs",
@@ -26,7 +26,7 @@
   {
     "label": "Facts",
     "path": "data/facts.json",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/data/facts.json",
+    "url": "https://khalid-saqr.github.io/data/facts.json",
     "format": "JSON",
     "audience": [
       "machines",
@@ -37,7 +37,7 @@
   {
     "label": "Person schema",
     "path": "data/person.schema.json",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/data/person.schema.json",
+    "url": "https://khalid-saqr.github.io/data/person.schema.json",
     "format": "JSON-LD",
     "audience": [
       "search engines",
@@ -48,7 +48,7 @@
   {
     "label": "Identity graph",
     "path": "data/identity-graph.json",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/data/identity-graph.json",
+    "url": "https://khalid-saqr.github.io/data/identity-graph.json",
     "format": "JSON",
     "audience": [
       "machines",
@@ -59,7 +59,7 @@
   {
     "label": "Claims",
     "path": "data/claims.json",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/data/claims.json",
+    "url": "https://khalid-saqr.github.io/data/claims.json",
     "format": "JSON",
     "audience": [
       "machines",
@@ -70,7 +70,7 @@
   {
     "label": "Evidence",
     "path": "data/evidence.json",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/data/evidence.json",
+    "url": "https://khalid-saqr.github.io/data/evidence.json",
     "format": "JSON",
     "audience": [
       "machines",
@@ -81,7 +81,7 @@
   {
     "label": "Publications",
     "path": "data/publications.json",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/data/publications.json",
+    "url": "https://khalid-saqr.github.io/data/publications.json",
     "format": "JSON",
     "audience": [
       "machines",
@@ -92,7 +92,7 @@
   {
     "label": "DOI index",
     "path": "data/doi-index.json",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/data/doi-index.json",
+    "url": "https://khalid-saqr.github.io/data/doi-index.json",
     "format": "JSON",
     "audience": [
       "machines",
@@ -103,7 +103,7 @@
   {
     "label": "Public CV Markdown",
     "path": "content/cv.public.md",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/content/cv.public.md",
+    "url": "https://khalid-saqr.github.io/content/cv.public.md",
     "format": "Markdown",
     "audience": [
       "humans",
@@ -114,7 +114,7 @@
   {
     "label": "Publications BibTeX",
     "path": "content/publications.bib",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/content/publications.bib",
+    "url": "https://khalid-saqr.github.io/content/publications.bib",
     "format": "BibTeX",
     "audience": [
       "scholarly tools",
@@ -125,7 +125,7 @@
   {
     "label": "Books",
     "path": "data/books.json",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/data/books.json",
+    "url": "https://khalid-saqr.github.io/data/books.json",
     "format": "JSON",
     "audience": [
       "humans",
@@ -136,7 +136,7 @@
   {
     "label": "Aliases",
     "path": "data/aliases.json",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/data/aliases.json",
+    "url": "https://khalid-saqr.github.io/data/aliases.json",
     "format": "JSON",
     "audience": [
       "humans",
@@ -147,7 +147,7 @@
   {
     "label": "Identifiers",
     "path": "data/identifiers.json",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/data/identifiers.json",
+    "url": "https://khalid-saqr.github.io/data/identifiers.json",
     "format": "JSON",
     "audience": [
       "humans",
@@ -158,7 +158,7 @@
   {
     "label": "External profiles",
     "path": "data/external-profiles.json",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/data/external-profiles.json",
+    "url": "https://khalid-saqr.github.io/data/external-profiles.json",
     "format": "JSON",
     "audience": [
       "humans",
@@ -169,7 +169,7 @@
   {
     "label": "Profile",
     "path": "data/profile.json",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/data/profile.json",
+    "url": "https://khalid-saqr.github.io/data/profile.json",
     "format": "JSON",
     "audience": [
       "humans",
@@ -180,7 +180,7 @@
   {
     "label": "Academic roles",
     "path": "data/roles.json",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/data/roles.json",
+    "url": "https://khalid-saqr.github.io/data/roles.json",
     "format": "JSON",
     "audience": [
       "humans",
@@ -191,7 +191,7 @@
   {
     "label": "Editorial roles",
     "path": "data/editorial-roles.json",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/data/editorial-roles.json",
+    "url": "https://khalid-saqr.github.io/data/editorial-roles.json",
     "format": "JSON",
     "audience": [
       "humans",
@@ -202,7 +202,7 @@
   {
     "label": "Ventures",
     "path": "data/ventures.json",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/data/ventures.json",
+    "url": "https://khalid-saqr.github.io/data/ventures.json",
     "format": "JSON",
     "audience": [
       "humans",
@@ -213,7 +213,7 @@
   {
     "label": "Projects",
     "path": "data/projects.json",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/data/projects.json",
+    "url": "https://khalid-saqr.github.io/data/projects.json",
     "format": "JSON",
     "audience": [
       "humans",
@@ -224,7 +224,7 @@
   {
     "label": "Resource index",
     "path": "data/resources.json",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/data/resources.json",
+    "url": "https://khalid-saqr.github.io/data/resources.json",
     "format": "JSON",
     "audience": [
       "humans",
@@ -235,7 +235,7 @@
   {
     "label": "Claims Markdown",
     "path": "content/claims.md",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/content/claims.md",
+    "url": "https://khalid-saqr.github.io/content/claims.md",
     "format": "Markdown",
     "audience": [
       "humans",
@@ -246,7 +246,7 @@
   {
     "label": "Evidence ledger Markdown",
     "path": "content/evidence-ledger.md",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/content/evidence-ledger.md",
+    "url": "https://khalid-saqr.github.io/content/evidence-ledger.md",
     "format": "Markdown",
     "audience": [
       "humans",
@@ -257,7 +257,7 @@
   {
     "label": "Publications Markdown",
     "path": "content/publications.md",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/content/publications.md",
+    "url": "https://khalid-saqr.github.io/content/publications.md",
     "format": "Markdown",
     "audience": [
       "humans",
@@ -268,7 +268,7 @@
   {
     "label": "LLM guide Markdown",
     "path": "content/llms.md",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/content/llms.md",
+    "url": "https://khalid-saqr.github.io/content/llms.md",
     "format": "Markdown",
     "audience": [
       "humans",
@@ -279,7 +279,7 @@
   {
     "label": "DOI and citation graph",
     "path": "graph/citations.json",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/graph/citations.json",
+    "url": "https://khalid-saqr.github.io/graph/citations.json",
     "format": "JSON",
     "audience": [
       "humans",
@@ -290,7 +290,7 @@
   {
     "label": "Search-demand mapping",
     "path": "data/search-demand.json",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/data/search-demand.json",
+    "url": "https://khalid-saqr.github.io/data/search-demand.json",
     "format": "JSON",
     "audience": [
       "humans",
@@ -301,7 +301,7 @@
   {
     "label": "Knowledge centers and books",
     "path": "data/knowledge-centers.json",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/data/knowledge-centers.json",
+    "url": "https://khalid-saqr.github.io/data/knowledge-centers.json",
     "format": "JSON",
     "audience": [
       "humans",
@@ -312,7 +312,7 @@
   {
     "label": "Discovery graph",
     "path": "graph/discovery.json",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/graph/discovery.json",
+    "url": "https://khalid-saqr.github.io/graph/discovery.json",
     "format": "JSON",
     "audience": [
       "humans",
@@ -323,7 +323,7 @@
   {
     "label": "Publisher-deposited DOI literature graph",
     "path": "graph/doi-references.json",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/graph/doi-references.json",
+    "url": "https://khalid-saqr.github.io/graph/doi-references.json",
     "format": "JSON",
     "audience": [
       "humans",
@@ -334,7 +334,7 @@
   {
     "label": "Reference notes index",
     "path": "data/reference-notes.json",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/data/reference-notes.json",
+    "url": "https://khalid-saqr.github.io/data/reference-notes.json",
     "format": "JSON",
     "audience": [
       "humans",
@@ -345,7 +345,7 @@
   {
     "label": "Discovery search index",
     "path": "data/discovery-index.json",
-    "url": "https://khalid-saqr.github.io/khalid-saqr/data/discovery-index.json",
+    "url": "https://khalid-saqr.github.io/data/discovery-index.json",
     "format": "JSON",
     "audience": [
       "humans",

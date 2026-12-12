@@ -1,6 +1,6 @@
 # Publications and DOI Index
 
-Canonical URL: https://khalid-saqr.github.io/khalid-saqr/
+Canonical URL: https://khalid-saqr.github.io/
 
 Source: Scopus BibTeX export dated 2026-06-25.
 

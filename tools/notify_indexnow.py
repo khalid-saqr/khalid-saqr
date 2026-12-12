@@ -9,7 +9,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 HOST="khalid-saqr.github.io"
-BASE="https://"+HOST+"/khalid-saqr/"
+BASE="https://"+HOST+"/"
 KEY="khalidsaqr5c79e2b813a64d9fb7e03a12"
 KEY_URL=BASE+KEY+".txt"
 def main():

@@ -1,6 +1,6 @@
 # Public claims and evidence ledger
 
-Canonical URL: https://khalid-saqr.github.io/khalid-saqr/
+Canonical URL: https://khalid-saqr.github.io/
 
 This file reflects `data/claims.json`. Evidence pointers refer to `data/evidence.json`; claim dependencies are distinct. Self-reported records and interpretive statements are not independent verification.
 

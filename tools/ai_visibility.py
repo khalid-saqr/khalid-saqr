@@ -5,7 +5,7 @@ A textual mention is not a citation. Sampled responses are not an index audit.
 import argparse,json,re
 from collections import defaultdict
 from urllib.parse import urlsplit
-BASE="https://khalid-saqr.github.io/khalid-saqr/"
+BASE="https://khalid-saqr.github.io/"
 NAME=re.compile(r"khal(?:i|e)d\s+(?:m\.?\s+)?saqr|خالد\s*صقر",re.I)
 
 def main():

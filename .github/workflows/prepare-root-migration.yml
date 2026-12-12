@@ -1,0 +1,45 @@
+name: Prepare root website migration
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/prepare-root-migration.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: root-migration
+  cancel-in-progress: false
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Check out existing migration snapshot
+        run: |
+          git fetch origin refs/heads/migration/root-site
+          git switch --detach FETCH_HEAD
+      - name: Validate source and discovery
+        run: |
+          python tools/validate.py
+          python tools/check_site.py
+          python tools/check_discovery.py
+          python tools/test_search_metrics.py
+          node tools/check_v9_models.cjs
+      - name: Install browser test dependencies
+        id: browserdeps
+        run: |
+          pip install playwright==1.51.0
+          python -m playwright install --with-deps chromium
+          npm install --no-save --package-lock=false axe-core@4.10.3
+      - name: Browser checks
+        run: python tools/check_browser.py
+      - name: Release checks
+        if: ${{ !cancelled() && steps.browserdeps.outcome == 'success' }}
+        run: python tools/check_release.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: migration-previews
+          path: release-previews/

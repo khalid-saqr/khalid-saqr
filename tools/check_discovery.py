@@ -5,7 +5,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 from urllib.parse import urlsplit
 ROOT=Path(__file__).resolve().parents[1]
-BASE="https://khalid-saqr.github.io/khalid-saqr/"
+BASE="https://khalid-saqr.github.io/"
 def urls(name):
     return [n.text for n in ET.parse(ROOT/name).findall(".//{*}loc")]
 def main():

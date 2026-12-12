@@ -6,11 +6,11 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 ROOT=Path(__file__).resolve().parents[1]
-PREFIX="/khalid-saqr/"
+PREFIX="/"
 def main():
     with tempfile.TemporaryDirectory() as tmp:
-        Path(tmp,"khalid-saqr").symlink_to(ROOT,target_is_directory=True)
-        server=ThreadingHTTPServer(("127.0.0.1",0),partial(SimpleHTTPRequestHandler,directory=tmp))
+        
+        server=ThreadingHTTPServer(("127.0.0.1",0),partial(SimpleHTTPRequestHandler,directory=str(ROOT)))
         thread=threading.Thread(target=server.serve_forever,daemon=True);thread.start()
         base=f"http://127.0.0.1:{server.server_port}"+PREFIX
         errors=[];results=[]
@@ -53,7 +53,7 @@ def main():
                     assert page.locator("#inquiry-title").inner_text()=="Why does market liquidity disappear?"
                     assert page.locator("#inquiry-rotation button").count()==3
                     page.locator("#question-index summary").click()
-                    page.locator('[data-inquiry="market"]').click()
+                    page.locator('#inquiry-choices [data-inquiry="market"]').click()
                     assert page.locator("#inquiry-title").inner_text()=="Why does market liquidity disappear?"
                     assert page.locator("#inquiry-guide").get_attribute("href").endswith("liquidity-and-fluid-flow/")
                     assert page.locator(".impact-source").first.inner_text().startswith("Google Scholar")
@@ -84,7 +84,9 @@ def main():
                     page.goto(base+"research/?country=Japan")
                     assert page.locator("#paper-country").input_value()=="Japan"
                     page.goto(base+"ar/")
-                    assert page.locator("html").get_attribute("dir")=="ltr"
+                    assert page.locator("html").get_attribute("dir")=="rtl"
+                    assert page.locator("body").evaluate("(e)=>getComputedStyle(e).direction")== "rtl"
+                    assert page.locator(".site-header nav").evaluate("(e)=>getComputedStyle(e).direction")== "rtl"
                     page.locator("#inquiry-rotation").wait_for(state="visible")
                     assert page.locator("#inquiry-choices a").count()==20
                     assert page.locator(".impact-source").first.inner_text().startswith("Google Scholar")
@@ -97,12 +99,19 @@ def main():
                 rotation_page.mouse.move(0,0)
                 rotation_page.goto(base)
                 rotation_page.locator("#inquiry-rotation").wait_for(state="visible")
+                def leave_inquiry():
+                    # Move to a real point outside the inquiry while retaining its visibility.
+                    # The larger homepage can place viewport (0,0) inside the inquiry.
+                    rotation_page.evaluate("window.scrollTo(0,0)")
+                    rotation_page.locator(".site-header .wordmark").hover()
+                    assert rotation_page.evaluate("!document.querySelector('#inquiry').matches(':hover')")
+                    assert rotation_page.locator("#inquiry").evaluate("(e)=>{const r=e.getBoundingClientRect();return r.bottom>0&&r.top<innerHeight}")
                 initial=rotation_page.locator("#inquiry-title").inner_text()
                 assert rotation_page.locator("#inquiry-rotation").get_attribute("data-state")=="paused"
                 rotation_page.clock.fast_forward(10000)
                 assert rotation_page.locator("#inquiry-title").inner_text()==initial,"question changed without consent"
                 rotation_page.locator("#rotation-toggle").click()
-                rotation_page.mouse.move(0,0)
+                leave_inquiry()
                 rotation_page.wait_for_function("document.querySelector('#inquiry-rotation').dataset.state==='running'")
                 rotation_page.clock.fast_forward(5001)
                 second=rotation_page.locator("#inquiry-title").inner_text()
@@ -110,21 +119,21 @@ def main():
                 rotation_page.locator("#inquiry-title").hover()
                 rotation_page.clock.fast_forward(10000)
                 assert rotation_page.locator("#inquiry-title").inner_text()==second,"rotation while hovering"
-                rotation_page.mouse.move(0,0)
+                leave_inquiry()
                 rotation_page.clock.fast_forward(5001)
                 third=rotation_page.locator("#inquiry-title").inner_text()
                 assert third not in (initial,second),"question repeated before full cycle"
                 rotation_page.locator("#rotation-toggle").click()
-                rotation_page.mouse.move(0,0)
+                leave_inquiry()
                 rotation_page.clock.fast_forward(10000)
                 assert rotation_page.locator("#inquiry-title").inner_text()==third,"pause failed"
                 rotation_page.locator("#rotation-toggle").click()
-                rotation_page.mouse.move(0,0)
+                leave_inquiry()
                 rotation_page.clock.fast_forward(5001)
                 fourth=rotation_page.locator("#inquiry-title").inner_text()
                 assert fourth not in (initial,second,third),"resume failed"
                 rotation_page.locator("#question-index summary").click()
-                rotation_page.mouse.move(0,0)
+                leave_inquiry()
                 rotation_page.clock.fast_forward(10000)
                 assert rotation_page.locator("#inquiry-title").inner_text()==fourth,"active inquiry was interrupted"
                 assert rotation_page.locator("#inquiry-rotation").get_attribute("data-state")in ("held","paused")

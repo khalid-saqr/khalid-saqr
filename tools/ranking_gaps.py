@@ -7,7 +7,7 @@ from pathlib import Path
 from collections import defaultdict,Counter
 from urllib.parse import urlsplit
 ROOT=Path(__file__).resolve().parents[1]
-BASE="https://khalid-saqr.github.io/khalid-saqr/"
+BASE="https://khalid-saqr.github.io/"
 def norm(s):return " ".join(s.casefold().split())
 def read(p):
     if not p:return []

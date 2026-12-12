@@ -30,5 +30,24 @@
       "machine-data-identity-graph-json",
       "machine-llms-txt"
     ]
+  },
+  {
+    "id": "project-vascuquest",
+    "title": "VascuQuest",
+    "type": "research-system",
+    "status": "public-research-system",
+    "summary": "Open-source Python software for in silico vascular research: virtual cardiovascular populations, mechanistic disease models, haemodynamics and reproducible scientific analysis.",
+    "domains": [
+      "Biofluid mechanics",
+      "Neurovascular haemodynamics",
+      "Scientific modelling"
+    ],
+    "public": true,
+    "url": "https://knowdyn.github.io/VascuQuest/",
+    "schemaId": "https://knowdyn.github.io/VascuQuest/#software",
+    "evidenceIds": [
+      "software-vascuquest-release",
+      "software-vascuquest-citation"
+    ]
   }
 ]

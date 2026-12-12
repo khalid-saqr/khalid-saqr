@@ -7,8 +7,8 @@ from urllib.parse import urljoin, urlsplit, unquote
 from collections import Counter
 import xml.etree.ElementTree as ET
 ROOT=Path(__file__).resolve().parents[1]
-BASE="https://khalid-saqr.github.io/khalid-saqr/"
-PREFIX="/khalid-saqr/"
+BASE="https://khalid-saqr.github.io/"
+PREFIX="/"
 issues=[]
 def check(ok,msg):
     if not ok: issues.append(msg)
@@ -38,8 +38,12 @@ class Page(HTMLParser):
             try:self.schema.append(json.loads(self.buffer))
             except ValueError:issues.append(str(self.path)+": malformed JSON-LD")
             self.buffer=None
+CEREBRO_PROJECT_URLS = frozenset(["https://khalid-saqr.github.io/cerebro/","https://khalid-saqr.github.io/cerebro/scholarly/","https://khalid-saqr.github.io/cerebro/connections/","https://khalid-saqr.github.io/cerebro/sitemap.xml","https://khalid-saqr.github.io/cerebro/articles/the-ai-mistake-i-see-smart-people-making/","https://khalid-saqr.github.io/cerebro/articles/why-ai-is-making-us-worse-at-thinking/","https://khalid-saqr.github.io/cerebro/articles/ai-will-never-save-science-from-fraud/","https://khalid-saqr.github.io/cerebro/articles/einsteins-make-terrible-edisons/","https://khalid-saqr.github.io/cerebro/articles/science-without-scientists/","https://khalid-saqr.github.io/cerebro/articles/science-in-the-crossfire/"])
+
 def resolve(url,base):
-    u=urlsplit(urljoin(base,url))
+    absolute=urljoin(base,url)
+    if absolute in CEREBRO_PROJECT_URLS:return None
+    u=urlsplit(absolute)
     if u.scheme not in ("http","https") or u.netloc!="khalid-saqr.github.io" or not u.path.startswith(PREFIX):return None
     rel=unquote(u.path[len(PREFIX):])
     path=ROOT/(rel+"index.html" if not rel or rel.endswith("/") else rel)
@@ -53,7 +57,7 @@ def main():
         check(p.h1==1 and p.main==1 and "main" in p.ids,name+": main/H1")
         check(len(p.ids)==len(set(p.ids)),name+": duplicate IDs")
         check(p.lang in ("en","ar"),name+": language")
-        check(p.lang!="ar" or p.dir=="ltr",name+": Arabic layout direction")
+        check(p.lang!="ar" or p.dir=="rtl",name+": Arabic layout direction")
         for tag,key,url in p.refs:
             pair=resolve(url,urljoin(p.url,p.base) if p.base else p.url)
             if not pair:continue

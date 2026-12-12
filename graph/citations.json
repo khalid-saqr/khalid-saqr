@@ -17,7 +17,7 @@
     {
       "id": "84897727140",
       "entityId": "https://doi.org/10.1016/j.rser.2014.01.079",
-      "url": "/khalid-saqr/research/papers/84897727140/",
+      "url": "/research/papers/84897727140/",
       "title": "Characteristics of biomass in flameless combustion: A review",
       "year": 2014,
       "doi": "10.1016/j.rser.2014.01.079",
@@ -45,7 +45,7 @@
     {
       "id": "84902357362",
       "entityId": "https://doi.org/10.1016/j.applthermaleng.2014.05.059",
-      "url": "/khalid-saqr/research/papers/84902357362/",
+      "url": "/research/papers/84902357362/",
       "title": "Effects of swirl intensity on heat transfer and entropy generation in turbulent decaying swirl flow",
       "year": 2014,
       "doi": "10.1016/j.applthermaleng.2014.05.059",
@@ -73,8 +73,8 @@
     },
     {
       "id": "79958737074",
-      "entityId": "https://khalid-saqr.github.io/khalid-saqr/research/papers/79958737074/#article",
-      "url": "/khalid-saqr/research/papers/79958737074/",
+      "entityId": "https://khalid-saqr.github.io/research/papers/79958737074/#article",
+      "url": "/research/papers/79958737074/",
       "title": "Large Eddy Simulation of shear-driven vortex flow in a cylindrical cavity",
       "year": 2010,
       "doi": null,
@@ -99,7 +99,7 @@
     {
       "id": "85059959692",
       "entityId": "https://doi.org/10.1080/19942060.2009.11015291",
-      "url": "/khalid-saqr/research/papers/85059959692/",
+      "url": "/research/papers/85059959692/",
       "title": "CFD analysis of incompressible turbulent swirling flow through Zanker plate",
       "year": 2009,
       "doi": "10.1080/19942060.2009.11015291",
@@ -130,7 +130,7 @@
     {
       "id": "85087103579",
       "entityId": "https://doi.org/10.1007/s00348-020-02998-4",
-      "url": "/khalid-saqr/research/papers/85087103579/",
+      "url": "/research/papers/85087103579/",
       "title": "Effects of wall compliance on multiharmonic pulsatile flow in idealized cerebral aneurysm models: comparative PIV experiments",
       "year": 2020,
       "doi": "10.1007/s00348-020-02998-4",
@@ -157,7 +157,7 @@
     {
       "id": "85114035623",
       "entityId": "https://doi.org/10.1109/iccta40200.2016.9512940",
-      "url": "/khalid-saqr/research/papers/85114035623/",
+      "url": "/research/papers/85114035623/",
       "title": "Acceleration of Computational Fluid Dynamics Simulations by Parallelization of the Linear Equation Solver Using Wavefront Technique",
       "year": 2016,
       "doi": "10.1109/iccta40200.2016.9512940",
@@ -187,7 +187,7 @@
     {
       "id": "84861578642",
       "entityId": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.020",
-      "url": "/khalid-saqr/research/papers/84861578642/",
+      "url": "/research/papers/84861578642/",
       "title": "Effects of hydrogen addition on the structure and pollutant emissions of a turbulent unconfined swirling flame",
       "year": 2012,
       "doi": "10.1016/j.icheatmasstransfer.2012.03.020",
@@ -213,7 +213,7 @@
     {
       "id": "77649285874",
       "entityId": "https://doi.org/10.2298/tsci0903165s",
-      "url": "/khalid-saqr/research/papers/77649285874/",
+      "url": "/research/papers/77649285874/",
       "title": "Critical review of thermoelectrics in modern power generation applications",
       "year": 2009,
       "doi": "10.2298/tsci0903165s",
@@ -236,7 +236,7 @@
     {
       "id": "85068191487",
       "entityId": "https://doi.org/10.1177/0271678x19854640",
-      "url": "/khalid-saqr/research/papers/85068191487/",
+      "url": "/research/papers/85068191487/",
       "title": "What does computational fluid dynamics tell us about intracranial aneurysms? A meta-analysis and critical review",
       "year": 2020,
       "doi": "10.1177/0271678x19854640",
@@ -272,7 +272,7 @@
     {
       "id": "85094903598",
       "entityId": "https://doi.org/10.1063/5.0012272",
-      "url": "/khalid-saqr/research/papers/85094903598/",
+      "url": "/research/papers/85094903598/",
       "title": "Performance of a wind turbine blade in sandstorms using a CFD-BEM based neural network",
       "year": 2020,
       "doi": "10.1063/5.0012272",
@@ -301,7 +301,7 @@
     {
       "id": "77953542089",
       "entityId": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.003",
-      "url": "/khalid-saqr/research/papers/77953542089/",
+      "url": "/research/papers/77953542089/",
       "title": "A mathematical model for predicting spray atomization characteristics in an Eulerian-Eulerian framework",
       "year": 2010,
       "doi": "10.1016/j.icheatmasstransfer.2010.02.003",
@@ -333,7 +333,7 @@
     {
       "id": "84991204781",
       "entityId": "https://doi.org/10.1016/j.aej.2016.09.013",
-      "url": "/khalid-saqr/research/papers/84991204781/",
+      "url": "/research/papers/84991204781/",
       "title": "Revisiting the lid-driven cavity flow problem: Review and new steady state benchmarking results using GPU accelerated code",
       "year": 2017,
       "doi": "10.1016/j.aej.2016.09.013",
@@ -362,7 +362,7 @@
     {
       "id": "84861571295",
       "entityId": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.009",
-      "url": "/khalid-saqr/research/papers/84861571295/",
+      "url": "/research/papers/84861571295/",
       "title": "Integrating a simplified P-N radiation model with EdmFoam1.5: Model assessment and validation",
       "year": 2012,
       "doi": "10.1016/j.icheatmasstransfer.2012.03.009",
@@ -395,7 +395,7 @@
     {
       "id": "84874423888",
       "entityId": "https://doi.org/10.1063/1.4704242",
-      "url": "/khalid-saqr/research/papers/84874423888/",
+      "url": "/research/papers/84874423888/",
       "title": "Highly-resolved large eddy simulation of the nonreacting flow in an asymmetric vortex combustor",
       "year": 2012,
       "doi": "10.1063/1.4704242",
@@ -422,7 +422,7 @@
     {
       "id": "84874399244",
       "entityId": "https://doi.org/10.1063/1.4704240",
-      "url": "/khalid-saqr/research/papers/84874399244/",
+      "url": "/research/papers/84874399244/",
       "title": "Comparison of eddy dissipation model and presumed probability density function model for temperature prediction in a non-premixed turbulent methane flame",
       "year": 2012,
       "doi": "10.1063/1.4704240",
@@ -450,8 +450,8 @@
     },
     {
       "id": "70349876403",
-      "entityId": "https://khalid-saqr.github.io/khalid-saqr/research/papers/70349876403/#article",
-      "url": "/khalid-saqr/research/papers/70349876403/",
+      "entityId": "https://khalid-saqr.github.io/research/papers/70349876403/#article",
+      "url": "/research/papers/70349876403/",
       "title": "Numerical study of the heat transfer augmentation in pipes with internal discontinous longetudinal fins",
       "year": 2009,
       "doi": null,
@@ -479,7 +479,7 @@
     {
       "id": "85091426040",
       "entityId": "https://doi.org/10.1038/s41598-020-72309-8",
-      "url": "/khalid-saqr/research/papers/85091426040/",
+      "url": "/research/papers/85091426040/",
       "title": "Physiologic blood flow is turbulent",
       "year": 2020,
       "doi": "10.1038/s41598-020-72309-8",
@@ -510,7 +510,7 @@
     {
       "id": "84905975862",
       "entityId": "https://doi.org/10.1177/0037549714528046",
-      "url": "/khalid-saqr/research/papers/84905975862/",
+      "url": "/research/papers/84905975862/",
       "title": "A review on the flow structure and pollutant dispersion in urban street canyons for urban planning strategies",
       "year": 2014,
       "doi": "10.1177/0037549714528046",
@@ -539,7 +539,7 @@
     {
       "id": "70249131753",
       "entityId": "https://doi.org/10.1016/j.icheatmasstransfer.2009.06.013",
-      "url": "/khalid-saqr/research/papers/70249131753/",
+      "url": "/research/papers/70249131753/",
       "title": "CFD insight of the flow dynamics in a novel swirler for gas turbine combustors",
       "year": 2009,
       "doi": "10.1016/j.icheatmasstransfer.2009.06.013",
@@ -573,7 +573,7 @@
     {
       "id": "79955793055",
       "entityId": "https://doi.org/10.1007/s00701-010-0886-0",
-      "url": "/khalid-saqr/research/papers/79955793055/",
+      "url": "/research/papers/79955793055/",
       "title": "Comments on: \"Influence of parent vessel dominancy on fluid dynamics of anterior communicating artery aneurysms\" by T. Hassan, A.A. Hassan, and Y.M. Ahmed (2010) Acta Neurochirurgica, doi: 10.1007/s00701-010-0824-1",
       "year": 2011,
       "doi": "10.1007/s00701-010-0886-0",
@@ -592,8 +592,8 @@
     },
     {
       "id": "39549096471",
-      "entityId": "https://khalid-saqr.github.io/khalid-saqr/research/papers/39549096471/#article",
-      "url": "/khalid-saqr/research/papers/39549096471/",
+      "entityId": "https://khalid-saqr.github.io/research/papers/39549096471/#article",
+      "url": "/research/papers/39549096471/",
       "title": "Development of a novel control strategy for a multiple-circuit roof-top bus air-conditioning system in hot humid countries",
       "year": 2007,
       "doi": null,
@@ -623,7 +623,7 @@
     {
       "id": "85123776815",
       "entityId": "https://doi.org/10.1063/5.0076271",
-      "url": "/khalid-saqr/research/papers/85123776815/",
+      "url": "/research/papers/85123776815/",
       "title": "Non-Kolmogorov turbulence in carotid artery stenosis and the impact of carotid stenting on near-wall turbulence",
       "year": 2022,
       "doi": "10.1063/5.0076271",
@@ -654,7 +654,7 @@
     {
       "id": "77953782048",
       "entityId": "https://doi.org/10.3923/jas.2010.1476.1480",
-      "url": "/khalid-saqr/research/papers/77953782048/",
+      "url": "/research/papers/77953782048/",
       "title": "Theoretical notes on the mathematical modelling of gaseous detonations using boltzmann equation",
       "year": 2010,
       "doi": "10.3923/jas.2010.1476.1480",
@@ -684,7 +684,7 @@
     {
       "id": "84861882061",
       "entityId": "https://doi.org/10.1016/j.apm.2011.11.082",
-      "url": "/khalid-saqr/research/papers/84861882061/",
+      "url": "/research/papers/84861882061/",
       "title": "Computational study of decaying annular vortex flow using the R ε/k-ε turbulence model",
       "year": 2012,
       "doi": "10.1016/j.apm.2011.11.082",
@@ -713,7 +713,7 @@
     {
       "id": "84978901288",
       "entityId": "https://doi.org/10.1002/er.3583",
-      "url": "/khalid-saqr/research/papers/84978901288/",
+      "url": "/research/papers/84978901288/",
       "title": "Wells turbine for wave energy conversion: a review",
       "year": 2017,
       "doi": "10.1002/er.3583",
@@ -743,7 +743,7 @@
     {
       "id": "78549241268",
       "entityId": "https://doi.org/10.1063/1.3464941",
-      "url": "/khalid-saqr/research/papers/78549241268/",
+      "url": "/research/papers/78549241268/",
       "title": "Analyzing the effect of free stream turbulence on gaseous non-premixed flames",
       "year": 2010,
       "doi": "10.1063/1.3464941",
@@ -772,7 +772,7 @@
     {
       "id": "84977139296",
       "entityId": "https://doi.org/10.1002/er.3580",
-      "url": "/khalid-saqr/research/papers/84977139296/",
+      "url": "/research/papers/84977139296/",
       "title": "On the role of surface roughness in the aerodynamic performance and energy conversion of horizontal wind turbine blades: a review",
       "year": 2016,
       "doi": "10.1002/er.3580",
@@ -804,7 +804,7 @@
     {
       "id": "105007886037",
       "entityId": "https://doi.org/10.1007/s11196-025-10300-0",
-      "url": "/khalid-saqr/research/papers/105007886037/",
+      "url": "/research/papers/105007886037/",
       "title": "Judicial Authority and Rhetorical Strategies in Egyptian Abortion Rulings: A Computational Forensic Analysis",
       "year": 2025,
       "doi": "10.1007/s11196-025-10300-0",
@@ -832,7 +832,7 @@
     {
       "id": "85074774552",
       "entityId": "https://doi.org/10.1002/ep.13362",
-      "url": "/khalid-saqr/research/papers/85074774552/",
+      "url": "/research/papers/85074774552/",
       "title": "Exergy analysis of large and impounded hydropower plants: Case study El Roseires Dam (280 MW)",
       "year": 2020,
       "doi": "10.1002/ep.13362",
@@ -861,7 +861,7 @@
     {
       "id": "77956055710",
       "entityId": "https://doi.org/10.1016/j.icheatmasstransfer.2010.06.021",
-      "url": "/khalid-saqr/research/papers/77956055710/",
+      "url": "/research/papers/77956055710/",
       "title": "Computations of shear driven vortex flow in a cylindrical cavity using a modified k-έ turbulence model",
       "year": 2010,
       "doi": "10.1016/j.icheatmasstransfer.2010.06.021",
@@ -892,7 +892,7 @@
     {
       "id": "105035817120",
       "entityId": "https://doi.org/10.1038/s41598-026-47474-x",
-      "url": "/khalid-saqr/research/papers/105035817120/",
+      "url": "/research/papers/105035817120/",
       "title": "A transverse picoNewton force revealed in anisotropic Womersley flow",
       "year": 2026,
       "doi": "10.1038/s41598-026-47474-x",
@@ -922,8 +922,8 @@
     },
     {
       "id": "84879295444",
-      "entityId": "https://khalid-saqr.github.io/khalid-saqr/research/papers/84879295444/#article",
-      "url": "/khalid-saqr/research/papers/84879295444/",
+      "entityId": "https://khalid-saqr.github.io/research/papers/84879295444/#article",
+      "url": "/research/papers/84879295444/",
       "title": "Numerical simulation of entropy generation in hydrogen enriched swirl stabilized combustion",
       "year": 2013,
       "doi": null,
@@ -956,7 +956,7 @@
     {
       "id": "105008214100",
       "entityId": "https://doi.org/10.1016/j.medengphy.2025.104381",
-      "url": "/khalid-saqr/research/papers/105008214100/",
+      "url": "/research/papers/105008214100/",
       "title": "Effects of wall compliance on pulsatile flow in a full-scale, patient-specific cerebral aneurysm model: Particle image velocimetry experiments",
       "year": 2025,
       "doi": "10.1016/j.medengphy.2025.104381",
@@ -995,7 +995,7 @@
     {
       "id": "85015370407",
       "entityId": "https://doi.org/10.1016/j.oceaneng.2017.03.010",
-      "url": "/khalid-saqr/research/papers/85015370407/",
+      "url": "/research/papers/85015370407/",
       "title": "Passive flow control for aerodynamic performance enhancement of airfoil with its application in Wells turbine – Under oscillating flow condition",
       "year": 2017,
       "doi": "10.1016/j.oceaneng.2017.03.010",
@@ -1030,7 +1030,7 @@
     {
       "id": "42749083798",
       "entityId": "https://doi.org/10.1016/j.enconman.2007.12.032",
-      "url": "/khalid-saqr/research/papers/42749083798/",
+      "url": "/research/papers/42749083798/",
       "title": "Development of novel control strategy for multiple circuit, roof top bus air conditioning system in hot humid countries",
       "year": 2008,
       "doi": "10.1016/j.enconman.2007.12.032",
@@ -1058,8 +1058,8 @@
     },
     {
       "id": "79958710577",
-      "entityId": "https://khalid-saqr.github.io/khalid-saqr/research/papers/79958710577/#article",
-      "url": "/khalid-saqr/research/papers/79958710577/",
+      "entityId": "https://khalid-saqr.github.io/research/papers/79958710577/#article",
+      "url": "/research/papers/79958710577/",
       "title": "Single pulse detonation study of natural gas",
       "year": 2010,
       "doi": null,
@@ -1088,7 +1088,7 @@
     {
       "id": "85019608741",
       "entityId": "https://doi.org/10.1016/j.rser.2017.05.077",
-      "url": "/khalid-saqr/research/papers/85019608741/",
+      "url": "/research/papers/85019608741/",
       "title": "Exergy analysis of Garri “2” 180 MW combined cycle power plant",
       "year": 2017,
       "doi": "10.1016/j.rser.2017.05.077",
@@ -1119,7 +1119,7 @@
     {
       "id": "84960921677",
       "entityId": "https://doi.org/10.1016/j.applthermaleng.2016.02.014",
-      "url": "/khalid-saqr/research/papers/84960921677/",
+      "url": "/research/papers/84960921677/",
       "title": "CFD modelling of entropy generation in turbulent pipe flow: Effects of temperature difference and swirl intensity",
       "year": 2016,
       "doi": "10.1016/j.applthermaleng.2016.02.014",
@@ -1151,8 +1151,8 @@
     },
     {
       "id": "79952602810",
-      "entityId": "https://khalid-saqr.github.io/khalid-saqr/research/papers/79952602810/#article",
-      "url": "/khalid-saqr/research/papers/79952602810/",
+      "entityId": "https://khalid-saqr.github.io/research/papers/79952602810/#article",
+      "url": "/research/papers/79952602810/",
       "title": "Transient characteristics of C3H8/O2 turbulent mixing in a hypersonic pulse detonation engine",
       "year": 2010,
       "doi": null,
@@ -1182,7 +1182,7 @@
     {
       "id": "78549258493",
       "entityId": "https://doi.org/10.1063/1.3464845",
-      "url": "/khalid-saqr/research/papers/78549258493/",
+      "url": "/research/papers/78549258493/",
       "title": "Whirling flames for fuel economy and low NOx combustion",
       "year": 2010,
       "doi": "10.1063/1.3464845",
@@ -1211,7 +1211,7 @@
     {
       "id": "85130286764",
       "entityId": "https://doi.org/10.1063/5.0085417",
-      "url": "/khalid-saqr/research/papers/85130286764/",
+      "url": "/research/papers/85130286764/",
       "title": "Characteristic effect of wall elasticity on flow instability and wall shear stress of a full-scale, patient-specific aneurysm model in the middle cerebral artery: An experimental approach",
       "year": 2022,
       "doi": "10.1063/5.0085417",
@@ -1243,8 +1243,8 @@
     },
     {
       "id": "85084170689",
-      "entityId": "https://khalid-saqr.github.io/khalid-saqr/research/papers/85084170689/#article",
-      "url": "/khalid-saqr/research/papers/85084170689/",
+      "entityId": "https://khalid-saqr.github.io/research/papers/85084170689/#article",
+      "url": "/research/papers/85084170689/",
       "title": "Newtonian and non-newtonian CFD models of intracranial aneurysm: A review",
       "year": 2020,
       "doi": null,
@@ -1273,7 +1273,7 @@
     {
       "id": "78549254896",
       "entityId": "https://doi.org/10.1063/1.3464861",
-      "url": "/khalid-saqr/research/papers/78549254896/",
+      "url": "/research/papers/78549254896/",
       "title": "Experiments on combustion kernel growth in gaseous explosions",
       "year": 2010,
       "doi": "10.1063/1.3464861",
@@ -1297,7 +1297,7 @@
     {
       "id": "41749105498",
       "entityId": "https://doi.org/10.1007/s12239-008-0020-y",
-      "url": "/khalid-saqr/research/papers/41749105498/",
+      "url": "/research/papers/41749105498/",
       "title": "Thermal design of automobile exhaust based thermoelectric generators: Objectives and challenges",
       "year": 2008,
       "doi": "10.1007/s12239-008-0020-y",
@@ -1321,8 +1321,8 @@
     },
     {
       "id": "84866646545",
-      "entityId": "https://khalid-saqr.github.io/khalid-saqr/research/papers/84866646545/#article",
-      "url": "/khalid-saqr/research/papers/84866646545/",
+      "entityId": "https://khalid-saqr.github.io/research/papers/84866646545/#article",
+      "url": "/research/papers/84866646545/",
       "title": "Effects of buildings aspect ratio, wind speed and wind direction on flow structure and pollutant dispersion in symmetric street canyons: A review",
       "year": 2012,
       "doi": null,
@@ -1347,7 +1347,7 @@
     {
       "id": "85017518630",
       "entityId": "https://doi.org/10.1177/1475090216632017",
-      "url": "/khalid-saqr/research/papers/85017518630/",
+      "url": "/research/papers/85017518630/",
       "title": "Numerical simulation of the flow around a subsea pipeline with different protection methods",
       "year": 2017,
       "doi": "10.1177/1475090216632017",
@@ -1379,7 +1379,7 @@
     {
       "id": "79551650496",
       "entityId": "https://doi.org/10.1016/j.ijhydene.2010.11.001",
-      "url": "/khalid-saqr/research/papers/79551650496/",
+      "url": "/research/papers/79551650496/",
       "title": "Comments on: \"cFD analysis on the influence of helical carving in a vortex flow solar reactor\" by N. Ozalp and D. JayaKrishna (Int. J. Hydrogen Energy 2010: 35, 6248-6260)",
       "year": 2011,
       "doi": "10.1016/j.ijhydene.2010.11.001",
@@ -1398,7 +1398,7 @@
     {
       "id": "84978264424",
       "entityId": "https://doi.org/10.1016/j.solener.2016.07.017",
-      "url": "/khalid-saqr/research/papers/84978264424/",
+      "url": "/research/papers/84978264424/",
       "title": "Optimum operational performance of a new stand-alone agricultural greenhouse with integrated-TPV solar panels",
       "year": 2016,
       "doi": "10.1016/j.solener.2016.07.017",
@@ -1423,8 +1423,8 @@
     },
     {
       "id": "77956062230",
-      "entityId": "https://khalid-saqr.github.io/khalid-saqr/research/papers/77956062230/#article",
-      "url": "/khalid-saqr/research/papers/77956062230/",
+      "entityId": "https://khalid-saqr.github.io/research/papers/77956062230/#article",
+      "url": "/research/papers/77956062230/",
       "title": "Numerical simulation of confined vortex flow using a modified k-ε turbulence model",
       "year": 2009,
       "doi": null,
@@ -1454,7 +1454,7 @@
     {
       "id": "70449641178",
       "entityId": "https://doi.org/10.1109/icsps.2009.191",
-      "url": "/khalid-saqr/research/papers/70449641178/",
+      "url": "/research/papers/70449641178/",
       "title": "Uncharacteristic phenomenon in the nonisothermal taylor-couette flow",
       "year": 2009,
       "doi": "10.1109/icsps.2009.191",
@@ -1484,7 +1484,7 @@
     {
       "id": "85029513880",
       "entityId": "https://doi.org/10.1016/j.egypro.2017.07.143",
-      "url": "/khalid-saqr/research/papers/85029513880/",
+      "url": "/research/papers/85029513880/",
       "title": "Numerical Study for a Marine Current Turbine Blade Performance under Varying Angle of Attack",
       "year": 2017,
       "doi": "10.1016/j.egypro.2017.07.143",
@@ -1519,7 +1519,7 @@
     {
       "id": "84903123887",
       "entityId": "https://doi.org/10.1016/j.enconman.2014.05.093",
-      "url": "/khalid-saqr/research/papers/84903123887/",
+      "url": "/research/papers/84903123887/",
       "title": "Numerical simulations of the effect of an isotropic heat field on the entropy generation due to natural convection in a square cavity",
       "year": 2014,
       "doi": "10.1016/j.enconman.2014.05.093",
@@ -1547,7 +1547,7 @@
     {
       "id": "85087088876",
       "entityId": "https://doi.org/10.37934/arfmts.69.1.148162",
-      "url": "/khalid-saqr/research/papers/85087088876/",
+      "url": "/research/papers/85087088876/",
       "title": "Investigation of newtonian and power-law blood flow models in a 180° curved pipe at low to medium shear rate",
       "year": 2020,
       "doi": "10.37934/arfmts.69.1.148162",
@@ -1577,8 +1577,8 @@
     },
     {
       "id": "70349868321",
-      "entityId": "https://khalid-saqr.github.io/khalid-saqr/research/papers/70349868321/#article",
-      "url": "/khalid-saqr/research/papers/70349868321/",
+      "entityId": "https://khalid-saqr.github.io/research/papers/70349868321/#article",
+      "url": "/research/papers/70349868321/",
       "title": "Can large eddy simulation (LES) predict laminar to turbulent flow transition?",
       "year": 2009,
       "doi": null,
@@ -1610,7 +1610,7 @@
     {
       "id": "79955897168",
       "entityId": "https://doi.org/10.1016/j.enpol.2011.03.034",
-      "url": "/khalid-saqr/research/papers/79955897168/",
+      "url": "/research/papers/79955897168/",
       "title": "A perspective of the Malaysian highway energy consumption and future power supply",
       "year": 2011,
       "doi": "10.1016/j.enpol.2011.03.034",
@@ -1633,8 +1633,8 @@
     },
     {
       "id": "85043375294",
-      "entityId": "https://khalid-saqr.github.io/khalid-saqr/research/papers/85043375294/#article",
-      "url": "/khalid-saqr/research/papers/85043375294/",
+      "entityId": "https://khalid-saqr.github.io/research/papers/85043375294/#article",
+      "url": "/research/papers/85043375294/",
       "title": "Aerodynamics of a trapped vortex combustor: A comparative assessment of RANS based CFD models",
       "year": 2018,
       "doi": null,
@@ -1666,7 +1666,7 @@
     {
       "id": "84942756725",
       "entityId": "https://doi.org/10.1016/j.renene.2015.09.045",
-      "url": "/khalid-saqr/research/papers/84942756725/",
+      "url": "/research/papers/84942756725/",
       "title": "Performance analysis of wells turbine blades using the entropy generation minimization method",
       "year": 2016,
       "doi": "10.1016/j.renene.2015.09.045",
@@ -1699,7 +1699,7 @@
     {
       "id": "84884799215",
       "entityId": "https://doi.org/10.4028/www.scientific.net/amm.388.280",
-      "url": "/khalid-saqr/research/papers/84884799215/",
+      "url": "/research/papers/84884799215/",
       "title": "Entropy generation in turbulent swirl-stabilized flame: Effect of hydrogen enrichment",
       "year": 2013,
       "doi": "10.4028/www.scientific.net/amm.388.280",
@@ -1730,7 +1730,7 @@
     {
       "id": "85100390540",
       "entityId": "https://doi.org/10.1371/journal.pone.0245775",
-      "url": "/khalid-saqr/research/papers/85100390540/",
+      "url": "/research/papers/85100390540/",
       "title": "Numerical study on the energy cascade of pulsatile Newtonian and power-law flow models in an ICA bifurcation",
       "year": 2021,
       "doi": "10.1371/journal.pone.0245775",
@@ -1758,7 +1758,7 @@
     {
       "id": "80052161958",
       "entityId": "https://doi.org/10.1016/j.icheatmasstransfer.2011.05.017",
-      "url": "/khalid-saqr/research/papers/80052161958/",
+      "url": "/research/papers/80052161958/",
       "title": "Large eddy simulation and preliminary modeling of the flow downstream a variable geometry swirler for gas turbine combustors",
       "year": 2011,
       "doi": "10.1016/j.icheatmasstransfer.2011.05.017",
@@ -1794,7 +1794,7 @@
     {
       "id": "85125525290",
       "entityId": "https://doi.org/10.1177/14644207221080115",
-      "url": "/khalid-saqr/research/papers/85125525290/",
+      "url": "/research/papers/85125525290/",
       "title": "Influence of bone marrow characteristic and trabecular bone morphology on bone remodelling process with FSI approach",
       "year": 2022,
       "doi": "10.1177/14644207221080115",
@@ -1832,7 +1832,7 @@
     {
       "id": "85058119744",
       "entityId": "https://doi.org/10.1007/s11517-018-1926-9",
-      "url": "/khalid-saqr/research/papers/85058119744/",
+      "url": "/research/papers/85058119744/",
       "title": "Evidence for non-Newtonian behavior of intracranial blood flow from Doppler ultrasonography measurements",
       "year": 2019,
       "doi": "10.1007/s11517-018-1926-9",
@@ -1864,7 +1864,7 @@
     {
       "id": "85080839553",
       "entityId": "https://doi.org/10.1038/s41598-020-60683-2",
-      "url": "/khalid-saqr/research/papers/85080839553/",
+      "url": "/research/papers/85080839553/",
       "title": "The hemodynamic complexities underlying transient ischemic attacks in early-stage Moyamoya disease: an exploratory CFD study",
       "year": 2020,
       "doi": "10.1038/s41598-020-60683-2",
@@ -1890,8 +1890,8 @@
     },
     {
       "id": "84930750675",
-      "entityId": "https://khalid-saqr.github.io/khalid-saqr/research/papers/84930750675/#article",
-      "url": "/khalid-saqr/research/papers/84930750675/",
+      "entityId": "https://khalid-saqr.github.io/research/papers/84930750675/#article",
+      "url": "/research/papers/84930750675/",
       "title": "On rans modeling of unconfined swirl flow",
       "year": 2014,
       "doi": null,
@@ -1922,8 +1922,8 @@
     },
     {
       "id": "79958750544",
-      "entityId": "https://khalid-saqr.github.io/khalid-saqr/research/papers/79958750544/#article",
-      "url": "/khalid-saqr/research/papers/79958750544/",
+      "entityId": "https://khalid-saqr.github.io/research/papers/79958750544/#article",
+      "url": "/research/papers/79958750544/",
       "title": "Ideal detonation characteristics of biogashydrogen and -hydrogen peroxide mixtures",
       "year": 2010,
       "doi": null,
@@ -1952,7 +1952,7 @@
     {
       "id": "84921469929",
       "entityId": "https://doi.org/10.1186/s40712-014-0022-7",
-      "url": "/khalid-saqr/research/papers/84921469929/",
+      "url": "/research/papers/84921469929/",
       "title": "Experimental investigation of erosion-corrosion phenomena in a steel fitting due to plain and slurry seawater flow",
       "year": 2014,
       "doi": "10.1186/s40712-014-0022-7",
@@ -1979,7 +1979,7 @@
     {
       "id": "85135267892",
       "entityId": "https://doi.org/10.1038/s41598-022-16079-5",
-      "url": "/khalid-saqr/research/papers/85135267892/",
+      "url": "/research/papers/85135267892/",
       "title": "On non-Kolmogorov turbulence in blood flow and its possible role in mechanobiological stimulation",
       "year": 2022,
       "doi": "10.1038/s41598-022-16079-5",
@@ -2005,7 +2005,7 @@
     {
       "id": "85038637481",
       "entityId": "https://doi.org/10.2298/tsci150309126a",
-      "url": "/khalid-saqr/research/papers/85038637481/",
+      "url": "/research/papers/85038637481/",
       "title": "Numerical investigation of turbulent flow and heat transfer over partially open cavities effect of opening ratio",
       "year": 2017,
       "doi": "10.2298/tsci150309126a",
@@ -2037,7 +2037,7 @@
     {
       "id": "85084996952",
       "entityId": "https://doi.org/10.1177/0954411920917531",
-      "url": "/khalid-saqr/research/papers/85084996952/",
+      "url": "/research/papers/85084996952/",
       "title": "Computational fluid dynamics simulations of cerebral aneurysm using Newtonian, power-law and quasi-mechanistic blood viscosity models",
       "year": 2020,
       "doi": "10.1177/0954411920917531",
@@ -2066,7 +2066,7 @@
     {
       "id": "85050944141",
       "entityId": "https://doi.org/10.1016/j.actaastro.2018.07.054",
-      "url": "/khalid-saqr/research/papers/85050944141/",
+      "url": "/research/papers/85050944141/",
       "title": "Evaluation criteria for a flameless combustor based on recirculation and mixing - A CFD approach",
       "year": 2018,
       "doi": "10.1016/j.actaastro.2018.07.054",
@@ -2098,7 +2098,7 @@
     {
       "id": "77953456318",
       "entityId": "https://doi.org/10.1115/1.859544.paper79",
-      "url": "/khalid-saqr/research/papers/77953456318/",
+      "url": "/research/papers/77953456318/",
       "title": "Numerical simulation of turbulent dispersion and atomization within sprays",
       "year": 2010,
       "doi": "10.1115/1.859544.paper79",
@@ -2130,7 +2130,7 @@
     {
       "id": "85041135728",
       "entityId": "https://doi.org/10.1002/er.4000",
-      "url": "/khalid-saqr/research/papers/85041135728/",
+      "url": "/research/papers/85041135728/",
       "title": "Improving indoor thermal comfort by using phase change materials: A review",
       "year": 2018,
       "doi": "10.1002/er.4000",
@@ -2157,7 +2157,7 @@
     {
       "id": "85077840479",
       "entityId": "https://doi.org/10.1002/jcp.29436",
-      "url": "/khalid-saqr/research/papers/85077840479/",
+      "url": "/research/papers/85077840479/",
       "title": "Epigenetic response of endothelial cells to different wall shear stress magnitudes: A report of new mechano-miRNAs",
       "year": 2020,
       "doi": "10.1002/jcp.29436",
@@ -2189,7 +2189,7 @@
     {
       "id": "79551687597",
       "entityId": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001",
-      "url": "/khalid-saqr/research/papers/79551687597/",
+      "url": "/research/papers/79551687597/",
       "title": "Computational and experimental investigations of turbulent asymmetric vortex flames",
       "year": 2011,
       "doi": "10.1016/j.icheatmasstransfer.2010.12.001",
@@ -2222,7 +2222,7 @@
     {
       "id": "85083051249",
       "entityId": "https://doi.org/10.1038/s41598-020-62862-7",
-      "url": "/khalid-saqr/research/papers/85083051249/",
+      "url": "/research/papers/85083051249/",
       "title": "Author Correction: The hemodynamic complexities underlying transient ischemic attacks in early-stage Moyamoya disease: an exploratory CFD study (Scientific Reports, (2020), 10, 1, (3700), 10.1038/s41598-020-60683-2)",
       "year": 2020,
       "doi": "10.1038/s41598-020-62862-7",
@@ -2244,8 +2244,8 @@
     },
     {
       "id": "78651456577",
-      "entityId": "https://khalid-saqr.github.io/khalid-saqr/research/papers/78651456577/#article",
-      "url": "/khalid-saqr/research/papers/78651456577/",
+      "entityId": "https://khalid-saqr.github.io/research/papers/78651456577/#article",
+      "url": "/research/papers/78651456577/",
       "title": "High-speed schlieren photography of confined gaseous explosions",
       "year": 2010,
       "doi": null,
@@ -2270,8 +2270,8 @@
     },
     {
       "id": "80052182008",
-      "entityId": "https://khalid-saqr.github.io/khalid-saqr/research/papers/80052182008/#article",
-      "url": "/khalid-saqr/research/papers/80052182008/",
+      "entityId": "https://khalid-saqr.github.io/research/papers/80052182008/#article",
+      "url": "/research/papers/80052182008/",
       "title": "Large Eddy Simulation: The demand for a universal measure of resolution",
       "year": 2010,
       "doi": null,
@@ -2290,7 +2290,7 @@
     {
       "id": "105045948722",
       "entityId": "https://doi.org/10.1088/1873-7005/ae7abc",
-      "url": "/khalid-saqr/research/papers/105045948722/",
+      "url": "/research/papers/105045948722/",
       "title": "The organizing principle for nonlinear pulsatile flow: Ginzburg–Landau universality and the structure of steady streaming in compliant tubes",
       "year": 2026,
       "doi": "10.1088/1873-7005/ae7abc",
@@ -2321,7 +2321,7 @@
     {
       "id": "85060343666",
       "entityId": "https://doi.org/10.1016/j.compbiomed.2019.01.012",
-      "url": "/khalid-saqr/research/papers/85060343666/",
+      "url": "/research/papers/85060343666/",
       "title": "Wall shear stress in the Navier-Stokes equation: A commentary",
       "year": 2019,
       "doi": "10.1016/j.compbiomed.2019.01.012",
@@ -2341,7 +2341,7 @@
     {
       "id": "85035111796",
       "entityId": "https://doi.org/10.11113/jt.v79.11877",
-      "url": "/khalid-saqr/research/papers/85035111796/",
+      "url": "/research/papers/85035111796/",
       "title": "Computational fluid dynamics study of dusty air flow over NACA 63415 airfoil for wind turbine applications",
       "year": 2017,
       "doi": "10.11113/jt.v79.11877",
@@ -2378,7 +2378,7 @@
     {
       "id": "84905693180",
       "entityId": "https://doi.org/10.1016/j.egypro.2014.06.099",
-      "url": "/khalid-saqr/research/papers/84905693180/",
+      "url": "/research/papers/84905693180/",
       "title": "Entropy generation due to viscous dissipation around a wells turbine blade: A preliminary numerical study",
       "year": 2014,
       "doi": "10.1016/j.egypro.2014.06.099",
@@ -2410,7 +2410,7 @@
     {
       "id": "77953543707",
       "entityId": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.008",
-      "url": "/khalid-saqr/research/papers/77953543707/",
+      "url": "/research/papers/77953543707/",
       "title": "Effect of free stream turbulence on NOx and soot formation in turbulent diffusion CH4-air flames",
       "year": 2010,
       "doi": "10.1016/j.icheatmasstransfer.2010.02.008",
@@ -2441,7 +2441,7 @@
     {
       "id": "105035588677",
       "entityId": "https://doi.org/10.1063/5.0319995",
-      "url": "/khalid-saqr/research/papers/105035588677/",
+      "url": "/research/papers/105035588677/",
       "title": "Resonant spectral cascade in Womersley flow triggered by arterial geometry",
       "year": 2026,
       "doi": "10.1063/5.0319995",
@@ -2463,7 +2463,7 @@
     {
       "id": "79551687152",
       "entityId": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.012",
-      "url": "/khalid-saqr/research/papers/79551687152/",
+      "url": "/research/papers/79551687152/",
       "title": "Implementation of the eddy dissipation model of turbulent non-premixed combustion in OpenFOAM",
       "year": 2011,
       "doi": "10.1016/j.icheatmasstransfer.2010.12.012",
@@ -2497,7 +2497,7 @@
     {
       "id": "77953442048",
       "entityId": "https://doi.org/10.1115/1.859544.paper78",
-      "url": "/khalid-saqr/research/papers/77953442048/",
+      "url": "/research/papers/77953442048/",
       "title": "Augmentation of turbulence and mixing in gas turbine combustors by introducing unsteady effects",
       "year": 2010,
       "doi": "10.1115/1.859544.paper78",
@@ -2529,7 +2529,7 @@
     {
       "id": "84874417842",
       "entityId": "https://doi.org/10.1063/1.4704344",
-      "url": "/khalid-saqr/research/papers/84874417842/",
+      "url": "/research/papers/84874417842/",
       "title": "Direct thrust force measurement of pulse detonation engine",
       "year": 2012,
       "doi": "10.1063/1.4704344",
@@ -2556,8 +2556,8 @@
     },
     {
       "id": "79958759506",
-      "entityId": "https://khalid-saqr.github.io/khalid-saqr/research/papers/79958759506/#article",
-      "url": "/khalid-saqr/research/papers/79958759506/",
+      "entityId": "https://khalid-saqr.github.io/research/papers/79958759506/#article",
+      "url": "/research/papers/79958759506/",
       "title": "Performance of RANS turbulence models in predicting strained flows in a curved duct",
       "year": 2010,
       "doi": null,
@@ -2646,14 +2646,14 @@
     },
     {
       "source": "https://doi.org/10.1016/j.applthermaleng.2014.05.059",
-      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/84879295444/#article",
+      "target": "https://khalid-saqr.github.io/research/papers/84879295444/#article",
       "relation": "citationTitleYearMatch",
       "sourcePublicationId": "84902357362",
       "targetPublicationId": "84879295444"
     },
     {
       "source": "https://doi.org/10.1016/j.applthermaleng.2014.05.059",
-      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/77956062230/#article",
+      "target": "https://khalid-saqr.github.io/research/papers/77956062230/#article",
       "relation": "citationTitleYearMatch",
       "sourcePublicationId": "84902357362",
       "targetPublicationId": "77956062230"
@@ -2673,8 +2673,8 @@
       "targetPublicationId": "79551687597"
     },
     {
-      "source": "https://khalid-saqr.github.io/khalid-saqr/research/papers/79958737074/#article",
-      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/70349868321/#article",
+      "source": "https://khalid-saqr.github.io/research/papers/79958737074/#article",
+      "target": "https://khalid-saqr.github.io/research/papers/70349868321/#article",
       "relation": "citationTitleYearMatch",
       "sourcePublicationId": "79958737074",
       "targetPublicationId": "70349868321"
@@ -2702,7 +2702,7 @@
     },
     {
       "source": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.020",
-      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/79958750544/#article",
+      "target": "https://khalid-saqr.github.io/research/papers/79958750544/#article",
       "relation": "citationTitleYearMatch",
       "sourcePublicationId": "84861578642",
       "targetPublicationId": "79958750544"
@@ -2800,7 +2800,7 @@
     },
     {
       "source": "https://doi.org/10.1063/5.0076271",
-      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/70349868321/#article",
+      "target": "https://khalid-saqr.github.io/research/papers/70349868321/#article",
       "relation": "citationTitleYearMatch",
       "sourcePublicationId": "85123776815",
       "targetPublicationId": "70349868321"
@@ -2835,7 +2835,7 @@
     },
     {
       "source": "https://doi.org/10.1063/5.0076271",
-      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/80052182008/#article",
+      "target": "https://khalid-saqr.github.io/research/papers/80052182008/#article",
       "relation": "citationTitleYearMatch",
       "sourcePublicationId": "85123776815",
       "targetPublicationId": "80052182008"
@@ -2863,7 +2863,7 @@
     },
     {
       "source": "https://doi.org/10.1016/j.apm.2011.11.082",
-      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/79958759506/#article",
+      "target": "https://khalid-saqr.github.io/research/papers/79958759506/#article",
       "relation": "citationTitleYearMatch",
       "sourcePublicationId": "84861882061",
       "targetPublicationId": "79958759506"
@@ -2898,7 +2898,7 @@
     },
     {
       "source": "https://doi.org/10.1002/er.3583",
-      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/84930750675/#article",
+      "target": "https://khalid-saqr.github.io/research/papers/84930750675/#article",
       "relation": "citationTitleYearMatch",
       "sourcePublicationId": "84978901288",
       "targetPublicationId": "84930750675"
@@ -2926,7 +2926,7 @@
     },
     {
       "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.06.021",
-      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/77956062230/#article",
+      "target": "https://khalid-saqr.github.io/research/papers/77956062230/#article",
       "relation": "citationTitleYearMatch",
       "sourcePublicationId": "77956055710",
       "targetPublicationId": "77956062230"
@@ -2981,35 +2981,35 @@
       "targetPublicationId": "85060343666"
     },
     {
-      "source": "https://khalid-saqr.github.io/khalid-saqr/research/papers/84879295444/#article",
+      "source": "https://khalid-saqr.github.io/research/papers/84879295444/#article",
       "target": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.020",
       "relation": "citationTitleYearMatch",
       "sourcePublicationId": "84879295444",
       "targetPublicationId": "84861578642"
     },
     {
-      "source": "https://khalid-saqr.github.io/khalid-saqr/research/papers/84879295444/#article",
+      "source": "https://khalid-saqr.github.io/research/papers/84879295444/#article",
       "target": "https://doi.org/10.1016/j.apm.2011.11.082",
       "relation": "citationTitleYearMatch",
       "sourcePublicationId": "84879295444",
       "targetPublicationId": "84861882061"
     },
     {
-      "source": "https://khalid-saqr.github.io/khalid-saqr/research/papers/84879295444/#article",
+      "source": "https://khalid-saqr.github.io/research/papers/84879295444/#article",
       "target": "https://doi.org/10.1016/j.icheatmasstransfer.2010.06.021",
       "relation": "citationTitleYearMatch",
       "sourcePublicationId": "84879295444",
       "targetPublicationId": "77956055710"
     },
     {
-      "source": "https://khalid-saqr.github.io/khalid-saqr/research/papers/84879295444/#article",
-      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/77956062230/#article",
+      "source": "https://khalid-saqr.github.io/research/papers/84879295444/#article",
+      "target": "https://khalid-saqr.github.io/research/papers/77956062230/#article",
       "relation": "citationTitleYearMatch",
       "sourcePublicationId": "84879295444",
       "targetPublicationId": "77956062230"
     },
     {
-      "source": "https://khalid-saqr.github.io/khalid-saqr/research/papers/84879295444/#article",
+      "source": "https://khalid-saqr.github.io/research/papers/84879295444/#article",
       "target": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001",
       "relation": "citationTitleYearMatch",
       "sourcePublicationId": "84879295444",
@@ -3073,7 +3073,7 @@
     },
     {
       "source": "https://doi.org/10.1016/j.oceaneng.2017.03.010",
-      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/80052182008/#article",
+      "target": "https://khalid-saqr.github.io/research/papers/80052182008/#article",
       "relation": "citationTitleYearMatch",
       "sourcePublicationId": "85015370407",
       "targetPublicationId": "80052182008"
@@ -3086,8 +3086,8 @@
       "targetPublicationId": "84905693180"
     },
     {
-      "source": "https://khalid-saqr.github.io/khalid-saqr/research/papers/79958710577/#article",
-      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/79952602810/#article",
+      "source": "https://khalid-saqr.github.io/research/papers/79958710577/#article",
+      "target": "https://khalid-saqr.github.io/research/papers/79952602810/#article",
       "relation": "citationTitleYearMatch",
       "sourcePublicationId": "79958710577",
       "targetPublicationId": "79952602810"
@@ -3149,7 +3149,7 @@
       "targetPublicationId": "85091426040"
     },
     {
-      "source": "https://khalid-saqr.github.io/khalid-saqr/research/papers/85084170689/#article",
+      "source": "https://khalid-saqr.github.io/research/papers/85084170689/#article",
       "target": "https://doi.org/10.1007/s11517-018-1926-9",
       "relation": "citationTitleYearMatch",
       "sourcePublicationId": "85084170689",
@@ -3157,7 +3157,7 @@
     },
     {
       "source": "https://doi.org/10.1016/j.ijhydene.2010.11.001",
-      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/77956062230/#article",
+      "target": "https://khalid-saqr.github.io/research/papers/77956062230/#article",
       "relation": "citationTitleYearMatch",
       "sourcePublicationId": "79551650496",
       "targetPublicationId": "77956062230"
@@ -3185,7 +3185,7 @@
     },
     {
       "source": "https://doi.org/10.37934/arfmts.69.1.148162",
-      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/85084170689/#article",
+      "target": "https://khalid-saqr.github.io/research/papers/85084170689/#article",
       "relation": "citationTitleYearMatch",
       "sourcePublicationId": "85087088876",
       "targetPublicationId": "85084170689"
@@ -3234,7 +3234,7 @@
     },
     {
       "source": "https://doi.org/10.4028/www.scientific.net/amm.388.280",
-      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/77956062230/#article",
+      "target": "https://khalid-saqr.github.io/research/papers/77956062230/#article",
       "relation": "citationTitleYearMatch",
       "sourcePublicationId": "84884799215",
       "targetPublicationId": "77956062230"
@@ -3255,7 +3255,7 @@
     },
     {
       "source": "https://doi.org/10.1016/j.icheatmasstransfer.2011.05.017",
-      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/80052182008/#article",
+      "target": "https://khalid-saqr.github.io/research/papers/80052182008/#article",
       "relation": "citationTitleYearMatch",
       "sourcePublicationId": "80052161958",
       "targetPublicationId": "80052182008"
@@ -3276,7 +3276,7 @@
     },
     {
       "source": "https://doi.org/10.1038/s41598-020-60683-2",
-      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/70349868321/#article",
+      "target": "https://khalid-saqr.github.io/research/papers/70349868321/#article",
       "relation": "citationTitleYearMatch",
       "sourcePublicationId": "85080839553",
       "targetPublicationId": "70349868321"
@@ -3297,13 +3297,13 @@
     },
     {
       "source": "https://doi.org/10.1038/s41598-020-60683-2",
-      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/80052182008/#article",
+      "target": "https://khalid-saqr.github.io/research/papers/80052182008/#article",
       "relation": "citationTitleYearMatch",
       "sourcePublicationId": "85080839553",
       "targetPublicationId": "80052182008"
     },
     {
-      "source": "https://khalid-saqr.github.io/khalid-saqr/research/papers/84930750675/#article",
+      "source": "https://khalid-saqr.github.io/research/papers/84930750675/#article",
       "target": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.008",
       "relation": "citationTitleYearMatch",
       "sourcePublicationId": "84930750675",
@@ -3395,7 +3395,7 @@
     },
     {
       "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001",
-      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/77956062230/#article",
+      "target": "https://khalid-saqr.github.io/research/papers/77956062230/#article",
       "relation": "citationTitleYearMatch",
       "sourcePublicationId": "79551687597",
       "targetPublicationId": "77956062230"
@@ -3500,7 +3500,7 @@
     },
     {
       "source": "https://doi.org/10.1063/1.4704344",
-      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/79958710577/#article",
+      "target": "https://khalid-saqr.github.io/research/papers/79958710577/#article",
       "relation": "citationTitleYearMatch",
       "sourcePublicationId": "84874417842",
       "targetPublicationId": "79958710577"
@@ -3555,7 +3555,7 @@
     },
     {
       "source": "https://doi.org/10.1016/j.icheatmasstransfer.2009.06.013",
-      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/77956062230/#article",
+      "target": "https://khalid-saqr.github.io/research/papers/77956062230/#article",
       "relation": "bibliographicCoupling",
       "sharedReferenceStrings": 2,
       "sourcePublicationId": "70249131753",
@@ -3571,7 +3571,7 @@
     },
     {
       "source": "https://doi.org/10.1016/j.icheatmasstransfer.2009.06.013",
-      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/79958759506/#article",
+      "target": "https://khalid-saqr.github.io/research/papers/79958759506/#article",
       "relation": "bibliographicCoupling",
       "sharedReferenceStrings": 2,
       "sourcePublicationId": "70249131753",
@@ -3603,7 +3603,7 @@
     },
     {
       "source": "https://doi.org/10.1115/1.859544.paper78",
-      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/77956062230/#article",
+      "target": "https://khalid-saqr.github.io/research/papers/77956062230/#article",
       "relation": "bibliographicCoupling",
       "sharedReferenceStrings": 2,
       "sourcePublicationId": "77953442048",
@@ -3619,7 +3619,7 @@
     },
     {
       "source": "https://doi.org/10.1115/1.859544.paper78",
-      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/79958759506/#article",
+      "target": "https://khalid-saqr.github.io/research/papers/79958759506/#article",
       "relation": "bibliographicCoupling",
       "sharedReferenceStrings": 2,
       "sourcePublicationId": "77953442048",
@@ -3643,7 +3643,7 @@
     },
     {
       "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.008",
-      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/77956062230/#article",
+      "target": "https://khalid-saqr.github.io/research/papers/77956062230/#article",
       "relation": "bibliographicCoupling",
       "sharedReferenceStrings": 2,
       "sourcePublicationId": "77953543707",
@@ -3667,7 +3667,7 @@
     },
     {
       "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.008",
-      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/79958759506/#article",
+      "target": "https://khalid-saqr.github.io/research/papers/79958759506/#article",
       "relation": "bibliographicCoupling",
       "sharedReferenceStrings": 2,
       "sourcePublicationId": "77953543707",
@@ -3675,7 +3675,7 @@
     },
     {
       "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.06.021",
-      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/77956062230/#article",
+      "target": "https://khalid-saqr.github.io/research/papers/77956062230/#article",
       "relation": "bibliographicCoupling",
       "sharedReferenceStrings": 14,
       "sourcePublicationId": "77956055710",
@@ -3691,7 +3691,7 @@
     },
     {
       "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.06.021",
-      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/79958737074/#article",
+      "target": "https://khalid-saqr.github.io/research/papers/79958737074/#article",
       "relation": "bibliographicCoupling",
       "sharedReferenceStrings": 3,
       "sourcePublicationId": "77956055710",
@@ -3699,7 +3699,7 @@
     },
     {
       "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.06.021",
-      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/79958759506/#article",
+      "target": "https://khalid-saqr.github.io/research/papers/79958759506/#article",
       "relation": "bibliographicCoupling",
       "sharedReferenceStrings": 2,
       "sourcePublicationId": "77956055710",
@@ -3738,7 +3738,7 @@
       "targetPublicationId": "84902357362"
     },
     {
-      "source": "https://khalid-saqr.github.io/khalid-saqr/research/papers/77956062230/#article",
+      "source": "https://khalid-saqr.github.io/research/papers/77956062230/#article",
       "target": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001",
       "relation": "bibliographicCoupling",
       "sharedReferenceStrings": 3,
@@ -3746,15 +3746,15 @@
       "targetPublicationId": "79551687597"
     },
     {
-      "source": "https://khalid-saqr.github.io/khalid-saqr/research/papers/77956062230/#article",
-      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/79958759506/#article",
+      "source": "https://khalid-saqr.github.io/research/papers/77956062230/#article",
+      "target": "https://khalid-saqr.github.io/research/papers/79958759506/#article",
       "relation": "bibliographicCoupling",
       "sharedReferenceStrings": 2,
       "sourcePublicationId": "77956062230",
       "targetPublicationId": "79958759506"
     },
     {
-      "source": "https://khalid-saqr.github.io/khalid-saqr/research/papers/77956062230/#article",
+      "source": "https://khalid-saqr.github.io/research/papers/77956062230/#article",
       "target": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.020",
       "relation": "bibliographicCoupling",
       "sharedReferenceStrings": 2,
@@ -3771,7 +3771,7 @@
     },
     {
       "source": "https://doi.org/10.1063/1.3464861",
-      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/78651456577/#article",
+      "target": "https://khalid-saqr.github.io/research/papers/78651456577/#article",
       "relation": "bibliographicCoupling",
       "sharedReferenceStrings": 6,
       "sourcePublicationId": "78549254896",
@@ -3795,7 +3795,7 @@
     },
     {
       "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001",
-      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/79958759506/#article",
+      "target": "https://khalid-saqr.github.io/research/papers/79958759506/#article",
       "relation": "bibliographicCoupling",
       "sharedReferenceStrings": 2,
       "sourcePublicationId": "79551687597",
@@ -3827,7 +3827,7 @@
     },
     {
       "source": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001",
-      "target": "https://khalid-saqr.github.io/khalid-saqr/research/papers/84879295444/#article",
+      "target": "https://khalid-saqr.github.io/research/papers/84879295444/#article",
       "relation": "bibliographicCoupling",
       "sharedReferenceStrings": 2,
       "sourcePublicationId": "79551687597",
@@ -3882,7 +3882,7 @@
       "targetPublicationId": "84902357362"
     },
     {
-      "source": "https://khalid-saqr.github.io/khalid-saqr/research/papers/84879295444/#article",
+      "source": "https://khalid-saqr.github.io/research/papers/84879295444/#article",
       "target": "https://doi.org/10.4028/www.scientific.net/amm.388.280",
       "relation": "bibliographicCoupling",
       "sharedReferenceStrings": 10,
@@ -4010,7 +4010,7 @@
       "targetPublicationId": "85135267892"
     },
     {
-      "source": "https://khalid-saqr.github.io/khalid-saqr/research/papers/85084170689/#article",
+      "source": "https://khalid-saqr.github.io/research/papers/85084170689/#article",
       "target": "https://doi.org/10.37934/arfmts.69.1.148162",
       "relation": "bibliographicCoupling",
       "sharedReferenceStrings": 18,
@@ -4018,7 +4018,7 @@
       "targetPublicationId": "85087088876"
     },
     {
-      "source": "https://khalid-saqr.github.io/khalid-saqr/research/papers/85084170689/#article",
+      "source": "https://khalid-saqr.github.io/research/papers/85084170689/#article",
       "target": "https://doi.org/10.1371/journal.pone.0245775",
       "relation": "bibliographicCoupling",
       "sharedReferenceStrings": 5,
@@ -4078,7 +4078,7 @@
       "verificationSource": "https://www.sciencedirect.com/science/article/pii/0045782574900292"
     },
     {
-      "source": "https://khalid-saqr.github.io/khalid-saqr/research/papers/77956062230/#article",
+      "source": "https://khalid-saqr.github.io/research/papers/77956062230/#article",
       "target": "https://doi.org/10.1016/0045-7825(74)90029-2",
       "relation": "referencesResolvedDOI",
       "sourcePublicationId": "77956062230",
@@ -4092,7 +4092,7 @@
       "verificationSource": "https://www.sciencedirect.com/science/article/pii/0045782574900292"
     },
     {
-      "source": "https://khalid-saqr.github.io/khalid-saqr/research/papers/79958759506/#article",
+      "source": "https://khalid-saqr.github.io/research/papers/79958759506/#article",
       "target": "https://doi.org/10.1016/0045-7825(74)90029-2",
       "relation": "referencesResolvedDOI",
       "sourcePublicationId": "79958759506",

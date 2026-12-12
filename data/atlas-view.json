@@ -148,242 +148,242 @@
   ],
   "domains": [
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-engineering-simulation",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-engineering-simulation",
       "en": "Engineering simulation",
       "ar": "المحاكاة الهندسية"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-medicine",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-medicine",
       "en": "Medicine",
       "ar": "الطب"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-ai",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-ai",
       "en": "AI",
       "ar": "الذكاء الاصطناعي"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-human-reasoning",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-human-reasoning",
       "en": "Human reasoning",
       "ar": "التفكير البشري"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-research-intelligence",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-research-intelligence",
       "en": "Research intelligence",
       "ar": "ذكاء البحث العلمي"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-engineering",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-engineering",
       "en": "Engineering",
       "ar": "الهندسة"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-fluid-mechanics",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-fluid-mechanics",
       "en": "Fluid mechanics",
       "ar": "ميكانيكا الموائع"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-financial-markets",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-financial-markets",
       "en": "Financial markets",
       "ar": "الأسواق المالية"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-fluid-physics",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-fluid-physics",
       "en": "Fluid physics",
       "ar": "فيزياء الموائع"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-cardiovascular-medicine",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-cardiovascular-medicine",
       "en": "Cardiovascular medicine",
       "ar": "طب القلب والأوعية"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-network-analysis",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-network-analysis",
       "en": "Network analysis",
       "ar": "تحليل الشبكات"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-scholarly-publishing",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-scholarly-publishing",
       "en": "Scholarly publishing",
       "ar": "النشر العلمي"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-due-diligence",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-due-diligence",
       "en": "Due diligence",
       "ar": "العناية الواجبة"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-philosophy-of-science",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-philosophy-of-science",
       "en": "Philosophy of science",
       "ar": "فلسفة العلم"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-biomedical-modelling",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-biomedical-modelling",
       "en": "Biomedical modelling",
       "ar": "النمذجة الطبية الحيوية"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-gene-expression",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-gene-expression",
       "en": "Gene expression",
       "ar": "التعبير الجيني"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-bone-biomechanics",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-bone-biomechanics",
       "en": "Bone biomechanics",
       "ar": "ميكانيكا العظام"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-research-and-innovation",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-research-and-innovation",
       "en": "Research and innovation",
       "ar": "البحث والابتكار"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-economics",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-economics",
       "en": "Economics",
       "ar": "الاقتصاد"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-intellectual-property",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-intellectual-property",
       "en": "Intellectual property",
       "ar": "الملكية الفكرية"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-signal-processing",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-signal-processing",
       "en": "Signal processing",
       "ar": "معالجة الإشارات"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-biomedical-physics",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-biomedical-physics",
       "en": "Biomedical physics",
       "ar": "الفيزياء الطبية الحيوية"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-experimental-science",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-experimental-science",
       "en": "Experimental science",
       "ar": "العلم التجريبي"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-thermodynamics",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-thermodynamics",
       "en": "Thermodynamics",
       "ar": "الديناميكا الحرارية"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-power-systems",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-power-systems",
       "en": "Power systems",
       "ar": "أنظمة الطاقة"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-wind-engineering",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-wind-engineering",
       "en": "Wind engineering",
       "ar": "هندسة الرياح"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-machine-learning",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-machine-learning",
       "en": "Machine learning",
       "ar": "التعلم الآلي"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-wave-power",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-wave-power",
       "en": "Wave power",
       "ar": "طاقة الأمواج"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-cardiovascular-flow",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-cardiovascular-flow",
       "en": "Cardiovascular flow",
       "ar": "تدفق الدم"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-oceanography",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-oceanography",
       "en": "Oceanography",
       "ar": "علم المحيطات"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-atmospheric-physics",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-atmospheric-physics",
       "en": "Atmospheric physics",
       "ar": "فيزياء الغلاف الجوي"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-arterial-flow",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-arterial-flow",
       "en": "Arterial flow",
       "ar": "تدفق الشرايين"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-applied-mathematics",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-applied-mathematics",
       "en": "Applied mathematics",
       "ar": "الرياضيات التطبيقية"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-vascular-mechanics",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-vascular-mechanics",
       "en": "Vascular mechanics",
       "ar": "ميكانيكا الأوعية"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-urban-air-quality",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-urban-air-quality",
       "en": "Urban air quality",
       "ar": "جودة الهواء الحضري"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-combustion",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-combustion",
       "en": "Combustion",
       "ar": "الاحتراق"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-flow-conditioning",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-flow-conditioning",
       "en": "Flow conditioning",
       "ar": "التحكم في التدفق"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-materials",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-materials",
       "en": "Materials",
       "ar": "المواد"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-transport",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-transport",
       "en": "Transport",
       "ar": "النقل"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-buildings",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-buildings",
       "en": "Buildings",
       "ar": "المباني"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-multiphase-flows",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-multiphase-flows",
       "en": "Multiphase flows",
       "ar": "الموائع متعددة الأطوار"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-asset-reliability",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-asset-reliability",
       "en": "Asset reliability",
       "ar": "موثوقية الأصول"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-renewable-energy",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-renewable-energy",
       "en": "Renewable energy",
       "ar": "الطاقة المتجددة"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-scientific-computing",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-scientific-computing",
       "en": "Scientific computing",
       "ar": "الحوسبة العلمية"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-ai-evaluation",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-ai-evaluation",
       "en": "AI evaluation",
       "ar": "تقييم الذكاء الاصطناعي"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-computational-linguistics",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-computational-linguistics",
       "en": "Computational linguistics",
       "ar": "اللسانيات الحسابية"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-law",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-law",
       "en": "Law",
       "ar": "القانون"
     },
     {
-      "id": "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-scientific-classification",
+      "id": "https://khalid-saqr.github.io/graph/connections.json#domain-scientific-classification",
       "en": "Scientific classification",
       "ar": "التصنيف العلمي"
     }
@@ -395,12 +395,12 @@
       "ar": "لماذا قد تكون المحاكاة الدقيقة خاطئة؟",
       "description": "Model validity depends on assumptions and independent tests, not precision.",
       "arDescription": "تعتمد صلاحية النموذج على افتراضاته واختبارات مستقلة، لا على الدقة العددية وحدها.",
-      "page": "/khalid-saqr/connections/model-validity/",
-      "arPage": "/khalid-saqr/ar/connections/model-validity/",
+      "page": "/connections/model-validity/",
+      "arPage": "/ar/connections/model-validity/",
       "domains": [
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-engineering-simulation",
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-medicine",
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-ai"
+        "https://khalid-saqr.github.io/graph/connections.json#domain-engineering-simulation",
+        "https://khalid-saqr.github.io/graph/connections.json#domain-medicine",
+        "https://khalid-saqr.github.io/graph/connections.json#domain-ai"
       ],
       "topics": [
         "computational-modelling",
@@ -444,12 +444,12 @@
       "ar": "كيف نفكر مع الذكاء الاصطناعي؟",
       "description": "Separate generation from independent verification and human judgement.",
       "arDescription": "افصل بين توليد الإجابات والتحقق المستقل والحكم البشري.",
-      "page": "/khalid-saqr/knowledge/ai-and-critical-thinking/",
-      "arPage": "/khalid-saqr/ar/knowledge/ai-and-critical-thinking/",
+      "page": "/knowledge/ai-and-critical-thinking/",
+      "arPage": "/ar/knowledge/ai-and-critical-thinking/",
       "domains": [
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-human-reasoning",
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-research-intelligence",
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-engineering"
+        "https://khalid-saqr.github.io/graph/connections.json#domain-human-reasoning",
+        "https://khalid-saqr.github.io/graph/connections.json#domain-research-intelligence",
+        "https://khalid-saqr.github.io/graph/connections.json#domain-engineering"
       ],
       "topics": [
         "verification-and-validation",
@@ -487,11 +487,11 @@
       "ar": "لماذا تختفي سيولة السوق؟",
       "description": "Feedback, finite capacity and instability are a useful cross-domain lens.",
       "arDescription": "توضح التغذية الراجعة ومحدودية السعة وعدم الاستقرار أوجه التشابه بين أنظمة مختلفة.",
-      "page": "/khalid-saqr/connections/liquidity-and-fluid-flow/",
-      "arPage": "/khalid-saqr/ar/connections/liquidity-and-fluid-flow/",
+      "page": "/connections/liquidity-and-fluid-flow/",
+      "arPage": "/ar/connections/liquidity-and-fluid-flow/",
       "domains": [
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-fluid-mechanics",
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-financial-markets"
+        "https://khalid-saqr.github.io/graph/connections.json#domain-fluid-mechanics",
+        "https://khalid-saqr.github.io/graph/connections.json#domain-financial-markets"
       ],
       "topics": [
         "nonlinear-dynamics-and-instability",
@@ -531,11 +531,11 @@
       "ar": "هل تدفق الدم صفحي أم مضطرب؟",
       "description": "Pulsation, rheology and geometry motivate tests beyond steady-flow criteria.",
       "arDescription": "تؤثر النبضات وخواص الدم وهندسة الأوعية في صلاحية معايير التدفق المستقر.",
-      "page": "/khalid-saqr/knowledge/blood-flow-turbulence/",
-      "arPage": "/khalid-saqr/ar/knowledge/blood-flow-turbulence/",
+      "page": "/knowledge/blood-flow-turbulence/",
+      "arPage": "/ar/knowledge/blood-flow-turbulence/",
       "domains": [
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-fluid-physics",
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-cardiovascular-medicine"
+        "https://khalid-saqr.github.io/graph/connections.json#domain-fluid-physics",
+        "https://khalid-saqr.github.io/graph/connections.json#domain-cardiovascular-medicine"
       ],
       "topics": [
         "fluid-mechanics",
@@ -575,12 +575,12 @@
       "ar": "ماذا تكشف شبكات الاستشهادات؟",
       "description": "Network anomalies are screening signals; combine review and provenance.",
       "arDescription": "تدعو الأنماط غير المعتادة إلى فحص الأبحاث والأدلة.",
-      "page": "/khalid-saqr/knowledge/citation-networks/",
-      "arPage": "/khalid-saqr/ar/knowledge/citation-networks/",
+      "page": "/knowledge/citation-networks/",
+      "arPage": "/ar/knowledge/citation-networks/",
       "domains": [
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-network-analysis",
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-scholarly-publishing",
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-due-diligence"
+        "https://khalid-saqr.github.io/graph/connections.json#domain-network-analysis",
+        "https://khalid-saqr.github.io/graph/connections.json#domain-scholarly-publishing",
+        "https://khalid-saqr.github.io/graph/connections.json#domain-due-diligence"
       ],
       "topics": [
         "verification-and-validation",
@@ -616,12 +616,12 @@
       "ar": "كيف تتغير النماذج العلمية؟",
       "description": "Use the modelling dispute as a case of anomaly assessment, with K-Ontology as a separate research programme.",
       "arDescription": "يمكن دراسة الخلاف حول النماذج باعتباره مثالاً على فحص الظواهر المخالفة.",
-      "page": "/khalid-saqr/connections/scientific-paradigm-shifts/",
-      "arPage": "/khalid-saqr/ar/connections/scientific-paradigm-shifts/",
+      "page": "/connections/scientific-paradigm-shifts/",
+      "arPage": "/ar/connections/scientific-paradigm-shifts/",
       "domains": [
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-philosophy-of-science",
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-biomedical-modelling",
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-ai"
+        "https://khalid-saqr.github.io/graph/connections.json#domain-philosophy-of-science",
+        "https://khalid-saqr.github.io/graph/connections.json#domain-biomedical-modelling",
+        "https://khalid-saqr.github.io/graph/connections.json#domain-ai"
       ],
       "topics": [
         "model-assumptions-and-closure",
@@ -669,12 +669,12 @@
       "ar": "كيف تؤثر القوى في الخلايا الحية؟",
       "description": "Compare shear-responsive cells and coupled fluid-solid systems.",
       "arDescription": "تتيح المقارنة دراسة استجابة الخلايا لقوى القص واقتران الموائع بالأجسام الصلبة.",
-      "page": "/khalid-saqr/connections/mechanobiology/",
-      "arPage": "/khalid-saqr/ar/connections/mechanobiology/",
+      "page": "/connections/mechanobiology/",
+      "arPage": "/ar/connections/mechanobiology/",
       "domains": [
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-fluid-mechanics",
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-gene-expression",
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-bone-biomechanics"
+        "https://khalid-saqr.github.io/graph/connections.json#domain-fluid-mechanics",
+        "https://khalid-saqr.github.io/graph/connections.json#domain-gene-expression",
+        "https://khalid-saqr.github.io/graph/connections.json#domain-bone-biomechanics"
       ],
       "topics": [
         "fluid-mechanics",
@@ -712,12 +712,12 @@
       "ar": "كيف تتحول الأفكار إلى قيمة اقتصادية؟",
       "description": "Connect research evaluation, intellectual property and knowledge capital.",
       "arDescription": "يرتبط تقييم البحث بالملكية الفكرية ورأس المال المعرفي.",
-      "page": "/khalid-saqr/connections/knowledge-capital-ip/",
-      "arPage": "/khalid-saqr/ar/connections/knowledge-capital-ip/",
+      "page": "/connections/knowledge-capital-ip/",
+      "arPage": "/ar/connections/knowledge-capital-ip/",
       "domains": [
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-research-and-innovation",
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-economics",
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-intellectual-property"
+        "https://khalid-saqr.github.io/graph/connections.json#domain-research-and-innovation",
+        "https://khalid-saqr.github.io/graph/connections.json#domain-economics",
+        "https://khalid-saqr.github.io/graph/connections.json#domain-intellectual-property"
       ],
       "topics": [
         "research-intelligence",
@@ -757,12 +757,12 @@
       "ar": "ما الذي قد تخفيه القياسات؟",
       "description": "Harmonic observability and pulse aliasing motivate checking what information measurements preserve.",
       "arDescription": "تحدد طريقة الرصد ما نراه من التغيرات في الإشارة.",
-      "page": "/khalid-saqr/knowledge/womersley-flow/",
+      "page": "/knowledge/womersley-flow/",
       "arPage": null,
       "domains": [
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-signal-processing",
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-biomedical-physics",
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-experimental-science"
+        "https://khalid-saqr.github.io/graph/connections.json#domain-signal-processing",
+        "https://khalid-saqr.github.io/graph/connections.json#domain-biomedical-physics",
+        "https://khalid-saqr.github.io/graph/connections.json#domain-experimental-science"
       ],
       "topics": [
         "oscillatory-and-pulsatile-transport",
@@ -799,11 +799,11 @@
       "ar": "لماذا لا يكفي حفظ الطاقة؟",
       "description": "Exergy identifies useful-work losses in different technologies.",
       "arDescription": "يحدد الإكسرجي خسائر القدرة على إنتاج شغل مفيد.",
-      "page": "/khalid-saqr/connections/exergy-energy-efficiency/",
+      "page": "/connections/exergy-energy-efficiency/",
       "arPage": null,
       "domains": [
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-thermodynamics",
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-power-systems"
+        "https://khalid-saqr.github.io/graph/connections.json#domain-thermodynamics",
+        "https://khalid-saqr.github.io/graph/connections.json#domain-power-systems"
       ],
       "topics": [
         "energy-conversion",
@@ -833,11 +833,11 @@
       "ar": "لماذا يحتاج الذكاء الاصطناعي إلى الفيزياء للتنبؤ بطاقة الرياح؟",
       "description": "CFD–BEM–neural-network coupling models dusty wind conditions.",
       "arDescription": "نماذج فيزيائية وحسابية للتنبؤ بأداء الرياح المحملة بالغبار.",
-      "page": "/khalid-saqr/connections/wind-energy-ai/",
+      "page": "/connections/wind-energy-ai/",
       "arPage": null,
       "domains": [
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-wind-engineering",
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-machine-learning"
+        "https://khalid-saqr.github.io/graph/connections.json#domain-wind-engineering",
+        "https://khalid-saqr.github.io/graph/connections.json#domain-machine-learning"
       ],
       "topics": [
         "computational-modelling",
@@ -870,11 +870,11 @@
       "ar": "ما الذي يجمع أمواج المحيط بنبض الشرايين؟",
       "description": "Unsteady forcing changes transport and losses across both systems.",
       "arDescription": "تؤثر القوى غير المستقرة في النقل والفقد في كلا النظامين.",
-      "page": "/khalid-saqr/connections/oscillatory-flow/",
+      "page": "/connections/oscillatory-flow/",
       "arPage": null,
       "domains": [
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-wave-power",
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-cardiovascular-flow"
+        "https://khalid-saqr.github.io/graph/connections.json#domain-wave-power",
+        "https://khalid-saqr.github.io/graph/connections.json#domain-cardiovascular-flow"
       ],
       "topics": [
         "fluid-mechanics",
@@ -907,12 +907,12 @@
       "ar": "لماذا يتغير الاضطراب باختلاف المقاييس؟",
       "description": "Compare scale-dependent statistical modelling and energy transfer.",
       "arDescription": "كيف يتغير انتقال الطاقة والنمذجة الإحصائية عبر المقاييس؟",
-      "page": "/khalid-saqr/connections/turbulence-across-scales/",
+      "page": "/connections/turbulence-across-scales/",
       "arPage": null,
       "domains": [
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-oceanography",
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-atmospheric-physics",
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-arterial-flow"
+        "https://khalid-saqr.github.io/graph/connections.json#domain-oceanography",
+        "https://khalid-saqr.github.io/graph/connections.json#domain-atmospheric-physics",
+        "https://khalid-saqr.github.io/graph/connections.json#domain-arterial-flow"
       ],
       "topics": [
         "fluid-mechanics",
@@ -949,11 +949,11 @@
       "ar": "كيف تعيد اضطرابات صغيرة تشكيل التدفق؟",
       "description": "Weakly nonlinear compliant-flow models connect amplitude equations and symmetry breaking.",
       "arDescription": "نماذج لاخطية تربط تغير السعة بكسر التناظر.",
-      "page": "/khalid-saqr/knowledge/nonlinear-pulsatile-flow/",
+      "page": "/knowledge/nonlinear-pulsatile-flow/",
       "arPage": null,
       "domains": [
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-applied-mathematics",
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-vascular-mechanics"
+        "https://khalid-saqr.github.io/graph/connections.json#domain-applied-mathematics",
+        "https://khalid-saqr.github.io/graph/connections.json#domain-vascular-mechanics"
       ],
       "topics": [
         "nonlinear-dynamics-and-instability",
@@ -985,12 +985,12 @@
       "ar": "كيف تغير الهندسة حركة الموائع؟",
       "description": "Shape alters flow structures and transport; different geometries require different models.",
       "arDescription": "تتغير بنية التدفق والنقل مع تغير شكل الحدود.",
-      "page": "/khalid-saqr/knowledge/womersley-flow/",
+      "page": "/knowledge/womersley-flow/",
       "arPage": null,
       "domains": [
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-urban-air-quality",
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-wind-engineering",
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-vascular-mechanics"
+        "https://khalid-saqr.github.io/graph/connections.json#domain-urban-air-quality",
+        "https://khalid-saqr.github.io/graph/connections.json#domain-wind-engineering",
+        "https://khalid-saqr.github.io/graph/connections.json#domain-vascular-mechanics"
       ],
       "topics": [
         "geometry-and-boundary-effects",
@@ -1027,12 +1027,12 @@
       "ar": "كيف يعمل التحكم في التدفق؟",
       "description": "Flow conditioning and geometry are design levers for performance.",
       "arDescription": "تعديل بنية التدفق وهندسته لتحسين الأداء.",
-      "page": "/khalid-saqr/knowledge/wells-turbine-wave-energy/",
+      "page": "/knowledge/wells-turbine-wave-energy/",
       "arPage": null,
       "domains": [
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-combustion",
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-wave-power",
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-flow-conditioning"
+        "https://khalid-saqr.github.io/graph/connections.json#domain-combustion",
+        "https://khalid-saqr.github.io/graph/connections.json#domain-wave-power",
+        "https://khalid-saqr.github.io/graph/connections.json#domain-flow-conditioning"
       ],
       "topics": [
         "geometry-and-boundary-effects",
@@ -1065,12 +1065,12 @@
       "ar": "هل يمكن تحويل الحرارة المهدرة إلى مورد؟",
       "description": "Convert or store heat using thermoelectric or latent-heat mechanisms.",
       "arDescription": "تحويل الحرارة أو تخزينها باستخدام آليات حرارية مختلفة.",
-      "page": "/khalid-saqr/knowledge/thermoelectric-waste-heat-recovery/",
+      "page": "/knowledge/thermoelectric-waste-heat-recovery/",
       "arPage": null,
       "domains": [
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-materials",
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-transport",
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-buildings"
+        "https://khalid-saqr.github.io/graph/connections.json#domain-materials",
+        "https://khalid-saqr.github.io/graph/connections.json#domain-transport",
+        "https://khalid-saqr.github.io/graph/connections.json#domain-buildings"
       ],
       "topics": [
         "energy-conversion",
@@ -1100,12 +1100,12 @@
       "ar": "كيف تغير الجسيمات أداء الأنظمة الهندسية؟",
       "description": "Particle transport and surface degradation affect reliability across settings.",
       "arDescription": "تؤثر حركة الجسيمات وتآكل الأسطح في موثوقية الأنظمة.",
-      "page": "/khalid-saqr/connections/wind-energy-ai/",
+      "page": "/connections/wind-energy-ai/",
       "arPage": null,
       "domains": [
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-multiphase-flows",
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-asset-reliability",
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-renewable-energy"
+        "https://khalid-saqr.github.io/graph/connections.json#domain-multiphase-flows",
+        "https://khalid-saqr.github.io/graph/connections.json#domain-asset-reliability",
+        "https://khalid-saqr.github.io/graph/connections.json#domain-renewable-energy"
       ],
       "topics": [
         "wind-and-wave-engineering",
@@ -1140,11 +1140,11 @@
       "ar": "هل تعني المحاكاة الأسرع أدلة أفضل؟",
       "description": "Separate computational throughput from reference-case validation.",
       "arDescription": "القدرة الحاسوبية لا تغني عن مقارنة النتائج بأدلة مرجعية.",
-      "page": "/khalid-saqr/connections/model-validity/",
+      "page": "/connections/model-validity/",
       "arPage": null,
       "domains": [
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-scientific-computing",
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-ai-evaluation"
+        "https://khalid-saqr.github.io/graph/connections.json#domain-scientific-computing",
+        "https://khalid-saqr.github.io/graph/connections.json#domain-ai-evaluation"
       ],
       "topics": [
         "computational-modelling",
@@ -1181,12 +1181,12 @@
       "ar": "ماذا تكشف اللغة عن المؤسسات؟",
       "description": "Text classification supports interpretation of judicial and scientific discourse.",
       "arDescription": "يساعد تصنيف النصوص في فهم الخطاب القضائي والعلمي.",
-      "page": "/khalid-saqr/connections/computational-language-evidence/",
+      "page": "/connections/computational-language-evidence/",
       "arPage": null,
       "domains": [
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-computational-linguistics",
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-law",
-        "https://khalid-saqr.github.io/khalid-saqr/graph/connections.json#domain-scientific-classification"
+        "https://khalid-saqr.github.io/graph/connections.json#domain-computational-linguistics",
+        "https://khalid-saqr.github.io/graph/connections.json#domain-law",
+        "https://khalid-saqr.github.io/graph/connections.json#domain-scientific-classification"
       ],
       "topics": [
         "machine-learning-and-language-models",
@@ -1220,7 +1220,7 @@
       "topics": [
         "combustion-and-emissions"
       ],
-      "url": "/khalid-saqr/research/papers/84897727140/",
+      "url": "/research/papers/84897727140/",
       "doi": "10.1016/j.rser.2014.01.079"
     },
     {
@@ -1236,7 +1236,7 @@
         "heat-transfer-and-storage",
         "experimental-observation"
       ],
-      "url": "/khalid-saqr/research/papers/84902357362/",
+      "url": "/research/papers/84902357362/",
       "doi": "10.1016/j.applthermaleng.2014.05.059"
     },
     {
@@ -1250,7 +1250,7 @@
         "heat-transfer-and-storage",
         "experimental-observation"
       ],
-      "url": "/khalid-saqr/research/papers/79958737074/",
+      "url": "/research/papers/79958737074/",
       "doi": null
     },
     {
@@ -1264,7 +1264,7 @@
         "vorticity-and-turbulence",
         "experimental-observation"
       ],
-      "url": "/khalid-saqr/research/papers/85059959692/",
+      "url": "/research/papers/85059959692/",
       "doi": "10.1080/19942060.2009.11015291"
     },
     {
@@ -1282,7 +1282,7 @@
         "vorticity-and-turbulence",
         "experimental-observation"
       ],
-      "url": "/khalid-saqr/research/papers/85087103579/",
+      "url": "/research/papers/85087103579/",
       "doi": "10.1007/s00348-020-02998-4"
     },
     {
@@ -1294,7 +1294,7 @@
         "computational-modelling",
         "high-performance-computing"
       ],
-      "url": "/khalid-saqr/research/papers/85114035623/",
+      "url": "/research/papers/85114035623/",
       "doi": "10.1109/iccta40200.2016.9512940"
     },
     {
@@ -1307,7 +1307,7 @@
         "vorticity-and-turbulence",
         "combustion-and-emissions"
       ],
-      "url": "/khalid-saqr/research/papers/84861578642/",
+      "url": "/research/papers/84861578642/",
       "doi": "10.1016/j.icheatmasstransfer.2012.03.020"
     },
     {
@@ -1318,7 +1318,7 @@
         "energy-conversion",
         "heat-transfer-and-storage"
       ],
-      "url": "/khalid-saqr/research/papers/77649285874/",
+      "url": "/research/papers/77649285874/",
       "doi": "10.2298/tsci0903165s"
     },
     {
@@ -1335,7 +1335,7 @@
         "vorticity-and-turbulence",
         "scientific-change"
       ],
-      "url": "/khalid-saqr/research/papers/85068191487/",
+      "url": "/research/papers/85068191487/",
       "doi": "10.1177/0271678x19854640"
     },
     {
@@ -1352,7 +1352,7 @@
         "particle-transport-and-erosion",
         "machine-learning-and-language-models"
       ],
-      "url": "/khalid-saqr/research/papers/85094903598/",
+      "url": "/research/papers/85094903598/",
       "doi": "10.1063/5.0012272"
     },
     {
@@ -1367,7 +1367,7 @@
         "particle-transport-and-erosion",
         "experimental-observation"
       ],
-      "url": "/khalid-saqr/research/papers/77953542089/",
+      "url": "/research/papers/77953542089/",
       "doi": "10.1016/j.icheatmasstransfer.2010.02.003"
     },
     {
@@ -1380,7 +1380,7 @@
         "verification-and-validation",
         "high-performance-computing"
       ],
-      "url": "/khalid-saqr/research/papers/84991204781/",
+      "url": "/research/papers/84991204781/",
       "doi": "10.1016/j.aej.2016.09.013"
     },
     {
@@ -1397,7 +1397,7 @@
         "combustion-and-emissions",
         "experimental-observation"
       ],
-      "url": "/khalid-saqr/research/papers/84861571295/",
+      "url": "/research/papers/84861571295/",
       "doi": "10.1016/j.icheatmasstransfer.2012.03.009"
     },
     {
@@ -1410,7 +1410,7 @@
         "vorticity-and-turbulence",
         "combustion-and-emissions"
       ],
-      "url": "/khalid-saqr/research/papers/84874423888/",
+      "url": "/research/papers/84874423888/",
       "doi": "10.1063/1.4704242"
     },
     {
@@ -1424,7 +1424,7 @@
         "combustion-and-emissions",
         "experimental-observation"
       ],
-      "url": "/khalid-saqr/research/papers/84874399244/",
+      "url": "/research/papers/84874399244/",
       "doi": "10.1063/1.4704240"
     },
     {
@@ -1439,7 +1439,7 @@
         "vorticity-and-turbulence",
         "heat-transfer-and-storage"
       ],
-      "url": "/khalid-saqr/research/papers/70349876403/",
+      "url": "/research/papers/70349876403/",
       "doi": null
     },
     {
@@ -1457,7 +1457,7 @@
         "experimental-observation",
         "scientific-change"
       ],
-      "url": "/khalid-saqr/research/papers/85091426040/",
+      "url": "/research/papers/85091426040/",
       "doi": "10.1038/s41598-020-72309-8"
     },
     {
@@ -1471,7 +1471,7 @@
         "environmental-dispersion",
         "experimental-observation"
       ],
-      "url": "/khalid-saqr/research/papers/84905975862/",
+      "url": "/research/papers/84905975862/",
       "doi": "10.1177/0037549714528046"
     },
     {
@@ -1488,7 +1488,7 @@
         "combustion-and-emissions",
         "experimental-observation"
       ],
-      "url": "/khalid-saqr/research/papers/70249131753/",
+      "url": "/research/papers/70249131753/",
       "doi": "10.1016/j.icheatmasstransfer.2009.06.013"
     },
     {
@@ -1501,7 +1501,7 @@
         "vascular-haemodynamics",
         "vorticity-and-turbulence"
       ],
-      "url": "/khalid-saqr/research/papers/79955793055/",
+      "url": "/research/papers/79955793055/",
       "doi": "10.1007/s00701-010-0886-0"
     },
     {
@@ -1513,7 +1513,7 @@
         "heat-transfer-and-storage",
         "experimental-observation"
       ],
-      "url": "/khalid-saqr/research/papers/39549096471/",
+      "url": "/research/papers/39549096471/",
       "doi": null
     },
     {
@@ -1531,7 +1531,7 @@
         "shear-and-viscosity",
         "vorticity-and-turbulence"
       ],
-      "url": "/khalid-saqr/research/papers/85123776815/",
+      "url": "/research/papers/85123776815/",
       "doi": "10.1063/5.0076271"
     },
     {
@@ -1543,7 +1543,7 @@
         "computational-modelling",
         "combustion-and-emissions"
       ],
-      "url": "/khalid-saqr/research/papers/77953782048/",
+      "url": "/research/papers/77953782048/",
       "doi": "10.3923/jas.2010.1476.1480"
     },
     {
@@ -1556,7 +1556,7 @@
         "model-assumptions-and-closure",
         "vorticity-and-turbulence"
       ],
-      "url": "/khalid-saqr/research/papers/84861882061/",
+      "url": "/research/papers/84861882061/",
       "doi": "10.1016/j.apm.2011.11.082"
     },
     {
@@ -1571,7 +1571,7 @@
         "wind-and-wave-engineering",
         "experimental-observation"
       ],
-      "url": "/khalid-saqr/research/papers/84978901288/",
+      "url": "/research/papers/84978901288/",
       "doi": "10.1002/er.3583"
     },
     {
@@ -1585,7 +1585,7 @@
         "vorticity-and-turbulence",
         "combustion-and-emissions"
       ],
-      "url": "/khalid-saqr/research/papers/78549241268/",
+      "url": "/research/papers/78549241268/",
       "doi": "10.1063/1.3464941"
     },
     {
@@ -1601,7 +1601,7 @@
         "particle-transport-and-erosion",
         "experimental-observation"
       ],
-      "url": "/khalid-saqr/research/papers/84977139296/",
+      "url": "/research/papers/84977139296/",
       "doi": "10.1002/er.3580"
     },
     {
@@ -1613,7 +1613,7 @@
         "machine-learning-and-language-models",
         "legal-discourse"
       ],
-      "url": "/khalid-saqr/research/papers/105007886037/",
+      "url": "/research/papers/105007886037/",
       "doi": "10.1007/s11196-025-10300-0"
     },
     {
@@ -1626,7 +1626,7 @@
         "entropy-and-exergy",
         "combustion-and-emissions"
       ],
-      "url": "/khalid-saqr/research/papers/85074774552/",
+      "url": "/research/papers/85074774552/",
       "doi": "10.1002/ep.13362"
     },
     {
@@ -1640,7 +1640,7 @@
         "vorticity-and-turbulence",
         "experimental-observation"
       ],
-      "url": "/khalid-saqr/research/papers/77956055710/",
+      "url": "/research/papers/77956055710/",
       "doi": "10.1016/j.icheatmasstransfer.2010.06.021"
     },
     {
@@ -1659,7 +1659,7 @@
         "shear-and-viscosity",
         "vorticity-and-turbulence"
       ],
-      "url": "/khalid-saqr/research/papers/105035817120/",
+      "url": "/research/papers/105035817120/",
       "doi": "10.1038/s41598-026-47474-x"
     },
     {
@@ -1677,7 +1677,7 @@
         "combustion-and-emissions",
         "experimental-observation"
       ],
-      "url": "/khalid-saqr/research/papers/84879295444/",
+      "url": "/research/papers/84879295444/",
       "doi": null
     },
     {
@@ -1695,7 +1695,7 @@
         "particle-transport-and-erosion",
         "experimental-observation"
       ],
-      "url": "/khalid-saqr/research/papers/105008214100/",
+      "url": "/research/papers/105008214100/",
       "doi": "10.1016/j.medengphy.2025.104381"
     },
     {
@@ -1712,7 +1712,7 @@
         "entropy-and-exergy",
         "wind-and-wave-engineering"
       ],
-      "url": "/khalid-saqr/research/papers/85015370407/",
+      "url": "/research/papers/85015370407/",
       "doi": "10.1016/j.oceaneng.2017.03.010"
     },
     {
@@ -1724,7 +1724,7 @@
         "heat-transfer-and-storage",
         "experimental-observation"
       ],
-      "url": "/khalid-saqr/research/papers/42749083798/",
+      "url": "/research/papers/42749083798/",
       "doi": "10.1016/j.enconman.2007.12.032"
     },
     {
@@ -1738,7 +1738,7 @@
         "combustion-and-emissions",
         "experimental-observation"
       ],
-      "url": "/khalid-saqr/research/papers/79958710577/",
+      "url": "/research/papers/79958710577/",
       "doi": null
     },
     {
@@ -1751,7 +1751,7 @@
         "heat-transfer-and-storage",
         "combustion-and-emissions"
       ],
-      "url": "/khalid-saqr/research/papers/85019608741/",
+      "url": "/research/papers/85019608741/",
       "doi": "10.1016/j.rser.2017.05.077"
     },
     {
@@ -1768,7 +1768,7 @@
         "heat-transfer-and-storage",
         "experimental-observation"
       ],
-      "url": "/khalid-saqr/research/papers/84960921677/",
+      "url": "/research/papers/84960921677/",
       "doi": "10.1016/j.applthermaleng.2016.02.014"
     },
     {
@@ -1780,7 +1780,7 @@
         "vorticity-and-turbulence",
         "combustion-and-emissions"
       ],
-      "url": "/khalid-saqr/research/papers/79952602810/",
+      "url": "/research/papers/79952602810/",
       "doi": null
     },
     {
@@ -1793,7 +1793,7 @@
         "combustion-and-emissions",
         "experimental-observation"
       ],
-      "url": "/khalid-saqr/research/papers/78549258493/",
+      "url": "/research/papers/78549258493/",
       "doi": "10.1063/1.3464845"
     },
     {
@@ -1813,7 +1813,7 @@
         "particle-transport-and-erosion",
         "experimental-observation"
       ],
-      "url": "/khalid-saqr/research/papers/85130286764/",
+      "url": "/research/papers/85130286764/",
       "doi": "10.1063/5.0085417"
     },
     {
@@ -1827,7 +1827,7 @@
         "vascular-haemodynamics",
         "shear-and-viscosity"
       ],
-      "url": "/khalid-saqr/research/papers/85084170689/",
+      "url": "/research/papers/85084170689/",
       "doi": null
     },
     {
@@ -1838,7 +1838,7 @@
         "combustion-and-emissions",
         "experimental-observation"
       ],
-      "url": "/khalid-saqr/research/papers/78549254896/",
+      "url": "/research/papers/78549254896/",
       "doi": "10.1063/1.3464861"
     },
     {
@@ -1850,7 +1850,7 @@
         "heat-transfer-and-storage",
         "combustion-and-emissions"
       ],
-      "url": "/khalid-saqr/research/papers/41749105498/",
+      "url": "/research/papers/41749105498/",
       "doi": "10.1007/s12239-008-0020-y"
     },
     {
@@ -1861,7 +1861,7 @@
         "geometry-and-boundary-effects",
         "environmental-dispersion"
       ],
-      "url": "/khalid-saqr/research/papers/84866646545/",
+      "url": "/research/papers/84866646545/",
       "doi": null
     },
     {
@@ -1878,7 +1878,7 @@
         "wind-and-wave-engineering",
         "experimental-observation"
       ],
-      "url": "/khalid-saqr/research/papers/85017518630/",
+      "url": "/research/papers/85017518630/",
       "doi": "10.1177/1475090216632017"
     },
     {
@@ -1890,7 +1890,7 @@
         "computational-modelling",
         "vorticity-and-turbulence"
       ],
-      "url": "/khalid-saqr/research/papers/79551650496/",
+      "url": "/research/papers/79551650496/",
       "doi": "10.1016/j.ijhydene.2010.11.001"
     },
     {
@@ -1900,7 +1900,7 @@
       "topics": [
         "energy-conversion"
       ],
-      "url": "/khalid-saqr/research/papers/84978264424/",
+      "url": "/research/papers/84978264424/",
       "doi": "10.1016/j.solener.2016.07.017"
     },
     {
@@ -1914,7 +1914,7 @@
         "vorticity-and-turbulence",
         "experimental-observation"
       ],
-      "url": "/khalid-saqr/research/papers/77956062230/",
+      "url": "/research/papers/77956062230/",
       "doi": null
     },
     {
@@ -1928,7 +1928,7 @@
         "heat-transfer-and-storage",
         "experimental-observation"
       ],
-      "url": "/khalid-saqr/research/papers/70449641178/",
+      "url": "/research/papers/70449641178/",
       "doi": "10.1109/icsps.2009.191"
     },
     {
@@ -1944,7 +1944,7 @@
         "energy-conversion",
         "wind-and-wave-engineering"
       ],
-      "url": "/khalid-saqr/research/papers/85029513880/",
+      "url": "/research/papers/85029513880/",
       "doi": "10.1016/j.egypro.2017.07.143"
     },
     {
@@ -1958,7 +1958,7 @@
         "entropy-and-exergy",
         "heat-transfer-and-storage"
       ],
-      "url": "/khalid-saqr/research/papers/84903123887/",
+      "url": "/research/papers/84903123887/",
       "doi": "10.1016/j.enconman.2014.05.093"
     },
     {
@@ -1974,7 +1974,7 @@
         "vascular-haemodynamics",
         "shear-and-viscosity"
       ],
-      "url": "/khalid-saqr/research/papers/85087088876/",
+      "url": "/research/papers/85087088876/",
       "doi": "10.37934/arfmts.69.1.148162"
     },
     {
@@ -1990,7 +1990,7 @@
         "vorticity-and-turbulence",
         "experimental-observation"
       ],
-      "url": "/khalid-saqr/research/papers/70349868321/",
+      "url": "/research/papers/70349868321/",
       "doi": null
     },
     {
@@ -2002,7 +2002,7 @@
         "combustion-and-emissions",
         "wind-and-wave-engineering"
       ],
-      "url": "/khalid-saqr/research/papers/79955897168/",
+      "url": "/research/papers/79955897168/",
       "doi": "10.1016/j.enpol.2011.03.034"
     },
     {
@@ -2018,7 +2018,7 @@
         "combustion-and-emissions",
         "experimental-observation"
       ],
-      "url": "/khalid-saqr/research/papers/85043375294/",
+      "url": "/research/papers/85043375294/",
       "doi": null
     },
     {
@@ -2034,7 +2034,7 @@
         "entropy-and-exergy",
         "wind-and-wave-engineering"
       ],
-      "url": "/khalid-saqr/research/papers/84942756725/",
+      "url": "/research/papers/84942756725/",
       "doi": "10.1016/j.renene.2015.09.045"
     },
     {
@@ -2050,7 +2050,7 @@
         "heat-transfer-and-storage",
         "combustion-and-emissions"
       ],
-      "url": "/khalid-saqr/research/papers/84884799215/",
+      "url": "/research/papers/84884799215/",
       "doi": "10.4028/www.scientific.net/amm.388.280"
     },
     {
@@ -2069,7 +2069,7 @@
         "shear-and-viscosity",
         "vorticity-and-turbulence"
       ],
-      "url": "/khalid-saqr/research/papers/85100390540/",
+      "url": "/research/papers/85100390540/",
       "doi": "10.1371/journal.pone.0245775"
     },
     {
@@ -2086,7 +2086,7 @@
         "energy-conversion",
         "combustion-and-emissions"
       ],
-      "url": "/khalid-saqr/research/papers/80052161958/",
+      "url": "/research/papers/80052161958/",
       "doi": "10.1016/j.icheatmasstransfer.2011.05.017"
     },
     {
@@ -2099,7 +2099,7 @@
         "mechanobiology",
         "shear-and-viscosity"
       ],
-      "url": "/khalid-saqr/research/papers/85125525290/",
+      "url": "/research/papers/85125525290/",
       "doi": "10.1177/14644207221080115"
     },
     {
@@ -2114,7 +2114,7 @@
         "shear-and-viscosity",
         "experimental-observation"
       ],
-      "url": "/khalid-saqr/research/papers/85058119744/",
+      "url": "/research/papers/85058119744/",
       "doi": "10.1007/s11517-018-1926-9"
     },
     {
@@ -2130,7 +2130,7 @@
         "shear-and-viscosity",
         "vorticity-and-turbulence"
       ],
-      "url": "/khalid-saqr/research/papers/85080839553/",
+      "url": "/research/papers/85080839553/",
       "doi": "10.1038/s41598-020-60683-2"
     },
     {
@@ -2146,7 +2146,7 @@
         "vorticity-and-turbulence",
         "experimental-observation"
       ],
-      "url": "/khalid-saqr/research/papers/84930750675/",
+      "url": "/research/papers/84930750675/",
       "doi": null
     },
     {
@@ -2158,7 +2158,7 @@
         "heat-transfer-and-storage",
         "combustion-and-emissions"
       ],
-      "url": "/khalid-saqr/research/papers/79958750544/",
+      "url": "/research/papers/79958750544/",
       "doi": null
     },
     {
@@ -2170,7 +2170,7 @@
         "particle-transport-and-erosion",
         "experimental-observation"
       ],
-      "url": "/khalid-saqr/research/papers/84921469929/",
+      "url": "/research/papers/84921469929/",
       "doi": "10.1186/s40712-014-0022-7"
     },
     {
@@ -2188,7 +2188,7 @@
         "vorticity-and-turbulence",
         "experimental-observation"
       ],
-      "url": "/khalid-saqr/research/papers/85135267892/",
+      "url": "/research/papers/85135267892/",
       "doi": "10.1038/s41598-022-16079-5"
     },
     {
@@ -2205,7 +2205,7 @@
         "heat-transfer-and-storage",
         "experimental-observation"
       ],
-      "url": "/khalid-saqr/research/papers/85038637481/",
+      "url": "/research/papers/85038637481/",
       "doi": "10.2298/tsci150309126a"
     },
     {
@@ -2221,7 +2221,7 @@
         "shear-and-viscosity",
         "particle-transport-and-erosion"
       ],
-      "url": "/khalid-saqr/research/papers/85084996952/",
+      "url": "/research/papers/85084996952/",
       "doi": "10.1177/0954411920917531"
     },
     {
@@ -2238,7 +2238,7 @@
         "combustion-and-emissions",
         "high-performance-computing"
       ],
-      "url": "/khalid-saqr/research/papers/85050944141/",
+      "url": "/research/papers/85050944141/",
       "doi": "10.1016/j.actaastro.2018.07.054"
     },
     {
@@ -2254,7 +2254,7 @@
         "particle-transport-and-erosion",
         "experimental-observation"
       ],
-      "url": "/khalid-saqr/research/papers/77953456318/",
+      "url": "/research/papers/77953456318/",
       "doi": "10.1115/1.859544.paper79"
     },
     {
@@ -2266,7 +2266,7 @@
         "heat-transfer-and-storage",
         "experimental-observation"
       ],
-      "url": "/khalid-saqr/research/papers/85041135728/",
+      "url": "/research/papers/85041135728/",
       "doi": "10.1002/er.4000"
     },
     {
@@ -2278,7 +2278,7 @@
         "mechanobiology",
         "shear-and-viscosity"
       ],
-      "url": "/khalid-saqr/research/papers/85077840479/",
+      "url": "/research/papers/85077840479/",
       "doi": "10.1002/jcp.29436"
     },
     {
@@ -2294,7 +2294,7 @@
         "combustion-and-emissions",
         "experimental-observation"
       ],
-      "url": "/khalid-saqr/research/papers/79551687597/",
+      "url": "/research/papers/79551687597/",
       "doi": "10.1016/j.icheatmasstransfer.2010.12.001"
     },
     {
@@ -2306,7 +2306,7 @@
         "computational-modelling",
         "vascular-haemodynamics"
       ],
-      "url": "/khalid-saqr/research/papers/85083051249/",
+      "url": "/research/papers/85083051249/",
       "doi": "10.1038/s41598-020-62862-7"
     },
     {
@@ -2318,7 +2318,7 @@
         "combustion-and-emissions",
         "experimental-observation"
       ],
-      "url": "/khalid-saqr/research/papers/78651456577/",
+      "url": "/research/papers/78651456577/",
       "doi": null
     },
     {
@@ -2330,7 +2330,7 @@
         "model-assumptions-and-closure",
         "vorticity-and-turbulence"
       ],
-      "url": "/khalid-saqr/research/papers/80052182008/",
+      "url": "/research/papers/80052182008/",
       "doi": null
     },
     {
@@ -2347,7 +2347,7 @@
         "shear-and-viscosity",
         "environmental-dispersion"
       ],
-      "url": "/khalid-saqr/research/papers/105045948722/",
+      "url": "/research/papers/105045948722/",
       "doi": "10.1088/1873-7005/ae7abc"
     },
     {
@@ -2360,7 +2360,7 @@
         "vascular-haemodynamics",
         "shear-and-viscosity"
       ],
-      "url": "/khalid-saqr/research/papers/85060343666/",
+      "url": "/research/papers/85060343666/",
       "doi": "10.1016/j.compbiomed.2019.01.012"
     },
     {
@@ -2380,7 +2380,7 @@
         "particle-transport-and-erosion",
         "experimental-observation"
       ],
-      "url": "/khalid-saqr/research/papers/85035111796/",
+      "url": "/research/papers/85035111796/",
       "doi": "10.11113/jt.v79.11877"
     },
     {
@@ -2396,7 +2396,7 @@
         "wind-and-wave-engineering",
         "experimental-observation"
       ],
-      "url": "/khalid-saqr/research/papers/84905693180/",
+      "url": "/research/papers/84905693180/",
       "doi": "10.1016/j.egypro.2014.06.099"
     },
     {
@@ -2410,7 +2410,7 @@
         "environmental-dispersion",
         "experimental-observation"
       ],
-      "url": "/khalid-saqr/research/papers/77953543707/",
+      "url": "/research/papers/77953543707/",
       "doi": "10.1016/j.icheatmasstransfer.2010.02.008"
     },
     {
@@ -2425,7 +2425,7 @@
         "vascular-haemodynamics",
         "wind-and-wave-engineering"
       ],
-      "url": "/khalid-saqr/research/papers/105035588677/",
+      "url": "/research/papers/105035588677/",
       "doi": "10.1063/5.0319995"
     },
     {
@@ -2440,7 +2440,7 @@
         "combustion-and-emissions",
         "experimental-observation"
       ],
-      "url": "/khalid-saqr/research/papers/79551687152/",
+      "url": "/research/papers/79551687152/",
       "doi": "10.1016/j.icheatmasstransfer.2010.12.012"
     },
     {
@@ -2456,7 +2456,7 @@
         "energy-conversion",
         "combustion-and-emissions"
       ],
-      "url": "/khalid-saqr/research/papers/77953442048/",
+      "url": "/research/papers/77953442048/",
       "doi": "10.1115/1.859544.paper78"
     },
     {
@@ -2470,7 +2470,7 @@
         "experimental-observation",
         "high-performance-computing"
       ],
-      "url": "/khalid-saqr/research/papers/84874417842/",
+      "url": "/research/papers/84874417842/",
       "doi": "10.1063/1.4704344"
     },
     {
@@ -2485,7 +2485,7 @@
         "heat-transfer-and-storage",
         "experimental-observation"
       ],
-      "url": "/khalid-saqr/research/papers/79958759506/",
+      "url": "/research/papers/79958759506/",
       "doi": null
     }
   ]

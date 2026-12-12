@@ -35,7 +35,7 @@ def build(old):
             "page":e["page"],"arPage":ar.get("page"),"domains":domains,"topics":e["topics"],
             "evidence":[{k:s[k] for k in ("title","url","type")} for s in e["evidence"]]})
     papers=[{"id":p["id"],"title":p["title"],"year":p["year"],"topics":p.get("researchTopics",[]),
-             "url":"/khalid-saqr/research/papers/"+p["id"]+"/","doi":p.get("doi") or None} for p in cat["records"]]
+             "url":"/research/papers/"+p["id"]+"/","doi":p.get("doi") or None} for p in cat["records"]]
     return {"topics":ts,"domains":ds,"questions":qs,"papers":papers}
 def main():
     parser=argparse.ArgumentParser()
