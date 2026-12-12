@@ -5,289 +5,289 @@
   <link rel="self" href="https://khalid-saqr.github.io/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" href="https://khalid-saqr.github.io/" />
-  <updated>2026-12-08T13:20:00+02:00</updated>
+  <updated>2026-12-12T00:00:00Z</updated>
   <author>
     <name>Khalid Saqr research website</name>
     <uri>https://khalid-saqr.github.io/</uri>
   </author>
   <entry>
-    <title>Adjoint Thinking: official book website and practical instruments</title>
+    <title>Turbulent Vortex Flames: Aerodynamics and Thermochemistry of Turbulent Confined Vortex Flames | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/works/turbulent-vortex-flames/</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>A technical book on the aerodynamics and thermochemistry of turbulent confined vortex flames.</summary>
+    <link href="https://khalid-saqr.github.io/works/turbulent-vortex-flames/" />
+  </entry>
+  <entry>
+    <title>Self-debug Your Mind: It Takes Courage and AI | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/works/self-debug-your-mind/</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>The title connects self-reflection and the use of AI.</summary>
+    <link href="https://khalid-saqr.github.io/works/self-debug-your-mind/" />
+  </entry>
+  <entry>
+    <title>Knowledge Sentinels: Intellectual Property Guide for Academics | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/works/knowledge-sentinels/</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>An academic intellectual-property guide, as indicated by the published title.</summary>
+    <link href="https://khalid-saqr.github.io/works/knowledge-sentinels/" />
+  </entry>
+  <entry>
+    <title>Kinetic Markets: Financial Mechanics of Liquidity, Volatility, and Risk | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/works/kinetic-markets/</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>A book on the mechanics of liquidity, volatility and financial risk. The first-edition date differs between available records; the second-edition listing has a different subtitle.</summary>
+    <link href="https://khalid-saqr.github.io/works/kinetic-markets/" />
+  </entry>
+  <entry>
+    <title>Innovation Fast Forward: Mining Human Ingenuity for Knowledge Capital | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/works/innovation-fast-forward/</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>This book's title frames innovation around human ingenuity and knowledge capital.</summary>
+    <link href="https://khalid-saqr.github.io/works/innovation-fast-forward/" />
+  </entry>
+  <entry>
+    <title>AllMind Society | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/works/allmind-society/</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>Public bibliographic records identify AllMind Society as a book published by KNOWDYN in 2025.</summary>
+    <link href="https://khalid-saqr.github.io/works/allmind-society/" />
+  </entry>
+  <entry>
+    <title>Adjoint Thinking: How to Think with Machines Without Losing Your Mind | Khalid Saqr</title>
     <id>https://khalid-saqr.github.io/works/adjoint-thinking/</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>Khalid Saqr’s framework for thinking with AI while preserving evidence, originality, professional responsibility and human judgement. Explore the book and its practical verification instruments.</summary>
     <link href="https://khalid-saqr.github.io/works/adjoint-thinking/" />
-    <updated>2026-12-08T13:20:00+02:00</updated>
-    <summary>Connected the author, book and official Adjoint Thinking resources, preserving separate canonical pages.</summary>
-  </entry>
-  <entry>
-    <title>AI and critical thinking: connected practical resources</title>
-    <id>https://khalid-saqr.github.io/knowledge/ai-and-critical-thinking/</id>
-    <link href="https://khalid-saqr.github.io/knowledge/ai-and-critical-thinking/" />
-    <updated>2026-12-08T13:20:00+02:00</updated>
-    <summary>Connected the author, book and official Adjoint Thinking resources, preserving separate canonical pages.</summary>
-  </entry>
-  <entry>
-    <title>What is Womersley flow? | Khalid Saqr</title>
-    <id>https://khalid-saqr.github.io/knowledge/womersley-flow/</id>
-    <updated>2026-12-08T00:00:00Z</updated>
-    <summary>Pulsatile flow physics, the Womersley number and Khalid Saqr’s research on anisotropy and arterial spectral redistribution.</summary>
-    <link href="https://khalid-saqr.github.io/knowledge/womersley-flow/" />
-  </entry>
-  <entry>
-    <title>Arterial flow physics: pulsation, turbulence and vascular mechanobiology | Khalid Saqr</title>
-    <id>https://khalid-saqr.github.io/knowledge/arterial-flow-physics/</id>
-    <updated>2026-12-08T00:00:00Z</updated>
-    <summary>A scientific guide to Womersley flow, spectral energy transfer, blood rheology and the mechanics of vascular walls.</summary>
-    <link href="https://khalid-saqr.github.io/knowledge/arterial-flow-physics/" />
-  </entry>
-  <entry>
-    <title>Model validation: why accurate simulations and AI answers can still be wrong | Khalid Saqr</title>
-    <id>https://khalid-saqr.github.io/connections/model-validity/</id>
-    <updated>2026-12-08T00:00:00Z</updated>
-    <summary>How verification, validation and decision adequacy differ in engineering, vascular research and artificial intelligence.</summary>
-    <link href="https://khalid-saqr.github.io/connections/model-validity/" />
-  </entry>
-  <entry>
-    <title>Khalid Saqr | Computer Simulation Engineer, Author and Research Biography</title>
-    <id>https://khalid-saqr.github.io/biography/</id>
-    <updated>2026-12-08T00:00:00Z</updated>
-    <summary>Research biography of Khalid Saqr, Computer Simulation Engineer, author and founder. Explore his publications, books and interdisciplinary work in fluid physics, medicine, AI and financial mechanics.</summary>
-    <link href="https://khalid-saqr.github.io/biography/" />
-  </entry>
-  <entry>
-    <title>التحقق من صلاحية النماذج: لماذا قد تخطئ المحاكاة والذكاء الاصطناعي رغم الدقة؟ | خالد صقر</title>
-    <id>https://khalid-saqr.github.io/ar/connections/model-validity/</id>
-    <updated>2026-12-08T00:00:00Z</updated>
-    <summary>الفروق بين التحقق الحسابي والصدق التجريبي وكفاية النموذج لاتخاذ القرار.</summary>
-    <link href="https://khalid-saqr.github.io/ar/connections/model-validity/" />
-  </entry>
-  <entry>
-    <title>خالد صقر | مهندس محاكاة حاسوبية وباحث في الأنظمة المعقدة</title>
-    <id>https://khalid-saqr.github.io/ar/</id>
-    <updated>2026-12-08T00:00:00Z</updated>
-    <summary>خالد صقر، مهندس محاكاة حاسوبية ومؤلف ومؤسس. استكشف الأبحاث الأصلية والأسئلة التي تربط فيزياء الموائع والطب والذكاء الاصطناعي والأسواق والطاقة.</summary>
-    <link href="https://khalid-saqr.github.io/ar/" />
-  </entry>
-  <entry>
-    <title>Interdisciplinary research questions and evidence — Khalid Saqr</title>
-    <id>https://khalid-saqr.github.io/connections/</id>
-    <link href="https://khalid-saqr.github.io/connections/" />
-    <updated>2026-12-03T14:25:00+02:00</updated>
-    <summary>26 research questions and evidence-linked answers, including specialist questions on spectral redistribution, anisotropic viscosity, wall compliance, shear-thinning flow and energy systems.</summary>
-  </entry>
-  <entry>
-    <title>أسئلة بحثية عبر التخصصات — خالد صقر</title>
-    <id>https://khalid-saqr.github.io/ar/connections/</id>
-    <link href="https://khalid-saqr.github.io/ar/connections/" />
-    <updated>2026-12-03T14:25:00+02:00</updated>
-    <summary>26 سؤالاً وإجابة تستند إلى الأبحاث المنشورة والكتب، مع روابط إلى الأدلة الأصلية.</summary>
-  </entry>
-  <entry>
-    <title>Khalid Saqr — research and interdisciplinary ideas</title>
-    <id>https://khalid-saqr.github.io/</id>
-    <link href="https://khalid-saqr.github.io/" />
-    <updated>2026-12-03T14:25:00+02:00</updated>
-    <summary>Updated evidence-linked research questions and answers on living systems, simulation, intelligence, markets and energy.</summary>
   </entry>
   <entry>
     <title>Books, essays and public commentary | Khalid Saqr</title>
     <id>https://khalid-saqr.github.io/works/</id>
-    <updated>2026-12-03T00:00:00Z</updated>
+    <updated>2026-12-12T00:00:00Z</updated>
     <summary>Published books and selected public writing by Khalid Saqr on artificial intelligence, knowledge capital, financial markets and scientific research.</summary>
     <link href="https://khalid-saqr.github.io/works/" />
   </entry>
   <entry>
+    <title>Womersley number calculator | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/tools/calculators/womersley/</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>Evaluate the ratio of oscillatory inertia to viscous effects for a characteristic tube radius.</summary>
+    <link href="https://khalid-saqr.github.io/tools/calculators/womersley/" />
+  </entry>
+  <entry>
+    <title>Wind power calculator | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/tools/calculators/wind-power/</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>Estimate power available in a wind stream and idealized rotor power for a specified coefficient.</summary>
+    <link href="https://khalid-saqr.github.io/tools/calculators/wind-power/" />
+  </entry>
+  <entry>
+    <title>Wall shear stress calculator | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/tools/calculators/wall-shear/</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>Calculate Newtonian shear traction from a specified near-wall velocity gradient.</summary>
+    <link href="https://khalid-saqr.github.io/tools/calculators/wall-shear/" />
+  </entry>
+  <entry>
+    <title>Sensible and latent heat storage calculator | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/tools/calculators/thermal-storage/</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>Estimate a simple single-transition thermal-storage capacity.</summary>
+    <link href="https://khalid-saqr.github.io/tools/calculators/thermal-storage/" />
+  </entry>
+  <entry>
+    <title>Parallel computing speedup calculator | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/tools/calculators/speedup/</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>Compute idealized parallel speedup under Amdahl's law.</summary>
+    <link href="https://khalid-saqr.github.io/tools/calculators/speedup/" />
+  </entry>
+  <entry>
+    <title>Sampling and aliasing calculator | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/tools/calculators/sampling/</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>Find the apparent frequency of a sinusoid sampled at a fixed rate.</summary>
+    <link href="https://khalid-saqr.github.io/tools/calculators/sampling/" />
+  </entry>
+  <entry>
+    <title>Reynolds number calculator | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/tools/calculators/reynolds/</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>Compare inertial and viscous scales for flow through a characteristic length.</summary>
+    <link href="https://khalid-saqr.github.io/tools/calculators/reynolds/" />
+  </entry>
+  <entry>
+    <title>Damped oscillator calculator | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/tools/calculators/oscillator/</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>Examine the natural frequency and damping regime of a linear mass–spring–damper.</summary>
+    <link href="https://khalid-saqr.github.io/tools/calculators/oscillator/" />
+  </entry>
+  <entry>
+    <title>Market depth and execution price calculator | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/tools/calculators/market-depth/</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>Illustrate an idealized three-level sell order book consumed by a buy order.</summary>
+    <link href="https://khalid-saqr.github.io/tools/calculators/market-depth/" />
+  </entry>
+  <entry>
+    <title>Kolmogorov microscales calculator | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/tools/calculators/kolmogorov/</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>Estimate the classical length, time and velocity scales associated with dissipation.</summary>
+    <link href="https://khalid-saqr.github.io/tools/calculators/kolmogorov/" />
+  </entry>
+  <entry>
+    <title>Richardson extrapolation calculator | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/tools/calculators/grid-convergence/</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>Estimate a continuum-limit quantity from two grids when an assumed convergence order is justified.</summary>
+    <link href="https://khalid-saqr.github.io/tools/calculators/grid-convergence/" />
+  </entry>
+  <entry>
+    <title>Heat exergy calculator | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/tools/calculators/exergy/</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>Calculate the maximum reversible work associated with heat at a constant source temperature.</summary>
+    <link href="https://khalid-saqr.github.io/tools/calculators/exergy/" />
+  </entry>
+  <entry>
+    <title>Classification predictive value calculator | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/tools/calculators/classification/</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>Explore how sensitivity, specificity and prevalence affect positive predictive value.</summary>
+    <link href="https://khalid-saqr.github.io/tools/calculators/classification/" />
+  </entry>
+  <entry>
+    <title>Bibliographic coupling calculator | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/tools/calculators/citation-overlap/</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>Compare two reference sets using shared count and Jaccard similarity.</summary>
+    <link href="https://khalid-saqr.github.io/tools/calculators/citation-overlap/" />
+  </entry>
+  <entry>
+    <title>Scientific and intellectual calculators | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/tools/calculators/</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>Interactive educational tools for fluid mechanics, energy, computation, research networks and financial mechanics.</summary>
+    <link href="https://khalid-saqr.github.io/tools/calculators/" />
+  </entry>
+  <entry>
     <title>On non-Kolmogorov turbulence in blood flow and its possible role in mechanobiological stimulation | Khalid Saqr</title>
     <id>https://khalid-saqr.github.io/research/papers/85135267892/</id>
-    <updated>2026-12-03T00:00:00Z</updated>
+    <updated>2026-12-12T00:00:00Z</updated>
     <summary>On non-Kolmogorov turbulence in blood flow and its possible role in mechanobiological stimulation. Scientific Reports, 2022. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
     <link href="https://khalid-saqr.github.io/research/papers/85135267892/" />
   </entry>
   <entry>
     <title>Characteristic effect of wall elasticity on flow instability and wall shear stress of a full-scale, patient-specific aneurysm model in the middle cerebral artery: An experimental approach | Khalid Saqr</title>
     <id>https://khalid-saqr.github.io/research/papers/85130286764/</id>
-    <updated>2026-12-03T00:00:00Z</updated>
+    <updated>2026-12-12T00:00:00Z</updated>
     <summary>Characteristic effect of wall elasticity on flow instability and wall shear stress of a full-scale, patient-specific aneurysm model in the middle cerebral artery: An experimental approach. Journal of Applied Physics, 2022. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
     <link href="https://khalid-saqr.github.io/research/papers/85130286764/" />
   </entry>
   <entry>
     <title>Influence of bone marrow characteristic and trabecular bone morphology on bone remodelling process with FSI approach | Khalid Saqr</title>
     <id>https://khalid-saqr.github.io/research/papers/85125525290/</id>
-    <updated>2026-12-03T00:00:00Z</updated>
+    <updated>2026-12-12T00:00:00Z</updated>
     <summary>Influence of bone marrow characteristic and trabecular bone morphology on bone remodelling process with FSI approach. Proceedings of the Institution of Mechanical Engineers, Part L: Journal of Materials: Design and Applications, 2022. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
     <link href="https://khalid-saqr.github.io/research/papers/85125525290/" />
   </entry>
   <entry>
     <title>Non-Kolmogorov turbulence in carotid artery stenosis and the impact of carotid stenting on near-wall turbulence | Khalid Saqr</title>
     <id>https://khalid-saqr.github.io/research/papers/85123776815/</id>
-    <updated>2026-12-03T00:00:00Z</updated>
+    <updated>2026-12-12T00:00:00Z</updated>
     <summary>Non-Kolmogorov turbulence in carotid artery stenosis and the impact of carotid stenting on near-wall turbulence. AIP Advances, 2022. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
     <link href="https://khalid-saqr.github.io/research/papers/85123776815/" />
   </entry>
   <entry>
     <title>Acceleration of Computational Fluid Dynamics Simulations by Parallelization of the Linear Equation Solver Using Wavefront Technique | Khalid Saqr</title>
     <id>https://khalid-saqr.github.io/research/papers/85114035623/</id>
-    <updated>2026-12-03T00:00:00Z</updated>
+    <updated>2026-12-12T00:00:00Z</updated>
     <summary>Acceleration of Computational Fluid Dynamics Simulations by Parallelization of the Linear Equation Solver Using Wavefront Technique. 26th International Conference on Computer Theory and Applications, ICCTA 2016 - Proceedings, 2016. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
     <link href="https://khalid-saqr.github.io/research/papers/85114035623/" />
   </entry>
   <entry>
     <title>Numerical study on the energy cascade of pulsatile Newtonian and power-law flow models in an ICA bifurcation | Khalid Saqr</title>
     <id>https://khalid-saqr.github.io/research/papers/85100390540/</id>
-    <updated>2026-12-03T00:00:00Z</updated>
+    <updated>2026-12-12T00:00:00Z</updated>
     <summary>Numerical study on the energy cascade of pulsatile Newtonian and power-law flow models in an ICA bifurcation. PLoS ONE, 2021. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
     <link href="https://khalid-saqr.github.io/research/papers/85100390540/" />
   </entry>
   <entry>
     <title>Performance of a wind turbine blade in sandstorms using a CFD-BEM based neural network | Khalid Saqr</title>
     <id>https://khalid-saqr.github.io/research/papers/85094903598/</id>
-    <updated>2026-12-03T00:00:00Z</updated>
+    <updated>2026-12-12T00:00:00Z</updated>
     <summary>Performance of a wind turbine blade in sandstorms using a CFD-BEM based neural network. Journal of Renewable and Sustainable Energy, 2020. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
     <link href="https://khalid-saqr.github.io/research/papers/85094903598/" />
   </entry>
   <entry>
     <title>Physiologic blood flow is turbulent | Khalid Saqr</title>
     <id>https://khalid-saqr.github.io/research/papers/85091426040/</id>
-    <updated>2026-12-03T00:00:00Z</updated>
+    <updated>2026-12-12T00:00:00Z</updated>
     <summary>The article reports evidence of turbulence-like non-Kolmogorov dynamics in physiological arterial flow. The finding motivates examination of pulsation, spectral transfer and the distinction between disturbed, transitional and fully developed turbulent flow.</summary>
     <link href="https://khalid-saqr.github.io/research/papers/85091426040/" />
   </entry>
   <entry>
     <title>Effects of wall compliance on multiharmonic pulsatile flow in idealized cerebral aneurysm models: comparative PIV experiments | Khalid Saqr</title>
     <id>https://khalid-saqr.github.io/research/papers/85087103579/</id>
-    <updated>2026-12-03T00:00:00Z</updated>
+    <updated>2026-12-12T00:00:00Z</updated>
     <summary>Effects of wall compliance on multiharmonic pulsatile flow in idealized cerebral aneurysm models: comparative PIV experiments. Experiments in Fluids, 2020. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
     <link href="https://khalid-saqr.github.io/research/papers/85087103579/" />
   </entry>
   <entry>
     <title>Investigation of newtonian and power-law blood flow models in a 180° curved pipe at low to medium shear rate | Khalid Saqr</title>
     <id>https://khalid-saqr.github.io/research/papers/85087088876/</id>
-    <updated>2026-12-03T00:00:00Z</updated>
+    <updated>2026-12-12T00:00:00Z</updated>
     <summary>Investigation of newtonian and power-law blood flow models in a 180° curved pipe at low to medium shear rate. Journal of Advanced Research in Fluid Mechanics and Thermal Sciences, 2020. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
     <link href="https://khalid-saqr.github.io/research/papers/85087088876/" />
   </entry>
   <entry>
     <title>Computational fluid dynamics simulations of cerebral aneurysm using Newtonian, power-law and quasi-mechanistic blood viscosity models | Khalid Saqr</title>
     <id>https://khalid-saqr.github.io/research/papers/85084996952/</id>
-    <updated>2026-12-03T00:00:00Z</updated>
+    <updated>2026-12-12T00:00:00Z</updated>
     <summary>Computational fluid dynamics simulations of cerebral aneurysm using Newtonian, power-law and quasi-mechanistic blood viscosity models. Proceedings of the Institution of Mechanical Engineers, Part H: Journal of Engineering in Medicine, 2020. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
     <link href="https://khalid-saqr.github.io/research/papers/85084996952/" />
   </entry>
   <entry>
     <title>Newtonian and non-newtonian CFD models of intracranial aneurysm: A review | Khalid Saqr</title>
     <id>https://khalid-saqr.github.io/research/papers/85084170689/</id>
-    <updated>2026-12-03T00:00:00Z</updated>
+    <updated>2026-12-12T00:00:00Z</updated>
     <summary>Newtonian and non-newtonian CFD models of intracranial aneurysm: A review. CFD Letters, 2020. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
     <link href="https://khalid-saqr.github.io/research/papers/85084170689/" />
   </entry>
   <entry>
     <title>Author Correction: The hemodynamic complexities underlying transient ischemic attacks in early-stage Moyamoya disease: an exploratory CFD study (Scientific Reports, (2020), 10, 1, (3700), 10.1038/s41598-020-60683-2) | Khalid Saqr</title>
     <id>https://khalid-saqr.github.io/research/papers/85083051249/</id>
-    <updated>2026-12-03T00:00:00Z</updated>
+    <updated>2026-12-12T00:00:00Z</updated>
     <summary>Author Correction: The hemodynamic complexities underlying transient ischemic attacks in early-stage Moyamoya disease: an exploratory CFD study (Scientific Reports, (2020), 10, 1, (3700), 10.1038/s41598-020-60683-2). Scientific Reports, 2020. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
     <link href="https://khalid-saqr.github.io/research/papers/85083051249/" />
   </entry>
   <entry>
     <title>The hemodynamic complexities underlying transient ischemic attacks in early-stage Moyamoya disease: an exploratory CFD study | Khalid Saqr</title>
     <id>https://khalid-saqr.github.io/research/papers/85080839553/</id>
-    <updated>2026-12-03T00:00:00Z</updated>
+    <updated>2026-12-12T00:00:00Z</updated>
     <summary>The hemodynamic complexities underlying transient ischemic attacks in early-stage Moyamoya disease: an exploratory CFD study. Scientific Reports, 2020. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
     <link href="https://khalid-saqr.github.io/research/papers/85080839553/" />
   </entry>
   <entry>
     <title>Epigenetic response of endothelial cells to different wall shear stress magnitudes: A report of new mechano-miRNAs | Khalid Saqr</title>
     <id>https://khalid-saqr.github.io/research/papers/85077840479/</id>
-    <updated>2026-12-03T00:00:00Z</updated>
+    <updated>2026-12-12T00:00:00Z</updated>
     <summary>Epigenetic response of endothelial cells to different wall shear stress magnitudes: A report of new mechano-miRNAs. Journal of Cellular Physiology, 2020. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
     <link href="https://khalid-saqr.github.io/research/papers/85077840479/" />
   </entry>
   <entry>
     <title>Exergy analysis of large and impounded hydropower plants: Case study El Roseires Dam (280 MW) | Khalid Saqr</title>
     <id>https://khalid-saqr.github.io/research/papers/85074774552/</id>
-    <updated>2026-12-03T00:00:00Z</updated>
+    <updated>2026-12-12T00:00:00Z</updated>
     <summary>Exergy analysis of large and impounded hydropower plants: Case study El Roseires Dam (280 MW). Environmental Progress and Sustainable Energy, 2020. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
     <link href="https://khalid-saqr.github.io/research/papers/85074774552/" />
   </entry>
   <entry>
     <title>What does computational fluid dynamics tell us about intracranial aneurysms? A meta-analysis and critical review | Khalid Saqr</title>
     <id>https://khalid-saqr.github.io/research/papers/85068191487/</id>
-    <updated>2026-12-03T00:00:00Z</updated>
+    <updated>2026-12-12T00:00:00Z</updated>
     <summary>This critical review examines computational fluid dynamics in intracranial aneurysm research, including the assumptions used in blood-viscosity models. It offers a way to distinguish numerical precision from the physiological validity of a model.</summary>
     <link href="https://khalid-saqr.github.io/research/papers/85068191487/" />
-  </entry>
-  <entry>
-    <title>Wall shear stress in the Navier-Stokes equation: A commentary | Khalid Saqr</title>
-    <id>https://khalid-saqr.github.io/research/papers/85060343666/</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>Wall shear stress in the Navier-Stokes equation: A commentary. Computers in Biology and Medicine, 2019. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
-    <link href="https://khalid-saqr.github.io/research/papers/85060343666/" />
-  </entry>
-  <entry>
-    <title>CFD analysis of incompressible turbulent swirling flow through Zanker plate | Khalid Saqr</title>
-    <id>https://khalid-saqr.github.io/research/papers/85059959692/</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>CFD analysis of incompressible turbulent swirling flow through Zanker plate. Engineering Applications of Computational Fluid Mechanics, 2009. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
-    <link href="https://khalid-saqr.github.io/research/papers/85059959692/" />
-  </entry>
-  <entry>
-    <title>Evidence for non-Newtonian behavior of intracranial blood flow from Doppler ultrasonography measurements | Khalid Saqr</title>
-    <id>https://khalid-saqr.github.io/research/papers/85058119744/</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>Evidence for non-Newtonian behavior of intracranial blood flow from Doppler ultrasonography measurements. Medical and Biological Engineering and Computing, 2019. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
-    <link href="https://khalid-saqr.github.io/research/papers/85058119744/" />
-  </entry>
-  <entry>
-    <title>Evaluation criteria for a flameless combustor based on recirculation and mixing - A CFD approach | Khalid Saqr</title>
-    <id>https://khalid-saqr.github.io/research/papers/85050944141/</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>Evaluation criteria for a flameless combustor based on recirculation and mixing - A CFD approach. Acta Astronautica, 2018. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
-    <link href="https://khalid-saqr.github.io/research/papers/85050944141/" />
-  </entry>
-  <entry>
-    <title>Aerodynamics of a trapped vortex combustor: A comparative assessment of RANS based CFD models | Khalid Saqr</title>
-    <id>https://khalid-saqr.github.io/research/papers/85043375294/</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>Aerodynamics of a trapped vortex combustor: A comparative assessment of RANS based CFD models. Journal of Advanced Research in Fluid Mechanics and Thermal Sciences, 2018. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
-    <link href="https://khalid-saqr.github.io/research/papers/85043375294/" />
-  </entry>
-  <entry>
-    <title>Improving indoor thermal comfort by using phase change materials: A review | Khalid Saqr</title>
-    <id>https://khalid-saqr.github.io/research/papers/85041135728/</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>Improving indoor thermal comfort by using phase change materials: A review. International Journal of Energy Research, 2018. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
-    <link href="https://khalid-saqr.github.io/research/papers/85041135728/" />
-  </entry>
-  <entry>
-    <title>Numerical investigation of turbulent flow and heat transfer over partially open cavities effect of opening ratio | Khalid Saqr</title>
-    <id>https://khalid-saqr.github.io/research/papers/85038637481/</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>Numerical investigation of turbulent flow and heat transfer over partially open cavities effect of opening ratio. Thermal Science, 2017. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
-    <link href="https://khalid-saqr.github.io/research/papers/85038637481/" />
-  </entry>
-  <entry>
-    <title>Computational fluid dynamics study of dusty air flow over NACA 63415 airfoil for wind turbine applications | Khalid Saqr</title>
-    <id>https://khalid-saqr.github.io/research/papers/85035111796/</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>Computational fluid dynamics study of dusty air flow over NACA 63415 airfoil for wind turbine applications. Jurnal Teknologi, 2017. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
-    <link href="https://khalid-saqr.github.io/research/papers/85035111796/" />
-  </entry>
-  <entry>
-    <title>Numerical Study for a Marine Current Turbine Blade Performance under Varying Angle of Attack | Khalid Saqr</title>
-    <id>https://khalid-saqr.github.io/research/papers/85029513880/</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>Numerical Study for a Marine Current Turbine Blade Performance under Varying Angle of Attack. Energy Procedia, 2017. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
-    <link href="https://khalid-saqr.github.io/research/papers/85029513880/" />
-  </entry>
-  <entry>
-    <title>Exergy analysis of Garri “2” 180 MW combined cycle power plant | Khalid Saqr</title>
-    <id>https://khalid-saqr.github.io/research/papers/85019608741/</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>Exergy analysis of Garri “2” 180 MW combined cycle power plant. Renewable and Sustainable Energy Reviews, 2017. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
-    <link href="https://khalid-saqr.github.io/research/papers/85019608741/" />
-  </entry>
-  <entry>
-    <title>Numerical simulation of the flow around a subsea pipeline with different protection methods | Khalid Saqr</title>
-    <id>https://khalid-saqr.github.io/research/papers/85017518630/</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>Numerical simulation of the flow around a subsea pipeline with different protection methods. Proceedings of the Institution of Mechanical Engineers Part M: Journal of Engineering for the Maritime Environment, 2017. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
-    <link href="https://khalid-saqr.github.io/research/papers/85017518630/" />
   </entry>
 </feed>
